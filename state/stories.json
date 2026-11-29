@@ -121,36 +121,6 @@
    "cves": []
   },
   {
-   "t": "2026-11-25T06:17:08+00:00",
-   "id": "1cf6b33f5557fb26",
-   "title": "Rank Math 1.0.283",
-   "kind": "news",
-   "link": "https://wordpress.org/plugins/seo-by-rank-math/",
-   "ents": [
-    "math",
-    "rank"
-   ],
-   "vers": [
-    "1.0.283"
-   ],
-   "cves": []
-  },
-  {
-   "t": "2026-11-25T09:01:35+00:00",
-   "id": "0f64ef477057f093",
-   "title": "Anthropic tops 700 million monthly MCP SDK downloads and expands the protocol for more autonomous AI agents",
-   "kind": "news",
-   "link": "https://the-decoder.com/anthropic-tops-700-million-monthly-mcp-sdk-downloads-and-expands-the-protocol-for-more-autonomous-ai-agents",
-   "ents": [
-    "ai",
-    "anthropic",
-    "mcp",
-    "sdk"
-   ],
-   "vers": [],
-   "cves": []
-  },
-  {
    "t": "2026-11-25T11:46:43+00:00",
    "id": "7c49258a108743a4",
    "title": "Stop Configuring Your AI Site by Site: Setting Up Novamira HQ for Your Agency",
