@@ -880,8 +880,8 @@ def plugin_feed(slug):
     }
 
 
-def changelog_block(changelog, version):
-    """بخشِ همین نسخه از فهرست تغییرات را جدا می‌کند.
+def _changelog_pick(changelog, version):
+    """بلوکِ همین نسخه از فهرست تغییرات: تیتر و بدنهٔ خام.
 
     ساختار مخزن وردپرس ساده است: عنوان نسخه در یک تیتر، بعد فهرست
     تغییرها. اگر نسخهٔ فعلی پیدا نشد، بالاترین بلوک را برمی‌داریم؛ آن هم
@@ -893,25 +893,135 @@ def changelog_block(changelog, version):
         for m in re.finditer(r"<h4[^>]*>(.*?)</h4>", text, re.S | re.I)
     ]
     if not heads:
-        return "", []
+        return None
     blocks = []
     for i, (start, end, head) in enumerate(heads):
         stop = heads[i + 1][0] if i + 1 < len(heads) else len(text)
         m = re.search(r"[\d۰-۹]+(?:\.[\d۰-۹]+)+", head)
         blocks.append((head, m.group(0) if m else "", text[end:stop]))
-    pick = None
     for head, ver, body in blocks:
         if ver and ver == str(version).strip():
-            pick = (head, body)
-            break
-    if pick is None:
-        pick = (blocks[0][0], blocks[0][2])
+            return head, body
+    return blocks[0][0], blocks[0][2]
+
+
+def changelog_block(changelog, version):
+    """فهرست تغییرهای همین نسخه، خط‌به‌خط و پاک‌شده."""
+    pick = _changelog_pick(changelog, version)
+    if not pick:
+        return "", []
     lines = []
     for li in re.findall(r"<li[^>]*>(.*?)</li>", pick[1], re.S | re.I):
         t = clean_text(li)
         if t and t not in lines:
             lines.append(t)
     return pick[0], lines[:9]
+
+
+# بعضی سازنده‌ها فهرست تغییرات را نمی‌نویسند و جایش یک جملهٔ تشریفاتی
+# یا فقط لینک اعلام انتشار می‌گذارند. مدل با آن هیچ چیز نمی‌نویسد و
+# آپدیت سالم می‌سوزد؛ یک بار Contact Form 7 همین‌طور دو بار رد شد.
+PLACEHOLDER_CHANGELOG_RE = re.compile(
+    r"^(?:release announcement|release notes?|changelog|"
+    r"see (?:the )?(?:full )?(?:changelog|release notes?)|"
+    r"view (?:the )?(?:changelog|release notes?)|read more|more information|more info|"
+    r"minor (?:fixes|update|release|improvements)|maintenance release|"
+    r"various (?:fixes|improvements|changes))[\s.!:]*$",
+    re.I,
+)
+
+
+def changelog_thin(lines):
+    """آیا فهرست تغییرات چیزی برای نوشتن دارد؟
+
+    «نازک» یعنی یا خالی است، یا آن‌قدر کوتاه که جمله نیست، یا فقط یک
+    عبارت تشریفاتی است. فقط همین حالت‌ها ارزش دنبال کردن لینک دارند؛
+    فهرست واقعی حتی اگر یک خط باشد دست نمی‌خورد.
+    """
+    clean = [str(x).strip() for x in (lines or []) if str(x).strip()]
+    if not clean:
+        return True
+    if len(" ".join(clean)) < 25:
+        return True
+    return len(clean) <= 2 and all(PLACEHOLDER_CHANGELOG_RE.match(x) for x in clean)
+
+
+def changelog_link(changelog, version):
+    """نشانی اعلام انتشاری که داخل همان بلوک نسخه گذاشته شده."""
+    pick = _changelog_pick(changelog, version)
+    if not pick:
+        return ""
+    for href in re.findall(r"""href=["']([^"']+)["']""", pick[1], re.I):
+        link = html.unescape(href.strip())
+        if not link.lower().startswith("http"):
+            continue
+        if re.search(r"\.(?:png|jpe?g|gif|svg|webp|zip)(?:\?|$)", link, re.I):
+            continue
+        return link
+    return ""
+
+
+# بندهایی که در صفحهٔ اعلام، محتوا نیستند: دکمهٔ اشتراک‌گذاری، بنر
+# کوکی، و جملهٔ «فهرست کامل را در گیت‌هاب ببین». بدون این صافی، مدل
+# یکی از «تغییرها» را از دکمهٔ فیس‌بوک برمی‌داشت.
+JUNK_POINT_RE = re.compile(
+    r"(share on (?:facebook|twitter|linkedin|whatsapp|pinterest|reddit|email)|"
+    r"opens in (?:a )?new window|subscribe to (?:the )?newsletter|"
+    r"download .{0,40}from wordpress\.org|browse the complete list|"
+    r"accept (?:all )?cookies|cookie (?:policy|settings))",
+    re.I,
+)
+
+
+def announcement_points(url, most=10, limit=1800):
+    """نقطه‌های اعلام انتشار، وقتی فهرست تغییرات فقط یک لینک بود.
+
+    صفحهٔ وبلاگ سازنده همان منبع اصلی است، پس نوشتن از آن «ساختن از
+    خود» نیست. بندها به ترتیب صفحه برداشته می‌شوند: اول جملهٔ معرفی،
+    بعد فهرست تغییرها. نوار، فوتر و اسکریپت کنار می‌روند.
+    """
+    if not url:
+        return []
+    try:
+        raw = http_get(url, timeout=15, headers={"Accept": "text/html,*/*"})
+    except Exception as exc:
+        log("  announce fetch failed:", str(exc)[:70])
+        return []
+    page = raw.decode("utf-8", "replace")
+    page = re.sub(r"(?is)<(script|style|noscript|svg)[^>]*>.*?</\1>", " ", page)
+    page = re.sub(r"(?is)<(nav|footer|header|aside|form)[^>]*>.*?</\1>", " ", page)
+    points = []
+    for m in re.finditer(r"(?is)<(p|li)[^>]*>(.*?)</\1>", page):
+        text = clean_text(m.group(2))
+        # فاصلهٔ چسبیده به نقطه‌گذاری، بازماندهٔ تگ‌هاست.
+        text = re.sub(r"\s+([,.;:!?])", r"\1", text)
+        if len(text) < 30 or text in points:
+            continue
+        if JUNK_POINT_RE.search(text):
+            continue
+        # بعضی صفحه‌ها کل بند اول را داخل یک آیتم فهرست می‌گذارند. بند
+        # بلند به جمله‌هایش شکسته می‌شود؛ جملهٔ اول معمولاً خودِ خبر است
+        # و همان‌جا نوشته شده با کدام نسخهٔ وردپرس تست شده.
+        if len(text) > 400:
+            kept = ""
+            for part in re.split(r"(?<=[.!?])\s+", text):
+                part = part.strip()
+                if not part:
+                    continue
+                if len(kept) + len(part) + 1 > 400:
+                    break
+                kept = (kept + " " + part).strip()
+            text = kept
+        if len(text) < 30:
+            continue
+        points.append(text)
+    out, total = [], 0
+    for text in points:
+        if total + len(text) > limit or len(out) >= most:
+            break
+        out.append(text)
+        total += len(text)
+    return out
 
 
 def plugin_watch(kind, seen=None, commit=True):
@@ -943,7 +1053,24 @@ def plugin_watch(kind, seen=None, commit=True):
         if prev == version:
             continue
         head, lines = changelog_block(info.get("changelog"), version)
-        if not lines:
+        # فهرستی که فقط یک لینک است، با دنبال کردن همان لینک خوانده
+        # می‌شود. بدون این، مدل عبارت «Release announcement» را می‌دید و
+        # آپدیتی که تغییر واقعی داشت، بی‌دلیل رد می‌شد.
+        announce = ""
+        linked = False
+        if changelog_thin(lines):
+            link = changelog_link(info.get("changelog"), version)
+            if link:
+                linked = True
+                points = announcement_points(link)
+                if points:
+                    lines = points
+                    announce = link
+                    log("  plugin changelog was a link, read it:", cfg["slug"], link[:60])
+        # اگر سازنده به صفحهٔ اعلام اشاره کرده و آن صفحه خوانده نشد،
+        # فهرست همان عبارت تشریفاتی می‌ماند؛ این هم «خالی» است و باید
+        # مثل خالی رفتار کند، نه این که با یک کلمه پست شود.
+        if not lines or (linked and changelog_thin(lines)):
             # فهرست تغییرات خالی است یا هنوز منتشر نشده. یک بار دیگر
             # امتحان می‌کنیم؛ بعد از سه تلاش نسخه را ثبت می‌کنیم تا هر
             # اجرا بی‌خود درخواست نفرستیم.
@@ -1012,6 +1139,7 @@ def plugin_watch(kind, seen=None, commit=True):
                     "changes": lines,
                     "vuln": vuln,
                     "hardening": hardening,
+                    "announce": announce,
                 },
             }
         )

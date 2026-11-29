@@ -1659,6 +1659,86 @@ radar.read_json = lambda path, default=None: (
 check("رصد نسخه: اولین بار پست نمی‌سازد",
       radar.plugin_watch("news", {"v": 1, "ids": {}}, commit=False), [])
 
+# ---------------------------------------------------------------- آپدیت لینکی
+# بعضی سازنده‌ها فهرست تغییرات را در مخزن وردپرس نمی‌نویسند و فقط لینک
+# اعلام انتشار می‌گذارند. متن همان صفحه باید خوانده شود، وگرنه مدل فقط
+# عبارت «Release announcement» را می‌بیند و آپدیت سالم می‌سوزد.
+_CH_LINK = (
+    "<h4>6.2.6 &#8211; 2026-11-23</h4>\n<ul>\n"
+    '<li><a href="https://contactform7.com/2026/11/23/contact-form-7-626/">'
+    "Release announcement</a></li>\n</ul>\n"
+)
+_h2, _l2 = radar.changelog_block(_CH_LINK, "6.2.6")
+check("رصد نسخه: فهرست لینکی جدا می‌شود", _l2, ["Release announcement"])
+check("رصد نسخه: فهرست لینکی نازک حساب می‌شود", radar.changelog_thin(_l2), True)
+check("رصد نسخه: فهرست واقعی نازک نیست", radar.changelog_thin(_lines), False)
+check("رصد نسخه: فهرست خالی نازک است", radar.changelog_thin([]), True)
+check("رصد نسخه: لینک اعلام انتشار پیدا می‌شود",
+      radar.changelog_link(_CH_LINK, "6.2.6"),
+      "https://contactform7.com/2026/11/23/contact-form-7-626/")
+check("رصد نسخه: بلوک بی‌لینک، لینک نمی‌دهد", radar.changelog_link(_CH, "4.3.6"), "")
+
+_PAGE = (
+    "<html><body><nav>خانه</nav>"
+    "<p>Contact Form 7 version 6.2.6 is now available. This is a minor update "
+    "release that includes several fixes and improvements for sites.</p>"
+    "<ul>"
+    "<li>Brevo: Improves authorization check for API response data accesses.</li>"
+    "<li>Improves the validation for the Referer header value.</li>"
+    "<li>Accessibility: Adds labels to textareas in the editor.</li>"
+    "<li>Share on Facebook (Opens in new window) Facebook</li>"
+    "</ul><footer>پانوشت سایت</footer></body></html>"
+)
+_real_http_get = radar.http_get
+_real_watch_fn = radar.load_plugin_watch
+_real_feed_fn = radar.plugin_feed
+_rj_before_link = radar.read_json
+radar.http_get = lambda url, timeout=20, headers=None: _PAGE.encode("utf-8")
+_pts = radar.announcement_points("https://contactform7.com/x/")
+check("اعلام انتشار: بندها برداشته می‌شود", len(_pts), 4)
+check("اعلام انتشار: نوار و فوتر نمی‌آید",
+      any("خانه" in p or "پانوشت" in p for p in _pts), False)
+check("اعلام انتشار: دکمهٔ اشتراک‌گذاری نمی‌آید",
+      any("Facebook" in p for p in _pts), False)
+check("اعلام انتشار: جملهٔ معرفی اول می‌آید", _pts[0].startswith("Contact Form 7 version"), True)
+check("اعلام انتشار: بند تغییرها سالم است", _pts[1].startswith("Brevo"), True)
+
+radar.load_plugin_watch = lambda: [
+    {"slug": "contact-form-7", "name": "Contact Form 7", "min_installs": 0}
+]
+radar.plugin_feed = lambda slug: {
+    "name": "Contact Form 7", "version": "6.2.6", "installs": 10000000,
+    "updated": "2026-11-23", "changelog": _CH_LINK,
+}
+radar.read_json = lambda path, default=None: (
+    {"v": 1, "seen": {"contact-form-7": {"version": "6.2.5"}}}
+    if str(path).endswith("plugins.json") else default
+)
+_rows2 = radar.plugin_watch("news", {"v": 1, "ids": {}}, commit=False)
+check("رصد نسخه: آپدیت لینکی با متن صفحه ساخته می‌شود", len(_rows2), 1)
+check("رصد نسخه: عبارت تشریفاتی از تغییرها رفته",
+      any("Release announcement" in c for c in (_rows2[0]["plugin_update"]["changes"] if _rows2 else [])),
+      False)
+check("رصد نسخه: تغییر واقعی از صفحهٔ اعلام آمده",
+      any(c.startswith("Brevo") for c in (_rows2[0]["plugin_update"]["changes"] if _rows2 else [])),
+      True)
+check("رصد نسخه: لینک اعلام در آیتم می‌ماند",
+      _rows2[0]["plugin_update"]["announce"] if _rows2 else "",
+      "https://contactform7.com/2026/11/23/contact-form-7-626/")
+
+
+def _no_net(*a, **k):
+    raise OSError("no net")
+
+
+radar.http_get = _no_net
+check("رصد نسخه: صفحهٔ ناخوانا آیتم نمی‌سازد",
+      radar.plugin_watch("news", {"v": 1, "ids": {}}, commit=False), [])
+radar.http_get = _real_http_get
+radar.load_plugin_watch = _real_watch_fn
+radar.plugin_feed = _real_feed_fn
+radar.read_json = _rj_before_link
+
 # ---------------------------------------------------------------- تیتر و برچسب
 check("تیتر: برچسب ترکیبی یکجا برداشته می‌شود",
       radar.strip_lead_label("آپدیت امنیتی Elementor ۴.۳.۶ منتشر شد", "هشدار امنیتی"),
