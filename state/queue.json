@@ -116,27 +116,6 @@
    "skip_permanent": true
   },
   {
-   "id": "3bf87ee1a2a2bacf",
-   "title": "What you need to know before choosing a payment gateway",
-   "link": "https://woocommerce.com/posts/how-to-choose-payment-gateway",
-   "site": "",
-   "desc": "Learn how to choose a payment gateway for your ecommerce store by comparing processing fees, payment methods, payout timelines, and everyday management tools.",
-   "source": "ووکامرس",
-   "lang": "en",
-   "tier": 1,
-   "group": "",
-   "kind": "news",
-   "age_hours": 1.8,
-   "published": "2026-11-27T17:12:57+00:00",
-   "added": "2026-11-27T19:00:45+00:00",
-   "full": "By Vanessa Petersen • Nov 23, 2026",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "3bb34cd96a5a708f",
    "title": "Contact Form 7 6.2.6",
    "link": "https://wordpress.org/plugins/contact-form-7/",
