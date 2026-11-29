@@ -74,7 +74,7 @@
    "added": "2026-11-28T23:45:33+00:00",
    "full": "I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . This is a beat by Simon Willison, posted on 28th November 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "fbf41e8b3541d7cd",
@@ -306,6 +306,36 @@
    "age_hours": 10.6,
    "published": "2026-11-28T13:42:00+00:00",
    "added": "2026-11-29T00:15:38+00:00"
+  },
+  {
+   "id": "71c7aad5f1d4cec4",
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+   "site": "",
+   "desc": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster desi",
+   "source": "سایمون ویلیسون",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 6.7,
+   "published": "2026-11-28T17:45:40+00:00",
+   "added": "2026-11-29T00:30:39+00:00"
+  },
+  {
+   "id": "68cfb35a007a7c13",
+   "title": "datasette-charts 0.4a0",
+   "link": "https://simonwillison.net/2026/Nov/27/datasette-charts",
+   "site": "",
+   "desc": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io . The new website includes a tutorial for plugin authors , and a gallery showing all of the core cha",
+   "source": "سایمون ویلیسون",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 24.6,
+   "published": "2026-11-27T23:57:17+00:00",
+   "added": "2026-11-29T00:30:39+00:00"
   }
  ]
 }
