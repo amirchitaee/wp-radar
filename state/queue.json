@@ -137,24 +137,6 @@
    "skip_permanent": true
   },
   {
-   "id": "4d4018e508b60f14",
-   "title": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models",
-   "link": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models",
-   "site": "",
-   "desc": "Yann LeCun is pushing forward with his alternative to language models through his startup AMI Labs. The JEPA architecture aims to give machines an internal world model that captures cause and effect. Three new studies show progress in robot planning, more efficient training, and error correction, though the pieces still need to grow together. The article Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.5,
-   "published": "2026-11-27T16:58:56+00:00",
-   "added": "2026-11-27T17:30:41+00:00",
-   "full": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models GPT-Image-2.6 prompted by THE DECODER AI pioneer Yann LeCun doesn't believe language models alone will lead to human-like intelligence. With his JEPA architecture, he is pursuing machines that model cause and effect and plan their actions in advance. Three new studies show how the pieces of this project fit together and where physics still sets limits. In late 2025, Yann LeCun left Meta after shaping its AI research for 12 years. He cited the company's growing focus on large language models as one reason, then co-founded the Paris startup AMI Labs and raised more than $1 billion. While much of the tech industry trains increasingly large chatbots, LeCun is focusing on systems for robotics, industry, and wearable devices intended to operate in the physical world. Already a subscriber? Sign in Back to the homepage",
-   "use_link": "",
-   "reject_hits": 2
-  },
-  {
    "id": "3bb34cd96a5a708f",
    "title": "Contact Form 7 6.2.6",
    "link": "https://wordpress.org/plugins/contact-form-7/",
