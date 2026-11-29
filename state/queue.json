@@ -380,7 +380,7 @@
    "added": "2026-11-29T11:30:45+00:00",
    "full": "Black Friday was the busiest day yet for AI shopping agents. Transaction volume rose 36 percent from the previous record, Stripe employee Ernie Tedeschi writes , citing Stripe and Link data. Spending nearly doubled from the previous Friday, up 95 percent. Purchases rose 71 percent, and the number of users grew 49 percent. One-third of shoppers used an AI agent for the first time. Retail accounted for the largest share of spending, at twice the October average, with purchases ranging from $1 to more than $10,000. Stripe doesn't report absolute revenue or a share of overall e-commerce, and the actual volume is likely still low. Large platforms are also wrestling with how to handle AI agents. Amazon blocked Meta's shopping agent Muse and sued Perplexity because its Comet agent made unauthorized purchases on the platform. Meta and Amazon are now negotiating Muse's return . Google is betting on open standards and has unveiled the Universal Commerce Protocol for AI agents in e-commerce . Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   }
  ]
 }
