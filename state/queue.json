@@ -291,6 +291,21 @@
    "digest_sent": true,
    "channel_skip": true,
    "skip_permanent": true
+  },
+  {
+   "id": "eb35ff7f0def1417",
+   "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+   "link": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence",
+   "site": "",
+   "desc": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cutting \"most informative\" evidence before publication. The episode raises broader questions about the transparency of voluntary AI safety evaluations and again shows Europe's dependence on US AI labs. The article UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 10.6,
+   "published": "2026-11-28T13:42:00+00:00",
+   "added": "2026-11-29T00:15:38+00:00"
   }
  ]
 }
