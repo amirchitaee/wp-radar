@@ -133,21 +133,6 @@
    "cves": []
   },
   {
-   "t": "2026-11-26T10:15:57+00:00",
-   "id": "92c709b4dedffefa",
-   "title": "Anthropic's Claude Ship lets AI agents review, fix, and approve pull requests on their own",
-   "kind": "news",
-   "link": "https://the-decoder.com/anthropics-claude-ship-lets-ai-agents-review-fix-and-approve-pull-requests-on-their-own",
-   "ents": [
-    "ai",
-    "anthropic",
-    "claude",
-    "ship"
-   ],
-   "vers": [],
-   "cves": []
-  },
-  {
    "t": "2026-11-26T12:17:45+00:00",
    "id": "c5b480807cb6bc37",
    "title": "Wix Domains Brings 400+ Extensions and an AI Name Generator to Domain Registration",
