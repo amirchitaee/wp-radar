@@ -272,24 +272,6 @@
    "reject_hits": 2
   },
   {
-   "id": "2f450e98464fb386",
-   "title": "Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
-   "link": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work",
-   "site": "",
-   "desc": "AWS is launching its own AI office tools for documents, spreadsheets, and presentations. The article Amazon starts rolling out AI office tools in December, betting AI will take over most document work appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.6,
-   "published": "2026-11-30T13:57:13+00:00",
-   "added": "2026-11-30T14:30:50+00:00",
-   "full": "AWS is launching its own AI office tools for documents, spreadsheets, and presentations. Amazon says it is expanding its work assistant AWS Quick with Quick Docs, Quick Sheets, and Quick Slides. AI agents are designed to work directly inside the files, showing their own cursor and suggesting edits that users can accept or reject. Quick Docs launches in preview in December, followed by spreadsheets and presentations in January 2027. The apps are included in the existing $20 and $40 per-user monthly plans and can import and export Word, Excel, and PowerPoint files. AWS is also adding specialized agents for seven industries, a voice mode, and an integration with its Kiro coding agent. That doesn't make Quick a direct replacement for Microsoft 365 or Google Workspace. Instead, AWS is targeting the same layer as Microsoft Copilot, OpenAI's ChatGPT Work, Anthropic's Claude Cowork, and the agents Dots and Duet. The bet behind it is that people will rarely work directly in traditional office software in the future and will instead have agents create and maintain most documents. Ad Ad Already a subscriber? Sign in",
-   "use_link": "",
-   "held": true
-  },
-  {
    "id": "efc2e26aba94912c",
    "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
    "link": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027",
