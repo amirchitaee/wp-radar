@@ -133,22 +133,6 @@
    "cves": []
   },
   {
-   "t": "2026-11-26T14:17:10+00:00",
-   "id": "ab91e12a343df255",
-   "title": "All-in-One WP Migration 7.114",
-   "kind": "news",
-   "link": "https://wordpress.org/plugins/all-in-one-wp-migration/",
-   "ents": [
-    "all-in-one",
-    "migration",
-    "wp"
-   ],
-   "vers": [
-    "7.114"
-   ],
-   "cves": []
-  },
-  {
    "t": "2026-11-26T17:15:47+00:00",
    "id": "df1a4ee29a914fb8",
    "title": "Really Simple Security 9.8.5",
