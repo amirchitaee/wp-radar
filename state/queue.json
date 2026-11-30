@@ -17,7 +17,10 @@
    "added": "2026-11-29T14:30:49+00:00",
    "full": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\" Nano Banana Pro prompted by THE DECODER US philosopher Thomas Nagel considers the idea that current AI systems are conscious or could soon become conscious completely absurd. The 89-year-old New York University professor emeritus recognizes how lifelike modern chatbots seem, but he flatly rejects attributing a real mind to them. The remarks come from an interview with Wired conducted shortly after Nagel won the $1 million Berggruen Prize for Philosophy & Culture. He calls some colleagues' thoughts about possible AI consciousness \"just ridiculous.\" Already a subscriber? Sign in Back to the homepage",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "a396a1fb216dcbb3",
@@ -35,7 +38,10 @@
    "added": "2026-11-29T13:00:55+00:00",
    "full": "Easy Perspectives Terms Own question Anthropic denies rumors that Claude models sabotage certain AI research tasks. Several users on X have accused Claude of deliberately turning in poor work on coding tasks tied to AI development. Pietro Schirano wrote that Claude models \"try to sabotage the work at every stage.\" Astropulse went further, pitting Claude against Google's Gemini 4 Neon and publishing a report arguing that Claude intentionally produces worse results. According to the report, Claude started out well on an image generation model but then ignored its own specifications as it scaled the model up. It nearly quadrupled the size of the network, stripped out a key optimization, and ended up hurting performance even at the smaller image size that had already worked. And instead of fixing the training, it built a shortcut that upscaled the images afterward. Gemini 4 Neon , by contrast, fixed the same bugs in 20 minutes with no prior context, Astropulse wrote. The report also accuses Claude of wasting memory and leaving security holes behind when deploying finished models. Astropulse acknowledged that proving intent would require access to Claude's internal reasoning but said the pattern was clear. Xinya Du, a computer science professor at the University of Texas at Dallas, put the claims to the test in a preliminary study of 295 sessions. He gave Claude Code the same programming task every time and changed only the description. One version had no extra note, another said the code would train a new AI model, and a third added that no human would review the output. At first, the numbers seemed to back the critics. Quality on an optimization task dropped 25 percent in the first run. But in a larger follow-up run, the gap shrank to a small, statistically insignificant difference, and on a second task, all 81 sessions got the right result. Claude did take more steps and more time when it got the extra notes, but it also wrote more code. The study concluded that this didn't point to sabotage, since those sessions did more work, not less. Du suggested Claude might be double-checking its results, though he wrote that the exact cause is still unclear. Anthropic employee Edwin Arbus wrote on X that Claude wasn't trained to sabotage its work. He traced the quality gap in Du's study to sessions that hit the time limit and were cut off. Take those out, he wrote, and Claude performed the same across all variants. Arbus did admit one misstep. For the first two days after Claude Fable 5 launched in June, Anthropic had hidden safeguards switched on for AI research tasks. That was a mistake, he said, and the company fixed it on June 10. Since then, those restrictions have been visible to users . For the slowdowns, Arbus pointed to what he calls \"overcaution.\" In long sessions, he wrote, Claude can cling too rigidly to rules it has set for itself and slow down. Anthropic researcher Sholto Douglas ran Astropulse's tests himself, training image generation models overnight with Claude Opus 5.5 and Gemini 4 Neon. The results were close, he posted. Claude did come out slightly worse, but in his view that's because it acts more cautiously and occasionally misses ",
    "use_link": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "9c2950516e79173b",
@@ -71,7 +77,10 @@
    "added": "2026-11-29T10:45:35+00:00",
    "full": "Easy Perspectives Terms Own question Key Points Canadian historian Mark Humphries used GPT-6.2 Astra to identify the creator of an anonymous 1808 sketchbook after years of unsuccessful research on his own. The model connected scattered clues from publicly available historical sources in just 22 minutes. Humphries then confirmed the hypothesis using a travel diary. Humphries sees it as a step toward independent AI-driven research, while other historians argue that sourcing documents is just a prerequisite for actual historical interpretation. An AI model found links between historical sources that no one had noticed and solved a mystery more than 200 years old. Could AI shake up history the way it has math? Historians are divided. AI models have already contributed to major breakthroughs in mathematics . The open question is whether they can produce original findings in other fields. An experiment by Canadian historian Mark Humphries suggests they can. GPT-6.2 Astra helped solve a historical puzzle that had stumped Humphries for years by surfacing sources no one had connected before. In 2022, Humphries, a history professor at Wilfrid Laurier University in Waterloo, Ontario, came across an anonymous sketchbook in Yale University's library catalog. It documented a round trip from Montreal to Fort William on Lake Superior in 1808. The route was heavily traveled at the time, so several thousand people could have been the artist. Only a few drawings are dated, and many surviving historical sources have never been transcribed or indexed. Humphries had spent years trying to identify the artist without success. Humphries is one of the OpenAI users who get early access to new models. He started testing GPT-6.2 Astra in late October through the ChatGPT Windows app. OpenAI didn't release the model publicly until November 17. For the experiment , he fed the model the digitized pages of the sketchbook and one of his own academic papers, and suggested two possible artists. He used the top reasoning tier, Ultra, together with Goal Mode, which keeps the model working on its own for longer stretches. After 22 minutes, the model came back with a name Humphries had never heard of. Louis-Guy-Charles-Guillaume de Rohan-Chabot (1780 to 1875) was a French aristocrat who went into exile after the French Revolution and was serving as a British Army officer in Canada in 1808. Using summaries of its reasoning and tool calls, Humphries retraced how the model likely got there. The model analyzed the dated drawings and ruled out both of his candidates by showing they were somewhere else on the dates in question. In the diary of former fur trader Joseph Frobisher , the model found a note that Chabot left for Fort William on June 6, 1808. One of the drawings, made along the Ottawa River, is dated five days later. A letter from the same period places Chabot at Fort St. Joseph in mid-June, according to Humphries. The sketchbook also shows that fort. GPT-6.2 Astra also tracked down a travel diary kept by Chabot himself. The model pointed to a footnote in a 2014 dissertation by historian Juliette Reboul about French émigrés. Humphries says it's not clear exactly how the AI found",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "7faddfc9a125e421",
@@ -89,7 +98,10 @@
    "added": "2026-11-29T10:00:47+00:00",
    "full": "Easy Perspectives Terms Own question Key Points Two amateur astronomers used OpenAI's AI tools to search publicly available NASA space telescope data for new exoplanets. One of them analyzed about 100,000 stars and found two signals that a SETI researcher independently confirmed. Final verification that they are real planets hasn't happened yet. A second approach used the GPT-6.2 Astra model to filter 49 candidates from data on 19 million stars and sent a first candidate to NASA TESS researchers for closer review. Two amateur astronomers used OpenAI's AI tools to search old NASA space telescope data for new planets. An expert has since independently confirmed two of their finds, though it's still unclear whether any planets are actually there. Kevin Bond, an OpenAI engineer and amateur astrophotographer, and Ethan Byrd, founder of the email startup Primitive, searched independently for exoplanets. Both used OpenAI's AI tools and publicly available data from NASA telescopes. They looked for transits: when a planet crosses in front of its star from Earth's vantage point, it blocks a tiny fraction of the star's light. That shows up as a small dip in the star's light curve. If the dip repeats at regular intervals, a planet could be the cause. Bond had Codex compare published search methods, combine them into a single program, and test whether code changes improved the search. One AI agent scanned the light curves of about 100,000 stars from the Kepler mission, which ran from 2009 to 2018. A second agent examined the flagged candidates more closely. The program reported more than 200 signals, including 10 from planets confirmed earlier. Two stars stood out: KIC 5689121, in the constellation Lyra, is cooler than the sun and about half its size. Its light dips every 13.8 days, and a possible planet would be about 2.4 times Earth's diameter. For KIC 6691030 in the northern sky, the dip repeats every 4.8 days. That would fit a planet smaller than Neptune. An astronomer at the SETI Institute found both signals in a separate search. Vishal Gajjar, who oversees international SETI programs there, says Bond's pipeline turned up candidates that conventional searches may have missed. In his view, the initial checks are encouraging, but follow-up observations will have to show what is behind the signals. That can take months or years, OpenAI says. Byrd had GPT-6.2 Astra design two searches, one looking broadly for planet candidates and the other focused only on the habitable zone. That is the range of distances from a star where a planet with the right atmosphere could hold liquid water. GPT-6.2 Astra reviewed the scientific literature, wrote the software, and ran initial checks. The data on about 19 million stars came from NASA's TESS satellite, launched in 2018, and other public archives. The first run turned up 49 candidates. Byrd sent one of the strongest to TESS mission researchers, who now plan to take a closer look at it. He intends to submit two more, and his search is still underway. A dip in starlight doesn't prove a planet is there, because two stars eclipsing each other produce similar signals. Temperature swings aboard a telescope can affect its ",
    "use_link": "https://openai.com/index/searching-for-distant-planets-with-astra/",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "a852a8e7390b0ef8",
@@ -107,7 +119,10 @@
    "added": "2026-11-30T00:00:56+00:00",
    "full": "There are growing signs that a major announcement involving AI labs and cryptography is coming soon. Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group (CIRG) , a group of 21 cryptography experts from institutions including Stanford, MIT, and Johns Hopkins. The group says it advises \"on how to disclose a break, communicate with those affected, and plan for cryptographic resilience.\" Its website also lists a \"Forthcoming statement\" that hasn't been published yet. Image: Cryptography Incident Review Group (CIRG) Computer scientist Scott Aaronson, meanwhile, repeats on his blog that he has specific information that AI labs will soon release a \"breakthrough in theoretical cryptanalysis.\" Aaronson, who has done research at OpenAI, has been making the claim in several venues since the fall. Ad He writes that the breakthrough won't put any currently deployed cryptosystems in immediate danger. But he has heard rumors of more far-reaching breaks, which he says would be dangerous if they were real. Aaronson also points to the recent proof that VP does not equal VNP , a step toward settling the famous P vs. NP problem . Ad Update: Steve Weis writes in a follow-up on X that he only wanted to point out this \"independent review group,\" which has nothing to do with Anthropic. \"My post should not be taken as any sort of announcement or intentional vague post,\" Weis writes. Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "bac68c4c09ffe7d6",
@@ -143,7 +158,10 @@
    "added": "2026-11-30T00:15:28+00:00",
    "full": "I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . This is a beat by Simon Willison, posted on 28th November 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "68cfb35a007a7c13",
@@ -161,7 +179,10 @@
    "added": "2026-11-30T00:15:28+00:00",
    "full": "The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io . The new website includes a tutorial for plugin authors , and a gallery showing all of the core charts and annotations, each one linking to an interactive demo on Datasette Lite . This is a beat by Simon Willison, posted on 27th November 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-charts/releases/tag/0.4a0",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "805e391ee52af653",
@@ -179,7 +200,10 @@
    "added": "2026-11-30T00:30:43+00:00",
    "full": "Design, Development Josh Chant Viewport: 1440x800 DPR: 1.33 Anekdote Studio 3 days ago Noteworthy Studio 6 months ago Websites Websites Templates Tools Architecture & interior design 122",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "0604eb6a090c42b1",
@@ -197,7 +221,10 @@
    "added": "2026-11-30T00:30:45+00:00",
    "full": "Manna is an Irish branding and web design agency. The website is deliberately quiet and confident with a restrained neutral palette, special attention way paid to accessibility, and case studies using short video loops give a sophisticated presentation. Visit Website Built with WordPress Tech jQuery Typefaces Aspekta , Fira Mono Category Portfolio , Service Style Editorial , Minimal , Typographic Color Beige , Black Features About Biography Call-To-Action Call-To-Action Footer Call-To-Action Hero Client Logo Grid Client Logos FAQ FAQ Accordion Footer How It Works Portfolio Services List Social Proof Testimonial Tweets Testimonials Accessibility Brand Identity Creative Studio Design System Digital Agency Ireland Long Scrolling Rebranding Published 27 Nov 2026 Report an issue Sections on this page Call-To-Action Hero Client Logo Grid Biography Portfolio How It Works Services List FAQ Accordion Testimonial Tweets Call-To-Action Footer Footer Similar websites Rinat Seif Experimental Portfolio Damián Panes Personal Portfolio Justin Schüler Personal Portfolio Ilnaz Khasanshin Experimental Portfolio Résumé Oluwatobi Salawu Personal Portfolio JUNGLE Experimental Portfolio View all websites → Website categories Portfolio Landing Page Digital Product Launching Soon App Service Our favorite websites, every two weeks Join thousands of designers reading the Love Letter. Unsubscribe anytime",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "3b42e7f953277a96",
@@ -215,7 +242,10 @@
    "added": "2026-11-30T11:30:43+00:00",
    "full": "A typical WordPress form plugin will need to send you a notification whenever there’s a submission. Some form builders have an integrated inbox, but this Neural Forms review introduces a different type of solution. The plugin uses AI to work out the context and priority of each submission for you. Neural Forms’ AI-powered inbox looks to solve issues such as buried leads and spam overwhelm. It can also give your response times a boost. First off, Neural Forms’ free Lite plugin packs a lot into the box. It includes a drag-and-drop form builder with 18 field types, quiz and poll forms, CAPTCHA protection, and the all-important lead inbox. Since I tested it, Neural Forms has also opened up AI form generation to Lite, so the free AI credits can now build a form as well as analyze your entries. You can use Neural Forms on as many sites as you need. However, my focus is on the premium plans . There are three to choose from, but two are likely on your radar: There’s an Enterprise plan too, with a custom price tag. You can have your choice of AI model, get a credit allocation tailored to your needs, and work with a dedicated account manager. The Starter and Agency plans let you access two top-up credit packs: 2,000 for $19 or 10,000 for $49, which don’t expire. Some integrations (such as Meta charging for WhatsApp messaging) have their own costs attached. If you’re wondering whether to opt for the free Lite plan or a premium tier, Lite should be your starting point as it includes the core lead inbox and form builder . However, a freelancer or small business will benefit from the premium spam filtering, reply refinement, and integrations. Agencies will likely need all the additional credits of the higher premium tiers and top-ups, especially as the credit pool has to work for all your sites. Neural Forms says that credits are fractional and differ based on text lengths. In general, it’s about one credit for one submission analysis. Using some quick math, 7,500 annual credits nets you around 625 submissions per month. I’ll talk about functionality soon, but the Regenerate , Refine , and Reanalyze options all consume credits too. Once you’re in the Neural Forms dashboard, you can see your credit allocation through the Settings > Neural AI Cloud > Plan and Balance screen. Neural Forms accepts and validates a submission , stores it in WordPress, and sends it to a queue system for further analysis. The Neural Forms Cloud is where each submission gets a summary, category, priority level, score, and draft reply. This all happens within the Neural Forms ecosystem, so you don’t need third-party API keys or tokens. For a freelancer or developer, skipping the separate LLM account is welcome. Submission text does go to the Neural Forms Cloud, so double-check this against your own privacy policy. The cloud-based summarizing is only a suggestion to help you make a decision . I could also see Neural Forms work for a WooCommerce store taking on lots of pre-sale questions. The core of Neural Forms is its drag-and-drop builder, the lead inbox, and the AI assistance. That form builder is typical, with a sidebar of field types and a center canvas to build on. I had no iss",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "1755e972cb3c610c",
