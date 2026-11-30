@@ -221,7 +221,7 @@
    "added": "2026-11-30T00:00:56+00:00",
    "full": "There are growing signs that a major announcement involving AI labs and cryptography is coming soon. Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group (CIRG) , a group of 21 cryptography experts from institutions including Stanford, MIT, and Johns Hopkins. The group says it advises \"on how to disclose a break, communicate with those affected, and plan for cryptographic resilience.\" Its website also lists a \"Forthcoming statement\" that hasn't been published yet. Image: Cryptography Incident Review Group (CIRG) Computer scientist Scott Aaronson, meanwhile, repeats on his blog that he has specific information that AI labs will soon release a \"breakthrough in theoretical cryptanalysis.\" Aaronson, who has done research at OpenAI, has been making the claim in several venues since the fall. Ad He writes that the breakthrough won't put any currently deployed cryptosystems in immediate danger. But he has heard rumors of more far-reaching breaks, which he says would be dangerous if they were real. Aaronson also points to the recent proof that VP does not equal VNP , a step toward settling the famous P vs. NP problem . Ad Update: Steve Weis writes in a follow-up on X that he only wanted to point out this \"independent review group,\" which has nothing to do with Anthropic. \"My post should not be taken as any sort of announcement or intentional vague post,\" Weis writes. Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "bac68c4c09ffe7d6",
