@@ -254,7 +254,7 @@
    "added": "2026-11-30T00:15:28+00:00",
    "full": "I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . This is a beat by Simon Willison, posted on 28th November 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "68cfb35a007a7c13",
