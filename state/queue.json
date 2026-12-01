@@ -270,24 +270,6 @@
    "reject_hits": 2
   },
   {
-   "id": "0489663c74d11165",
-   "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
-   "link": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously",
-   "site": "",
-   "desc": "OpenAI's coding agent Codex can now control a browser and desktop inside Codex Cloud. The article Codex gains browser and desktop control, letting it build and test web apps autonomously appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.3,
-   "published": "2026-12-01T12:28:12+00:00",
-   "added": "2026-12-01T12:45:35+00:00",
-   "full": "OpenAI's coding agent Codex can now control a browser and desktop inside Codex Cloud. That lets it build and test new features or reproduce bugs, as OpenAI announced on X . Tasks keep running on an OpenAI virtual machine even after you close your laptop. Users can watch Codex work in real time, try out the finished web app through a private preview link, or SSH into the VM directly. In a demo video, Codex builds a 2D fighting game and tests it in the browser in smartphone format. Another use case involves support tickets, where Codex gets a customer's build and reproduction steps, then diagnoses the bug using the browser and desktop. Plus, Pro, and Business customers can spin up a standard environment without a repository from the web or desktop app. According to the documentation , browser and desktop access aren't available for every cloud task. Since DevDay, OpenAI has also rolled out broader Codex Cloud support for GitLab and GitHub Enterprise Cloud repositories, Tailscale access to internal databases, and short-lived credentials via OIDC. Ad OpenAI first showed off reusable cloud environments at DevDay in late September . On local machines, Codex has supported computer use since April . Ad Already a subscriber? Sign in",
-   "use_link": "",
-   "held": true
-  },
-  {
    "id": "f3c544b97edce4d5",
    "title": "Finding Balance in Agency Success and Personal Growth",
    "link": "https://thewpminute.com/finding-balance-in-agency-success-and-personal-growth",
