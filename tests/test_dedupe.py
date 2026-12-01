@@ -196,6 +196,7 @@ radar.add_story(
 )
 check("حافظهٔ امنیت: دستهٔ امنیت ذخیره می‌شود", _sec_store["items"][0]["kind"], "security")
 check("حافظهٔ امنیت: شناسهٔ حفره ذخیره می‌شود", _sec_store["items"][0]["cves"], ["CVE-2026-125812"])
+check("حافظهٔ امنیت: نوع حفره ذخیره می‌شود", _sec_store["items"][0]["types"], ["rce"])
 
 _rocket_again = {
     "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
@@ -284,6 +285,17 @@ check(
         {"title": "WP Rocket RCE under active attack, patch now", "kind": "security", "desc": ""},
     ),
     True,
+)
+# نوع حفره از متن هم خوانده می‌شود، نه فقط از تیتر.
+check(
+    "حافظهٔ امنیت: نوع حفره از متن خوانده می‌شود",
+    radar.is_recent_story(
+        {"items": [{"title": "Critical flaw in WP Rocket under active attack", "kind": "security",
+                    "t": (now - timedelta(days=2)).isoformat(), "cves": [], "types": ["rce"]}]},
+        {"title": "Critical flaw in WP Rocket under active attack", "kind": "security",
+         "desc": "This one is a cross-site scripting issue."},
+    ),
+    False,
 )
 
 # ---------------------------------------------------------------- بازسازی حافظه

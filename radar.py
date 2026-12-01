@@ -554,14 +554,14 @@ def _advisory_refs(title):
 # این تفکیک، حفرهٔ تازه با تشابه شصت درصدیِ تیتر یک هفته در سبد می‌سوخت.
 VULN_TYPES = (
     ("rce", (r"\brce\b", r"remote code execution", r"code execution", r"اجرای کد")),
-    ("xss", (r"\bxss\b", r"cross-site scripting", r"cross site scripting")),
-    ("sqli", (r"\bsqli\b", r"sql injection")),
+    ("xss", (r"\bxss\b", r"cross-site scripting", r"cross site scripting", r"ایکس[\u200c ]?اس[\u200c ]?اس", r"تزریق اسکریپت")),
+    ("sqli", (r"\bsqli\b", r"sql injection", r"تزریق اس[\u200c ]?کیو")),
     ("csrf", (r"\bcsrf\b", r"cross-site request forgery")),
     ("ssrf", (r"\bssrf\b", r"server-side request forgery")),
     ("lfi", (r"\blfi\b", r"path traversal", r"directory traversal", r"local file inclusion")),
     ("xxe", (r"\bxxe\b", r"xml external entit")),
     ("upload", (r"arbitrary file upload", r"unrestricted file upload", r"file upload")),
-    ("authbypass", (r"authentication bypass", r"auth bypass", r"privilege escalation")),
+    ("authbypass", (r"authentication bypass", r"auth bypass", r"privilege escalation", r"دور زدن احراز هویت")),
     ("dos", (r"\bdos\b", r"denial of service")),
 )
 
@@ -703,7 +703,9 @@ def is_recent_story(store, item, ignore_id=""):
     """
     kind = item.get("kind") or "news"
     probe = {"title": item.get("title", "")}
-    mine = cve_ids(item.get("title", "") + " " + (item.get("desc") or ""))
+    mine_text = item.get("title", "") + " " + (item.get("desc") or "")
+    mine = cve_ids(mine_text)
+    mine_types = vuln_types(mine_text)
     current = now()
     for s in store.get("items", []):
         if ignore_id and str(s.get("id") or "") == str(ignore_id):
@@ -736,6 +738,12 @@ def is_recent_story(store, item, ignore_id=""):
         # شصت درصدی یکی حساب می‌شدند و حفرهٔ تازه تا هفت روز می‌سوخت.
         if mine and theirs and not (mine & theirs):
             continue
+        # نوع حفره هم هویت است، حتی وقتی شناسه‌ای در متن نیست. رکورد
+        # قدیمی ممکن است این فیلد را نداشته باشد؛ آن‌وقت از تیتر خوانده
+        # می‌شود.
+        their_types = set(s.get("types") or vuln_types(s.get("title", "")))
+        if mine_types and their_types and not (mine_types & their_types):
+            continue
         if same_story(probe, s):
             return True
     return False
@@ -761,6 +769,7 @@ def add_story(store, item):
             "ents": sorted(ents)[:12],
             "vers": sorted(vers)[:6],
             "cves": sorted(cve_ids(item.get("title", "") + " " + (item.get("desc") or "")))[:4],
+            "types": sorted(vuln_types(item.get("title", "") + " " + (item.get("desc") or "")))[:4],
         }
     )
     store["items"] = store["items"][-400:]
@@ -848,6 +857,7 @@ def repair_stories(store=None):
                 "ents": sorted(ents)[:12],
                 "vers": sorted(vers)[:6],
                 "cves": sorted(cve_ids(hay))[:4],
+                "types": sorted(vuln_types(hay))[:4],
             }
         )
         have.add(iid)
