@@ -304,6 +304,42 @@
    "age_hours": 0.3,
    "published": "2026-12-01T12:28:12+00:00",
    "added": "2026-12-01T12:45:35+00:00"
+  },
+  {
+   "id": "f3c544b97edce4d5",
+   "title": "Finding Balance in Agency Success and Personal Growth",
+   "link": "https://thewpminute.com/finding-balance-in-agency-success-and-personal-growth",
+   "site": "",
+   "desc": "What does success really look like for a WordPress agency owner? In this episode, Toby Cryns and Kurt von Ahnen explore how AI is changing the way agencies build websites, manage projects, and rethink SaaS subscriptions. They discuss when it makes sense to build custom tools, how AI is opening the door to projects that […]",
+   "source": "دبلیوپی مینت",
+   "lang": "en",
+   "tier": 2,
+   "group": "",
+   "kind": "news",
+   "age_hours": 0.7,
+   "published": "2026-12-01T12:51:03+00:00",
+   "added": "2026-12-01T13:30:43+00:00",
+   "full": "Follow the show in your app Apple Podcasts (Agency Action) YouTube (Agency Action) Overcast (Agency Action) RSS (Agency Action) What does success really look like for a WordPress agency owner? In this episode, Toby Cryns and Kurt von Ahnen explore how AI is changing the way agencies build websites, manage projects, and rethink SaaS subscriptions . They discuss when it makes sense to build custom tools, how AI is opening the door to projects that once felt out of reach, and why human expertise still matters. But the conversation goes beyond technology. They also dig into the challenges of growing an agency while pursuing personal projects , the importance of physical and mental well-being, and how delegation and trust can help business owners focus on what matters most. From building better businesses to finding inspiration in their communities, Kurt and Toby reflect on what it takes to create success both professionally and personally . New articles and episodes, plus the week’s WordPress news. A five-minute read. Free.",
+   "use_link": "",
+   "reject_hits": 1
+  },
+  {
+   "id": "04d4cd316e3099f7",
+   "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+   "link": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist",
+   "site": "",
+   "desc": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
+   "source": "اسمشینگ",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "news",
+   "age_hours": 3.5,
+   "published": "2026-12-01T10:00:00+00:00",
+   "added": "2026-12-01T13:30:41+00:00",
+   "full": "About The Author Naima Nasrullah works in product marketing at TestMu AI, where she manages and markets Real Time Testing through blogs and product videos on social media. She … More about Naima ↬ Weekly tips on front-end & UX . Trusted by 182,000+ folks. This article has been kindly supported by our dear friends at TestMu AI , who help teams automate, scale, and ship quality software faster, end to end. Thank you! Pass the string \"10-03-2024\" to new Date() , and the answer is browser-dependent. Chrome, Edge, and Firefox all return 3rd October 2024 with no warning. Safari returns Invalid Date . A user in Berlin who entered the 10th of March has the wrong booking in three browsers, and the form will simply not submit in the fourth. Neither of those results looks like a browser bug until a support ticket comes in. I ran that line (along with a few dozen others) in Chrome, Edge, Firefox, and Safari on desktop and in Safari and Chrome on a real iPhone and a real Pixel using the TestMu AI grid. The majority of the differences we’ve found are minor and are already documented somewhere. All of them are completely invisible if you’re only testing in the browser that you develop in. This article turns that into a cross-browser testing checklist, shows you how to automate it, and covers what’s worked and what hasn’t for teams that do these checks on every release. A cross-browser testing checklist is the set of checks you do prior to release to ensure the site works and looks correct in the browsers, devices, and OS’s that your users have. Most of the checklists you’ll see out there stop at the broad categories, of course: validate the HTML, check the fonts, check the layout, check the forms. Those are all perfectly valid as headings, but none of them actually tell you what to look at or what a failed check looks like. The checklists that catch bugs are written in a different way. Each entry has a browser/device, a condition, and a result you can see. “Review responsiveness” becomes “On a real iPhone, the checkout button stays on screen whilst the Safari toolbar is expanded” . Those sorts of entries are generally the result of a bug that’s actually hit a user at some point. That’s why a checklist built from your own past failures is going to be far sharper than a generic one. Every result in this section is from the same probe, run on the TestMu AI grid in Chrome 158, Edge 158 and Firefox 160 on Windows 11, Safari 26.4 on macOS, Safari 18.6 on an iPhone 16, Safari 26.2 on an iPhone 17 and Chrome 149 on a Pixel 9. It was run twice and produced the same results each time; the iPhone 17 was only part of the second run. ECMAScript defines one date string format (a simplified ISO 8601 format such as 2024-03-10T14:30:00Z ). For everything else, MDN’s Date.parse reference is very straightforward: “Other formats are implementation-defined and may not work in all browsers.” The probe returned: The space-separated format in the second row is the one that the older checklists warn about, and it no longer fails. WebKit relaxed its parser in 2022 ( bug 235468 ), and Safari 16 and onwards accept it. The formats that still break are the European ones: \"10.03.2024\" (t",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
