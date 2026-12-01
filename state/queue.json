@@ -367,6 +367,24 @@
    "age_hours": 0.1,
    "published": "2026-12-01T17:39:54+00:00",
    "added": "2026-12-01T17:45:29+00:00",
+   "reject_hits": 2
+  },
+  {
+   "id": "2b6812f5bcf6b342",
+   "title": "WordPress Industry Trends and Outlook Survey 2026 Is Open",
+   "link": "https://wp-content.co/wordpress-industry-trends-and-outlook-survey-2026",
+   "site": "",
+   "desc": "Ask ten people in the WordPress world how the past year went and you’ll get ten different answers. Agency owners will tell you about changing client expectations. Plugin developers will talk about AI and what it means for the products they ship. Freelancers will mention pricing, and contributors will point to how the community itself […]",
+   "source": "دبلیوپی کانتننت",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "news",
+   "age_hours": 0.0,
+   "published": "2026-12-01T18:29:16+00:00",
+   "added": "2026-12-01T18:30:45+00:00",
+   "full": "Ask ten people in the WordPress world how the past year went and you’ll get ten different answers. Agency owners will tell you about changing client expectations. Plugin developers will talk about AI and what it means for the products they ship. Freelancers will mention pricing, and contributors will point to how the community itself is evolving. Each of those answers is true, but none of them is the whole picture. That’s why we’re launching the WordPress Industry Trends & Outlook Survey 2026 , and why we need your help. It’s an independent, community-led study of how the WordPress ecosystem changed over the past year. We’re looking at how AI is reshaping the way we build, what that means for sales and client demand, and how professionals see the road ahead. We’re asking the people closest to the work: developers, agencies, freelancers, contributors, and professional users who build or buy WordPress products. If that’s you, your perspective belongs in this data. We know your time is limited, so we kept the survey practical: Good research shouldn’t ask for your time and give nothing back. So we teamed up with 14 WordPress product partners who are offering exclusive discounts of 10 to 30% to everyone who completes the survey. Whether you’ve been eyeing an accessibility solution, performance plugin, a security upgrade, or a tool for your next client project, there’s a good chance something here is already on your wishlist. The survey is open from December 1 to December 31, 2026 . The report will be published to the public on January 11, 2027 . If you leave your email at the end of the survey, the full report will land in your inbox the day it goes live. The value of a survey like this depends on how many people take part. The more voices we have, the more accurately the final report reflects the real WordPress industry, not just one corner of it. So once you’ve finished, please pass it on. Send the link to your team, your clients, your favorite Slack or Discord community, or that one colleague who always has strong opinions about where WordPress is going. They’ll have a reason to take it, too. Thank you for being part of the community, and for helping us make sense of the year.",
+   "use_link": "",
    "reject_hits": 1
   }
  ]
