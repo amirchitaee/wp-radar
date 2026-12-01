@@ -35,7 +35,10 @@
    "added": "2026-11-30T15:15:37+00:00",
    "full": "Easy Perspectives Terms Own question Key Points Anthropic is pushing back pretraining of its next AI generation by at least six weeks to strengthen safeguards against misuse and improve the security of its model weights. The company is pulling more than 100 staffers into safety projects to make it happen. As an internal safeguard, Anthropic is setting up heavily isolated compute clusters and enforcing a 14-day hold on new frontier models, during which they can't be used to research their own successors. The goal is to prevent uncontrolled recursive self-improvement. CEO Dario Amodei is also calling for binding legislation targeting leading AI developers. He's proposed five guidelines that include government authority to test and block releases over safety concerns, independent auditors modeled after banking regulators, and legally mandated development pauses. Anthropic is delaying training for its next generation of AI models and moving more than 100 specialists into safety teams. CEO Dario Amodei is also proposing five principles for binding AI legislation, including mandatory waiting periods to slow self-improving AI. In his essay \"We Must Pace the Frontier, Part 2,\" Dario Amodei writes that Anthropic is slowing development of its most powerful AI models. The company delayed pretraining for its next generation by at least six weeks, from November to January. Amodei cites stricter requirements for alignment and for protecting model weights. If progress isn't enough by January, Anthropic plans to extend the pause. Anthropic also paused broad releases of new frontier models and delayed several launches, Amodei writes, because its internal misuse safeguards didn't yet meet the demands of stronger models. The company limited full internal use of a new frontier model to expand monitoring and oversight. Those moves line up with earlier reports of internal concerns over much more capable models . Six weeks is a major delay in a race where leading US AI companies are rarely more than a few months apart, Amodei writes. Chinese models typically trail by only six to 12 months . The pause, he stresses, was a precautionary decision rather than a response to a safety incident. At the same time, Amodei qualifies the move, writing that most of the measures are experiments for now rather than permanent commitments. Smaller internal research projects are continuing during the pause, which could let Anthropic make up at least some of the lost time. Anthropic says it is using the extra time for a major internal reshuffle. Over the past few months, dozens of technical staff from core pretraining, reinforcement learning, and model operations teams were moved into safety projects with no end date. The company is now moving more than 100 other employees into those efforts, including several senior leaders from the development teams. Anthropic built highly isolated compute clusters to train and run its most sensitive models. Amodei writes that this makes model weights harder to steal. According to Amodei, the company used its own models to find and fix more than 18,000 security vulnerabilities in internal systems. That figure isn't a sign of unusual insecurity, he a",
    "use_link": "https://www.anthropic.com/responsible-scaling-policy",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "c0a2066dc39705e3",
@@ -53,7 +56,10 @@
    "added": "2026-11-30T15:15:32+00:00",
    "full": "NVIDIA L4 GPUs. 5-second cold starts. Scale to zero when idle. An animation timeline can only be of service to the element that defines it, and to that element’s descendants. However, with the timeline-scope CSS property, a named animation timeline is within reach of any element sharing an ancestor with the element that defines it, once that ancestor is fitted with a timeline scope for the same. Put another way: When an element tracks a timeline, like a scroll timeline or view timeline , that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. This is typically useful in creating user interfaces — like progress indicators for scrollable sections of a page — to provide visual effects as elements come and go out of view. Another example: highlighting position markers as different parts of a page are scrolled to. In this article, we’re going to look at an example where scrolling through one carousel triggers an animation on another element with timeline-scope doing all the lifting. As you’ll see, It’s a nice animation effect. But it can also be useful for browsing through multiple visual focal points with a single scrolling by the user. Some examples where you might have seen similar effects: In a racing game, when you select a car, its specifications roll through as you browse through the cars. In a TV match, player profiles are rotated through, along with their statistics. Essentially, multiple carousels are displayed in sync with a primary one. Note: Since timeline-scope is not yet Baseline, I recommend its use for parts of a page that are decorative rather than important functionality. The Carousels First, we lay down a typical horizontal carousel, and a secondary one where scrolling is not needed. They’re in reverse order in the markup because of how we want them positioned. <!-- secondary carousel --> <div class=\"cs\"> <ul class=\"cs-wrapper\"> <li class=\"cs-slide\"></li> <li class=\"cs-slide\"></li> <li class=\"cs-slide\"></li> </ul> </div> <!-- primary carousel --> <ul class=\"cp\"> <li class=\"cp-slide\"> <p>€19.90 / ID 485770</p> </li> <li class=\"cp-slide\"> <p>€19.90 / ID 485768</p> </li> <li class=\"cp-slide\"> <p>€19.90 / ID 485756</p> </li> </ul> Notice what we’re doing next in the CSS: allowing the primary carousel’s content to overflow and scroll in the horizontal direction. We’ll sprinkle in a little scroll snapping to make sure each carousel item doesn’t get skipped. Meanwhile, we’re clipping the secondary carousel’s overflow to prevent it from scrolling at all. /* Primary carousel */ .cp { /* Allows horizontal scrolling */ overflow-x: auto; /* Snaps slides into place during scrolling */ scroll-snap-type: x mandatory; } .cp-slide { /* Sets the snap position to the center of each slide */ scroll-snap-align: center; } /* Secondary carousel */ .cs { /* Prevents content from overflowing. Disables all scrolling/scrollbars */ overflow: clip; } So far, we have two carousels: one that scrolls and one that does not. The Animation and Its Timeline Next up, we need to define the keyframe animation that we’re going to apply to the secondary carousel. This is the timeline that’ll be in its s",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "44217cf16ee9c1fe",
@@ -86,7 +92,10 @@
    "kind": "news",
    "age_hours": 0.6,
    "published": "2026-11-30T13:56:35+00:00",
-   "added": "2026-11-30T14:30:50+00:00"
+   "added": "2026-11-30T14:30:50+00:00",
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "1755e972cb3c610c",
@@ -143,7 +152,9 @@
    "added": "2026-11-30T14:30:45+00:00",
    "channel_skip": true,
    "skip_why": "صورت‌جلسه یا گزارش",
-   "skip_until": "2026-12-01T20:45:52+00:00"
+   "skip_until": "2026-12-01T20:45:52+00:00",
+   "digest_sent": true,
+   "skip_permanent": true
   },
   {
    "id": "29fa4f42a9148b3d",
@@ -161,7 +172,10 @@
    "added": "2026-12-01T00:01:07+00:00",
    "full": "OpenAI is calling for shared standards for developing superintelligence. In a joint blog post signed by CEO Sam Altman, cofounder Greg Brockman, \"and OpenAI,\" the company lays out two core principles. First, there should be adjustable limits on how far superintelligence can surpass human intelligence. Second, any progress beyond certain capability thresholds should require proof of adequate safeguards. We would rather never build superintelligence than build it in a way that surrenders humanity’s control over its own future. This is a commitment every frontier lab should be willing to make. OpenAI is again proposing perplexity, a kind of model IQ , as one metric alongside other tests. The company says it paused training on its most capable models in September to focus on safety, even though that cost it ground against competitors. It argues that shared standards would keep more cautious companies from falling behind. Ad The post came just hours after Anthropic CEO Dario Amodei said he wants to delay pretraining the next generation of AI models by at least six weeks to make them safer. Amodei rejects a full pause in development as unrealistic and potentially harmful, citing the familiar China argument. Ad Already a subscriber? Sign in",
    "use_link": "https://openai.com/index/perplexity-and-intelligence/",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "9ce1835f32cbc857",
@@ -177,7 +191,10 @@
    "age_hours": 30.9,
    "published": "2026-11-29T09:22:35-08:00",
    "added": "2026-12-01T00:15:27+00:00",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "c1554ceee74e45d1",
@@ -195,7 +212,10 @@
    "added": "2026-12-01T00:15:27+00:00",
    "full": "I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . This is a beat by Simon Willison, posted on 28th November 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "68cfb35a007a7c13",
@@ -213,7 +233,10 @@
    "added": "2026-12-01T00:15:27+00:00",
    "full": "The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io . The new website includes a tutorial for plugin authors , and a gallery showing all of the core charts and annotations, each one linking to an interactive demo on Datasette Lite . This is a beat by Simon Willison, posted on 27th November 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-charts/releases/tag/0.4a0",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "65db090a116598d2",
@@ -264,7 +287,10 @@
    "added": "2026-12-01T13:30:43+00:00",
    "full": "Follow the show in your app Apple Podcasts (Agency Action) YouTube (Agency Action) Overcast (Agency Action) RSS (Agency Action) What does success really look like for a WordPress agency owner? In this episode, Toby Cryns and Kurt von Ahnen explore how AI is changing the way agencies build websites, manage projects, and rethink SaaS subscriptions . They discuss when it makes sense to build custom tools, how AI is opening the door to projects that once felt out of reach, and why human expertise still matters. But the conversation goes beyond technology. They also dig into the challenges of growing an agency while pursuing personal projects , the importance of physical and mental well-being, and how delegation and trust can help business owners focus on what matters most. From building better businesses to finding inspiration in their communities, Kurt and Toby reflect on what it takes to create success both professionally and personally . New articles and episodes, plus the week’s WordPress news. A five-minute read. Free.",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "04d4cd316e3099f7",
@@ -282,7 +308,10 @@
    "added": "2026-12-01T13:30:41+00:00",
    "full": "About The Author Naima Nasrullah works in product marketing at TestMu AI, where she manages and markets Real Time Testing through blogs and product videos on social media. She … More about Naima ↬ Weekly tips on front-end & UX . Trusted by 182,000+ folks. This article has been kindly supported by our dear friends at TestMu AI , who help teams automate, scale, and ship quality software faster, end to end. Thank you! Pass the string \"10-03-2024\" to new Date() , and the answer is browser-dependent. Chrome, Edge, and Firefox all return 3rd October 2024 with no warning. Safari returns Invalid Date . A user in Berlin who entered the 10th of March has the wrong booking in three browsers, and the form will simply not submit in the fourth. Neither of those results looks like a browser bug until a support ticket comes in. I ran that line (along with a few dozen others) in Chrome, Edge, Firefox, and Safari on desktop and in Safari and Chrome on a real iPhone and a real Pixel using the TestMu AI grid. The majority of the differences we’ve found are minor and are already documented somewhere. All of them are completely invisible if you’re only testing in the browser that you develop in. This article turns that into a cross-browser testing checklist, shows you how to automate it, and covers what’s worked and what hasn’t for teams that do these checks on every release. A cross-browser testing checklist is the set of checks you do prior to release to ensure the site works and looks correct in the browsers, devices, and OS’s that your users have. Most of the checklists you’ll see out there stop at the broad categories, of course: validate the HTML, check the fonts, check the layout, check the forms. Those are all perfectly valid as headings, but none of them actually tell you what to look at or what a failed check looks like. The checklists that catch bugs are written in a different way. Each entry has a browser/device, a condition, and a result you can see. “Review responsiveness” becomes “On a real iPhone, the checkout button stays on screen whilst the Safari toolbar is expanded” . Those sorts of entries are generally the result of a bug that’s actually hit a user at some point. That’s why a checklist built from your own past failures is going to be far sharper than a generic one. Every result in this section is from the same probe, run on the TestMu AI grid in Chrome 158, Edge 158 and Firefox 160 on Windows 11, Safari 26.4 on macOS, Safari 18.6 on an iPhone 16, Safari 26.2 on an iPhone 17 and Chrome 149 on a Pixel 9. It was run twice and produced the same results each time; the iPhone 17 was only part of the second run. ECMAScript defines one date string format (a simplified ISO 8601 format such as 2024-03-10T14:30:00Z ). For everything else, MDN’s Date.parse reference is very straightforward: “Other formats are implementation-defined and may not work in all browsers.” The probe returned: The space-separated format in the second row is the one that the older checklists warn about, and it no longer fails. WebKit relaxed its parser in 2022 ( bug 235468 ), and Safari 16 and onwards accept it. The formats that still break are the European ones: \"10.03.2024\" (t",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "62ad41a383d184e7",
