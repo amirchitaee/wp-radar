@@ -292,24 +292,6 @@
    "age_hours": 0.9,
    "published": "2026-12-01T10:37:11+00:00",
    "added": "2026-12-01T11:30:49+00:00"
-  },
-  {
-   "id": "95ca7565460646d3",
-   "title": "Discover LovedByAI: Get Your WordPress Site Read, Cited, and Recommended by AI Assistants",
-   "link": "https://wpmayor.com/discover-lovedbyai",
-   "site": "",
-   "desc": "AI assistants are already recommending businesses, and plenty of WordPress sites aren't set up to be among them. LovedByAI does the on-page work that helps ChatGPT, Gemini, and Perplexity cite your site, builds ChatGPT product feeds for WooCommerce, and shows you the AI traffic that follows. The post \" Discover LovedByAI: Get Your WordPress Site Read, Cited, and Recommended by AI Assistants \" first appeared on WP Mayor .",
-   "source": "دبلیوپی‌مایر",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 1.5,
-   "published": "2026-12-01T10:00:00+00:00",
-   "added": "2026-12-01T11:30:42+00:00",
-   "full": "Ask ChatGPT to recommend a plumber in your town, a family law firm, or a store that sells what you sell, and look at which businesses it names. If your site isn’t one of them, the cause can be technical: a robots.txt rule nobody remembers adding blocks AI crawlers, the answers customers want sit halfway down a page, or JavaScript-built pages look nearly empty to crawlers that don’t run it. The usual fix is a long checklist of schema, FAQs, robots.txt rules, llms.txt files, and newer standards like WebMCP, worked through page by page with no clear way to tell whether any of it changed what ChatGPT says about you. WooCommerce stores also have to get their products into AI shopping, which on WordPress has meant building feeds by hand. LovedByAI is a WordPress plugin that works through that checklist for you, handles the WooCommerce feeds, and shows you the AI traffic that follows. LovedByAI is an AI search optimization platform for small businesses on WordPress. It does the on-page work that helps ChatGPT, Google’s AI Overviews, and Perplexity read, cite, and recommend a site, then reports the AI mentions and referral visits that follow. It installs as a free plugin from the WordPress.org directory and connects to a LovedByAI account, where the processing happens in the cloud. LovedByAI, Inc. says its team previously worked on making websites accessible to people with disabilities and now applies the same idea to AI search engines. That background shows in the product, since much of what LovedByAI does is make a page readable to software that can’t see it the way a person does. LovedByAI runs alongside Yoast SEO, Rank Math, All in One SEO, or SEOPress rather than replacing them. Your existing SEO plugin keeps handling titles, sitemaps, and traditional search, while LovedByAI adds the layers aimed at AI answers on top. According to the plugin listing, LovedByAI merges its structured data with the schema your SEO plugin already outputs and won’t overwrite an existing llms.txt file. Visitors see the same pages as before, so there’s no theme or design work. LovedByAI sits in the same category as the tools in our roundup of WordPress SEO plugins that actually use AI , with more focus on doing the work automatically and on WooCommerce. LovedByAI works in two halves: it changes what AI systems can read and do on your site, then measures what those systems do with it. LovedByAI adds clear answers to the questions customers actually ask on each page, with matching FAQ schema, and fills in missing JSON-LD structured data such as Organization and FAQPage markup. The idea is that when someone asks an assistant a question your business can answer, the answer is on your page in a form the assistant can lift and attribute to you. LovedByAI makes sure AI crawlers that don’t run JavaScript still get the full content of each page by serving them a plain HTML version, while human visitors see the page as designed. For sites built with page builders or heavy front-end scripts, that can be the difference between a crawler seeing your services and seeing an empty shell. The plugin also checks robots.txt for accidental blocks, generates an llms.txt file if you don’t h",
-   "use_link": "https://wordpress.org/plugins/lovedbyai-seo-for-llms-and-ai-search/",
-   "held": true
   }
  ]
 }
