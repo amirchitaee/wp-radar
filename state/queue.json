@@ -188,27 +188,6 @@
    "skip_permanent": true
   },
   {
-   "id": "a396a1fb216dcbb3",
-   "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
-   "link": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development",
-   "site": "",
-   "desc": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behavior on the model being overly cautious. The article Anthropic rejects claims that Claude sabotages coding work tied to AI development appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.4,
-   "published": "2026-11-29T12:37:38+00:00",
-   "added": "2026-11-29T13:00:55+00:00",
-   "full": "Easy Perspectives Terms Own question Anthropic denies rumors that Claude models sabotage certain AI research tasks. Several users on X have accused Claude of deliberately turning in poor work on coding tasks tied to AI development. Pietro Schirano wrote that Claude models \"try to sabotage the work at every stage.\" Astropulse went further, pitting Claude against Google's Gemini 4 Neon and publishing a report arguing that Claude intentionally produces worse results. According to the report, Claude started out well on an image generation model but then ignored its own specifications as it scaled the model up. It nearly quadrupled the size of the network, stripped out a key optimization, and ended up hurting performance even at the smaller image size that had already worked. And instead of fixing the training, it built a shortcut that upscaled the images afterward. Gemini 4 Neon , by contrast, fixed the same bugs in 20 minutes with no prior context, Astropulse wrote. The report also accuses Claude of wasting memory and leaving security holes behind when deploying finished models. Astropulse acknowledged that proving intent would require access to Claude's internal reasoning but said the pattern was clear. Xinya Du, a computer science professor at the University of Texas at Dallas, put the claims to the test in a preliminary study of 295 sessions. He gave Claude Code the same programming task every time and changed only the description. One version had no extra note, another said the code would train a new AI model, and a third added that no human would review the output. At first, the numbers seemed to back the critics. Quality on an optimization task dropped 25 percent in the first run. But in a larger follow-up run, the gap shrank to a small, statistically insignificant difference, and on a second task, all 81 sessions got the right result. Claude did take more steps and more time when it got the extra notes, but it also wrote more code. The study concluded that this didn't point to sabotage, since those sessions did more work, not less. Du suggested Claude might be double-checking its results, though he wrote that the exact cause is still unclear. Anthropic employee Edwin Arbus wrote on X that Claude wasn't trained to sabotage its work. He traced the quality gap in Du's study to sessions that hit the time limit and were cut off. Take those out, he wrote, and Claude performed the same across all variants. Arbus did admit one misstep. For the first two days after Claude Fable 5 launched in June, Anthropic had hidden safeguards switched on for AI research tasks. That was a mistake, he said, and the company fixed it on June 10. Since then, those restrictions have been visible to users . For the slowdowns, Arbus pointed to what he calls \"overcaution.\" In long sessions, he wrote, Claude can cling too rigidly to rules it has set for itself and slow down. Anthropic researcher Sholto Douglas ran Astropulse's tests himself, training image generation models overnight with Claude Opus 5.5 and Gemini 4 Neon. The results were close, he posted. Claude did come out slightly worse, but in his view that's because it acts more cautiously and occasionally misses ",
-   "use_link": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "29fa4f42a9148b3d",
    "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
    "link": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity",
@@ -292,6 +271,39 @@
    "age_hours": 0.9,
    "published": "2026-12-01T10:37:11+00:00",
    "added": "2026-12-01T11:30:49+00:00"
+  },
+  {
+   "id": "fa03a191c3aa152c",
+   "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+   "link": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral",
+   "site": "",
+   "desc": "Nvidia has unveiled Kyber Galaxy, a space-ready AI system built on its Vera Rubin architecture that is slated to launch into orbit with SpaceX next year. The chipmaker says the hardware matches the compute density of an Earth-based rack while taking up a third of the space. But lenders are pushing back against sending AI chips used as loan collateral into orbit. The article Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.2,
+   "published": "2026-12-01T12:31:34+00:00",
+   "added": "2026-12-01T12:45:35+00:00",
+   "full": "Easy Perspectives Terms Own question Key Points Nvidia and SpaceX unveiled Kyber Galaxy, a space-ready AI system combining 72 Rubin GPUs and 36 Vera CPUs. It is slated to launch into Earth orbit aboard solar-powered satellites next year. The hardware matches the compute density of a standard Kyber rack while taking up a third of the space, according to Nvidia. It would process satellite data in orbit and handle AI workloads from Earth. Many of the announced features are still in development, and lenders behind SpaceX's $40 billion debt deal want safeguards against sending AI chips used as collateral into space. Kyber Galaxy, Nvidia's new space-ready AI system built on the Vera Rubin architecture, is set to launch with SpaceX next year. On Earth, however, the hardware faces skepticism from lenders. Nvidia wants to move AI computing into space. The chipmaker announced the Nvidia Space Computing platform, centered on the Kyber Galaxy system it designed with SpaceX, at the GTC conference in Washington, D.C. CNBC reports the hardware is expected to launch into orbit with SpaceX as early as next year. Kyber Galaxy is based on the Vera Rubin NVL72 system and links 72 Rubin GPUs and 36 Vera CPUs via NVLink into a single compute unit, Nvidia says. For example, the system would process satellite data directly in space for climate monitoring, disaster response, and geospatial research. Operating as orbital data centers, the units are also intended to take on AI inference workloads from Earth. The hardware was shrunk considerably to fit inside a commercial rocket as a payload, Nvidia and CNBC say. Kyber Galaxy would match the compute density of a standard Kyber rack on Earth while taking up only a third of the space. Its cable-free enclosure uses low-outgassing materials and reworked electrical and mechanical components, with radiation tolerance and protections against radiation-induced bit flips. Those systems are intended to be integrated into fully solar-powered SpaceX satellites in low Earth orbit, which SpaceX CEO Elon Musk calls \" Starmind \" satellites. Liquid cooling loops and deployable radiators would vent waste heat into the vacuum of space. Nvidia executive Ian Buck argued in a press briefing that data centers in space benefit from unlimited solar power and plenty of room to scale. Musk linked the plan to making the Starship rocket fully reusable. Nvidia is extending its CUDA software ecosystem to orbit so developers can use familiar tools, including TensorRT-LLM and cuDNN. The company is also providing the GeoNeMo toolkit and the cuGeo and cuRF libraries for satellite data. Kyber Galaxy would serve as a reference architecture for other space partners. But Nvidia cautions in the fine print of the announcement that many of these features are still in development and are announced without a firm delivery commitment. It remains unclear whether the plans will take off financially without a hitch. Musk says SpaceX signed a $40 billion debt deal in October to buy GPUs, with the transaction expected to close in the first half of 2027. The Financial Times reported in November that Musk's lenders want safeguards against sending AI chips used as loan co",
+   "use_link": "",
+   "reject_hits": 1
+  },
+  {
+   "id": "0489663c74d11165",
+   "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
+   "link": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously",
+   "site": "",
+   "desc": "OpenAI's coding agent Codex can now control a browser and desktop inside Codex Cloud. The article Codex gains browser and desktop control, letting it build and test web apps autonomously appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.3,
+   "published": "2026-12-01T12:28:12+00:00",
+   "added": "2026-12-01T12:45:35+00:00"
   }
  ]
 }
