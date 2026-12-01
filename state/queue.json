@@ -414,7 +414,7 @@
    "added": "2026-12-01T20:30:46+00:00",
    "full": "Ratel Ratel is a self-improvement layer for AI agents that finds problems in real production runs, recommends fixes, replays past sessions as evals, and ships approved changes through MCP, pull requests, or an SDK without redeploying.",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "8682ba0318de9ef5",
