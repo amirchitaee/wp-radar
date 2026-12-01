@@ -133,25 +133,6 @@
    "cves": []
   },
   {
-   "t": "2026-11-27T14:46:28+00:00",
-   "id": "0e426df10651502a",
-   "title": "Critical WP Rocket RCE (CVE-2026-125812) Under Active Attack",
-   "kind": "news",
-   "link": "https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack",
-   "ents": [
-    "active",
-    "attack",
-    "cve-2026-125812",
-    "rce",
-    "rocket",
-    "wp"
-   ],
-   "vers": [],
-   "cves": [
-    "CVE-2026-125812"
-   ]
-  },
-  {
    "t": "2026-11-27T15:46:04+00:00",
    "id": "c2531871646df0db",
    "title": "WP Statistics 14.17.1",
@@ -254,6 +235,18 @@
     "read",
     "recommended",
     "wordpress"
+   ],
+   "vers": [],
+   "cves": []
+  },
+  {
+   "t": "2026-12-01T15:01:14+00:00",
+   "id": "0489663c74d11165",
+   "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
+   "kind": "news",
+   "link": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously",
+   "ents": [
+    "codex"
    ],
    "vers": [],
    "cves": []

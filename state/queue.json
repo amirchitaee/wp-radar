@@ -282,7 +282,10 @@
    "kind": "news",
    "age_hours": 0.3,
    "published": "2026-12-01T12:28:12+00:00",
-   "added": "2026-12-01T12:45:35+00:00"
+   "added": "2026-12-01T12:45:35+00:00",
+   "full": "OpenAI's coding agent Codex can now control a browser and desktop inside Codex Cloud. That lets it build and test new features or reproduce bugs, as OpenAI announced on X . Tasks keep running on an OpenAI virtual machine even after you close your laptop. Users can watch Codex work in real time, try out the finished web app through a private preview link, or SSH into the VM directly. In a demo video, Codex builds a 2D fighting game and tests it in the browser in smartphone format. Another use case involves support tickets, where Codex gets a customer's build and reproduction steps, then diagnoses the bug using the browser and desktop. Plus, Pro, and Business customers can spin up a standard environment without a repository from the web or desktop app. According to the documentation , browser and desktop access aren't available for every cloud task. Since DevDay, OpenAI has also rolled out broader Codex Cloud support for GitLab and GitHub Enterprise Cloud repositories, Tailscale access to internal databases, and short-lived credentials via OIDC. Ad OpenAI first showed off reusable cloud environments at DevDay in late September . On local machines, Codex has supported computer use since April . Ad Already a subscriber? Sign in",
+   "use_link": "",
+   "held": true
   },
   {
    "id": "f3c544b97edce4d5",
@@ -319,6 +322,24 @@
    "full": "About The Author Naima Nasrullah works in product marketing at TestMu AI, where she manages and markets Real Time Testing through blogs and product videos on social media. She … More about Naima ↬ Weekly tips on front-end & UX . Trusted by 182,000+ folks. This article has been kindly supported by our dear friends at TestMu AI , who help teams automate, scale, and ship quality software faster, end to end. Thank you! Pass the string \"10-03-2024\" to new Date() , and the answer is browser-dependent. Chrome, Edge, and Firefox all return 3rd October 2024 with no warning. Safari returns Invalid Date . A user in Berlin who entered the 10th of March has the wrong booking in three browsers, and the form will simply not submit in the fourth. Neither of those results looks like a browser bug until a support ticket comes in. I ran that line (along with a few dozen others) in Chrome, Edge, Firefox, and Safari on desktop and in Safari and Chrome on a real iPhone and a real Pixel using the TestMu AI grid. The majority of the differences we’ve found are minor and are already documented somewhere. All of them are completely invisible if you’re only testing in the browser that you develop in. This article turns that into a cross-browser testing checklist, shows you how to automate it, and covers what’s worked and what hasn’t for teams that do these checks on every release. A cross-browser testing checklist is the set of checks you do prior to release to ensure the site works and looks correct in the browsers, devices, and OS’s that your users have. Most of the checklists you’ll see out there stop at the broad categories, of course: validate the HTML, check the fonts, check the layout, check the forms. Those are all perfectly valid as headings, but none of them actually tell you what to look at or what a failed check looks like. The checklists that catch bugs are written in a different way. Each entry has a browser/device, a condition, and a result you can see. “Review responsiveness” becomes “On a real iPhone, the checkout button stays on screen whilst the Safari toolbar is expanded” . Those sorts of entries are generally the result of a bug that’s actually hit a user at some point. That’s why a checklist built from your own past failures is going to be far sharper than a generic one. Every result in this section is from the same probe, run on the TestMu AI grid in Chrome 158, Edge 158 and Firefox 160 on Windows 11, Safari 26.4 on macOS, Safari 18.6 on an iPhone 16, Safari 26.2 on an iPhone 17 and Chrome 149 on a Pixel 9. It was run twice and produced the same results each time; the iPhone 17 was only part of the second run. ECMAScript defines one date string format (a simplified ISO 8601 format such as 2024-03-10T14:30:00Z ). For everything else, MDN’s Date.parse reference is very straightforward: “Other formats are implementation-defined and may not work in all browsers.” The probe returned: The space-separated format in the second row is the one that the older checklists warn about, and it no longer fails. WebKit relaxed its parser in 2022 ( bug 235468 ), and Safari 16 and onwards accept it. The formats that still break are the European ones: \"10.03.2024\" (t",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "62ad41a383d184e7",
+   "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+   "link": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss",
+   "site": "",
+   "desc": "OpenAI is reportedly struggling to close its $20 billion funding round as investors hesitate after Anthropic's record $100 billion IPO. Its target valuation dropped from $1.4 trillion to $1.25 trillion, and the deadline was extended. Meanwhile, OpenAI reportedly spends $13.5 billion a quarter, nearly 24 times as much as Anthropic. The article OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 1.5,
+   "published": "2026-12-01T13:29:36+00:00",
+   "added": "2026-12-01T15:00:57+00:00",
+   "channel_skip": true,
+   "skip_why": "خارج از مخاطب",
+   "skip_until": "2026-12-02T03:01:03+00:00"
   }
  ]
 }
