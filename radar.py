@@ -549,6 +549,29 @@ def _advisory_refs(title):
     return refs
 
 
+# نوع حفره. دو آسیب‌پذیری مختلف در یک افزونه، دو داستان‌اند: «RCE در
+# وردپرس» با «XSS در وردپرس» یکی نیست، هر چقدر تیترشان شبیه باشد. بدون
+# این تفکیک، حفرهٔ تازه با تشابه شصت درصدیِ تیتر یک هفته در سبد می‌سوخت.
+VULN_TYPES = (
+    ("rce", (r"\brce\b", r"remote code execution", r"code execution", r"اجرای کد")),
+    ("xss", (r"\bxss\b", r"cross-site scripting", r"cross site scripting")),
+    ("sqli", (r"\bsqli\b", r"sql injection")),
+    ("csrf", (r"\bcsrf\b", r"cross-site request forgery")),
+    ("ssrf", (r"\bssrf\b", r"server-side request forgery")),
+    ("lfi", (r"\blfi\b", r"path traversal", r"directory traversal", r"local file inclusion")),
+    ("xxe", (r"\bxxe\b", r"xml external entit")),
+    ("upload", (r"arbitrary file upload", r"unrestricted file upload", r"file upload")),
+    ("authbypass", (r"authentication bypass", r"auth bypass", r"privilege escalation")),
+    ("dos", (r"\bdos\b", r"denial of service")),
+)
+
+
+def vuln_types(title):
+    """نوع حفره‌هایی که در تیتر نام برده شده است."""
+    low = str(title or "").lower()
+    return {name for name, pats in VULN_TYPES if any(re.search(p, low) for p in pats)}
+
+
 def same_story(a, b):
     """دو آیتم یک داستان‌اند؟ واژه + نام خاص + شمارهٔ نسخه.
 
@@ -563,6 +586,11 @@ def same_story(a, b):
     jac = len(wa & wb) / len(wa | wb)
     same_ver = bool(va and vb and va == vb)
     diff_ver = bool(va and vb and va != vb)
+
+    # ۰. دو نوع حفرهٔ متفاوت یعنی دو حفره، نه یک حفره با دو روایت.
+    ta, tb = vuln_types(a.get("title", "")), vuln_types(b.get("title", ""))
+    if ta and tb and not (ta & tb):
+        return False
 
     # ۱. نسخهٔ متفاوت با نام‌های خاص هم‌خانواده یعنی دو رویداد جدا.
     if diff_ver and (ea == eb or (ea & eb and len(ea | eb) <= 3)):
@@ -700,8 +728,14 @@ def is_recent_story(store, item, ignore_id=""):
             continue
         # شناسهٔ CVE از هر تطبیق واژگانی قوی‌تر است: همان حفره است،
         # هر چقدر هم تیتر عوض شده باشد.
-        if mine and mine & set(s.get("cves") or []):
+        theirs = set(s.get("cves") or [])
+        if mine and mine & theirs:
             return True
+        # دو شناسهٔ مختلف یعنی دو حفرهٔ مختلف، نه یک حفره با دو روایت.
+        # بدون این سد، «RCE در WP Rocket» و «XSS در WP Rocket» با تشابه
+        # شصت درصدی یکی حساب می‌شدند و حفرهٔ تازه تا هفت روز می‌سوخت.
+        if mine and theirs and not (mine & theirs):
+            continue
         if same_story(probe, s):
             return True
     return False

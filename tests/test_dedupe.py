@@ -246,6 +246,46 @@ check(
     False,
 )
 
+# حفرهٔ تازه با شناسهٔ تازه نباید قربانی تشابه تیتر شود. دو آسیب‌پذیری
+# مختلف در یک افزونه، دو داستان‌اند، حتی اگر تیترها شبیه هم باشند.
+_sec_four = {"items": [dict(_sec_store["items"][0], t=(now - timedelta(days=4)).isoformat())]}
+_new_hole = {
+    "title": "Critical XSS in WP Rocket Under Active Attack",
+    "kind": "security",
+    "desc": "Tracked as CVE-2026-777777 and exploited in the wild.",
+}
+check("حافظهٔ امنیت: حفرهٔ تازه با شناسهٔ دیگر بسته نمی‌شود", radar.is_recent_story(_sec_four, _new_hole), False)
+check(
+    "حافظهٔ امنیت: همان حفره با شناسهٔ یکسان هنوز بسته است",
+    radar.is_recent_story(_sec_four, dict(_rocket_again, title="Critical XSS in WP Rocket Under Active Attack")),
+    True,
+)
+check(
+    "حافظهٔ امنیت: حفرهٔ تازه در دستهٔ خبر هم باز است",
+    radar.is_recent_story(_sec_four, dict(_new_hole, kind="news")),
+    False,
+)
+# وقتی هیچ شناسه‌ای در کار نباشد، نوع حفره تفکیک می‌کند: دو نوع مختلف
+# دو حفره‌اند، ولی همان نوع با تیتر بازنویسی‌شده یک داستان است.
+check(
+    "حافظهٔ امنیت: بی‌شناسه، دو نوع حفره جدا هستند",
+    radar.is_recent_story(
+        {"items": [{"title": "Critical RCE in WP Rocket under active attack", "kind": "security",
+                    "t": (now - timedelta(days=2)).isoformat(), "cves": []}]},
+        {"title": "Critical XSS in WP Rocket under active attack", "kind": "security", "desc": ""},
+    ),
+    False,
+)
+check(
+    "حافظهٔ امنیت: بی‌شناسه، همان نوع حفره بسته است",
+    radar.is_recent_story(
+        {"items": [{"title": "Critical RCE in WP Rocket under active attack", "kind": "security",
+                    "t": (now - timedelta(days=2)).isoformat(), "cves": []}]},
+        {"title": "WP Rocket RCE under active attack, patch now", "kind": "security", "desc": ""},
+    ),
+    True,
+)
+
 # ---------------------------------------------------------------- بازسازی حافظه
 # رکوردی که از حافظه افتاده، از آرشیو با دستهٔ درست برمی‌گردد.
 import json as _json
