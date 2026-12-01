@@ -331,6 +331,25 @@ check("امنیت: هشدار سی ساعته رد شد", "a.test/mid" in sent[0
 check("امنیت: هشدار هفتاد ساعته رد شد", "a.test/old" in sent[0], False)
 check("امنیت: هشدار کهنه هیچ پیامی نساخت", any("a.test/old" in t for t in sent), False)
 
+# دسته باید همراه آیتم امنیتی برود. نبودِ همین کلید باعث شد هشدار
+# امنیتی در حافظه با پنجرهٔ سه‌روزهٔ خبر ذخیره شود؛ بعد یک تکرار
+# چهار روز بعد آزاد شد و همان حفره دو بار در کانال رفت.
+_kinds = []
+_real_add_story = radar.add_story
+
+
+def _spy_add_story(store, it):
+    _kinds.append(it.get("kind"))
+    return _real_add_story(store, it)
+
+
+radar.add_story = _spy_add_story
+radar.write_json(radar.DAILY, {"date": radar.today(), "count": 0, "kinds": {}})
+sent.clear()
+n = radar.security_run(sec_settings, {}, {"v": 1, "ids": {}})
+radar.add_story = _real_add_story
+check("امنیت: آیتم امنیتی با دستهٔ خودش ثبت می‌شود", _kinds, ["security"])
+
 # سقف روزانه: هشدار امنیتی هم باید بودجه را رعایت کند.
 radar.DRY = False
 radar.write_json(radar.DAILY, {"date": radar.today(), "count": 11, "kinds": {}})

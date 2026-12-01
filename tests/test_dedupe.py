@@ -180,6 +180,102 @@ check(
     True,
 )
 
+# ---------------------------------------------------------------- هشدار امنیتی
+# هشدار امنیتی هفت روز در حافظه می‌ماند، نه سه روز. بیست و هفتم نوامبر
+# یک هشدار WP Rocket پست شد و اول دسامبر همان حفره از نشریهٔ دیگر
+# دوباره پست شد، چون رکوردش با پنجرهٔ خبر سه‌روزه پاک شده بود.
+_sec_store = {"items": []}
+radar.add_story(
+    _sec_store,
+    {
+        "id": "s1",
+        "title": "Critical WP Rocket RCE (CVE-2026-125812) Under Active Attack",
+        "kind": "security",
+        "link": "https://p.example/1",
+    },
+)
+check("حافظهٔ امنیت: دستهٔ امنیت ذخیره می‌شود", _sec_store["items"][0]["kind"], "security")
+check("حافظهٔ امنیت: شناسهٔ حفره ذخیره می‌شود", _sec_store["items"][0]["cves"], ["CVE-2026-125812"])
+
+_rocket_again = {
+    "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+    "kind": "security",
+    "desc": "Patchstack tracks CVE-2026-125812 under active attack.",
+}
+check(
+    "حافظهٔ امنیت: چهار روز بعد هنوز بسته است",
+    radar.is_recent_story(
+        {"items": [dict(_sec_store["items"][0], t=(now - timedelta(days=4)).isoformat())]},
+        _rocket_again,
+    ),
+    True,
+)
+check(
+    "حافظهٔ امنیت: هشت روز بعد آزاد است",
+    radar.is_recent_story(
+        {"items": [dict(_sec_store["items"][0], t=(now - timedelta(days=8)).isoformat())]},
+        _rocket_again,
+    ),
+    False,
+)
+
+# خبر و هشدار امنیتی روی یک موضوع، یک داستان‌اند؛ ولی پنجرهٔ مشترکشان
+# کوتاه است، چون هر دو دسته یک خبر را پوشش می‌دهند.
+check(
+    "حافظهٔ امنیت: هشدار دو روزه، خبر همان موضوع را می‌بندد",
+    radar.is_recent_story(
+        {"items": [dict(_sec_store["items"][0], t=(now - timedelta(days=2)).isoformat())]},
+        dict(_rocket_again, kind="news"),
+    ),
+    True,
+)
+check(
+    "حافظهٔ امنیت: خبر دو روزه، هشدار همان موضوع را می‌بندد",
+    radar.is_recent_story(
+        {"items": [dict(_sec_store["items"][0], kind="news", t=(now - timedelta(days=2)).isoformat())]},
+        _rocket_again,
+    ),
+    True,
+)
+check(
+    "حافظهٔ امنیت: هشدار چهار روزه، خبر را نمی‌بندد",
+    radar.is_recent_story(
+        {"items": [dict(_sec_store["items"][0], t=(now - timedelta(days=4)).isoformat())]},
+        dict(_rocket_again, kind="news"),
+    ),
+    False,
+)
+
+# ---------------------------------------------------------------- بازسازی حافظه
+# رکوردی که از حافظه افتاده، از آرشیو با دستهٔ درست برمی‌گردد.
+import json as _json
+import tempfile as _tempfile
+from pathlib import Path as _Path
+
+_box = _Path(_tempfile.mkdtemp(prefix="radar-repair-"))
+_arch = _box / "items.jsonl"
+_rows = [
+    {
+        "id": "p1",
+        "at": (radar.now() - timedelta(days=4)).isoformat(timespec="seconds"),
+        "kind": "security",
+        "link": "https://p.example/1",
+        "title_orig": "Critical WP Rocket RCE (CVE-2026-125812) Under Active Attack",
+        "title_fa": "هشدار امنیتی: WP Rocket آسیب‌پذیری بحرانی دارد",
+        "summary_fa": "شناسه CVE-2026-125812 و امتیاز ۹.۸",
+    }
+]
+_arch.write_text("\n".join(_json.dumps(r, ensure_ascii=False) for r in _rows) + "\n", encoding="utf-8")
+_real_archive = radar.ARCHIVE
+radar.ARCHIVE = _arch
+_rebuilt = {"items": []}
+check("بازسازی: رکورد از آرشیو ساخته شد", radar.repair_stories(_rebuilt), 1)
+check("بازسازی: دستهٔ درست است", _rebuilt["items"][0]["kind"], "security")
+check("بازسازی: شناسهٔ حفره از خلاصه برداشته شد", _rebuilt["items"][0]["cves"], ["CVE-2026-125812"])
+check("بازسازی: تکرار چهار روز بعد گرفته می‌شود", radar.is_recent_story(_rebuilt, _rocket_again), True)
+check("بازسازی: رکورد تکراری دوباره ساخته نمی‌شود", radar.repair_stories(_rebuilt), 0)
+radar.ARCHIVE = _real_archive
+
 # ---------------------------------------------------------------- حذف تکراری در یک دسته
 batch = [
     {"title": "WordPress 7.1.4 Patches RCE", "tier": 1, "age_hours": 2, "published": ""},

@@ -683,6 +683,11 @@ def is_recent_story(store, item, ignore_id=""):
         sk = s.get("kind") or "news"
         if sk == kind:
             days = STORY_WINDOW.get(kind, 7)
+        elif {sk, kind} <= {"news", "security"}:
+            # خبر و هشدار امنیتی دربارهٔ یک موضوع، یک داستان‌اند. هشدار
+            # هفت روز در حافظه می‌ماند، ولی وقتی خبر عادی هم همان را
+            # می‌آورد، مقایسه کوتاه‌تر است.
+            days = 3
         elif sk in STORY_FAMILY and kind in STORY_FAMILY:
             days = 3
         else:
@@ -753,6 +758,72 @@ def reconcile_seen(seen):
             added += 1
     if added:
         log("reconcile: {} id restored from archive".format(added))
+    return added
+
+
+def repair_stories(store=None):
+    """حافظهٔ داستان را از آرشیو کامل می‌کند.
+
+    آرشیو سابقهٔ کامل ارسال است. اگر رکوردی از حافظه بیفتد — مثلاً با
+    دستهٔ اشتباه ذخیره شده باشد و زودتر از موعد منقضی شود — از همین‌جا
+    با دستهٔ درست برمی‌گردد. بیست و هفتم نوامبر یک هشدار WP Rocket پست
+    شد، رکوردش با برچسب خبر سه روزه پاک شد، و اول دسامبر همان حفره از
+    نشریهٔ دیگر دوباره پست شد. آرشیو هر دو را داشت؛ حافظه یکی را نداشت.
+    """
+    if not ARCHIVE.exists():
+        return 0
+    own = store is None
+    store = store if store is not None else load_stories()
+    have = {str(x.get("id") or "") for x in store.get("items", [])}
+    try:
+        lines = ARCHIVE.read_text(encoding="utf-8", errors="replace").splitlines()[-3000:]
+    except Exception:
+        return 0
+    added = 0
+    current = now()
+    for line in lines:
+        if not line.strip():
+            continue
+        try:
+            row = json.loads(line)
+        except Exception:
+            continue
+        iid = str(row.get("id") or "")
+        if not iid or iid in have:
+            continue
+        kind = row.get("kind") or "news"
+        try:
+            ts = datetime.fromisoformat(str(row.get("at") or ""))
+        except Exception:
+            continue
+        if (current - ts).days > STORY_WINDOW.get(kind, 7):
+            continue
+        title = str(row.get("title_orig") or row.get("title_fa") or "")
+        if not title:
+            continue
+        _, ents, vers = story_sig(title)
+        # شناسهٔ حفره ممکن است فقط در خلاصهٔ فارسی باشد، نه در تیتر.
+        hay = " ".join(str(row.get(k) or "") for k in ("title_orig", "title_fa", "summary_fa"))
+        store["items"].append(
+            {
+                "t": ts.isoformat(timespec="seconds"),
+                "id": iid,
+                "title": title,
+                "kind": kind,
+                "link": row.get("link", ""),
+                "ents": sorted(ents)[:12],
+                "vers": sorted(vers)[:6],
+                "cves": sorted(cve_ids(hay))[:4],
+            }
+        )
+        have.add(iid)
+        added += 1
+    if added:
+        store["items"].sort(key=lambda x: str(x.get("t") or ""))
+        store["items"] = store["items"][-400:]
+        log("repair: {} story restored from archive".format(added))
+        if own and not DRY:
+            write_json(STORIES, store)
     return added
 
 
@@ -3524,6 +3595,11 @@ def security_run(s, st, seen, hard_deadline=None):
                 {
                     **it,
                     "id": iid,
+                    # دسته باید همراه آیتم باشد. حافظهٔ داستان پنجرهٔ هر
+                    # دسته را از همین کلید می‌خواند؛ نبودش یعنی هشدار
+                    # امنیتی با پنجرهٔ سه‌روزهٔ خبر ذخیره می‌شود و یک
+                    # تکرار چهار روز بعد آزاد می‌شود.
+                    "kind": "security",
                     "source": src["name"],
                     "lang": src["lang"],
                     "tier": src["tier"],
@@ -5977,6 +6053,9 @@ def main():
     st = read_json(STATS, {})
     seen = read_json(SEEN, {"v": 1, "ids": {}})
     reconcile_seen(seen)
+    # حافظهٔ داستان هم مثل «دیده‌شده‌ها» باید با آرشیو هم‌تراز بماند؛
+    # وگرنه یک رکورد که زودتر از موعد افتاده، راه تکرار را باز می‌کند.
+    repair_stories()
 
     extra = ""
     access = read_optional("access.txt")
