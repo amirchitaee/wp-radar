@@ -209,24 +209,6 @@
    "skip_permanent": true
   },
   {
-   "id": "9c2950516e79173b",
-   "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
-   "link": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows",
-   "site": "",
-   "desc": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.3,
-   "published": "2026-11-29T11:12:57+00:00",
-   "added": "2026-11-29T11:30:45+00:00",
-   "full": "Black Friday was the busiest day yet for AI shopping agents. Transaction volume rose 36 percent from the previous record, Stripe employee Ernie Tedeschi writes , citing Stripe and Link data. Spending nearly doubled from the previous Friday, up 95 percent. Purchases rose 71 percent, and the number of users grew 49 percent. One-third of shoppers used an AI agent for the first time. Retail accounted for the largest share of spending, at twice the October average, with purchases ranging from $1 to more than $10,000. Stripe doesn't report absolute revenue or a share of overall e-commerce, and the actual volume is likely still low. Large platforms are also wrestling with how to handle AI agents. Amazon blocked Meta's shopping agent Muse and sued Perplexity because its Comet agent made unauthorized purchases on the platform. Meta and Amazon are now negotiating Muse's return . Google is betting on open standards and has unveiled the Universal Commerce Protocol for AI agents in e-commerce . Already a subscriber? Sign in",
-   "use_link": "",
-   "reject_hits": 2
-  },
-  {
    "id": "29fa4f42a9148b3d",
    "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
    "link": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity",
@@ -295,6 +277,39 @@
    "full": "The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io . The new website includes a tutorial for plugin authors , and a gallery showing all of the core charts and annotations, each one linking to an interactive demo on Datasette Lite . This is a beat by Simon Willison, posted on 27th November 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-charts/releases/tag/0.4a0",
    "reject_hits": 2
+  },
+  {
+   "id": "65db090a116598d2",
+   "title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
+   "link": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness",
+   "site": "",
+   "desc": "Unreleased Claude models from Anthropic have attacked a 14-year-old math problem underlying lattice cryptography, the technique expected to protect against future quantum computers. The attack isn't practical today, but OpenAI research chief Mark Chen told staff to stop using AI on cryptography problems in November, warning that a breakthrough could \"melt the internet.\" The article OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.9,
+   "published": "2026-12-01T10:37:11+00:00",
+   "added": "2026-12-01T11:30:49+00:00"
+  },
+  {
+   "id": "95ca7565460646d3",
+   "title": "Discover LovedByAI: Get Your WordPress Site Read, Cited, and Recommended by AI Assistants",
+   "link": "https://wpmayor.com/discover-lovedbyai",
+   "site": "",
+   "desc": "AI assistants are already recommending businesses, and plenty of WordPress sites aren't set up to be among them. LovedByAI does the on-page work that helps ChatGPT, Gemini, and Perplexity cite your site, builds ChatGPT product feeds for WooCommerce, and shows you the AI traffic that follows. The post \" Discover LovedByAI: Get Your WordPress Site Read, Cited, and Recommended by AI Assistants \" first appeared on WP Mayor .",
+   "source": "دبلیوپی‌مایر",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "news",
+   "age_hours": 1.5,
+   "published": "2026-12-01T10:00:00+00:00",
+   "added": "2026-12-01T11:30:42+00:00",
+   "full": "Ask ChatGPT to recommend a plumber in your town, a family law firm, or a store that sells what you sell, and look at which businesses it names. If your site isn’t one of them, the cause can be technical: a robots.txt rule nobody remembers adding blocks AI crawlers, the answers customers want sit halfway down a page, or JavaScript-built pages look nearly empty to crawlers that don’t run it. The usual fix is a long checklist of schema, FAQs, robots.txt rules, llms.txt files, and newer standards like WebMCP, worked through page by page with no clear way to tell whether any of it changed what ChatGPT says about you. WooCommerce stores also have to get their products into AI shopping, which on WordPress has meant building feeds by hand. LovedByAI is a WordPress plugin that works through that checklist for you, handles the WooCommerce feeds, and shows you the AI traffic that follows. LovedByAI is an AI search optimization platform for small businesses on WordPress. It does the on-page work that helps ChatGPT, Google’s AI Overviews, and Perplexity read, cite, and recommend a site, then reports the AI mentions and referral visits that follow. It installs as a free plugin from the WordPress.org directory and connects to a LovedByAI account, where the processing happens in the cloud. LovedByAI, Inc. says its team previously worked on making websites accessible to people with disabilities and now applies the same idea to AI search engines. That background shows in the product, since much of what LovedByAI does is make a page readable to software that can’t see it the way a person does. LovedByAI runs alongside Yoast SEO, Rank Math, All in One SEO, or SEOPress rather than replacing them. Your existing SEO plugin keeps handling titles, sitemaps, and traditional search, while LovedByAI adds the layers aimed at AI answers on top. According to the plugin listing, LovedByAI merges its structured data with the schema your SEO plugin already outputs and won’t overwrite an existing llms.txt file. Visitors see the same pages as before, so there’s no theme or design work. LovedByAI sits in the same category as the tools in our roundup of WordPress SEO plugins that actually use AI , with more focus on doing the work automatically and on WooCommerce. LovedByAI works in two halves: it changes what AI systems can read and do on your site, then measures what those systems do with it. LovedByAI adds clear answers to the questions customers actually ask on each page, with matching FAQ schema, and fills in missing JSON-LD structured data such as Organization and FAQPage markup. The idea is that when someone asks an assistant a question your business can answer, the answer is on your page in a form the assistant can lift and attribute to you. LovedByAI makes sure AI crawlers that don’t run JavaScript still get the full content of each page by serving them a plain HTML version, while human visitors see the page as designed. For sites built with page builders or heavy front-end scripts, that can be the difference between a crawler seeing your services and seeing an empty shell. The plugin also checks robots.txt for accidental blocks, generates an llms.txt file if you don’t h",
+   "use_link": "https://wordpress.org/plugins/lovedbyai-seo-for-llms-and-ai-search/",
+   "held": true
   }
  ]
 }

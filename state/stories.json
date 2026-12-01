@@ -254,6 +254,25 @@
     "14.17.2"
    ],
    "cves": []
+  },
+  {
+   "t": "2026-12-01T11:31:06+00:00",
+   "id": "95ca7565460646d3",
+   "title": "Discover LovedByAI: Get Your WordPress Site Read, Cited, and Recommended by AI Assistants",
+   "kind": "news",
+   "link": "https://wpmayor.com/discover-lovedbyai",
+   "ents": [
+    "ai",
+    "assistants",
+    "cited",
+    "discover",
+    "lovedbyai",
+    "read",
+    "recommended",
+    "wordpress"
+   ],
+   "vers": [],
+   "cves": []
   }
  ]
 }
