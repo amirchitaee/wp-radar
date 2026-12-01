@@ -1,18 +1,3 @@
 {
- "items": [
-  {
-   "id": "5a18ed0f81922f08",
-   "at": "2026-11-30T21:01:08+00:00",
-   "kind": "news",
-   "label": "خبر",
-   "text": "<b>📰 خبر: ⁦Cursor⁩ به ⁦Grok Build⁩ تغییر نام داد و پنجرهٔ ایجنت را از نو ساخت</b>\n\nابزار کدنویسی ⁦Cursor⁩ که در آگوست خریداری شده بود، حالا با نام ⁦Grok Build⁩ ادامه می‌دهد. پنجرهٔ ایجنت از نو نوشته شده و سریع‌تر و کم‌مصرف‌تر شده است. برای کسی که با هوش مصنوعی سایت می‌سازد، یعنی ابزار کدنویسی‌اش با امکانات تازه به کارش ادامه می‌دهد.\n\n<blockquote expandable>پروژه‌های چندنفره و اجرای خودکار روی رایانهٔ خودت یا ماشین مجازی ابری اضافه شده.\nنسخهٔ ترمینال حالا از مدل‌های ⁦Anthropic⁩ و ⁦Google⁩ پشتیبانی می‌کند.\nتیم‌هایی که از ⁦Cursor⁩ در ⁦Slack⁩ یا ⁦GitHub⁩ استفاده می‌کنند باید از ۷ دسامبر به ⁦Build⁩ کوچ کنند.</blockquote>\n\nاطلاعات بیشتر دربارهٔ این موضوع را از <a href=\"https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august\">منبع</a> بخوانید.\n\n<i>۹ آذر ۱۴۰۵ · ۲۳:۳۰</i>\n\n#خبر #هوش_مصنوعی",
-   "score": 63.1,
-   "title": "Cursor به Grok Build تغییر نام داد و پنجرهٔ ایجنت را از نو ساخت",
-   "summary": "ابزار کدنویسی Cursor که در آگوست خریداری شده بود، حالا با نام Grok Build ادامه می‌دهد. پنجرهٔ ایجنت از نو نوشته شده و سریع‌تر و کم‌مصرف‌تر شده است. برای کسی که با هوش مصنوعی سایت می‌سازد، یعنی ابزار کدنویسی‌اش با امکانات تازه به کارش ادامه می‌دهد.",
-   "link": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august",
-   "source": "دیکودر",
-   "group": "ai",
-   "photo": ""
-  }
- ]
+ "items": []
 }

@@ -17,7 +17,8 @@
    "added": "2026-11-30T20:15:52+00:00",
    "full": "SpaceXSI is combining Cursor and its existing AI coding products under a new name, Grok Build. After closing its acquisition of Cursor in August, the company says it's merging both teams and their products under the Grok brand. Cursor becomes the Grok Build desktop app . The existing Grok Build TUI becomes its terminal companion, running on Cursor's agent harness and third-party models. The team says it rebuilt the Agents Window from scratch for the launch, and that it now loads faster and uses less memory. New features include multiplayer projects, hosted apps, and computer use on local machines or in cloud VMs. The terminal app now supports models from Anthropic and Google, parallel agent workflows, and dynamic memory. Teams that use Cursor in Slack or GitHub should switch to Build starting December 7. The company also announced plans for 2027 to expand its compute capacity to more than 10 GW and launch its first Starmind satellite . Ad Ad Already a subscriber? Sign in",
    "use_link": "",
-   "held": true
+   "posted": true,
+   "msg_id": 234
   },
   {
    "id": "fae327530c38c34c",
