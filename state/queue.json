@@ -167,27 +167,6 @@
    "skip_permanent": true
   },
   {
-   "id": "681c340c9fe74865",
-   "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
-   "link": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous",
-   "site": "",
-   "desc": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"completely idiotic.\" Data centers share nothing with biological nervous systems, so language models can't have an inner perspective, he argues. The article Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\" appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.5,
-   "published": "2026-11-29T14:00:22+00:00",
-   "added": "2026-11-29T14:30:49+00:00",
-   "full": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\" Nano Banana Pro prompted by THE DECODER US philosopher Thomas Nagel considers the idea that current AI systems are conscious or could soon become conscious completely absurd. The 89-year-old New York University professor emeritus recognizes how lifelike modern chatbots seem, but he flatly rejects attributing a real mind to them. The remarks come from an interview with Wired conducted shortly after Nagel won the $1 million Berggruen Prize for Philosophy & Culture. He calls some colleagues' thoughts about possible AI consciousness \"just ridiculous.\" Already a subscriber? Sign in Back to the homepage",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "29fa4f42a9148b3d",
    "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
    "link": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity",
@@ -288,7 +267,7 @@
    "added": "2026-12-01T12:45:35+00:00",
    "full": "Easy Perspectives Terms Own question Key Points Nvidia and SpaceX unveiled Kyber Galaxy, a space-ready AI system combining 72 Rubin GPUs and 36 Vera CPUs. It is slated to launch into Earth orbit aboard solar-powered satellites next year. The hardware matches the compute density of a standard Kyber rack while taking up a third of the space, according to Nvidia. It would process satellite data in orbit and handle AI workloads from Earth. Many of the announced features are still in development, and lenders behind SpaceX's $40 billion debt deal want safeguards against sending AI chips used as collateral into space. Kyber Galaxy, Nvidia's new space-ready AI system built on the Vera Rubin architecture, is set to launch with SpaceX next year. On Earth, however, the hardware faces skepticism from lenders. Nvidia wants to move AI computing into space. The chipmaker announced the Nvidia Space Computing platform, centered on the Kyber Galaxy system it designed with SpaceX, at the GTC conference in Washington, D.C. CNBC reports the hardware is expected to launch into orbit with SpaceX as early as next year. Kyber Galaxy is based on the Vera Rubin NVL72 system and links 72 Rubin GPUs and 36 Vera CPUs via NVLink into a single compute unit, Nvidia says. For example, the system would process satellite data directly in space for climate monitoring, disaster response, and geospatial research. Operating as orbital data centers, the units are also intended to take on AI inference workloads from Earth. The hardware was shrunk considerably to fit inside a commercial rocket as a payload, Nvidia and CNBC say. Kyber Galaxy would match the compute density of a standard Kyber rack on Earth while taking up only a third of the space. Its cable-free enclosure uses low-outgassing materials and reworked electrical and mechanical components, with radiation tolerance and protections against radiation-induced bit flips. Those systems are intended to be integrated into fully solar-powered SpaceX satellites in low Earth orbit, which SpaceX CEO Elon Musk calls \" Starmind \" satellites. Liquid cooling loops and deployable radiators would vent waste heat into the vacuum of space. Nvidia executive Ian Buck argued in a press briefing that data centers in space benefit from unlimited solar power and plenty of room to scale. Musk linked the plan to making the Starship rocket fully reusable. Nvidia is extending its CUDA software ecosystem to orbit so developers can use familiar tools, including TensorRT-LLM and cuDNN. The company is also providing the GeoNeMo toolkit and the cuGeo and cuRF libraries for satellite data. Kyber Galaxy would serve as a reference architecture for other space partners. But Nvidia cautions in the fine print of the announcement that many of these features are still in development and are announced without a firm delivery commitment. It remains unclear whether the plans will take off financially without a hitch. Musk says SpaceX signed a $40 billion debt deal in October to buy GPUs, with the transaction expected to close in the first half of 2027. The Financial Times reported in November that Musk's lenders want safeguards against sending AI chips used as loan co",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "0489663c74d11165",
@@ -321,7 +300,7 @@
    "added": "2026-12-01T13:30:43+00:00",
    "full": "Follow the show in your app Apple Podcasts (Agency Action) YouTube (Agency Action) Overcast (Agency Action) RSS (Agency Action) What does success really look like for a WordPress agency owner? In this episode, Toby Cryns and Kurt von Ahnen explore how AI is changing the way agencies build websites, manage projects, and rethink SaaS subscriptions . They discuss when it makes sense to build custom tools, how AI is opening the door to projects that once felt out of reach, and why human expertise still matters. But the conversation goes beyond technology. They also dig into the challenges of growing an agency while pursuing personal projects , the importance of physical and mental well-being, and how delegation and trust can help business owners focus on what matters most. From building better businesses to finding inspiration in their communities, Kurt and Toby reflect on what it takes to create success both professionally and personally . New articles and episodes, plus the week’s WordPress news. A five-minute read. Free.",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "04d4cd316e3099f7",
@@ -339,7 +318,7 @@
    "added": "2026-12-01T13:30:41+00:00",
    "full": "About The Author Naima Nasrullah works in product marketing at TestMu AI, where she manages and markets Real Time Testing through blogs and product videos on social media. She … More about Naima ↬ Weekly tips on front-end & UX . Trusted by 182,000+ folks. This article has been kindly supported by our dear friends at TestMu AI , who help teams automate, scale, and ship quality software faster, end to end. Thank you! Pass the string \"10-03-2024\" to new Date() , and the answer is browser-dependent. Chrome, Edge, and Firefox all return 3rd October 2024 with no warning. Safari returns Invalid Date . A user in Berlin who entered the 10th of March has the wrong booking in three browsers, and the form will simply not submit in the fourth. Neither of those results looks like a browser bug until a support ticket comes in. I ran that line (along with a few dozen others) in Chrome, Edge, Firefox, and Safari on desktop and in Safari and Chrome on a real iPhone and a real Pixel using the TestMu AI grid. The majority of the differences we’ve found are minor and are already documented somewhere. All of them are completely invisible if you’re only testing in the browser that you develop in. This article turns that into a cross-browser testing checklist, shows you how to automate it, and covers what’s worked and what hasn’t for teams that do these checks on every release. A cross-browser testing checklist is the set of checks you do prior to release to ensure the site works and looks correct in the browsers, devices, and OS’s that your users have. Most of the checklists you’ll see out there stop at the broad categories, of course: validate the HTML, check the fonts, check the layout, check the forms. Those are all perfectly valid as headings, but none of them actually tell you what to look at or what a failed check looks like. The checklists that catch bugs are written in a different way. Each entry has a browser/device, a condition, and a result you can see. “Review responsiveness” becomes “On a real iPhone, the checkout button stays on screen whilst the Safari toolbar is expanded” . Those sorts of entries are generally the result of a bug that’s actually hit a user at some point. That’s why a checklist built from your own past failures is going to be far sharper than a generic one. Every result in this section is from the same probe, run on the TestMu AI grid in Chrome 158, Edge 158 and Firefox 160 on Windows 11, Safari 26.4 on macOS, Safari 18.6 on an iPhone 16, Safari 26.2 on an iPhone 17 and Chrome 149 on a Pixel 9. It was run twice and produced the same results each time; the iPhone 17 was only part of the second run. ECMAScript defines one date string format (a simplified ISO 8601 format such as 2024-03-10T14:30:00Z ). For everything else, MDN’s Date.parse reference is very straightforward: “Other formats are implementation-defined and may not work in all browsers.” The probe returned: The space-separated format in the second row is the one that the older checklists warn about, and it no longer fails. WebKit relaxed its parser in 2022 ( bug 235468 ), and Safari 16 and onwards accept it. The formats that still break are the European ones: \"10.03.2024\" (t",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   }
  ]
 }
