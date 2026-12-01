@@ -82,28 +82,6 @@
    "cves": []
   },
   {
-   "t": "2026-11-23T17:16:07+00:00",
-   "id": "3b3a09e523e04e6a",
-   "title": "Supply Chain Compromise Backdoors Six WP connect Plugins, Blocked by WordPress.org’s Release Hold",
-   "kind": "security",
-   "link": "https://www.wordfence.com/blog/2026/11/supply-chain-compromise-backdoors-six-wp-connect-plugins-blocked-by-wordpress-orgs-release-hold",
-   "ents": [
-    "backdoors",
-    "blocked",
-    "chain",
-    "compromise",
-    "hold",
-    "plugins",
-    "six",
-    "supply",
-    "wordpress.org",
-    "wp"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-11-23T22:15:41+00:00",
    "id": "f90bbf612456604d",
    "title": "Staying Ahead of the New Threat Landscape in 2027",
