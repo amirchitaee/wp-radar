@@ -489,43 +489,22 @@
    "added": "2026-12-02T00:30:44+00:00"
   },
   {
-   "id": "9bf05a20f7a93dca",
-   "title": "Yoast SEO 29.0",
-   "link": "https://wordpress.org/plugins/wordpress-seo/",
-   "desc": "نسخهٔ 29.0 از Yoast SEO منتشر شد. تغییرات این نسخه: Software releases and updates archives Recent Software releases and updates articles Catch weak alt text: five new assessments, fix with AI for stores, and more abilities 18 November 2026 Beth Parker The seasonal rush is almost here. Before your busiest weeks, it’s worth making sure your site works for every visitor and for every tool you use to run it. | Stay up to date with search trends, algorithm changes, and AI developments. | Be the first to hear about new features, tools, and learning opportunities.",
-   "source": "آپدیت افزونه",
+   "id": "10f701649ddc87f1",
+   "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+   "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1",
+   "site": "",
+   "desc": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool ",
+   "source": "سایمون ویلیسون",
    "lang": "en",
-   "tier": 1,
-   "group": "wp",
-   "kind": "news",
-   "age_hours": 0.0,
-   "published": "2026-12-02T06:46:27+00:00",
-   "added": "2026-12-02T06:46:27+00:00",
-   "plugin": {
-    "name": "Yoast SEO",
-    "version": "29.0",
-    "prev": "28.9",
-    "installs": 10000000,
-    "updated": "2026-12-02"
-   },
-   "plugin_update": {
-    "name": "Yoast SEO",
-    "slug": "wordpress-seo",
-    "version": "29.0",
-    "prev": "28.9",
-    "date": "29.0",
-    "changes": [
-     "Software releases and updates archives Recent Software releases and updates articles Catch weak alt text: five new assessments, fix with AI for stores, and more abilities 18 November 2026 Beth Parker The seasonal rush is almost here. Before your busiest weeks, it’s worth making sure your site works for every visitor and for every tool you use to run it.",
-     "Stay up to date with search trends, algorithm changes, and AI developments.",
-     "Be the first to hear about new features, tools, and learning opportunities."
-    ],
-    "vuln": false,
-    "hardening": false,
-    "announce": "https://yoa.st/releases"
-   },
-   "full": "Real-time SEO guidance, schema, and AI built in. Help search engines and AI systems understand your content. All AI tools included, no hidden fees. Since 2008, Yoast has tracked every algorithm change. That technical SEO expertise is now trusted on around 13 million websites, from small local businesses to some of the most visited sites on the web. Our mission is SEO for everyone. You should not need a specialist, a big budget, or a technical background to give your content a fair chance of being discovered. Yoast SEO gives you everything you need to manage your on-site SEO, and it works with the tools you already use, including Site Kit by Google, WooCommerce, Elementor, Advanced Custom Fields, Semrush, and Wincher. Yoast SEO Premium and our other paid plans add AI tools and more advanced features. See all plans . People no longer only type queries into Google. They ask AI assistants, and those answers are built from content the AI has crawled, understood, and trusted. Yoast SEO helps you prepare for both. Keeping the plugin updated means you benefit from ongoing technical improvements, schema updates, and AI advancements automatically, all guided by our signature traffic light approach. SEO is one of the most consistent and cost-effective sources of website traffic, though it can be complex. Whether you are just starting out or you have done this for years, Yoast SEO tells you what to fix before you publish, not after. Red, orange, green. That is the whole idea. The first-time configuration walks you through the essentials in five steps, so Yoast SEO can describe your site accurately with structured data. Switching from another SEO plugin? Import your existing SEO data and settings with the built-in import and export tools. Yoast’s AI tools come with every paid plan, and they sit inside the editor you already use. There is no separate AI subscription, no extra login, and no credit top-up to buy. Every suggestion waits for your approval before anything saves. Yoast SEO takes care of much of your site’s technical SEO automatically, which frees you to focus on your content. Yoast SEO Premium builds on everything above with AI tools, automation, and 24/7 support, so your team covers SEO best practices without needing to be experts. Included at no extra cost: Yoast WooCommerce SEO includes everything in Yoast SEO Premium, plus tools built for online stores: Yoast SEO AI+ includes everything in Yoast WooCommerce SEO, plus Yoast AI Brand Insights: Every paid plan includes 24/7 support, full Yoast SEO Academy access, and one free Yoast AI Brand Insights scan. Compare all plans . Yoast SEO is built with developers in mind. Extend or integrate SEO functionality across custom themes, plugins, or headless setups with modern APIs, hooks, and a unified indexables system. Yoast is powered by expert developers, testers, and SEO specialists who keep improving the plugin. We are committed to helping you grow your SEO skills: Yoast SEO: today’s SEO foundations, ready for tomorrow’s web. The SEO and readability analysis shows what to fix as you write, with a traffic light for each assessment. See how your product can look in search, with price and availability",
-   "use_link": "https://github.com/Yoast/wordpress-seo",
-   "held": true
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 7.0,
+   "published": "2026-12-01T23:59:01+00:00",
+   "added": "2026-12-02T07:00:54+00:00",
+   "full": "1st December 2026 - Link Blog Large CSV imports in Datasette (Datasette Advent Day 1) . My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches. In the video I import 26,000 rows of iNaturalist observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a table. This is a link post by Simon Willison, posted on 1st December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
