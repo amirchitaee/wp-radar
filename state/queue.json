@@ -458,6 +458,24 @@
    "added": "2026-12-02T00:00:49+00:00",
    "full": "I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . This is a beat by Simon Willison, posted on 28th November 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0"
+  },
+  {
+   "id": "b3abd0d7c19c7f74",
+   "title": "Gianluca Boccia",
+   "link": "https://minimal.gallery/gianluca-boccia",
+   "site": "",
+   "desc": "",
+   "source": "مینیمال گالری",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "showcase",
+   "age_hours": 1.7,
+   "published": "2026-12-01T22:31:42+00:00",
+   "added": "2026-12-02T00:15:30+00:00",
+   "full": "Viewport: 1440x800 DPR: 1.33 Lorenzo Cabra 11 months ago Jay Darvishian 2 years ago Masahito Leo Takeuchi 6 months ago Arnob Mukherjee 10 months ago AB/ GD Portfolio 1 year ago Maina Abramovic 2 years ago Websites Websites Templates Tools Architecture & interior design 122",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
