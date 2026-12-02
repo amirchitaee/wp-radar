@@ -118,7 +118,7 @@
    "added": "2026-12-01T23:45:30+00:00",
    "full": "Black Friday traffic is up, but sales look much like any other Friday. You’ve checked the discount code. It works. Shoppers are putting products in their carts, too. Yet far fewer of them finish an order than you expect. It’s tempting to change the offer or send another email. Before you do that, though, find out what happens after shoppers click through. Some may leave when they see the shipping cost. Others may want to buy but give up because checkout stops responding. Your campaign report may show you where people leave. To work out why, try the purchase yourself and check how the store performs during the sale. For WooCommerce stores, that means paying attention to what happens once someone adds a product to their cart. The homepage can load quickly while checkout struggles. You need to follow the purchase through to the end, then check what the site is doing when orders fall behind. Start by looking at the campaign’s sales funnel. How many visitors view a product? And how many then add it to their cart? Look at how many begin checkout and complete an order, too. Next, you’ll want to compare those figures with a normal day. Use rates as well as totals, since a bigger audience can make weak results look better. More people might reach checkout during the promotion while a much smaller share manages to pay. If shoppers rarely get past the landing page, take a second look at what the campaign promises. An ad might feature a product that’s hard to find on the site. The discount may exclude the item that brought someone in. You can usually spot those problems without looking at server data. But if add-to-cart activity holds up and checkout completion falls, take a closer look at checkout. These visitors are interested enough to put something in their carts. Find out what happens next. Revenue per visitor is useful here, too. If it falls during the sale, each visit brings in less money on average. Keep it alongside your checkout completion rate when you review how the campaign performs. “People abandon checkout” is too broad to help you fix much. Try to narrow it down to the last thing they do before leaving. Someone who quits after seeing a delivery charge has a different problem from someone who can’t get the delivery options to appear. Both count as abandoned checkouts. Only one is likely to show up as an error in a log. Look at customer messages alongside your funnel data. Getting a report that says shipping disappears after someone enters their postcode gives you a specific action to test. If customers say they click Pay and nothing happens, check the payment records as well as WooCommerce. The payment may succeed even if the customer never sees a confirmation. Timing can help you narrow the search as well. Does checkout work normally before the campaign email goes out, then slow down when the traffic arrives? That’s something to pay attention to. Does it recover as visits fall? Evaluating patterns like these gives you a reason to check how the store handles the extra work. You’ll also want to compare mobile and desktop results. If mobile completion falls much further, repeat the purchase on a phone. Use a product from the campaign and app",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "f3c544b97edce4d5",
@@ -476,6 +476,51 @@
    "full": "Viewport: 1440x800 DPR: 1.33 Lorenzo Cabra 11 months ago Jay Darvishian 2 years ago Masahito Leo Takeuchi 6 months ago Arnob Mukherjee 10 months ago AB/ GD Portfolio 1 year ago Maina Abramovic 2 years ago Websites Websites Templates Tools Architecture & interior design 122",
    "use_link": "",
    "reject_hits": 1
+  },
+  {
+   "id": "6dfcbbdeee2b0b0b",
+   "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+   "link": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size",
+   "site": "",
+   "desc": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. The article Mistral releases its first open multimodal embedding model and it rivals systems six times its size appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 3.3,
+   "published": "2026-12-01T21:12:55+00:00",
+   "added": "2026-12-02T00:30:44+00:00"
+  },
+  {
+   "id": "2c1bad54c3f60a89",
+   "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
+   "link": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them",
+   "site": "",
+   "desc": "Google is adding four new features to Search Console, and for the first time, publishers and brands can track in detail how their content performs in AI Overviews and AI Mode. AI query groups show impression share, clicks, and CTR for generative AI features. New AI reports cover YouTube, Instagram, TikTok, and X, and Property Groups combine all channels into one overview. The article Google is finally showing website owners how much traffic AI-powered search actually sends them appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 3.9,
+   "published": "2026-12-01T20:36:00+00:00",
+   "added": "2026-12-02T00:30:44+00:00"
+  },
+  {
+   "id": "b308af417c2634f1",
+   "title": "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million",
+   "link": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million",
+   "site": "",
+   "desc": "Amazon is pitching its new open-weight model, Ergo, as a US answer to China's leading open models, such as Kimi K3.1 Pro. According to Amazon, Ergo leads US open-weight models on coding benchmarks such as DeepSWE (74.2 percent) and FrontierSWE v2 (31.5 percent), but trails the top Chinese models slightly. The license isn't fully open, though. AI providers with more than $20 million in revenue need a separate agreement with Amazon. The article Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 3.9,
+   "published": "2026-12-01T20:34:41+00:00",
+   "added": "2026-12-02T00:30:44+00:00"
   }
  ]
 }
