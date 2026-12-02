@@ -15,7 +15,10 @@
    "age_hours": 1.5,
    "published": "2026-12-01T19:16:47+00:00",
    "added": "2026-12-01T20:45:32+00:00",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "2b6812f5bcf6b342",
@@ -82,7 +85,9 @@
    "added": "2026-12-01T15:00:57+00:00",
    "channel_skip": true,
    "skip_why": "خارج از مخاطب",
-   "skip_until": "2026-12-02T18:46:29+00:00"
+   "skip_until": "2026-12-02T18:46:29+00:00",
+   "digest_sent": true,
+   "skip_permanent": true
   },
   {
    "id": "d078974c2e91ac1f",
@@ -100,7 +105,10 @@
    "added": "2026-12-01T23:45:30+00:00",
    "full": "Black Friday traffic is up, but sales look much like any other Friday. You’ve checked the discount code. It works. Shoppers are putting products in their carts, too. Yet far fewer of them finish an order than you expect. It’s tempting to change the offer or send another email. Before you do that, though, find out what happens after shoppers click through. Some may leave when they see the shipping cost. Others may want to buy but give up because checkout stops responding. Your campaign report may show you where people leave. To work out why, try the purchase yourself and check how the store performs during the sale. For WooCommerce stores, that means paying attention to what happens once someone adds a product to their cart. The homepage can load quickly while checkout struggles. You need to follow the purchase through to the end, then check what the site is doing when orders fall behind. Start by looking at the campaign’s sales funnel. How many visitors view a product? And how many then add it to their cart? Look at how many begin checkout and complete an order, too. Next, you’ll want to compare those figures with a normal day. Use rates as well as totals, since a bigger audience can make weak results look better. More people might reach checkout during the promotion while a much smaller share manages to pay. If shoppers rarely get past the landing page, take a second look at what the campaign promises. An ad might feature a product that’s hard to find on the site. The discount may exclude the item that brought someone in. You can usually spot those problems without looking at server data. But if add-to-cart activity holds up and checkout completion falls, take a closer look at checkout. These visitors are interested enough to put something in their carts. Find out what happens next. Revenue per visitor is useful here, too. If it falls during the sale, each visit brings in less money on average. Keep it alongside your checkout completion rate when you review how the campaign performs. “People abandon checkout” is too broad to help you fix much. Try to narrow it down to the last thing they do before leaving. Someone who quits after seeing a delivery charge has a different problem from someone who can’t get the delivery options to appear. Both count as abandoned checkouts. Only one is likely to show up as an error in a log. Look at customer messages alongside your funnel data. Getting a report that says shipping disappears after someone enters their postcode gives you a specific action to test. If customers say they click Pay and nothing happens, check the payment records as well as WooCommerce. The payment may succeed even if the customer never sees a confirmation. Timing can help you narrow the search as well. Does checkout work normally before the campaign email goes out, then slow down when the traffic arrives? That’s something to pay attention to. Does it recover as visits fall? Evaluating patterns like these gives you a reason to check how the store handles the extra work. You’ll also want to compare mobile and desktop results. If mobile completion falls much further, repeat the purchase on a phone. Use a product from the campaign and app",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "f3c544b97edce4d5",
@@ -157,7 +165,10 @@
    "added": "2026-12-01T20:30:46+00:00",
    "full": "Ratel Ratel is a self-improvement layer for AI agents that finds problems in real production runs, recommends fixes, replays past sessions as evals, and ships approved changes through MCP, pull requests, or an SDK without redeploying.",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "8682ba0318de9ef5",
@@ -175,7 +186,10 @@
    "added": "2026-12-01T20:30:46+00:00",
    "full": "Explore Daniel In’s portfolio through Seoul, Seattle, Austin and New York. The site resembles a polished isometric game, combining detailed 3D environments, interactive project markers, sound effects and playful map controls. Catch the pizza rat on our skateboard! Visit Website Tech React , Three.js Typefaces Figtree , Pretendard Category Experimental , Game , Portfolio Style 3D , Fun , Illustrative Color Earth Tones Features Portfolio Animations Cityscape Interactive Map Product Designer UX Designer Published 1 Dec 2026 Report an issue Sections on this page Portfolio Similar websites Rinat Seif Experimental Portfolio Ilnaz Khasanshin Experimental Portfolio Résumé JUNGLE Experimental Portfolio Petrillo.studio Experimental Portfolio Eventually Experimental Landing Page ARCHIV Experimental Launching Soon View all websites → Website categories Portfolio Landing Page Digital Product Launching Soon App Service Our favorite websites, every two weeks Join thousands of designers reading the Love Letter. Unsubscribe anytime",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "65db090a116598d2",
@@ -190,7 +204,10 @@
    "kind": "news",
    "age_hours": 0.9,
    "published": "2026-12-01T10:37:11+00:00",
-   "added": "2026-12-01T11:30:49+00:00"
+   "added": "2026-12-01T11:30:49+00:00",
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "04d4cd316e3099f7",
@@ -250,7 +267,10 @@
    "added": "2026-12-02T00:00:49+00:00",
    "full": "Back to Articles a]:hidden\"> Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments Enterprise Article Published December 1, 2026 Upvote 8 +2 Kyle Wiggers Ai2Comms Follow allenai :last-child]:mb-0\"> 📄 Tech Report | 🤗 Models | 🤗 Data | 💻 Code Today we’re releasing DR Tulu 2 , a state-of-the-art truly open deep research (DR) agent, and DR-Anything, the framework we developed to automatically build and scale its simulated training environments. With just 4B parameters without any distillation, DR-Tulu2-4B – our model – sets a new state of the art among open DR agents on 9 of 10 challenging benchmarks. Average accuracy across ten benchmarks versus API cost per question with prompt caching. Post-trained agents are priced as their base model, and open agents exclude a page summarizer. DR Tulu 2 is the second of four releases as part of our Beyond the Model event , a week of fully open research releases to enable greater transparency and accountability in AI. Training DR agents today is expensive and difficult to scale. Reinforcement learning (RL) for these agents requires training questions with grading criteria, as well as a search environment—a corpus of candidate documents to search from, and a retriever that executes the agent’s queries to bring back results. Today, the search environment during training is typically outsourced to commercial web search APIs, introducing high costs, rate limits, and dependencies on third-party services that challenge training agents on longer, more complex research tasks—to the point where these third-party APIs become the bottleneck, not training compute. Creating diverse training data grounded in specific documents of interest, such as finance or science, instead of only general web search questions, presents another challenge. In other agentic tasks such as coding, automatically synthesizing environments has made it possible to scale agent training. We wanted to bring that approach to deep research, so we developed DR-Anything, which lets researchers automatically generate diverse search tasks and simulated search environments they fully own. Starting with a document collection and a small set of seed questions, DR-Anything builds a local search environment complete with training questions and grading criteria. By moving search offline during training, the framework makes it practical to train agents on more demanding research tasks without incurring costs for web search. It also gives researchers full control over the training environment, as opposed to outsourcing to third-party APIs, enabling principled research on not just taking an environment as given, but designing better training environments to shape the agent. In our experiments, as few as 100 questions were enough to improve an agent’s performance in a new deep research task. Training in these simulated environments transfers to searching on the live web with no observed sim-to-real gap. DR-Tulu2-4B outperforms the strongest open DR baseline, Tongyi DeepResearch with a page summarizer, by 9.7 points on average across ten benchmarks spanning general web, financial, and scientific research. It also outperforms a ",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "1ece534181ca3606",
@@ -286,7 +306,10 @@
    "added": "2026-12-02T00:15:30+00:00",
    "full": "Viewport: 1440x800 DPR: 1.33 Lorenzo Cabra 11 months ago Jay Darvishian 2 years ago Masahito Leo Takeuchi 6 months ago Arnob Mukherjee 10 months ago AB/ GD Portfolio 1 year ago Maina Abramovic 2 years ago Websites Websites Templates Tools Architecture & interior design 122",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "b308af417c2634f1",
@@ -319,7 +342,10 @@
    "added": "2026-12-02T07:00:54+00:00",
    "full": "1st December 2026 - Link Blog Large CSV imports in Datasette (Datasette Advent Day 1) . My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches. In the video I import 26,000 rows of iNaturalist observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a table. This is a link post by Simon Willison, posted on 1st December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "37907f78d4cf9f41",
@@ -367,7 +393,10 @@
    "added": "2026-12-02T11:15:34+00:00",
    "full": "If you asked me to build an online store tomorrow, I’d probably still start with WooCommerce. I’ve been in WordPress long enough that it’s second nature, and when a store needs custom products or unusual checkout rules, nothing gives me more room to work with. I’ll admit, though, that a lot of the small sellers I’ve talked to over the years never needed any of that. They wanted to put their products online, take payments, and ship orders, and instead they found themselves sorting out hosting, updating plugins, and working out why the checkout stopped working after the last update. If that sounds like you (or one of your clients), Wix eCommerce is worth a look. It’s a hosted store builder, so Wix takes care of the hosting, security, and updates, while you get on with selling. Wix eCommerce is a hosted store builder that keeps your domain, hosting, products, payments, shipping, and marketing in one dashboard. There’s nothing to install, and no plugins to keep compatible with each other. You design the store in Wix’s drag-and-drop editor, and you can start from one of the hundreds of free store templates or let Wix’s AI put together a first design for you to tweak. For non-technical store owners, the nice thing throughout is that you won’t touch any code along the way. I was surprised by how much you can sell too, given that it’s a hosted platform. Physical products can have up to 1,000 variants each, and you can also sell digital downloads, gift cards and subscriptions, or run dropshipping and print-on-demand through Wix or third-party apps. This is really the old hosted-versus-self-hosted question. With WooCommerce, you own your code and your data, you pick your host, and there’s an extension for almost anything you can think of. In return, you’re the one keeping it all updated, secure, and working together. Shopify is the name most people think of on the hosted side. Like Wix, it handles the technical work for you and has a huge app store, though you’re working inside Shopify’s platform and playing by its rules. Wix eCommerce sits on the same side of the fence and it sets itself apart with how much comes built in. Shipping labels, tax calculation, and abandoned-cart emails, which you’d usually add with apps or plugins, are already there, and you design the store visually rather than by customising a theme. So if you’re starting from scratch and the thought of maintaining a store fills you with dread, it’s well worth putting on your shortlist. Wix eCommerce includes multichannel selling, built-in shipping and tax tools, and a set of AI features for product admin. It’s interesting to see all of them built-in since they would normally mean extra plugins on a WordPress-powered store. Wix can push your products to Google, Amazon, eBay, Etsy, Facebook, Instagram, and TikTok. If you also sell in person, Wix Retail POS and Mobile POS keep orders and stock in sync with your online store. You’re working from one stock count wherever you sell, so selling the last mug at a craft fair won’t leave you taking an online order for one you no longer have. You can print discounted shipping labels from several carriers right from the dashboard, and Wix can work ",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "943ab3d436231c1c",
