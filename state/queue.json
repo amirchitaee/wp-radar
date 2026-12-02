@@ -471,7 +471,10 @@
    "kind": "news",
    "age_hours": 3.9,
    "published": "2026-12-01T20:36:00+00:00",
-   "added": "2026-12-02T00:30:44+00:00"
+   "added": "2026-12-02T00:30:44+00:00",
+   "full": "Google is adding four features to Search Console for AI search and brand overviews. Site owners can now see clicks and average click-through rates, alongside impressions, for AI features in Search (AI Overviews and AI Mode) and in Discover. Google says a new card in the Insights report also groups similar AI search queries and shows a site's share of links across five tiers. The new query groups are rolling out gradually to select websites and channels worldwide. Individual queries aren't listed for privacy reasons, according to Google, because AI searches are often long and personal. Verified channels on YouTube, Instagram, TikTok, and X also get their own AI performance reports starting now. New property groups automatically bundle a brand's related websites, social media accounts, and video channels. They let you review all traffic from Search, Discover, and Google News, along with each channel's AI performance, in one place. The announcement comes amid rumors that Google plans to make Search even more of an \"agentic\" experience next year . Ad Ad Already a subscriber? Sign in",
+   "use_link": "",
+   "held": true
   },
   {
    "id": "b308af417c2634f1",
