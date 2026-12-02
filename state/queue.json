@@ -231,27 +231,6 @@
    "skip_permanent": true
   },
   {
-   "id": "29fa4f42a9148b3d",
-   "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
-   "link": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity",
-   "site": "",
-   "desc": "OpenAI is calling for common standards in developing superintelligence. The company proposes adjustable capability caps and proof of safety before crossing specific thresholds. Sam Altman, Greg Brockman, and OpenAI say they would rather forgo superintelligence \"than build it in a way that surrenders humanity’s control over its own future.\" The article OpenAI would rather have no superintelligence than one that takes control from humanity appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 4.4,
-   "published": "2026-11-30T19:38:08+00:00",
-   "added": "2026-12-01T00:01:07+00:00",
-   "full": "OpenAI is calling for shared standards for developing superintelligence. In a joint blog post signed by CEO Sam Altman, cofounder Greg Brockman, \"and OpenAI,\" the company lays out two core principles. First, there should be adjustable limits on how far superintelligence can surpass human intelligence. Second, any progress beyond certain capability thresholds should require proof of adequate safeguards. We would rather never build superintelligence than build it in a way that surrenders humanity’s control over its own future. This is a commitment every frontier lab should be willing to make. OpenAI is again proposing perplexity, a kind of model IQ , as one metric alongside other tests. The company says it paused training on its most capable models in September to focus on safety, even though that cost it ground against competitors. It argues that shared standards would keep more cautious companies from falling behind. Ad The post came just hours after Anthropic CEO Dario Amodei said he wants to delay pretraining the next generation of AI models by at least six weeks to make them safer. Amodei rejects a full pause in development as unrealistic and potentially harmful, citing the familiar China argument. Ad Already a subscriber? Sign in",
-   "use_link": "https://openai.com/index/perplexity-and-intelligence/",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "8ce253a3f85cd04a",
    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
    "link": "https://huggingface.co/blog/allenai/dr-tulu2",
