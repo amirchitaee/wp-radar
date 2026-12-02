@@ -400,7 +400,8 @@
    "added": "2026-12-02T00:30:44+00:00",
    "full": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. A search query can be a sentence, a photo, or a video clip, and results come back across all three formats. The model can also detect duplicates and sort images into free-form categories without any extra training. Clipstral combines a Vision Transformer, a video encoder, and a text model into a total of 1.24 billion parameters. It processes images and videos at their original resolution and aspect ratio, and handles text of any length. Mistral benchmarked Clipstral across 37 tests against 14 open models. On retrieval tasks, only Qwen3-VL-Embedding , which is much larger at eight billion parameters, scored higher. Across 35 additional languages, Clipstral reportedly matches its English performance. Clipstral places text in multiple languages alongside images and videos with matching content close together in the vector space.Weights, code, and the technical report are available under Apache 2.0 on Hugging Face . Mistral says the model runs on a single Nvidia H100 or H200, making self-hosted deployment practical. Through Mistral Forge, the company fine-tunes the model on individual companies' data. Ad Until now, Mistral only offered embedding models through its API. The most recent was Codestral Embed for source code, released in May 2025. Clipstral is Mistral's first open embedding model and its first multimodal one. Google released Gemini Embedding 2 for text, image, video, and audio back in March, then followed up in October with the open EmbeddingGemma 2 , which lags behind on benchmarks. Already a subscriber? Sign in",
    "use_link": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
-   "held": true
+   "posted": true,
+   "msg_id": 245
   },
   {
    "id": "b308af417c2634f1",
