@@ -373,6 +373,21 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-02T17:15:52+00:00",
+   "id": "3c5a75926a4d1739",
+   "title": "Wordfence 9.2.0",
+   "kind": "news",
+   "link": "https://wordpress.org/plugins/wordfence/",
+   "ents": [
+    "wordfence"
+   ],
+   "vers": [
+    "9.2.0"
+   ],
+   "cves": [],
+   "types": []
   }
  ]
 }

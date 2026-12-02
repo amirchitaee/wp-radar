@@ -467,6 +467,51 @@
    "full": "NVIDIA L4 GPUs. 5-second cold starts. Scale to zero when idle. I’m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right? @font-face { font-family: \"NewFont\"; src: url(\"./fonts/NewFont-Variable.woff2\") format(\"woff2\"); font-display: swap; font-weight: 200 700; } It’s declared on the headings, of course, including a fallback insurance: /* FUTURE: :heading */ :where(h1, h2, h3, h4, h5, h6) { font-family: \"NewFont\", system-ui; } Cool, cool. But the new font-size needs a higher value than the UA defaults, as the default sizing is too darn small: h1 { font-size: clamp(3.13rem, 2.74vw + 2.75rem, 5.38rem); } /* etc. */ CodePen Embed Fallback Let’s say that the new font file fails to load for, you know, reasons. We get the system-ui font as a fallback: Oh gosh, that’s huge . That doesn’t suit my UI at all. There’s no way to set a fallback font-size for when a fallback font is used. I was really tempted to see if the experimental if() function might be a possibility as a future way to tackle it but, alas, the style() , media() , and supports() conditions it accepts can only use what the browser already knows. In other words, there’s no way to tell the browser if this font fails to load . I ran my hand through my ever-thinning hair and remembered that we can use @font-face to register any font we want, even local ones, and give them a custom name. Say a default system font: @font-face { font-family: \"NewFont Fallback\"; src: local(\"system-ui\"); } Now we’ve got something to play with! There are other descriptors we can fudge with in the at-rule that adjust the font size, like size-adjust . With a little eyeball testing: @font-face { font-family: \"NewFont Fallback\"; src: local(\"system-ui\"); size-adjust: 55%; } Now that can be added to the font stack: :where(h1, h2, h3, h4, h5, h6) { font-family: \"NewFont\", \"NewFont Fallback\", sans-serif; } …adding sans-serif in there in any weird case where someone’s machine doesn’t have a system-ui font. You can remove \"NewFont\" from the stack to see the difference: I suppose it could work the other way and simply use size-adjust to increase the default font. Either way, conventional wisdom is typically “choose the web font that best matches your custom font.” But there are other factors to consider, I guess. Maybe you already knew all this. I hadn’t thought of that before or really run into that situation. Hopefully it’s useful for you if you hit a similar hurdle. There are lots and lots of other @font-face descriptors you might be keen to play with if you’re more persnickety about matching than me.",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "3c5a75926a4d1739",
+   "title": "Wordfence 9.2.0",
+   "link": "https://wordpress.org/plugins/wordfence/",
+   "desc": "نسخهٔ 9.2.0 از Wordfence منتشر شد. تغییرات این نسخه: Improvement: Better error context preservation in WAF failure logging | Improvement: Add some self-healing to WAF config read failures | Improvement: Actionable configure 2FA links in emails now directly open the appropriate tab | Change: Additional HTML sanitization on custom block messages | Change: Include Wordfence version in false positive reporting | Fix: Addressed an issue with drop-down option types that could unset options | Fix: Fixed early reading of some translations that occur prior to i18n initialization | Fix: Improved WAF config sync for MySQLi backing where failed reads could write bad values | Fix: Live Traffic “Group by IP” now correctly sorts by IP",
+   "source": "آپدیت افزونه",
+   "lang": "en",
+   "tier": 1,
+   "group": "wp",
+   "kind": "news",
+   "age_hours": 0.0,
+   "published": "2026-12-02T17:15:39+00:00",
+   "added": "2026-12-02T17:15:39+00:00",
+   "plugin": {
+    "name": "Wordfence",
+    "version": "9.2.0",
+    "prev": "9.1.1",
+    "installs": 5000000,
+    "updated": "2026-12-02"
+   },
+   "plugin_update": {
+    "name": "Wordfence",
+    "slug": "wordfence",
+    "version": "9.2.0",
+    "prev": "9.1.1",
+    "date": "9.2.0 – December 2, 2026",
+    "changes": [
+     "Improvement: Better error context preservation in WAF failure logging",
+     "Improvement: Add some self-healing to WAF config read failures",
+     "Improvement: Actionable configure 2FA links in emails now directly open the appropriate tab",
+     "Change: Additional HTML sanitization on custom block messages",
+     "Change: Include Wordfence version in false positive reporting",
+     "Fix: Addressed an issue with drop-down option types that could unset options",
+     "Fix: Fixed early reading of some translations that occur prior to i18n initialization",
+     "Fix: Improved WAF config sync for MySQLi backing where failed reads could write bad values",
+     "Fix: Live Traffic “Group by IP” now correctly sorts by IP"
+    ],
+    "vuln": false,
+    "hardening": true,
+    "announce": ""
+   },
+   "full": "WordPress security requires a team of dedicated analysts researching the latest malware variants and WordPress exploits, turning them into firewall rules and malware signatures, and releasing those to customers in real-time. Choose the right protection for you: Wordfence Free, Premium, Care or Response Wordfence is widely acknowledged as the number one WordPress security research team in the World. Our plugin provides a comprehensive suite of security features, and our team’s research is what powers our plugin and provides the level of security that we are known for. At Wordfence, WordPress security isn’t a division of our business – WordPress security is all we do. We employ a global 24-hour dedicated incident response team that provides our priority customers with a 1 hour response time for any security incident. The sun never sets on our global security team and we run a sophisticated threat intelligence platform to aggregate, analyze and produce ground breaking security research on the newest security threats. Wordfence Security includes an endpoint firewall, malware scanner, robust login security features, live traffic views, and more. Our Threat Defense Feed arms Wordfence with the newest firewall rules, malware signatures, and malicious IP addresses it needs to keep your website safe. Rounded out by passkeys, 2FA, and a suite of additional features, Wordfence is the most comprehensive WordPress security solution available. The dashboard gives you an overview of your site’s security including notifications, attack statistics and Wordfence feature status. The firewall protects your site from common types of attacks and known security vulnerabilities. The Wordfence Security Scanner lets you know if your site has been compromised and alerts you to other security issues that need to be addressed. Wordfence is highly configurable, with a deep set of options available for each feature. High level scan options are shown above. Brute Force Protection features protect you from password guessing attacks. Block attackers by IP, Country, IP range, Hostname, Browser or Referrer. The Wordfence Live Traffic view shows you real-time activity on your site including bot traffic and exploit attempts. Take login security to the next level with Two-Factor Authentication. Logging in is easy with Wordfence 2FA. Installation Secure your website using the following steps to install Wordfence: To install Wordfence on WordPress Multi-Site installations: Visit our website to access our official documentation which includes security feature descriptions, common solutions and comprehensive help. The WordPress security plugin provides the best protection available for your website. Powered by the constantly updated Threat Defense Feed, Wordfence Firewall stops you from getting hacked. Wordfence Scan leverages the same proprietary feed, alerting you quickly about security issues or if your site is compromised. The Live Traffic view gives you real-time visibility into traffic and hack attempts on your website. A deep set of additional tools round out the most comprehensive WordPress security solution available. We offer a Premium API key that gives you real-time update",
+   "use_link": "",
+   "held": true
   }
  ]
 }
