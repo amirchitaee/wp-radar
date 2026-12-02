@@ -235,24 +235,6 @@
    "skip_permanent": true
   },
   {
-   "id": "fae327530c38c34c",
-   "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
-   "link": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers",
-   "site": "",
-   "desc": "Anthropic's Claude independently discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML-KEM, Falcon, and ML-DSA. The result only concerns quantum computers for now. The article Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.1,
-   "published": "2026-11-30T19:10:31+00:00",
-   "added": "2026-11-30T19:15:34+00:00",
-   "full": "Update, November 30, 2026: Cryptography researcher Nadim Kobeissi says Anthropic plans to publish a cryptanalytic result this week, one that was apparently found entirely by prompting Claude. Kobeissi writes on X that he has received a copy. He calls the finding important but says it doesn't affect RSA, one of the oldest encryption methods on the internet. In his view, it doesn't threaten major cryptocurrencies such as Bitcoin and Ethereum either. Cogniton security researcher Jack Cable posted the paper's title on X . According to his post, the paper covers lattice-based encryption methods such as ML-KEM, Falcon, and ML-DSA. Those methods are intended to eventually replace RSA and also protect against attacks from quantum computers. Cable says all widely used encryption methods \"remain safe for now\" against today's attackers, so the result matters for long-term planning, not for the security of today's networks. Article, November 29, 2026: There are growing signs that a major announcement involving AI labs and cryptography is coming soon. Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group (CIRG) , a group of 21 cryptography experts from institutions including Stanford, MIT, and Johns Hopkins. The group says it advises \"on how to disclose a break, communicate with those affected, and plan for cryptographic resilience.\" Its website also lists a \"Forthcoming statement\" that hasn't been published yet. Image: Cryptography Incident Review Group (CIRG) Computer scientist Scott Aaronson, meanwhile, repeats on his blog that he has specific information that AI labs will soon release a \"breakthrough in theoretical cryptanalysis.\" Aaronson, who has done research at OpenAI, has been making the claim in several venues since the fall. He writes that the breakthrough won't put any currently deployed cryptosystems in immediate danger. But he has heard rumors of more far-reaching breaks, which he says would be dangerous if they were real. Aaronson also points to the recent proof that VP does not equal VNP , a step toward settling the famous P vs. NP problem . Update: Steve Weis writes in a follow-up on X that he only wanted to point out this \"independent review group,\" which has nothing to do with Anthropic. \"My post should not be taken as any sort of announcement or intentional vague post,\" Weis writes. Already a subscriber? Sign in",
-   "use_link": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
-   "reject_hits": 1
-  },
-  {
    "id": "8ce253a3f85cd04a",
    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
    "link": "https://huggingface.co/blog/allenai/dr-tulu2",
