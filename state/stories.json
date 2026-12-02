@@ -155,23 +155,6 @@
    ]
   },
   {
-   "t": "2026-11-28T11:30:38+00:00",
-   "id": "2d66b9a2f223d46e",
-   "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
-   "kind": "news",
-   "link": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs",
-   "ents": [
-    "ai",
-    "deepmind",
-    "exam",
-    "google",
-    "humanity"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-11-29T02:45:42+00:00",
    "id": "71c7aad5f1d4cec4",
    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
@@ -373,6 +356,19 @@
     "official",
     "server",
     "setup"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-02T12:15:57+00:00",
+   "id": "6dfcbbdeee2b0b0b",
+   "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+   "kind": "news",
+   "link": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size",
+   "ents": [
+    "mistral"
    ],
    "vers": [],
    "cves": [],
