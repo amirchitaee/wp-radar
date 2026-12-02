@@ -449,6 +449,24 @@
    "full": "1st December 2026 - Link Blog Large CSV imports in Datasette (Datasette Advent Day 1) . My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches. In the video I import 26,000 rows of iNaturalist observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a table. This is a link post by Simon Willison, posted on 1st December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "cb426ee089081404",
+   "title": "Website Inspiration: Once Again",
+   "link": "https://onepagelove.com/once-again",
+   "site": "https://www.onceagain.au",
+   "desc": "Once Again is an Australian furniture project developing modular seating from post-consumer clothing, plastic bottles, bottle caps and industrial waste. Its website pairs raw architectural photography with huge blurred typography, electric-blue accents and animated infinite scroll-based storytelling for an experimental, environmentally focused presentation. Full Review",
+   "source": "وان‌پیج‌لاو",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "showcase",
+   "age_hours": 0.6,
+   "published": "2026-12-02T10:27:16+00:00",
+   "added": "2026-12-02T11:00:59+00:00",
+   "full": "Once Again is an Australian furniture project developing modular seating from post-consumer clothing, plastic bottles, bottle caps and industrial waste. Its website pairs raw architectural photography with huge blurred typography, electric-blue accents and animated infinite scroll-based storytelling for an experimental, environmentally focused presentation. Visit Website Built with Webflow Pricing starts at $14/mo Tech GSAP , HTML Typefaces Diatype , Gaisyr Category Experimental Style Bold , Grid Layout , Typographic Color Black & White , Blue , Grey Features Hero Banner Infographics Product Mockup Waitlist or Beta Sign Up Australia Furniture Industrial Design Infinite Scroll Long Scrolling Recycling Sustainability Upcycling Published 2 Dec 2026 Report an issue Sections on this page Hero Banner Infographics Product Mockup Waitlist or Beta Sign Up Similar websites Daniel In Experimental Game Portfolio Rinat Seif Experimental Portfolio Ilnaz Khasanshin Experimental Portfolio Résumé JUNGLE Experimental Portfolio Petrillo.studio Experimental Portfolio Eventually Experimental Landing Page View all websites → Website categories Portfolio Landing Page Digital Product Launching Soon App Service Our favorite websites, every two weeks Join thousands of designers reading the Love Letter. Unsubscribe anytime",
+   "use_link": "",
+   "held": true
   }
  ]
 }

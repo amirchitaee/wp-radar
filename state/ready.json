@@ -1,3 +1,18 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "cb426ee089081404",
+   "at": "2026-12-02T11:01:24+00:00",
+   "kind": "showcase",
+   "label": "نمایشگاه",
+   "text": "<b>🖼 نمایشگاه: طراحی جسورانه و اسکرول داستانی در سایت ⁦Once Again⁩</b>\n\nسایت ⁦Once Again⁩ برای معرفی مبلمان‌های بازیافتی، از ترکیب عکس‌های معماری با نوشته‌های بسیار بزرگ و محو استفاده کرده است. اگر می‌خواهی سایتی بسازی که کاربر را با اسکرول کردن در یک داستان غوطه‌ور کند، این مدل چیدمان را ببین.\n\n<blockquote expandable>از تکنولوژی ⁦GSAP⁩ برای ایجاد انیمیشن‌های پیچیده هنگام اسکرول استفاده کرده است.\nرنگ‌بندی سایت سیاه و سفید با تاکید روی رنگ آبی الکتریک است.\nکل سایت با ⁦Webflow⁩ ساخته شده است.</blockquote>\n\nدیدن سایت از این آدرس:\n<a href=\"https://www.onceagain.au\">https://www.onceagain.au</a>\n\nاطلاعات بیشتر دربارهٔ این موضوع را از <a href=\"https://onepagelove.com/once-again\">منبع</a> بخوانید.\n\n<i>۱۱ آذر ۱۴۰۵ · ۱۳:۵۷</i>\n\n#نمایشگاه #طراحی_سایت",
+   "score": 56.8,
+   "title": "طراحی جسورانه و اسکرول داستانی در سایت Once Again",
+   "summary": "سایت Once Again برای معرفی مبلمان‌های بازیافتی، از ترکیب عکس‌های معماری با نوشته‌های بسیار بزرگ و محو استفاده کرده است. اگر می‌خواهی سایتی بسازی که کاربر را با اسکرول کردن در یک داستان غوطه‌ور کند، این مدل چیدمان را ببین.",
+   "link": "https://onepagelove.com/once-again",
+   "source": "وان‌پیج‌لاو",
+   "group": "",
+   "photo": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=628,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/11/Once-Again-landing-page-preview.png"
+  }
+ ]
 }
