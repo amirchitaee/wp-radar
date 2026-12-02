@@ -405,6 +405,27 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-02T23:15:43+00:00",
+   "id": "75fdede754b3775f",
+   "title": "WordPress.com Changelog: New Block Editor Controls, Legacy Contact and Support From Your AI",
+   "kind": "news",
+   "link": "https://wordpress.com/blog/2026/12/02/changelog-legacy-contact-layouts",
+   "ents": [
+    "ai",
+    "block",
+    "changelog",
+    "contact",
+    "controls",
+    "editor",
+    "legacy",
+    "support",
+    "wordpress.com"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
