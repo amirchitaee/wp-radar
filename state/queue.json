@@ -52,24 +52,6 @@
    "reject_hits": 2
   },
   {
-   "id": "ff1f44fa25b5fd5c",
-   "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
-   "link": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models",
-   "site": "",
-   "desc": "Nvidia announced the Nemotron 4 model family at GTC, designed for long-running code and knowledge agents. The multimodal models are supposed to deliver up to five times higher throughput while staying fast even as context windows grow. Nemotron 4 Super, the first variant, is set to ship in early 2027. The article Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.6,
-   "published": "2026-12-01T17:08:05+00:00",
-   "added": "2026-12-01T17:45:34+00:00",
-   "full": "Easy Perspectives Terms Own question Key Points Nvidia announced the open Nemotron 4 model family, set to launch in early 2027 for AI agents handling long-running coding and knowledge work. Training data comes from partners including Mistral, Perplexity, and Cognition. Nvidia expects enterprises to post-train the models on their own data and run them on their own infrastructure. As early as mid-December, Nvidia plans to release Nemotron 3.5 Decision, an 8.5-billion-parameter decision-only model, alongside Model Risk Bench for testing safety and security risks. Nvidia's next generation of open models is built for agents that spend long stretches on coding or knowledge work. The company hasn't shared parameter counts or benchmark scores yet. Nvidia announced the Nemotron 4 model family at its GTC conference in Washington. Nemotron 4 Super is set to launch first in early 2027, followed by the Ultra and Lightning versions. Nvidia tunes each one for a different balance of accuracy, speed, and compute needs. The multimodal models target agents that handle long-running coding or knowledge work, from complex planning to high-volume routine tasks. Nvidia is using a new architecture to keep agents fast as context grows and serve more users per GPU. The company says Nemotron 4 Super delivers up to five times higher throughput on coding, math, and multilingual benchmarks. It didn't specify a baseline. Parameter counts and specific benchmark results aren't available yet. Nvidia is building Nemotron 4 with material from the Nemotron Coalition, which the company founded in March with eight AI labs . The group has grown sharply since then. Baseten, H Company, Naver, and Nous Research join founding members Mistral and Perplexity in supplying datasets, logs from agent runs, and training environments. Cognition, the maker of the Devin coding agent, is joining the coalition as a specialist in coding agents. Inferact and RadixArk, the companies behind vLLM and SGLang, are coming on board. Many enterprises use those two open inference engines to run language models on their own hardware. Security firms ReversingLabs and Veracode will supply data Nvidia plans to use for improving open US models on cybersecurity tasks. With Nemotron, Nvidia is betting mainly on companies post-training the models on their own data and running them on their own infrastructure. Nvidia says partners like CrowdStrike, Microsoft, Rockwell Automation, and Salesforce made existing Nemotron models up to 60 percent more accurate and up to three times faster that way. It didn't say which tasks those numbers cover. Nemotron 3.5 Decision, the family's first decision model, is due as early as mid-December. Nvidia's developer documentation describes the model as building on an encoder from Mistral's Ministral 3 and having about 8.5 billion parameters. Like TypeSafe's Jev series , the model doesn't generate text. Instead, it outputs a probability for each preset option in a single forward pass. The choices can include classifying a ticket, choosing a tool, or routing a task to a larger model or a human. Nvidia says post-training it on custom examples takes just one GPU with about 18 GB of memory. N",
-   "use_link": "",
-   "held": true
-  },
-  {
    "id": "56de21806c867e4c",
    "title": "GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap",
    "link": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap",

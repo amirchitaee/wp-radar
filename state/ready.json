@@ -1,18 +1,3 @@
 {
- "items": [
-  {
-   "id": "ff1f44fa25b5fd5c",
-   "at": "2026-12-01T20:01:06+00:00",
-   "kind": "news",
-   "label": "آپدیت",
-   "text": "<b>🔄 آپدیت: انویدیا خانواده مدل‌های ⁦open source Nemotron⁩ ۴ را برای ایجنت‌های کدنویسی معرفی کرد</b>\n\nانویدیا در کنفرانس ⁦GTC⁩ از خانواده مدل‌های ⁦open source Nemotron⁩ ۴ رونمایی کرد که برای ایجنت‌های کدنویسی و کارهای دانشی طولانی ساخته شده‌اند. نسخه اول یعنی ⁦Nemotron⁩ ۴ ⁦Super⁩ اوایل ۲۰۲۷ می‌آید و قرار است تا پنج برابر توان عملیاتی بیشتری داشته باشد.\n\n<blockquote expandable>نسخه‌های بعدی ⁦Ultra⁩ و ⁦Lightning⁩ هم می‌آیند که هر کدام تعادل متفاوتی بین دقت، سرعت و نیاز محاسباتی دارند.\nداده‌های آموزشی از همکاری با آزمایشگاه‌هایی مثل ⁦Mistral⁩ و ⁦Perplexity⁩ و ⁦Cognition⁩ می‌آید.\nاواسط دسامبر هم نسخه کوچک‌تر ⁦Nemotron⁩ ۳.۵ ⁦Decision⁩ با ۸.۵ میلیارد پارامتر منتشر می‌شود.\nاوایل ۲۰۲۷</blockquote>\n\nاطلاعات بیشتر دربارهٔ این موضوع را از <a href=\"https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models\">منبع</a> بخوانید.\n\n<i>۱۰ آذر ۱۴۰۵ · ۲۰:۳۸</i>\n\n#آپدیت #هوش_مصنوعی",
-   "score": 54.8,
-   "title": "انویدیا خانواده مدل‌های open source Nemotron 4 را برای ایجنت‌های کدنویسی معرفی کرد",
-   "summary": "انویدیا در کنفرانس GTC از خانواده مدل‌های open source Nemotron 4 رونمایی کرد که برای ایجنت‌های کدنویسی و کارهای دانشی طولانی ساخته شده‌اند. نسخه اول یعنی Nemotron 4 Super اوایل ۲۰۲۷ می‌آید و قرار است تا پنج برابر توان عملیاتی بیشتری داشته باشد.",
-   "link": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models",
-   "source": "دیکودر",
-   "group": "ai",
-   "photo": ""
-  }
- ]
+ "items": []
 }
