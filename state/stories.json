@@ -155,7 +155,7 @@
    ]
   },
   {
-   "t": "2026-11-28T11:15:50+00:00",
+   "t": "2026-11-28T11:30:38+00:00",
    "id": "2d66b9a2f223d46e",
    "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
    "kind": "news",
@@ -168,7 +168,8 @@
     "humanity"
    ],
    "vers": [],
-   "cves": []
+   "cves": [],
+   "types": []
   },
   {
    "t": "2026-11-29T02:45:42+00:00",
