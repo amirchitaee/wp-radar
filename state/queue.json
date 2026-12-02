@@ -295,24 +295,6 @@
    "skip_permanent": true
   },
   {
-   "id": "44217cf16ee9c1fe",
-   "title": "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong",
-   "link": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong",
-   "site": "",
-   "desc": "After The Atlantic published allegations that his work was AI-generated, the Caine Prize committee investigated and cleared author Simbarashe Kundizeza. The committee didn't rely on AI detection tools like Pangram to reach its conclusion. Instead, the panel examined metadata, timestamps from early drafts, and email correspondence to verify that the writing was his own. Kundizeza has spoken out about the experience, saying the process effectively reversed the burden of proof and forced him to demonstrate that he hadn't used AI. The article Clearing an accused author took early drafts, emails, a",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.1,
-   "published": "2026-11-30T14:23:14+00:00",
-   "added": "2026-11-30T14:30:50+00:00",
-   "full": "Easy Perspectives Terms Own question Key Points The Caine Prize committee has cleared author Simbarashe Kundizeza of allegations that his award-winning short story \"The Blue Fighter\" was written with AI. The accusations originated in a piece published by The Atlantic, which flagged the story after the detection tool Pangram labeled nearly all of the text as AI-generated. According to CNN, the committee chose not to use AI detectors during its review. Instead, the panel examined metadata, timestamps from early drafts, and email correspondence. Kundizeza says the only tool he used was Word's built-in spell checker and that he avoids writing assistants like Grammarly. Kundizeza has criticized the way unreliable AI detectors effectively reverse the burden of proof, forcing authors to prove their innocence. He's calling on literary institutions to set clear rules in advance about which writing tools are acceptable, rather than punishing authors retroactively for stylistic choices. Zimbabwean author Simbarashe Kundizeza won the Caine Prize, only to be accused of writing his short story with AI. Now the prize committee has cleared him. Simbarashe Kundizeza won the Caine Prize for African Writing on October 6 for \"The Blue Fighter.\" The story follows a father in a Harare suburb whose obsession with exotic fish ruins him financially. Five days later, Vauhini Vara accused him in The Atlantic of writing the story with AI. She wrote that the detection software Pangram flagged nearly the entire text as AI-generated. The prize committee cleared Kundizeza on November 12. CNN reports that the panel deliberately avoided AI detectors and instead reviewed metadata, timestamps from early drafts, and email exchanges. It also spoke with the editor who first published the story in Shallow Tales Review and the poet whose poem inspired it. Kundizeza says he used only Word's built-in spellcheck and that he rejects tools like Grammarly because they change the meaning of his sentences too much. Kundizeza says the process flips the burden of proof. In his view, a single scan is enough to cast doubt on a work while the author has to prove their innocence. He argues that many people treat AI detectors as infallible partly because companies including Pangram present them that way. To him, that technical mindset clashes with literary nuance. He calls it absurd to treat stylistic choices, including em dashes or \"not X, but Y\" phrasings, as blanket proof of AI. Kundizeza doubts there would have been any controversy without the Pangram scan. He suspects people start with the scan result and then look for evidence to confirm it. The Atlantic's handling of the story also bothered him. Kundizeza says the magazine had never covered the prize, which has been awarded since 2000. In his account, it didn't contact him through his agency until a Friday before publishing the article Sunday morning. As far as he knows, a follow-up asking for the basis of the claim went unanswered. Even so, Kundizeza doesn't reject AI writing aids outright. He says using AI to write isn't an either-or choice, but a spectrum. In his view, people use AI in different ways, and lumping everyone into the same c",
-   "use_link": "",
-   "reject_hits": 2
-  },
-  {
    "id": "8ce253a3f85cd04a",
    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
    "link": "https://huggingface.co/blog/allenai/dr-tulu2",
