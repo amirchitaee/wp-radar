@@ -304,6 +304,45 @@
    "full": "3d animation animation-delay",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "a64bedd92166c1a9",
+   "title": "Sucuri Security 2.8.2",
+   "link": "https://wordpress.org/plugins/sucuri-scanner/",
+   "desc": "نسخهٔ 2.8.2 از Sucuri Security منتشر شد. تغییرات این نسخه: Improve the security of the Firewall Audit Logs and Events Reporting pages. Updating is recommended. | Fix the page links under the Post-Hack Actions user list, which opened a blank Settings page instead of the next page of users. | Fix dates and times showing hours apart across the plugin, for example successful and failed logins in Last Logins. Every date now uses the timezone from the WordPress general settings, including daylight saving time, unless the plugin’s Timezone Override is set to UTC or a fixed offset.",
+   "source": "آپدیت افزونه",
+   "lang": "en",
+   "tier": 1,
+   "group": "wp",
+   "kind": "news",
+   "age_hours": 0.0,
+   "published": "2026-12-03T19:15:36+00:00",
+   "added": "2026-12-03T19:15:36+00:00",
+   "plugin": {
+    "name": "Sucuri Security",
+    "version": "2.8.2",
+    "prev": "2.8.1",
+    "installs": 600000,
+    "updated": "2026-12-03"
+   },
+   "plugin_update": {
+    "name": "Sucuri Security",
+    "slug": "sucuri-scanner",
+    "version": "2.8.2",
+    "prev": "2.8.1",
+    "date": "2.8.2",
+    "changes": [
+     "Improve the security of the Firewall Audit Logs and Events Reporting pages. Updating is recommended.",
+     "Fix the page links under the Post-Hack Actions user list, which opened a blank Settings page instead of the next page of users.",
+     "Fix dates and times showing hours apart across the plugin, for example successful and failed logins in Last Logins. Every date now uses the timezone from the WordPress general settings, including daylight saving time, unless the plugin’s Timezone Override is set to UTC or a fixed offset."
+    ],
+    "vuln": false,
+    "hardening": false,
+    "announce": ""
+   },
+   "full": "At Sucuri, we are dedicated to keeping your website safe and secure. With a focus on protection and monitoring, we offer solutions that help you stay ahead of potential threats for your WordPress site. Our services include everything from malware detection to performance optimization, all designed to give you peace of mind. We understand the importance of your online presence and are here to support you every step of the way. Join us, and let’s work together to ensure your website remains secure and resilient. The Sucuri Security Monitoring Plugin is designed to safeguard your WordPress site with ease and reliability. Our plugin offers a range of essential security features, including: With Sucuri, you can focus on what matters most—growing your website—while we handle the security. Our feature set provides a clear view of your site’s status, making it easy to manage, monitor and take action. Our dedicated team of engineers and security analysts is continually working to enhance the Sucuri Security Monitoring Plugin. We provide regular updates, address bugs, and actively incorporate user feedback to ensure your WordPress site maintains its highest security stance. Our growth roadmap underscores our commitment to keeping you protected against emerging threats. To support you further, we offer a variety of resources, including prompt responses for the forum, our website’s various content types, and an extensive knowledge base . Our content is designed to help you maximize your plugin feature usage and benefits with the support you need. If you want to be ahead of possible threats and keep up-to-date with Plugin updates, subscribe to our content here . We’re excited to introduce the Sucuri Firewall + WordPress Security Plugin, designed for those who seek advanced protection for their WordPress sites. Building upon our trusted free plugin, this premium offering provides a robust suite of features to ensure comprehensive security and peace of mind. Key features include: * Web Application Firewall (WAF): Protect your site from malicious traffic with our powerful firewall solution. * Brute Force Protection: Safeguard your site against unauthorized login attempts. * Brute Force Audit & Reporting: Gain insights into login attempts with detailed auditing and reporting. * DDoS Mitigation: Maintain site availability even during targeted attacks. * Core Vulnerabilities Scanning: Identify and address security weaknesses in WordPress core files. * Plugins Vulnerability Scanning: Ensure your installed plugins are secure and up to date. * Themes Vulnerability Scanning: Protect your site by scanning for vulnerabilities in installed themes. * PHP Vulnerability Scanning: Detect and address potential security issues in your PHP environment. With the Sucuri Firewall + WordPress Security Plugin , you benefit from the expertise and dedication of our team, committed to keeping your digital assets secure. Experience the next level of protection and support, and enjoy the peace of mind that comes with knowing your site is in good hands. WordPress Integrity Tool – Detects added, modified, and removed files. Integrity Diff Utility – Shows differences in the core WordPres",
+   "use_link": "",
+   "held": true
   }
  ]
 }
