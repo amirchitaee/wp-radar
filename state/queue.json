@@ -243,27 +243,6 @@
    "skip_permanent": true
   },
   {
-   "id": "f3c544b97edce4d5",
-   "title": "Finding Balance in Agency Success and Personal Growth",
-   "link": "https://thewpminute.com/finding-balance-in-agency-success-and-personal-growth",
-   "site": "",
-   "desc": "What does success really look like for a WordPress agency owner? In this episode, Toby Cryns and Kurt von Ahnen explore how AI is changing the way agencies build websites, manage projects, and rethink SaaS subscriptions. They discuss when it makes sense to build custom tools, how AI is opening the door to projects that […]",
-   "source": "دبلیوپی مینت",
-   "lang": "en",
-   "tier": 2,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.7,
-   "published": "2026-12-01T12:51:03+00:00",
-   "added": "2026-12-01T13:30:43+00:00",
-   "full": "Follow the show in your app Apple Podcasts (Agency Action) YouTube (Agency Action) Overcast (Agency Action) RSS (Agency Action) What does success really look like for a WordPress agency owner? In this episode, Toby Cryns and Kurt von Ahnen explore how AI is changing the way agencies build websites, manage projects, and rethink SaaS subscriptions . They discuss when it makes sense to build custom tools, how AI is opening the door to projects that once felt out of reach, and why human expertise still matters. But the conversation goes beyond technology. They also dig into the challenges of growing an agency while pursuing personal projects , the importance of physical and mental well-being, and how delegation and trust can help business owners focus on what matters most. From building better businesses to finding inspiration in their communities, Kurt and Toby reflect on what it takes to create success both professionally and personally . New articles and episodes, plus the week’s WordPress news. A five-minute read. Free.",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "1ece534181ca3606",
    "title": "datasette 1.0a45",
    "link": "https://simonwillison.net/2026/Dec/1/datasette",
@@ -364,6 +343,44 @@
    "full": "The US agencies NSA, CISA, and ONCD are warning that AI models pose new security risks to current encryption systems. US companies have reported to the government that their latest systems can solve the extremely complex mathematical problems underpinning cryptography. A joint statement says there's no immediate, widespread threat, but the NSA is separately calling for an accelerated transition to post-quantum cryptography (PQC) for national security systems, noting that adversaries are already collecting encrypted data for later decryption. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle explicitly back the guidance in a joint statement and pledge support for a rapid shift to the new PQC standards. According to The Record, the warning follows reports from Anthropic, though a direct link is unclear. One of the company's models found theoretical weaknesses in HAWK, an undeployed PQC signature candidate under review by the US standards agency. Anthropic says the findings have no impact on production systems and affect neither other PQC candidates nor the established encryption that secures the internet today. Security experts also downplay the threat given the lack of quantum computers, while the NSA advises a swift transition to avoid costly hardware replacements. Ad Ad Already a subscriber? Sign in",
    "use_link": "",
    "reject_hits": 1
+  },
+  {
+   "id": "373c981e1c39f151",
+   "title": "WPForms 2.0.5.3",
+   "link": "https://wordpress.org/plugins/wpforms-lite/",
+   "desc": "نسخهٔ 2.0.5.3 از WPForms منتشر شد. تغییرات این نسخه: Added: Requests to unknown WPForms REST API routes now return an error message that points to the Abilities API and its list of available abilities. | Changed: Form write abilities in the Abilities API are now enabled by default and can be turned off under WPForms > Tools > AI MCP.",
+   "source": "آپدیت افزونه",
+   "lang": "en",
+   "tier": 1,
+   "group": "wp",
+   "kind": "news",
+   "age_hours": 0.0,
+   "published": "2026-12-03T13:01:05+00:00",
+   "added": "2026-12-03T13:01:05+00:00",
+   "plugin": {
+    "name": "WPForms",
+    "version": "2.0.5.3",
+    "prev": "2.0.5.2",
+    "installs": 5000000,
+    "updated": "2026-12-03"
+   },
+   "plugin_update": {
+    "name": "WPForms",
+    "slug": "wpforms-lite",
+    "version": "2.0.5.3",
+    "prev": "2.0.5.2",
+    "date": "2.0.5.3",
+    "changes": [
+     "Added: Requests to unknown WPForms REST API routes now return an error message that points to the Abilities API and its list of available abilities.",
+     "Changed: Form write abilities in the Abilities API are now enabled by default and can be turned off under WPForms > Tools > AI MCP."
+    ],
+    "vuln": false,
+    "hardening": false,
+    "announce": ""
+   },
+   "full": "WPForms is an AI drag & drop WordPress form builder that’s EASY and POWERFUL. Create contact forms, feedback forms, subscription forms, payment forms (including Stripe, Square & PayPal), and other types of forms for your site in minutes with just a few clicks! At WPForms, user experience is our #1 priority. Our pre-built form templates and workflows make WPForms the most beginner-friendly contact form plugin on the market. You don’t have to hire a developer. Create a form in less than 5 minutes with our drag & drop form builder, using a template or just asking AI to get a head start. WPForms Pro This plugin is the Lite version of WPForms Pro, which comes with email subscription forms, multi-page contact forms, file uploads, conditional logic, and extra payment integrations. Click here to purchase the best premium WordPress contact form plugin now! Create custom contact forms in minutes with our easy-to-use drag and drop online form builder or just ask AI to build it for you. But don’t just take our word for it. See what WordPress experts are saying: WPForms is by far the easiest form plugin to use . My clients love WPForms and it’s one of the few plugins they can use without any training. As a developer I appreciate how fast, modern, clean and extensible it is. Bill Erickson – Expert WordPress Consultant WPForms comes with 2100+ pre-built form templates . Whether you’re looking to create a simple contact form, marketing form, request a quote form, donation form, payment order form, registration form, survey form, quiz form, Stripe payment form, or a subscription form, we have a form template already prepared and ready to use. WPForms contact forms are 100% responsive and mobile-friendly. We optimized every query on the frontend and the backend to ensure that it’s one of the fastest WordPress contact form plugins. You can embed your contact form on any page with an optimized title and description, so WPForms is one of the most SEO friendly contact form plugins too. With star ratings, file uploads, repeater fields, survey fields, and multi-page contact forms, you can easily build the right custom form for your site’s needs. Plus, integrate your contact forms with an email marketing service in just a few steps and collect payments with Stripe, PayPal, and Square for bookings and orders without the need for a dedicated eCommerce plugin. See what one business owner has to say about their WPForms contact form: As a business owner, time is my most valuable asset. WPForms allows me to create smart contact forms with just a few clicks. With their pre-built form templates and the drag & drop builder, I can create a new form that works in less than 2 minutes without writing a single line of code. Well worth the investment. David Henzel – Co-founder of MaxCDN Create custom survey forms like Survey Monkey. Our WordPress survey plugin addon comes with smart survey fields including Likert scale, star ratings, and NPS. Embed your surveys and polls anywhere in WordPress. Use our survey reporting tools to customize graphs, export them for presentations, and display aggregate results. You can also share poll results instantly when collecting votes. Aside from b",
+   "use_link": "",
+   "held": true
   }
  ]
 }

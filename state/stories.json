@@ -475,6 +475,21 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-03T13:01:19+00:00",
+   "id": "373c981e1c39f151",
+   "title": "WPForms 2.0.5.3",
+   "kind": "news",
+   "link": "https://wordpress.org/plugins/wpforms-lite/",
+   "ents": [
+    "wpforms"
+   ],
+   "vers": [
+    "2.0.5.3"
+   ],
+   "cves": [],
+   "types": []
   }
  ]
 }
