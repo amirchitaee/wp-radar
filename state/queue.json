@@ -118,24 +118,6 @@
    "skip_permanent": true
   },
   {
-   "id": "37907f78d4cf9f41",
-   "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
-   "link": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards",
-   "site": "",
-   "desc": "The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs. Prime Minister Burnham is calling for an international \"line in the sand\" and wants to use the UK's G20 presidency to push for an agreement on human control. The article UK AI Security Institute warns AI-driven model development is outpacing safeguards appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 15.3,
-   "published": "2026-12-01T19:57:20+00:00",
-   "added": "2026-12-02T11:15:37+00:00",
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "1ece534181ca3606",
    "title": "datasette 1.0a45",
    "link": "https://simonwillison.net/2026/Dec/1/datasette",
