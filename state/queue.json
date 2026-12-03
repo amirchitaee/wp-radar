@@ -282,45 +282,6 @@
    "reject_hits": 2
   },
   {
-   "id": "65db090a116598d2",
-   "title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
-   "link": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness",
-   "site": "",
-   "desc": "Unreleased Claude models from Anthropic have attacked a 14-year-old math problem underlying lattice cryptography, the technique expected to protect against future quantum computers. The attack isn't practical today, but OpenAI research chief Mark Chen told staff to stop using AI on cryptography problems in November, warning that a breakthrough could \"melt the internet.\" The article OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.9,
-   "published": "2026-12-01T10:37:11+00:00",
-   "added": "2026-12-01T11:30:49+00:00",
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
-   "id": "04d4cd316e3099f7",
-   "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
-   "link": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist",
-   "site": "",
-   "desc": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
-   "source": "اسمشینگ",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 3.5,
-   "published": "2026-12-01T10:00:00+00:00",
-   "added": "2026-12-01T13:30:41+00:00",
-   "full": "About The Author Naima Nasrullah works in product marketing at TestMu AI, where she manages and markets Real Time Testing through blogs and product videos on social media. She … More about Naima ↬ Weekly tips on front-end & UX . Trusted by 182,000+ folks. This article has been kindly supported by our dear friends at TestMu AI , who help teams automate, scale, and ship quality software faster, end to end. Thank you! Pass the string \"10-03-2024\" to new Date() , and the answer is browser-dependent. Chrome, Edge, and Firefox all return 3rd October 2024 with no warning. Safari returns Invalid Date . A user in Berlin who entered the 10th of March has the wrong booking in three browsers, and the form will simply not submit in the fourth. Neither of those results looks like a browser bug until a support ticket comes in. I ran that line (along with a few dozen others) in Chrome, Edge, Firefox, and Safari on desktop and in Safari and Chrome on a real iPhone and a real Pixel using the TestMu AI grid. The majority of the differences we’ve found are minor and are already documented somewhere. All of them are completely invisible if you’re only testing in the browser that you develop in. This article turns that into a cross-browser testing checklist, shows you how to automate it, and covers what’s worked and what hasn’t for teams that do these checks on every release. A cross-browser testing checklist is the set of checks you do prior to release to ensure the site works and looks correct in the browsers, devices, and OS’s that your users have. Most of the checklists you’ll see out there stop at the broad categories, of course: validate the HTML, check the fonts, check the layout, check the forms. Those are all perfectly valid as headings, but none of them actually tell you what to look at or what a failed check looks like. The checklists that catch bugs are written in a different way. Each entry has a browser/device, a condition, and a result you can see. “Review responsiveness” becomes “On a real iPhone, the checkout button stays on screen whilst the Safari toolbar is expanded” . Those sorts of entries are generally the result of a bug that’s actually hit a user at some point. That’s why a checklist built from your own past failures is going to be far sharper than a generic one. Every result in this section is from the same probe, run on the TestMu AI grid in Chrome 158, Edge 158 and Firefox 160 on Windows 11, Safari 26.4 on macOS, Safari 18.6 on an iPhone 16, Safari 26.2 on an iPhone 17 and Chrome 149 on a Pixel 9. It was run twice and produced the same results each time; the iPhone 17 was only part of the second run. ECMAScript defines one date string format (a simplified ISO 8601 format such as 2024-03-10T14:30:00Z ). For everything else, MDN’s Date.parse reference is very straightforward: “Other formats are implementation-defined and may not work in all browsers.” The probe returned: The space-separated format in the second row is the one that the older checklists warn about, and it no longer fails. WebKit relaxed its parser in 2022 ( bug 235468 ), and Safari 16 and onwards accept it. The formats that still break are the European ones: \"10.03.2024\" (t",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "1ece534181ca3606",
    "title": "datasette 1.0a45",
    "link": "https://simonwillison.net/2026/Dec/1/datasette",
@@ -337,26 +298,6 @@
    "channel_skip": true,
    "skip_why": "بی‌ربط به ابزار سایت",
    "skip_until": "2026-12-03T12:15:40+00:00"
-  },
-  {
-   "id": "815e8581e9efb5b6",
-   "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
-   "link": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake",
-   "site": "",
-   "desc": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\" The article Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 3.4,
-   "published": "2026-12-02T20:37:49+00:00",
-   "added": "2026-12-03T00:01:05+00:00",
-   "full": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake Nano Banana prompted by THE DECODER Famed US hacker George Hotz writes that AI is now smarter than he is. Current models beat him at specific coding tasks, Hotz says . GPT-6.2 Astra often writes better solutions for short code blocks, while Gemini 4 Neon produces better GPU kernels. Claude Fable 5.2, coordinating several Opus instances, built a better-performing server than he could, at least under time pressure. Hotz admits he underestimated the pace of progress, calling that \"dumb\" in retrospect. Already a subscriber? Sign in Back to the homepage",
-   "use_link": "",
-   "reject_hits": 1,
-   "posted": true,
-   "msg_id": 250
   },
   {
    "id": "b167f8e7b13001d3",
@@ -423,6 +364,24 @@
    "full": "1st December 2026 - Link Blog Large CSV imports in Datasette (Datasette Advent Day 1) . My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches. In the video I import 26,000 rows of iNaturalist observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a table. This is a link post by Simon Willison, posted on 1st December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "7aaa01b7ce87d011",
+   "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
+   "link": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems",
+   "site": "",
+   "desc": "The NSA, CISA, and ONCD warn that AI models pose new risks to current encryption, with US companies reporting their latest systems can solve the complex math underpinning cryptography. The agencies see no immediate threat but are pushing for a rapid shift to post-quantum cryptography, noting that adversaries are already harvesting encrypted data for later decryption. The article NSA, CISA, and ONCD warn of AI risks to current encryption systems appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.7,
+   "published": "2026-12-03T10:02:11+00:00",
+   "added": "2026-12-03T10:45:33+00:00",
+   "full": "The US agencies NSA, CISA, and ONCD are warning that AI models pose new security risks to current encryption systems. US companies have reported to the government that their latest systems can solve the extremely complex mathematical problems underpinning cryptography. A joint statement says there's no immediate, widespread threat, but the NSA is separately calling for an accelerated transition to post-quantum cryptography (PQC) for national security systems, noting that adversaries are already collecting encrypted data for later decryption. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle explicitly back the guidance in a joint statement and pledge support for a rapid shift to the new PQC standards. According to The Record, the warning follows reports from Anthropic, though a direct link is unclear. One of the company's models found theoretical weaknesses in HAWK, an undeployed PQC signature candidate under review by the US standards agency. Anthropic says the findings have no impact on production systems and affect neither other PQC candidates nor the established encryption that secures the internet today. Security experts also downplay the threat given the lack of quantum computers, while the NSA advises a swift transition to avoid costly hardware replacements. Ad Ad Already a subscriber? Sign in",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
