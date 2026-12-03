@@ -264,24 +264,6 @@
    "skip_permanent": true
   },
   {
-   "id": "fa03a191c3aa152c",
-   "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
-   "link": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral",
-   "site": "",
-   "desc": "Nvidia has unveiled Kyber Galaxy, a space-ready AI system built on its Vera Rubin architecture that is slated to launch into orbit with SpaceX next year. The chipmaker says the hardware matches the compute density of an Earth-based rack while taking up a third of the space. But lenders are pushing back against sending AI chips used as loan collateral into orbit. The article Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.2,
-   "published": "2026-12-01T12:31:34+00:00",
-   "added": "2026-12-01T12:45:35+00:00",
-   "full": "Easy Perspectives Terms Own question Key Points Nvidia and SpaceX unveiled Kyber Galaxy, a space-ready AI system combining 72 Rubin GPUs and 36 Vera CPUs. It is slated to launch into Earth orbit aboard solar-powered satellites next year. The hardware matches the compute density of a standard Kyber rack while taking up a third of the space, according to Nvidia. It would process satellite data in orbit and handle AI workloads from Earth. Many of the announced features are still in development, and lenders behind SpaceX's $40 billion debt deal want safeguards against sending AI chips used as collateral into space. Kyber Galaxy, Nvidia's new space-ready AI system built on the Vera Rubin architecture, is set to launch with SpaceX next year. On Earth, however, the hardware faces skepticism from lenders. Nvidia wants to move AI computing into space. The chipmaker announced the Nvidia Space Computing platform, centered on the Kyber Galaxy system it designed with SpaceX, at the GTC conference in Washington, D.C. CNBC reports the hardware is expected to launch into orbit with SpaceX as early as next year. Kyber Galaxy is based on the Vera Rubin NVL72 system and links 72 Rubin GPUs and 36 Vera CPUs via NVLink into a single compute unit, Nvidia says. For example, the system would process satellite data directly in space for climate monitoring, disaster response, and geospatial research. Operating as orbital data centers, the units are also intended to take on AI inference workloads from Earth. The hardware was shrunk considerably to fit inside a commercial rocket as a payload, Nvidia and CNBC say. Kyber Galaxy would match the compute density of a standard Kyber rack on Earth while taking up only a third of the space. Its cable-free enclosure uses low-outgassing materials and reworked electrical and mechanical components, with radiation tolerance and protections against radiation-induced bit flips. Those systems are intended to be integrated into fully solar-powered SpaceX satellites in low Earth orbit, which SpaceX CEO Elon Musk calls \" Starmind \" satellites. Liquid cooling loops and deployable radiators would vent waste heat into the vacuum of space. Nvidia executive Ian Buck argued in a press briefing that data centers in space benefit from unlimited solar power and plenty of room to scale. Musk linked the plan to making the Starship rocket fully reusable. Nvidia is extending its CUDA software ecosystem to orbit so developers can use familiar tools, including TensorRT-LLM and cuDNN. The company is also providing the GeoNeMo toolkit and the cuGeo and cuRF libraries for satellite data. Kyber Galaxy would serve as a reference architecture for other space partners. But Nvidia cautions in the fine print of the announcement that many of these features are still in development and are announced without a firm delivery commitment. It remains unclear whether the plans will take off financially without a hitch. Musk says SpaceX signed a $40 billion debt deal in October to buy GPUs, with the transaction expected to close in the first half of 2027. The Financial Times reported in November that Musk's lenders want safeguards against sending AI chips used as loan co",
-   "use_link": "",
-   "reject_hits": 2
-  },
-  {
    "id": "1ece534181ca3606",
    "title": "datasette 1.0a45",
    "link": "https://simonwillison.net/2026/Dec/1/datasette",
