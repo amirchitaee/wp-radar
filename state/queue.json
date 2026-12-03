@@ -350,25 +350,6 @@
    "age_hours": 0.8,
    "published": "2026-12-03T14:15:24+00:00",
    "added": "2026-12-03T15:01:01+00:00"
-  },
-  {
-   "id": "3110ae93e3357425",
-   "title": "AI can make WordPress changes in seconds. Who decides what goes live?",
-   "link": "https://kinsta.com/blog/ai-wordpress-changes",
-   "site": "",
-   "desc": "Imagine a scenario for a moment. Your AI agent finds a deprecated function in a client’s custom membership plugin. It prepares a patch in minutes, and ...",
-   "source": "کینستا",
-   "lang": "en",
-   "tier": 2,
-   "group": "",
-   "kind": "news",
-   "age_hours": 2.0,
-   "published": "2026-12-03T13:00:40+00:00",
-   "added": "2026-12-03T15:00:55+00:00",
-   "full": "Imagine a scenario for a moment. Your AI agent finds a deprecated function in a client’s custom membership plugin. It prepares a patch in minutes, and the automated tests pass. As far as the agent can tell, the change is ready to go live. There’s something the tests don’t cover, though. The function runs during membership renewals. This client allows seven days after a failed payment before removing access to its training library. The agent checks a successful renewal, but it never tests what happens during that grace period. A developer familiar with the site may spot the missing check straight away. But without that review, the first person to discover a problem could be a paying member. You probably don’t need that developer to approve every plugin-version check as well. The challenge is deciding where their attention makes a difference. This article looks at how to make those decisions before you set an AI agent loose to do the work. It covers what can run automatically as well as what needs approval, and how to carry an approved change through staging and into production without losing track of who takes responsibility. AI can shorten the time you spend preparing a change. A developer might normally spend an afternoon investigating the deprecated function and writing a replacement. An agent can get a first version ready much sooner. That’s helpful. But the review still has to fit into somebody’s day. If the agent prepares five patches while your lead developer reviews one, the remaining work starts to pile up. A quick fix can sit in a ticket for days because the person who understands the membership rules hasn’t seen it yet. Sonar’s 2026 State of Code survey points to a related problem. Among more than 1,100 developers surveyed globally, 96% don’t fully trust that AI-generated code works correctly. Only 48% say they always check AI-assisted code before committing it. The survey concerns code commits, so it doesn’t tell us how many changes reach production without review. It does show that being skeptical of AI output doesn’t always lead to checking it. Your team needs a way to keep that check from depending on whoever happens to have time. For the membership patch, the reviewer needs to understand the grace period. A report listing installed plugin versions can usually move ahead without them. Agreeing on that distinction saves review time, too. Your lead can concentrate on changes that affect members while the agent gets on with the preparation you already authorize. An agent that reads a plugin version makes no change to the site. The same agent could also have a tool that deletes user accounts. Giving both tasks the same approval process makes little sense. A simple policy gives your team somewhere to start: The categories need a little judgment. Reading customer data may leave WordPress unchanged, but the information still needs protection. Saving a draft can have consequences, too, if another service automatically picks it up for distribution. The client’s setup matters just as much, though. For instance, you may already allow automatic updates for a gallery plugin on a brochure site, but an extension that handles subscription payme",
-   "use_link": "",
-   "posted": true,
-   "msg_id": 253
   }
  ]
 }
