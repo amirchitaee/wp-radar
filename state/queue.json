@@ -355,7 +355,8 @@
    "full": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake Nano Banana prompted by THE DECODER Famed US hacker George Hotz writes that AI is now smarter than he is. Current models beat him at specific coding tasks, Hotz says . GPT-6.2 Astra often writes better solutions for short code blocks, while Gemini 4 Neon produces better GPU kernels. Claude Fable 5.2, coordinating several Opus instances, built a better-performing server than he could, at least under time pressure. Hotz admits he underestimated the pace of progress, calling that \"dumb\" in retrospect. Already a subscriber? Sign in Back to the homepage",
    "use_link": "",
    "reject_hits": 1,
-   "held": true
+   "posted": true,
+   "msg_id": 250
   },
   {
    "id": "b167f8e7b13001d3",
