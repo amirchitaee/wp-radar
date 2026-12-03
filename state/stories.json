@@ -426,6 +426,19 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-03T00:15:47+00:00",
+   "id": "46f53a3c8b194dd7",
+   "title": "Phanera",
+   "kind": "tools",
+   "link": "https://www.producthunt.com/products/phanera",
+   "ents": [
+    "phanera"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
