@@ -258,7 +258,10 @@
    "kind": "news",
    "age_hours": 0.7,
    "published": "2026-12-03T14:21:39+00:00",
-   "added": "2026-12-03T15:01:01+00:00"
+   "added": "2026-12-03T15:01:01+00:00",
+   "full": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning Nano Banana prompted by THE DECODER Update – Dec 3, 2026 Added Cloudflare statement Following US agencies, Germany's BSI is now also urging a rapid shift to quantum-safe encryption as AI capabilities advance at breakneck speed. Nine major tech companies back the call, Cloudflare has moved up its timeline by two years, and the crypto market has shed $100 billion. An unusual warning from the NSA, CISA, and ONCD about AI-driven risks to current encryption is gaining momentum. Nine major US tech companies backed the push in a joint statement . Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle, and SpaceX are urging organizations to adopt post-quantum cryptography quickly. Those newer encryption methods were originally built to resist future quantum computers. Germany's Federal Office for Information Security (BSI) followed suit on Thursday. Already a subscriber? Sign in Back to the homepage",
+   "use_link": "",
+   "held": true
   },
   {
    "id": "a7e163d2e4309dba",
