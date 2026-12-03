@@ -20,25 +20,6 @@
    "reject_hits": 2
   },
   {
-   "id": "943ab3d436231c1c",
-   "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
-   "link": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers",
-   "site": "",
-   "desc": "OpenAI is making its Dots AI agents available to consumers in the European Economic Area before Meta Muse and Claude Duet. The proactive assistants monitor connected services and reach out when action is needed. The ChatGPT Wallet payment feature remains US-only. The article OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.3,
-   "published": "2026-12-02T14:43:22+00:00",
-   "added": "2026-12-02T15:00:59+00:00",
-   "full": "Easy Perspectives Terms Own question Key Points OpenAI is opening its proactive Dots background agents to paying consumers and business customers in the European Economic Area, the UK, and Switzerland. The assistants run continuously on cloud computers of their own to track overarching goals and check connected accounts like email and calendars in read-only mode. They reach out when specific events come up, whether a scheduling conflict or a price change. That makes the service available to EU consumers before rivals Meta Muse and Claude Duet. Some features, including the ChatGPT Wallet payment tool, remain US-only for now. OpenAI is expanding access to its background assistants to consumers in the European Economic Area. That makes Dots available there before Meta Muse and Claude Duet, though ChatGPT Wallet remains US-only. The Dots AI agents, which OpenAI unveiled on September 29, are now reaching more users. OpenAI says the proactive assistants are also available now on Plus, Pro, and Business Standard plans in all supported ChatGPT markets. For the first time, consumers in the UK, Switzerland, and the European Economic Area, including Germany, are getting access. Business Premium had already been enabled in Europe. Dots are on by default in eligible Enterprise workspaces. Enterprise customers can test them for free through January 13, 2027, and billing starts January 14. OpenAI also says it is expanding the model family behind Dots for better speed and reliability and now automatically routes tasks to different model classes based on their needs. Once you grant permission, the cloud browser can use logins from ChatGPT's password manager or 1Password. So far, 1Password support in the cloud browser covers only personal accounts on 1Password.com, not 1Password.eu. Alongside those updates, OpenAI is launching a Dots Privacy Center and rolling out its redesigned mobile app more broadly to Plus, Pro, and Business users. The updated app includes a favorites bar and an Explore tab. Some features aren't available in Europe. ChatGPT Wallet, a payment feature built with American Express, Chase, Mastercard, and Visa, is open only to Plus and Pro users in the US. It uses tokens meant to keep card details hidden from both the agent and the merchant. Text messaging via iMessage or RCS is limited to selected Pro accounts in the US, Canada, and Mexico. Dedicated Dot email addresses and live meeting help have only been announced. Unlike standard ChatGPT, which sits idle until someone types a question, proactive AI agents like Dots run continuously on a virtual cloud computer of their own. They connect to services including Google, Microsoft, and iCloud email and calendars, Google Drive, Slack, Figma, HubSpot, and more than 10,000 plugins. There's a middle ground between a reactive chat window and Dots. With scheduled tasks, ChatGPT has long been able to run multistep prompts at set times and pair them with plugins. Morning email summaries are one example. You can already recreate much of what OpenAI advertises that way. What sets Dots apart is that they stay in charge of an ongoing goal instead of handling isolated one-off queries. Dots are mainly meant to",
-   "use_link": "https://openai.com/index/introducing-chatgpt-dots/",
-   "reject_hits": 1,
-   "held": true
-  },
-  {
    "id": "a3df388e4e48bc65",
    "title": "#244 – Jason Adams on How WordPress Can Stay Relevant During the Rise of Agents",
    "link": "https://wptavern.com/podcast/244-jason-adams-on-how-wordpress-can-stay-relevant-during-the-rise-of-agents",
