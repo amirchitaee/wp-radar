@@ -17,7 +17,10 @@
    "added": "2026-12-02T15:45:31+00:00",
    "full": "NVIDIA L4 GPUs. 5-second cold starts. Scale to zero when idle. I’m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right? @font-face { font-family: \"NewFont\"; src: url(\"./fonts/NewFont-Variable.woff2\") format(\"woff2\"); font-display: swap; font-weight: 200 700; } It’s declared on the headings, of course, including a fallback insurance: /* FUTURE: :heading */ :where(h1, h2, h3, h4, h5, h6) { font-family: \"NewFont\", system-ui; } Cool, cool. But the new font-size needs a higher value than the UA defaults, as the default sizing is too darn small: h1 { font-size: clamp(3.13rem, 2.74vw + 2.75rem, 5.38rem); } /* etc. */ CodePen Embed Fallback Let’s say that the new font file fails to load for, you know, reasons. We get the system-ui font as a fallback: Oh gosh, that’s huge . That doesn’t suit my UI at all. There’s no way to set a fallback font-size for when a fallback font is used. I was really tempted to see if the experimental if() function might be a possibility as a future way to tackle it but, alas, the style() , media() , and supports() conditions it accepts can only use what the browser already knows. In other words, there’s no way to tell the browser if this font fails to load . I ran my hand through my ever-thinning hair and remembered that we can use @font-face to register any font we want, even local ones, and give them a custom name. Say a default system font: @font-face { font-family: \"NewFont Fallback\"; src: local(\"system-ui\"); } Now we’ve got something to play with! There are other descriptors we can fudge with in the at-rule that adjust the font size, like size-adjust . With a little eyeball testing: @font-face { font-family: \"NewFont Fallback\"; src: local(\"system-ui\"); size-adjust: 55%; } Now that can be added to the font stack: :where(h1, h2, h3, h4, h5, h6) { font-family: \"NewFont\", \"NewFont Fallback\", sans-serif; } …adding sans-serif in there in any weird case where someone’s machine doesn’t have a system-ui font. You can remove \"NewFont\" from the stack to see the difference: I suppose it could work the other way and simply use size-adjust to increase the default font. Either way, conventional wisdom is typically “choose the web font that best matches your custom font.” But there are other factors to consider, I guess. Maybe you already knew all this. I hadn’t thought of that before or really run into that situation. Hopefully it’s useful for you if you hit a similar hurdle. There are lots and lots of other @font-face descriptors you might be keen to play with if you’re more persnickety about matching than me.",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "a3df388e4e48bc65",
@@ -35,7 +38,9 @@
    "added": "2026-12-02T15:00:52+00:00",
    "channel_skip": true,
    "skip_why": "پادکست یا وبینار",
-   "skip_until": "2026-12-03T20:45:42+00:00"
+   "skip_until": "2026-12-03T20:45:42+00:00",
+   "digest_sent": true,
+   "skip_permanent": true
   },
   {
    "id": "bc8abd7e88201a59",
@@ -50,7 +55,10 @@
    "kind": "news",
    "age_hours": 2.0,
    "published": "2026-12-02T12:59:04+00:00",
-   "added": "2026-12-02T15:00:59+00:00"
+   "added": "2026-12-02T15:00:59+00:00",
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "14fb1dd5c7687cba",
@@ -65,7 +73,10 @@
    "kind": "news",
    "age_hours": 2.3,
    "published": "2026-12-02T12:43:38+00:00",
-   "added": "2026-12-02T15:00:59+00:00"
+   "added": "2026-12-02T15:00:59+00:00",
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "895b9855ea0137b2",
@@ -101,7 +112,10 @@
    "kind": "news",
    "age_hours": 3.9,
    "published": "2026-12-01T20:34:41+00:00",
-   "added": "2026-12-02T00:30:44+00:00"
+   "added": "2026-12-02T00:30:44+00:00",
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "37907f78d4cf9f41",
@@ -116,23 +130,7 @@
    "kind": "news",
    "age_hours": 15.3,
    "published": "2026-12-01T19:57:20+00:00",
-   "added": "2026-12-02T11:15:37+00:00"
-  },
-  {
-   "id": "9921c2ac4e71ae1a",
-   "title": "Silo Author Hugh Howey on Building Worlds at the Edge of Civilization",
-   "link": "https://wordpress.com/blog/2026/12/01/hugh-howey",
-   "site": "",
-   "desc": "From the yachts that inspired Wool to the writing app he built himself, Hugh Howey explains why he keeps doing things his own way.",
-   "source": "وردپرس دات کام",
-   "lang": "en",
-   "tier": 2,
-   "group": "",
-   "kind": "news",
-   "age_hours": 1.5,
-   "published": "2026-12-01T19:16:47+00:00",
-   "added": "2026-12-01T20:45:32+00:00",
-   "reject_hits": 2,
+   "added": "2026-12-02T11:15:37+00:00",
    "digest_sent": true,
    "channel_skip": true,
    "skip_permanent": true
@@ -153,7 +151,9 @@
    "added": "2026-12-02T00:00:49+00:00",
    "channel_skip": true,
    "skip_why": "بی‌ربط به ابزار سایت",
-   "skip_until": "2026-12-03T12:15:40+00:00"
+   "skip_until": "2026-12-03T12:15:40+00:00",
+   "digest_sent": true,
+   "skip_permanent": true
   },
   {
    "id": "b167f8e7b13001d3",
@@ -201,7 +201,10 @@
    "added": "2026-12-03T00:15:39+00:00",
    "full": "2nd December 2026 - Link Blog Datasette Charts: Datasette Advent Day 2 . Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, calendar heatmaps and box charts. This is a link post by Simon Willison, posted on 2nd December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "10f701649ddc87f1",
@@ -219,7 +222,10 @@
    "added": "2026-12-03T00:15:39+00:00",
    "full": "1st December 2026 - Link Blog Large CSV imports in Datasette (Datasette Advent Day 1) . My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches. In the video I import 26,000 rows of iNaturalist observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a table. This is a link post by Simon Willison, posted on 1st December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "7aaa01b7ce87d011",
@@ -303,46 +309,10 @@
    "added": "2026-12-03T17:00:52+00:00",
    "full": "3d animation animation-delay",
    "use_link": "",
-   "reject_hits": 2
-  },
-  {
-   "id": "a64bedd92166c1a9",
-   "title": "Sucuri Security 2.8.2",
-   "link": "https://wordpress.org/plugins/sucuri-scanner/",
-   "desc": "نسخهٔ 2.8.2 از Sucuri Security منتشر شد. تغییرات این نسخه: Improve the security of the Firewall Audit Logs and Events Reporting pages. Updating is recommended. | Fix the page links under the Post-Hack Actions user list, which opened a blank Settings page instead of the next page of users. | Fix dates and times showing hours apart across the plugin, for example successful and failed logins in Last Logins. Every date now uses the timezone from the WordPress general settings, including daylight saving time, unless the plugin’s Timezone Override is set to UTC or a fixed offset.",
-   "source": "آپدیت افزونه",
-   "lang": "en",
-   "tier": 1,
-   "group": "wp",
-   "kind": "news",
-   "age_hours": 0.0,
-   "published": "2026-12-03T19:15:36+00:00",
-   "added": "2026-12-03T19:15:36+00:00",
-   "plugin": {
-    "name": "Sucuri Security",
-    "version": "2.8.2",
-    "prev": "2.8.1",
-    "installs": 600000,
-    "updated": "2026-12-03"
-   },
-   "plugin_update": {
-    "name": "Sucuri Security",
-    "slug": "sucuri-scanner",
-    "version": "2.8.2",
-    "prev": "2.8.1",
-    "date": "2.8.2",
-    "changes": [
-     "Improve the security of the Firewall Audit Logs and Events Reporting pages. Updating is recommended.",
-     "Fix the page links under the Post-Hack Actions user list, which opened a blank Settings page instead of the next page of users.",
-     "Fix dates and times showing hours apart across the plugin, for example successful and failed logins in Last Logins. Every date now uses the timezone from the WordPress general settings, including daylight saving time, unless the plugin’s Timezone Override is set to UTC or a fixed offset."
-    ],
-    "vuln": false,
-    "hardening": false,
-    "announce": ""
-   },
-   "full": "At Sucuri, we are dedicated to keeping your website safe and secure. With a focus on protection and monitoring, we offer solutions that help you stay ahead of potential threats for your WordPress site. Our services include everything from malware detection to performance optimization, all designed to give you peace of mind. We understand the importance of your online presence and are here to support you every step of the way. Join us, and let’s work together to ensure your website remains secure and resilient. The Sucuri Security Monitoring Plugin is designed to safeguard your WordPress site with ease and reliability. Our plugin offers a range of essential security features, including: With Sucuri, you can focus on what matters most—growing your website—while we handle the security. Our feature set provides a clear view of your site’s status, making it easy to manage, monitor and take action. Our dedicated team of engineers and security analysts is continually working to enhance the Sucuri Security Monitoring Plugin. We provide regular updates, address bugs, and actively incorporate user feedback to ensure your WordPress site maintains its highest security stance. Our growth roadmap underscores our commitment to keeping you protected against emerging threats. To support you further, we offer a variety of resources, including prompt responses for the forum, our website’s various content types, and an extensive knowledge base . Our content is designed to help you maximize your plugin feature usage and benefits with the support you need. If you want to be ahead of possible threats and keep up-to-date with Plugin updates, subscribe to our content here . We’re excited to introduce the Sucuri Firewall + WordPress Security Plugin, designed for those who seek advanced protection for their WordPress sites. Building upon our trusted free plugin, this premium offering provides a robust suite of features to ensure comprehensive security and peace of mind. Key features include: * Web Application Firewall (WAF): Protect your site from malicious traffic with our powerful firewall solution. * Brute Force Protection: Safeguard your site against unauthorized login attempts. * Brute Force Audit & Reporting: Gain insights into login attempts with detailed auditing and reporting. * DDoS Mitigation: Maintain site availability even during targeted attacks. * Core Vulnerabilities Scanning: Identify and address security weaknesses in WordPress core files. * Plugins Vulnerability Scanning: Ensure your installed plugins are secure and up to date. * Themes Vulnerability Scanning: Protect your site by scanning for vulnerabilities in installed themes. * PHP Vulnerability Scanning: Detect and address potential security issues in your PHP environment. With the Sucuri Firewall + WordPress Security Plugin , you benefit from the expertise and dedication of our team, committed to keeping your digital assets secure. Experience the next level of protection and support, and enjoy the peace of mind that comes with knowing your site is in good hands. WordPress Integrity Tool – Detects added, modified, and removed files. Integrity Diff Utility – Shows differences in the core WordPres",
-   "use_link": "",
-   "held": true
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   }
  ]
 }
