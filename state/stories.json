@@ -490,6 +490,21 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-03T15:01:16+00:00",
+   "id": "3110ae93e3357425",
+   "title": "AI can make WordPress changes in seconds. Who decides what goes live?",
+   "kind": "news",
+   "link": "https://kinsta.com/blog/ai-wordpress-changes",
+   "ents": [
+    "ai",
+    "who",
+    "wordpress"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }

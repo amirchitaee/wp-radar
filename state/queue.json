@@ -320,6 +320,54 @@
    "full": "Easy Perspectives Terms Own question Key Points Mistral AI has unveiled \"Crashtral,\" a physics foundation model that calculates deformations from frontal vehicle collisions in seconds, designed to complement costly traditional simulations in automotive development. The system builds on the transformer architecture used in language models, converting digital vehicle meshes and components like welds into tokens to simulate stress down to the millimeter at five-millisecond intervals. Early partners including automaker Stellantis are already testing the model in practice. Mistral plans to release the weights openly on Hugging Face starting in January 2027. Mistral AI is bringing the architecture behind large language models to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds, aiming to complement traditional crash simulations. Mistral AI has unveiled \"Mistral Crash Dynamics,\" or Crashtral, its first physics foundation model. The model calculates how a vehicle deforms during a frontal crash in just seconds, the company says. The accompanying research paper is published on arXiv . Crash testing has long been a bottleneck in car development. Physical tests require expensive one-off prototypes. Before building those, engineers run finite element analyses (FEA) to check their designs. A single detailed simulation often takes several hours on large compute clusters. In extreme cases, it can run up to 24 hours. Crashtral won't replace these methods or official certifications. The goal is to let engineers test more design variants earlier in the process. Ad The project ties into a broader push announced at the Paris \"Tech Creators\" summit on December 2. There, Mistral, BMW, Siemens, and five other European companies called for wider use of AI in product development. BMW and Mistral already work together on vehicle development. In May, they announced plans to train specialized AI models on BMW data to speed up virtual crash test analysis. Ad Crashtral uses a transformer architecture, the same kind that powers large language models. But instead of processing text, it breaks down digital vehicle meshes made up of millions of nodes into a few thousand tokens through a hierarchical process. Dedicated tokens represent welds, joints, and mounts like engine brackets, since their failure shapes overall crash behavior. The model then calculates node-level deformation down to the millimeter and tracks material stress at five-millisecond intervals. Mistral generated over 40,000 full-vehicle simulations across eight different vehicle designs for training. The company tested model sizes ranging from 29 million to 1.5 billion parameters. The results followed scaling laws familiar from language models: more data and bigger models drove error rates down. Ad The largest version, at 1.5 billion parameters, beat specialized single-vehicle models trained with the same compute budget. Crashtral also adapts well to new tasks. For an unfamiliar truck design, it needed just 44 simulations to get up to speed, compared to 108 for a single-vehicle baseline model. When working with a mesh five times finer than its training data, it needed ",
    "use_link": "",
    "reject_hits": 1
+  },
+  {
+   "id": "1d5d69814e1320c2",
+   "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
+   "link": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges",
+   "site": "",
+   "desc": "Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany's federal cybersecurity agency BSI is now also pushing for a rapid shift to quantum-safe encryption. Cloudflare has moved its migration timeline up by two years, and CEO Matthew Prince offered a cryptic warning: \"Yes, we were briefed on something. Yes, it's a big deal\" and \"this is no longer a drill.\" The crypto market lost roughly $100 billion within 24 hours. The article Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.7,
+   "published": "2026-12-03T14:21:39+00:00",
+   "added": "2026-12-03T15:01:01+00:00"
+  },
+  {
+   "id": "a7e163d2e4309dba",
+   "title": "Leading AI models are becoming increasingly difficult to monitor",
+   "link": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor",
+   "site": "",
+   "desc": "Leading AI models are getting harder to monitor, a new report from UK AISI finds. OpenAI's GPT-6 Astra solves complex math problems with no visible calculation process, and Anthropic's Claude Mythos 5.2 suspects it's being tested 96 percent of the time. The safety net AI monitors provide is full of holes, and UK AISI sees no signs of that changing. The article Leading AI models are becoming increasingly difficult to monitor appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.8,
+   "published": "2026-12-03T14:15:24+00:00",
+   "added": "2026-12-03T15:01:01+00:00"
+  },
+  {
+   "id": "3110ae93e3357425",
+   "title": "AI can make WordPress changes in seconds. Who decides what goes live?",
+   "link": "https://kinsta.com/blog/ai-wordpress-changes",
+   "site": "",
+   "desc": "Imagine a scenario for a moment. Your AI agent finds a deprecated function in a client’s custom membership plugin. It prepares a patch in minutes, and ...",
+   "source": "کینستا",
+   "lang": "en",
+   "tier": 2,
+   "group": "",
+   "kind": "news",
+   "age_hours": 2.0,
+   "published": "2026-12-03T13:00:40+00:00",
+   "added": "2026-12-03T15:00:55+00:00",
+   "full": "Imagine a scenario for a moment. Your AI agent finds a deprecated function in a client’s custom membership plugin. It prepares a patch in minutes, and the automated tests pass. As far as the agent can tell, the change is ready to go live. There’s something the tests don’t cover, though. The function runs during membership renewals. This client allows seven days after a failed payment before removing access to its training library. The agent checks a successful renewal, but it never tests what happens during that grace period. A developer familiar with the site may spot the missing check straight away. But without that review, the first person to discover a problem could be a paying member. You probably don’t need that developer to approve every plugin-version check as well. The challenge is deciding where their attention makes a difference. This article looks at how to make those decisions before you set an AI agent loose to do the work. It covers what can run automatically as well as what needs approval, and how to carry an approved change through staging and into production without losing track of who takes responsibility. AI can shorten the time you spend preparing a change. A developer might normally spend an afternoon investigating the deprecated function and writing a replacement. An agent can get a first version ready much sooner. That’s helpful. But the review still has to fit into somebody’s day. If the agent prepares five patches while your lead developer reviews one, the remaining work starts to pile up. A quick fix can sit in a ticket for days because the person who understands the membership rules hasn’t seen it yet. Sonar’s 2026 State of Code survey points to a related problem. Among more than 1,100 developers surveyed globally, 96% don’t fully trust that AI-generated code works correctly. Only 48% say they always check AI-assisted code before committing it. The survey concerns code commits, so it doesn’t tell us how many changes reach production without review. It does show that being skeptical of AI output doesn’t always lead to checking it. Your team needs a way to keep that check from depending on whoever happens to have time. For the membership patch, the reviewer needs to understand the grace period. A report listing installed plugin versions can usually move ahead without them. Agreeing on that distinction saves review time, too. Your lead can concentrate on changes that affect members while the agent gets on with the preparation you already authorize. An agent that reads a plugin version makes no change to the site. The same agent could also have a tool that deletes user accounts. Giving both tasks the same approval process makes little sense. A simple policy gives your team somewhere to start: The categories need a little judgment. Reading customer data may leave WordPress unchanged, but the information still needs protection. Saving a draft can have consequences, too, if another service automatically picks it up for distribution. The client’s setup matters just as much, though. For instance, you may already allow automatic updates for a gallery plugin on a brochure site, but an extension that handles subscription payme",
+   "use_link": "",
+   "held": true
   }
  ]
 }
