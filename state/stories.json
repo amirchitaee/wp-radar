@@ -439,6 +439,22 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-03T09:32:29+00:00",
+   "id": "815e8581e9efb5b6",
+   "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+   "kind": "news",
+   "link": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake",
+   "ents": [
+    "ai",
+    "famed",
+    "george",
+    "hotz"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
