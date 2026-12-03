@@ -15,7 +15,8 @@
    "age_hours": 1.3,
    "published": "2026-12-02T21:56:08+00:00",
    "added": "2026-12-02T23:15:30+00:00",
-   "held": true
+   "posted": true,
+   "msg_id": 247
   },
   {
    "id": "664c2adf6afd7042",
