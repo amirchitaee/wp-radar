@@ -433,7 +433,8 @@
    "age_hours": 31.8,
    "published": "2026-12-01T08:29:29-08:00",
    "added": "2026-12-03T00:15:39+00:00",
-   "held": true
+   "posted": true,
+   "msg_id": 249
   }
  ]
 }
