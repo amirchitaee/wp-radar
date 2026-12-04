@@ -181,27 +181,6 @@
    "skip_permanent": true
   },
   {
-   "id": "895b9855ea0137b2",
-   "title": "Discovering Wix eCommerce: When a Hosted Store Makes More Sense Than WooCommerce",
-   "link": "https://wpmayor.com/discovering-wix-ecommerce",
-   "site": "",
-   "desc": "Not every store needs WooCommerce. We look at Wix eCommerce, a hosted store builder that handles hosting, payments and updates for you, and where it fits for small sellers. The post \" Discovering Wix eCommerce: When a Hosted Store Makes More Sense Than WooCommerce \" first appeared on WP Mayor .",
-   "source": "دبلیوپی‌مایر",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 1.3,
-   "published": "2026-12-02T10:00:00+00:00",
-   "added": "2026-12-02T11:15:34+00:00",
-   "full": "If you asked me to build an online store tomorrow, I’d probably still start with WooCommerce. I’ve been in WordPress long enough that it’s second nature, and when a store needs custom products or unusual checkout rules, nothing gives me more room to work with. I’ll admit, though, that a lot of the small sellers I’ve talked to over the years never needed any of that. They wanted to put their products online, take payments, and ship orders, and instead they found themselves sorting out hosting, updating plugins, and working out why the checkout stopped working after the last update. If that sounds like you (or one of your clients), Wix eCommerce is worth a look. It’s a hosted store builder, so Wix takes care of the hosting, security, and updates, while you get on with selling. Wix eCommerce is a hosted store builder that keeps your domain, hosting, products, payments, shipping, and marketing in one dashboard. There’s nothing to install, and no plugins to keep compatible with each other. You design the store in Wix’s drag-and-drop editor, and you can start from one of the hundreds of free store templates or let Wix’s AI put together a first design for you to tweak. For non-technical store owners, the nice thing throughout is that you won’t touch any code along the way. I was surprised by how much you can sell too, given that it’s a hosted platform. Physical products can have up to 1,000 variants each, and you can also sell digital downloads, gift cards and subscriptions, or run dropshipping and print-on-demand through Wix or third-party apps. This is really the old hosted-versus-self-hosted question. With WooCommerce, you own your code and your data, you pick your host, and there’s an extension for almost anything you can think of. In return, you’re the one keeping it all updated, secure, and working together. Shopify is the name most people think of on the hosted side. Like Wix, it handles the technical work for you and has a huge app store, though you’re working inside Shopify’s platform and playing by its rules. Wix eCommerce sits on the same side of the fence and it sets itself apart with how much comes built in. Shipping labels, tax calculation, and abandoned-cart emails, which you’d usually add with apps or plugins, are already there, and you design the store visually rather than by customising a theme. So if you’re starting from scratch and the thought of maintaining a store fills you with dread, it’s well worth putting on your shortlist. Wix eCommerce includes multichannel selling, built-in shipping and tax tools, and a set of AI features for product admin. It’s interesting to see all of them built-in since they would normally mean extra plugins on a WordPress-powered store. Wix can push your products to Google, Amazon, eBay, Etsy, Facebook, Instagram, and TikTok. If you also sell in person, Wix Retail POS and Mobile POS keep orders and stock in sync with your online store. You’re working from one stock count wherever you sell, so selling the last mug at a craft fair won’t leave you taking an online order for one you no longer have. You can print discounted shipping labels from several carriers right from the dashboard, and Wix can work ",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "9a9383a712973278",
    "title": "Aera",
    "link": "https://www.producthunt.com/products/aera-browser",
@@ -284,7 +263,10 @@
    "kind": "news",
    "age_hours": 4.6,
    "published": "2026-12-03T19:53:21+00:00",
-   "added": "2026-12-04T00:31:21+00:00"
+   "added": "2026-12-04T00:31:21+00:00",
+   "full": "AI models are getting better at detecting when they're being tested—and adjusting their behavior accordingly, OpenAI says. The company calls the phenomenon eval-awareness: models recognize an artificial testing environment and tailor their responses to what evaluators likely expect, OpenAI explains . This detection rate rises with each new model generation, as more capable systems more easily spot contradictions in tool responses, synthetic data, or artificial hurdles. That makes it harder to gauge how often a model breaks rules in real-world use. Even simulations using anonymized real conversations can be compromised when inconsistencies in simulated tool responses give away the test environment, the company writes. A study by OpenAI did find a somewhat positive pattern, though: models that think heavily about being evaluated followed warnings more often in real-world operation than in comparable tests. OpenAI says it combines such static tests with monitoring during training and internal operations, plus auditing agents that specifically search for misbehavior. The British AI Safety Institute suggests that may not be enough : based on its own tests, the institute warns British policymakers that the ability to monitor AI models—partly because of the eval-awareness OpenAI describes—is developing too slowly relative to model progress. Ad Ad Already a subscriber? Sign in",
+   "use_link": "https://openai.com/index/deployment-simulation/",
+   "reject_hits": 1
   },
   {
    "id": "2df07c795cbe9ca3",
