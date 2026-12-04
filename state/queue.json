@@ -282,24 +282,6 @@
    "age_hours": 5.2,
    "published": "2026-12-03T19:21:05+00:00",
    "added": "2026-12-04T00:31:21+00:00"
-  },
-  {
-   "id": "c8cac8eabcaf0554",
-   "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-   "link": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor",
-   "site": "",
-   "desc": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it's the smartest model under 150 billion parameters and costs $0.55 per task, about 6 times less than Qwen3.8-27B. The weights run locally on Ollama, vLLM, and SGLang. The article Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.7,
-   "published": "2026-12-04T10:17:36+00:00",
-   "added": "2026-12-04T11:00:57+00:00",
-   "full": "Qwen has released Qwen4-35B-A3B, an open AI model for longer agent tasks. The language model with image processing shares its architecture with the flagship Qwen4-Max but activates only 3 billion of its 35 billion parameters. According to Qwen , it handles inputs of up to 1 million tokens with lower memory requirements and solves tasks in fewer intermediate steps—for example, in frontend, 3D, and game development. Users can control reasoning effort in stages or turn it off entirely. According to Artificial Analysis , Qwen4-35B-A3B scores 25 points on the Intelligence Index, making it the most powerful model among those with 150 billion parameters. Models of comparable size, such as Inkling 2 Mini, Nanbeige4.3-33B, and Qwen3.8-27B, each score 20 points. At $0.55 per task, it's roughly 6x cheaper than Qwen3.8-27B ($3.53). The weights are released under the Apache 2.0 license and run locally via Ollama , vLLM , and SGLang ; an API is available through Qwen Cloud . Ad Ad Already a subscriber? Sign in",
-   "use_link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "held": true
   }
  ]
 }
