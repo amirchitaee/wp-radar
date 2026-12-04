@@ -261,7 +261,8 @@
    "added": "2026-12-04T12:15:35+00:00",
    "full": "Meta is blocking unlabeled, realistic AI content on Instagram from recommendations and expanding its labeling requirement to photorealistic images. Previously, the rule only applied to video and audio. The move is a response to AI influencers and misinformation that are becoming harder to spot. Lightly edited content or cartoons don't need a label, according to Meta. Creators have to label their own posts. If the label is missing, Instagram limits the post's reach. Repeat offenders get their entire profile and all its content cut from recommendations. On Facebook, Meta is also replacing the \"AI creator\" tag with \"AI-generated Page\" and throttling the reach of unlabeled pages that feature AI-generated people. To detect AI content, Meta uses technical standards like C2PA and IPTC, provenance and metadata information embedded in the files themselves. Instagram can mislabel real photos as AI-generated or miss actual AI content . Meta acknowledges the technology is error-prone and says Instagram and the Edits app will soon warn creators in advance when the system picks up AI signals. Ad Ad Already a subscriber? Sign in",
    "use_link": "",
-   "held": true
+   "posted": true,
+   "msg_id": 259
   },
   {
    "id": "9ec6c79df9c55ad0",
