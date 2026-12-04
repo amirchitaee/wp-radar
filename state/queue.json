@@ -233,7 +233,7 @@
    "age_hours": 20.2,
    "published": "2026-12-02T19:48:26-08:00",
    "added": "2026-12-04T00:00:52+00:00",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "d3dbdf29272253ab",
@@ -251,7 +251,7 @@
    "added": "2026-12-04T00:00:52+00:00",
    "full": "2nd December 2026 - Link Blog Datasette Charts: Datasette Advent Day 2 . Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. This is a link post by Simon Willison, posted on 2nd December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "10f701649ddc87f1",
