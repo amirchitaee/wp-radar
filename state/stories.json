@@ -168,21 +168,6 @@
    "cves": []
   },
   {
-   "t": "2026-11-30T17:45:29+00:00",
-   "id": "2f450e98464fb386",
-   "title": "Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
-   "kind": "news",
-   "link": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work",
-   "ents": [
-    "ai",
-    "amazon",
-    "december"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-11-30T21:01:08+00:00",
    "id": "5a18ed0f81922f08",
    "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
@@ -615,6 +600,23 @@
     "win"
    ],
    "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-04T19:31:07+00:00",
+   "id": "51958354d27159fe",
+   "title": "What’s New in WordPress 7.2: Improved editor, new design tools, new APIs, and more developer updates",
+   "kind": "news",
+   "link": "https://kinsta.com/blog/wordpress-7-2",
+   "ents": [
+    "apis",
+    "improved",
+    "wordpress"
+   ],
+   "vers": [
+    "7.2"
+   ],
    "cves": [],
    "types": []
   }
