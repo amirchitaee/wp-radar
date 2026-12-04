@@ -569,6 +569,22 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-04T11:30:56+00:00",
+   "id": "15682ecae8941a51",
+   "title": "Website Inspiration: Gaspard Courrier",
+   "kind": "showcase",
+   "link": "https://onepagelove.com/gaspard-courrier",
+   "ents": [
+    "courrier",
+    "gaspard",
+    "inspiration",
+    "website"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
