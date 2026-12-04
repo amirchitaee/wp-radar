@@ -553,6 +553,22 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-04T11:01:08+00:00",
+   "id": "c8cac8eabcaf0554",
+   "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+   "kind": "news",
+   "link": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor",
+   "ents": [
+    "alibaba",
+    "qwen"
+   ],
+   "vers": [
+    "0.55"
+   ],
+   "cves": [],
+   "types": []
   }
  ]
 }
