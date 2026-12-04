@@ -83,24 +83,6 @@
    "skip_permanent": true
   },
   {
-   "id": "b167f8e7b13001d3",
-   "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
-   "link": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate",
-   "site": "",
-   "desc": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up unprompted when the camera view changes. It ranks fourth on the Tau-Voice 2.0 customer service benchmark, according to Artificial Analysis. The article Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 4.3,
-   "published": "2026-12-02T19:43:05+00:00",
-   "added": "2026-12-03T00:01:05+00:00",
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "9a9383a712973278",
    "title": "Aera",
    "link": "https://www.producthunt.com/products/aera-browser",
@@ -280,24 +262,6 @@
    "age_hours": 2.7,
    "published": "2026-12-04T12:21:26+00:00",
    "added": "2026-12-04T15:00:58+00:00"
-  },
-  {
-   "id": "51958354d27159fe",
-   "title": "What’s New in WordPress 7.2: Improved editor, new design tools, new APIs, and more developer updates",
-   "link": "https://kinsta.com/blog/wordpress-7-2",
-   "site": "",
-   "desc": "Following the significant innovations of WordPress 7.0 and 7.1, WordPress 7.2 expands on that foundation with a broad range of improvements and new features. This release ...",
-   "source": "کینستا",
-   "lang": "en",
-   "tier": 2,
-   "group": "",
-   "kind": "news",
-   "age_hours": 2.0,
-   "published": "2026-12-04T17:28:36+00:00",
-   "added": "2026-12-04T19:30:40+00:00",
-   "full": "Following the significant innovations of WordPress 7.0 and 7.1 , WordPress 7.2 expands on that foundation with a broad range of improvements and new features. This release brings a more refined editing experience, enhanced design and responsive controls, expanded client-side media processing, a more modern WordPress admin, new APIs, and developer tools. It also introduces Ipsum, the new default theme, which we’ve already covered in a dedicated article . Let’s take a closer look at the key highlights of WordPress 7.2. First introduced in WordPress 7.1 , client-side media processing has undergone several updates to make image upload and processing more efficient . These improvements range from extending client-side image processing to additional screens and cross-origin isolation to animated sub-sizes for GIF and WebP images, as well as auto-attaching images to posts from the block editor. Let’s take a closer look. WordPress 7.1 introduced client-side image processing only in the block editor. If you tried uploading a media file from the Media Library grid view, the operation was still processed server-side. Starting in WordPress 7.2, image uploads now happen client-side in supported browsers when performed from the Media Library grid view, the Add New Media File screen, and the media modal, such as the one used in the Featured Image panel or via the Image block’s Media Library button. With this update, the UI remains unchanged: progress bars, previews, notices, and error messages behave identically from the user’s perspective. However, messages originating from the processing pipeline and the warnings shown when navigating away from the page during an upload have been updated. This change also extends cross-origin isolation to load-upload.php and load-media-new.php . Image processing still occurs server-side in a few specific scenarios: A useful improvement involves animated images, such as animated GIFs and WebPs. Before WordPress 7.2, generated sub-sizes of animated images lost their animation when resized because of limitations in the server-side image-processing libraries used by WordPress: GD and Imagick. Client-side media processing changes this behavior because, in the browser, each frame can be processed independently of the host, meaning “the cost is paid once, by the uploader, rather than on the server.” If an animation is too large to be decoded in the browser, the pipeline generates a static image of the first frame rather than aborting the upload. When uploads fall back to server-side processing, sub-sizes of animated images still lose their animation as before. Another noteworthy update relates to how images are attached to posts on save/publish in the block editor. Before WordPress 7.2, images were only attached to a post when uploaded directly from the block editor, whereas selecting them from the Media Library left them unattached. Now, images selected from the Media Library are also attached to the post or page upon a successful manual save or publish. This change applies exclusively to the Image and Gallery blocks. Exceptions include: This update also introduces several new features for plugin and theme developers. Check the",
-   "use_link": "https://developer.wordpress.org/reference/functions/wp_register_icon/",
-   "held": true
   }
  ]
 }
