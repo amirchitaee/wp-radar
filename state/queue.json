@@ -312,6 +312,22 @@
    "age_hours": 5.2,
    "published": "2026-12-03T19:21:05+00:00",
    "added": "2026-12-04T00:31:21+00:00"
+  },
+  {
+   "id": "762878c732907a21",
+   "title": "WordPress MCP Is Now Free on Every WordPress.com Plan",
+   "link": "https://wordpress.com/blog/2026/12/04/free-wordpress-mcp",
+   "site": "",
+   "desc": "Keep working on your site with the AI you already use. The connection is free on every WordPress.com plan.",
+   "source": "وردپرس دات کام",
+   "lang": "en",
+   "tier": 2,
+   "group": "",
+   "kind": "news",
+   "age_hours": 1.2,
+   "published": "2026-12-04T00:01:00+00:00",
+   "added": "2026-12-04T01:15:31+00:00",
+   "held": true
   }
  ]
 }
