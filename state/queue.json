@@ -53,27 +53,6 @@
    "reject_hits": 1
   },
   {
-   "id": "58edbbef3d64fbb0",
-   "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
-   "link": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman",
-   "site": "",
-   "desc": "Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weakens its safety commitments. In an open letter to his former colleagues, he urges the two labs to talk directly instead of sparring in public. The article Former employee accuses Anthropic of needing OpenAI as a boogeyman appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 3.6,
-   "published": "2026-12-03T20:52:29+00:00",
-   "added": "2026-12-04T00:31:21+00:00",
-   "full": "Easy Perspectives Terms Own question It's fashionable to criticize the AI lab you used to work for. The latest critic is Shaya Zarkesh, who argues that Anthropic needs OpenAI as a boogeyman . Zarkesh led Anthropic's research infrastructure team until about three months ago. In an open letter to his former colleagues, he questions how much of the company's case for moving faster still rests on the safety concerns that led Dario Amodei and others to leave OpenAI and start Anthropic. \"A large part of Anthropic's justification for pushing the frontier is that it doesn't trust other parties to lead the race,\" he writes. \"I worry that this creates an institutional incentive to maintain a pessimistic view of its competitors' intentions – especially those of Sam and OpenAI.\" The more Anthropic trusts OpenAI to act responsibly, the harder it becomes to argue that safety depends on Anthropic staying ahead. Ad Zarkesh gives Anthropic credit for safety measures it took on its own, including bringing in external auditors and delaying a training run . His broader criticism is that Anthropic has helped intensify the very competition that puts its safety commitments under pressure. Ad OpenAI has faced accusations of sacrificing safety for speed , sometimes with dramatic consequences . Even so, Zarkesh sees its decision to release internal research data as a good-faith step toward setting shared limits. He faults Amodei for giving the move just one sentence in his latest essay : \"We applaud the release of a perplexity-based measure by OpenAI as one step towards a capabilities yardstick.\" Zarkesh has a similar criticism of OpenAI, which he says ignored Anthropic’s proposals in a recent paper . He wants the two labs to talk directly instead of sparring in public. Ad Zarkesh’s critique echoes one Jacob Coxon made in September 2026 after leaving Anthropic. Coxon, who worked on pretraining at both Anthropic and OpenAI, accused Anthropic of taking an arrogant gamble . In his account, Anthropic’s researchers recognize the risks the AI race poses to civilization but believe their company has to win because no rival will act responsibly. Already a subscriber? Sign in",
-   "use_link": "https://openai.com/index/perplexity-and-intelligence/",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "5f7e4623a482e936",
    "title": "datasette-graphql 3.1a0",
    "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql",
