@@ -43,19 +43,6 @@
    "cves": []
   },
   {
-   "t": "2026-11-20T14:30:40+00:00",
-   "id": "9d72523cd536df1f",
-   "title": "CodeDesign v3",
-   "kind": "tools",
-   "link": "https://www.producthunt.com/products/codedesign",
-   "ents": [
-    "codedesign"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-11-22T21:30:52+00:00",
    "id": "b37093cc9fffb655",
    "title": "Website Inspiration: Damián Panes",
@@ -121,28 +108,6 @@
    "cves": []
   },
   {
-   "t": "2026-11-27T14:46:28+00:00",
-   "id": "0e426df10651502a",
-   "title": "Critical WP Rocket RCE (CVE-2026-125812) Under Active Attack",
-   "kind": "security",
-   "link": "https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack",
-   "ents": [
-    "active",
-    "attack",
-    "cve-2026-125812",
-    "rce",
-    "rocket",
-    "wp"
-   ],
-   "vers": [],
-   "cves": [
-    "CVE-2026-125812"
-   ],
-   "types": [
-    "rce"
-   ]
-  },
-  {
    "t": "2026-11-29T02:45:42+00:00",
    "id": "71c7aad5f1d4cec4",
    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
@@ -156,7 +121,7 @@
    "cves": []
   },
   {
-   "t": "2026-12-01T15:01:14+00:00",
+   "t": "2026-12-01T15:15:28+00:00",
    "id": "0489663c74d11165",
    "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
    "kind": "news",
@@ -165,7 +130,8 @@
     "codex"
    ],
    "vers": [],
-   "cves": []
+   "cves": [],
+   "types": []
   },
   {
    "t": "2026-12-01T15:30:55+00:00",
