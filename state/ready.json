@@ -1,3 +1,18 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "34ee8feea1cf7c32",
+   "at": "2026-12-05T13:16:24+00:00",
+   "kind": "news",
+   "label": "آپدیت",
+   "text": "<b>🔄 آپدیت: مدل چینی ⁦M4⁩ با هزینه کمتر از نصف، رقیب ⁦Kimi⁩ را در بنچمارک‌ها دنبال می‌کند</b>\n\nشرکت چینی ⁦Minimax⁩ مدل ⁦M4⁩ را برای متن و تصویر منتشر کرده که در بنچمارک‌ها با ⁦Kimi K3.1 Pro⁩ برابری می‌کند، ولی هزینه هر کار با آن کمتر از نصف است. برای کسی که با هوش مصنوعی متن و تصویر می‌سازد، یعنی هزینهٔ تولید محتوا به‌طور محسوسی پایین می‌آید.\n\n<blockquote expandable>مدل ⁦M4⁩ از نوع ⁦mixture-of-experts⁩ است با ۲.۷۴ تریلیون پارامتر که ۶۶ میلیاردش فعال است.\nپنجرهٔ متن (⁦context window⁩) آن یک میلیون توکن است.\nهزینهٔ هر کار با ⁦M4⁩ حدود ۱.۷۴ دلار است، در حالی که با ⁦Kimi K3.1 Pro⁩ حدود ۳.۶۸ دلار.\nنسخهٔ ⁦open source⁩ (⁦open weights⁩) آن تا چند هفتهٔ دیگر روی ⁦GitHub⁩ می‌آید.\nهزینه هر کار: ۱.۷۴ دلار</blockquote>\n\nاطلاعات بیشتر دربارهٔ این موضوع را از <a href=\"https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half\">منبع</a> بخوانید.\n\n<i>۱۴ آذر ۱۴۰۵ · ۱۶:۴۰</i>\n\n#آپدیت #هوش_مصنوعی",
+   "score": 66.5,
+   "title": "مدل چینی M4 با هزینه کمتر از نصف، رقیب Kimi را در بنچمارک‌ها دنبال می‌کند",
+   "summary": "شرکت چینی Minimax مدل M4 را برای متن و تصویر منتشر کرده که در بنچمارک‌ها با Kimi K3.1 Pro برابری می‌کند، ولی هزینه هر کار با آن کمتر از نصف است. برای کسی که با هوش مصنوعی متن و تصویر می‌سازد، یعنی هزینهٔ تولید محتوا به‌طور محسوسی پایین می‌آید.",
+   "link": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half",
+   "source": "دیکودر",
+   "group": "ai",
+   "photo": ""
+  }
+ ]
 }

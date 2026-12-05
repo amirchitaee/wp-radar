@@ -610,6 +610,27 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-05T13:16:24+00:00",
+   "id": "34ee8feea1cf7c32",
+   "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+   "kind": "news",
+   "link": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half",
+   "ents": [
+    "ai",
+    "chinese",
+    "k3.1",
+    "kimi",
+    "m4",
+    "minimax",
+    "pro"
+   ],
+   "vers": [
+    "3.1"
+   ],
+   "cves": [],
+   "types": []
   }
  ]
 }
