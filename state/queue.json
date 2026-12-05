@@ -32,7 +32,7 @@
    "added": "2026-12-04T12:15:35+00:00",
    "channel_skip": true,
    "skip_why": "خارج از مخاطب",
-   "skip_until": "2026-12-05T21:00:58+00:00"
+   "skip_until": "2026-12-06T09:30:52+00:00"
   },
   {
    "id": "2a15ba2b7cf3d577",
@@ -185,7 +185,7 @@
    "added": "2026-12-05T14:30:42+00:00",
    "full": "After training its AI models on millions of artists' data without consent, Google is now siding with human musicians. YouTube will exclude \"fully AI\" songs from music subscription payouts, directing more money to human artists. \"Fully AI,\" however, is a fairly vague term—either Google won't enforce the rule strictly, or it will spark debate. Universal Music Group welcomes the move, calling it an important step. \"Artists and songwriters are why fans stream music, why they subscribe and why they stay,\" says Chief Digital Officer Michael Nash. YouTube is also launching a tool that automatically scans the platform for AI content mimicking the singing voices of participating artists. Previously, this kind of detection was only available for faces. When a match is found, affected artists can request a takedown or leave the video online. The company is also pushing down low-quality AI tracks in recommendations on YouTube and YouTube Music and labeling songs made significantly with AI . Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   }
  ]
 }
