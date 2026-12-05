@@ -43,18 +43,6 @@
    "cves": []
   },
   {
-   "t": "2026-11-20T00:01:13+00:00",
-   "id": "9d72523cd536df1f",
-   "title": "CodeDesign v3",
-   "kind": "tools",
-   "link": "https://www.producthunt.com/products/codedesign",
-   "ents": [
-    "codedesign"
-   ],
-   "vers": [],
-   "cves": []
-  },
-  {
    "t": "2026-11-20T09:31:28+00:00",
    "id": "234a2f00022bbf61",
    "title": "Nova by Vybe",
@@ -66,6 +54,19 @@
    ],
    "vers": [],
    "cves": []
+  },
+  {
+   "t": "2026-11-20T14:30:40+00:00",
+   "id": "9d72523cd536df1f",
+   "title": "CodeDesign v3",
+   "kind": "tools",
+   "link": "https://www.producthunt.com/products/codedesign",
+   "ents": [
+    "codedesign"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   },
   {
    "t": "2026-11-22T21:30:52+00:00",
