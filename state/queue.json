@@ -167,27 +167,6 @@
    "skip_permanent": true
   },
   {
-   "id": "7aaa01b7ce87d011",
-   "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
-   "link": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems",
-   "site": "",
-   "desc": "The NSA, CISA, and ONCD warn that AI models pose new risks to current encryption, with US companies reporting their latest systems can solve the complex math underpinning cryptography. The agencies see no immediate threat but are pushing for a rapid shift to post-quantum cryptography, noting that adversaries are already harvesting encrypted data for later decryption. The article NSA, CISA, and ONCD warn of AI risks to current encryption systems appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.7,
-   "published": "2026-12-03T10:02:11+00:00",
-   "added": "2026-12-03T10:45:33+00:00",
-   "full": "The US agencies NSA, CISA, and ONCD are warning that AI models pose new security risks to current encryption systems. US companies have reported to the government that their latest systems can solve the extremely complex mathematical problems underpinning cryptography. A joint statement says there's no immediate, widespread threat, but the NSA is separately calling for an accelerated transition to post-quantum cryptography (PQC) for national security systems, noting that adversaries are already collecting encrypted data for later decryption. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle explicitly back the guidance in a joint statement and pledge support for a rapid shift to the new PQC standards. According to The Record, the warning follows reports from Anthropic, though a direct link is unclear. One of the company's models found theoretical weaknesses in HAWK, an undeployed PQC signature candidate under review by the US standards agency. Anthropic says the findings have no impact on production systems and affect neither other PQC candidates nor the established encryption that secures the internet today. Security experts also downplay the threat given the lack of quantum computers, while the NSA advises a swift transition to avoid costly hardware replacements. Ad Ad Already a subscriber? Sign in",
-   "use_link": "",
-   "reject_hits": 1,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "5f7e4623a482e936",
    "title": "datasette-graphql 3.1a0",
    "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql",
@@ -236,7 +215,10 @@
    "kind": "news",
    "age_hours": 5.3,
    "published": "2026-12-04T19:11:44+00:00",
-   "added": "2026-12-05T00:30:46+00:00"
+   "added": "2026-12-05T00:30:46+00:00",
+   "full": "Billionaires primarily back AI for high-risk future projects. Global billionaire wealth rose nearly 25 percent to a record $19.7 trillion, according to the UBS Billionaire Ambitions Report 2026 . The billionaire population grew 13 percent to 3,302, exceeding 3,000 for the first time. UBS's report draws on a PwC analysis of 47 markets and a survey of 111 UBS billionaire clients. The 440 \"moonshot\" billionaires hold $5.6 trillion, or 28.4 percent of total billionaire wealth, and commit substantial money and time to ambitious, highly uncertain ventures. Their wealth has grown an average of 19.3 percent annually since 2020, more than twice the rate for billionaires overall. Nearly 40 percent of their capital targets AI, followed by climate and energy technology. The US accounts for nearly two-thirds of this moonshot wealth. Nearly three-quarters of respondents plan to invest more in these projects over the next 15 years. They see AI as the biggest driver of wealth creation and positive social change, followed by intelligent automation and robotics, then longevity and biotechnology. Their top concern is that new technologies could quickly become obsolete. Ad Over the next 12 months, respondents plan to increase allocations mainly to developed-market equities, followed by emerging-market equities and infrastructure. North America offers the best return opportunities for that period, according to 78 percent of respondents. Asian respondents show the strongest interest in gold. Those in Europe, the Middle East, and Africa favor hedge funds, while investors in the Americas lean toward direct equity stakes and infrastructure. Ad Already a subscriber? Sign in",
+   "use_link": "",
+   "reject_hits": 1
   },
   {
    "id": "1c7ba3f6968afe79",

@@ -170,22 +170,6 @@
    "cves": []
   },
   {
-   "t": "2026-12-01T10:30:37+00:00",
-   "id": "29ed8c8ea6448ae0",
-   "title": "WP Statistics 14.17.2",
-   "kind": "news",
-   "link": "https://wordpress.org/plugins/wp-statistics/",
-   "ents": [
-    "statistics",
-    "wp"
-   ],
-   "vers": [
-    "14.17.2"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-01T11:31:06+00:00",
    "id": "95ca7565460646d3",
    "title": "Discover LovedByAI: Get Your WordPress Site Read, Cited, and Recommended by AI Assistants",
