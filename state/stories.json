@@ -121,23 +121,10 @@
    "cves": []
   },
   {
-   "t": "2026-12-01T15:15:28+00:00",
-   "id": "0489663c74d11165",
-   "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
-   "kind": "news",
-   "link": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously",
-   "ents": [
-    "codex"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-01T15:30:55+00:00",
    "id": "ce6b0e4dd120da97",
    "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-   "kind": "news",
+   "kind": "security",
    "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
    "ents": [
     "allowing",
@@ -152,8 +139,9 @@
     "wp"
    ],
    "vers": [],
-   "cves": [
-    "CVE-2026-125812"
+   "cves": [],
+   "types": [
+    "rce"
    ]
   },
   {
