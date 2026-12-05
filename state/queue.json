@@ -107,27 +107,6 @@
    "added": "2026-12-04T00:31:21+00:00"
   },
   {
-   "id": "4a943c31a1d1689b",
-   "title": "translate3d()",
-   "link": "https://css-tricks.com/almanac/functions/t/translate3d",
-   "site": "",
-   "desc": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes. translate3d() originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
-   "source": "سی‌اس‌اس تریکس",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.6,
-   "published": "2026-12-03T16:26:16+00:00",
-   "added": "2026-12-03T17:00:52+00:00",
-   "full": "3d animation animation-delay",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "5f7e4623a482e936",
    "title": "datasette-graphql 3.1a0",
    "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql",
