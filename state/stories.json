@@ -156,26 +156,6 @@
    "cves": []
   },
   {
-   "t": "2026-12-01T11:45:28+00:00",
-   "id": "95ca7565460646d3",
-   "title": "Discover LovedByAI: Get Your WordPress Site Read, Cited, and Recommended by AI Assistants",
-   "kind": "news",
-   "link": "https://wpmayor.com/discover-lovedbyai",
-   "ents": [
-    "ai",
-    "assistants",
-    "cited",
-    "discover",
-    "lovedbyai",
-    "read",
-    "recommended",
-    "wordpress"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-01T15:01:14+00:00",
    "id": "0489663c74d11165",
    "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
@@ -608,6 +588,26 @@
     "search"
    ],
    "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-05T12:01:44+00:00",
+   "id": "1c7ba3f6968afe79",
+   "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+   "kind": "news",
+   "link": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015",
+   "ents": [
+    "black",
+    "flux",
+    "forest",
+    "image",
+    "labs"
+   ],
+   "vers": [
+    "0.015",
+    "3.1"
+   ],
    "cves": [],
    "types": []
   }
