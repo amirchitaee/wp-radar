@@ -570,6 +570,24 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-05T22:15:45+00:00",
+   "id": "532dbb82caf9f234",
+   "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+   "kind": "news",
+   "link": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model",
+   "ents": [
+    "alibaba",
+    "face",
+    "hugging",
+    "qwen3.8-27b"
+   ],
+   "vers": [
+    "3.8"
+   ],
+   "cves": [],
+   "types": []
   }
  ]
 }
