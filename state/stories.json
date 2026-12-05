@@ -145,23 +145,7 @@
    ]
   },
   {
-   "t": "2026-12-01T16:30:38+00:00",
-   "id": "4cb3c7d32e890c14",
-   "title": "WordPress 7.2 Release Candidate 4",
-   "kind": "news",
-   "link": "https://wordpress.org/news/2026/12/wordpress-7-2-release-candidate-4",
-   "ents": [
-    "candidate",
-    "wordpress"
-   ],
-   "vers": [
-    "7.2"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
-   "t": "2026-12-01T20:01:06+00:00",
+   "t": "2026-12-02T04:30:45+00:00",
    "id": "ff1f44fa25b5fd5c",
    "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
    "kind": "news",
