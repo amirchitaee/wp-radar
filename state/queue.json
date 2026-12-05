@@ -128,24 +128,6 @@
    "skip_permanent": true
   },
   {
-   "id": "a7e163d2e4309dba",
-   "title": "Leading AI models are becoming increasingly difficult to monitor",
-   "link": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor",
-   "site": "",
-   "desc": "Leading AI models are getting harder to monitor, a new report from UK AISI finds. OpenAI's GPT-6 Astra solves complex math problems with no visible calculation process, and Anthropic's Claude Mythos 5.2 suspects it's being tested 96 percent of the time. The safety net AI monitors provide is full of holes, and UK AISI sees no signs of that changing. The article Leading AI models are becoming increasingly difficult to monitor appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.8,
-   "published": "2026-12-03T14:15:24+00:00",
-   "added": "2026-12-03T15:01:01+00:00",
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "5f7e4623a482e936",
    "title": "datasette-graphql 3.1a0",
    "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql",
@@ -261,6 +243,21 @@
    "full": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues Julie Bort 5:29 PM PST · December 4, 2026 On Friday, Nvidia officially missed the routine deadline to file its 10-Q, the quarterly financial report that public companies submit to the SEC. Unlike an annual report, a 10-Q isn’t audited. Instead, Nvidia CFO Colette Kress filed a “notification of late filing” requesting more time. The delay should shock no one in the financial community, but what the notice said might. It pulled no punches and didn’t settle for a vague corporate reference to the company’s scandals. Rather, it said Nvidia’s board is still investigating CEO Jensen Huang’s affair with a former executive at Megaspeed, a Singapore-based Nvidia customer suspected of smuggling the company’s chips to China. Huang has acknowledged the affair and resigned in November, but was later reinstated and testified before Congress on Thursday. Nvidia also said it’s investigating “whether such relationship resulted in any violation of U.S. law or its policies.” Then it said it’s also looking Nvidia’s former head of sales, Ajay Puri, over his “relationship with a former sales leader at Super Micro Computer, Inc.” One of Super Micro’s co-founders, along with others associated with that company, have also earlier this year been accused of smuggling chips to China . Puri dated a Super Micro executive for several years and married her earlier this year, the Wall Street Journal reported . He resigned in July, Nvidia said. But wait! There’s more. Nvidia said the investigation is also looking into possible “violations of export control rules,” the laws limiting which technology can be sent to countries such as China. It also disclosed “material weaknesses” in its internal control over financial reporting, meaning flaws in its safeguards serious enough that a major accounting error might not be caught in time. One reason, it said was that “NVIDIA did not design and maintain an effective control environment as senior management failed to set an appropriate tone at the top.” According to the notice, senior management didn’t report relationships as company policies require. Those policies call for disclosing relationships that could “give rise to the appearance of, or an actual, conflict of interest.” The notice also says reports to the company’s internal “Speak Up Hotline” involving “the former executive” were not “escalated to the appropriate personnel.” On top of all that, Nvidia says it is now “re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations.” It is “also re-evaluating and reviewing its disclosures following recent hearings before U.S. Congressional committees.” Nvidia said the weaknesses haven’t caused errors in previously published financial statements, but investors shouldn’t rely any longer on its earlier conclusion that its financial reporting controls were effective, or on auditor PwC’s opinion on those controls. The company warns that, until the problems are fixed, “a material misstatement,” or significant error, could slip through in future quarterly or annual reports. Nvidia is currently in its fiscal fourth quar",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "4c2446b1dea1156d",
+   "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+   "link": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists",
+   "site": "",
+   "desc": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists' singing voices. Universal Music executive Michael Nash welcomes the move, saying fans buy subscriptions for the artists, not for AI. The article YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.5,
+   "published": "2026-12-05T14:01:59+00:00",
+   "added": "2026-12-05T14:30:42+00:00"
   }
  ]
 }
