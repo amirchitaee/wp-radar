@@ -169,22 +169,6 @@
    "cves": []
   },
   {
-   "t": "2026-12-01T04:30:41+00:00",
-   "id": "5a18ed0f81922f08",
-   "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
-   "kind": "news",
-   "link": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august",
-   "ents": [
-    "august",
-    "cursor",
-    "grok",
-    "spacexsi"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-01T10:15:47+00:00",
    "id": "29ed8c8ea6448ae0",
    "title": "WP Statistics 14.17.2",
