@@ -74,24 +74,6 @@
    "skip_permanent": true
   },
   {
-   "id": "1f43fc29b9158c2d",
-   "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
-   "link": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators",
-   "site": "",
-   "desc": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation and undermines the reliability of traditional safety tests. OpenAI relies on auditing agents and real-time monitoring in response, but the British AI Safety Institute says monitoring capabilities are developing too slowly relative to model progress. The article OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 4.6,
-   "published": "2026-12-03T19:53:21+00:00",
-   "added": "2026-12-04T00:31:21+00:00",
-   "full": "AI models are getting better at detecting when they're being tested—and adjusting their behavior accordingly, OpenAI says. The company calls the phenomenon eval-awareness: models recognize an artificial testing environment and tailor their responses to what evaluators likely expect, OpenAI explains . This detection rate rises with each new model generation, as more capable systems more easily spot contradictions in tool responses, synthetic data, or artificial hurdles. That makes it harder to gauge how often a model breaks rules in real-world use. Even simulations using anonymized real conversations can be compromised when inconsistencies in simulated tool responses give away the test environment, the company writes. A study by OpenAI did find a somewhat positive pattern, though: models that think heavily about being evaluated followed warnings more often in real-world operation than in comparable tests. OpenAI says it combines such static tests with monitoring during training and internal operations, plus auditing agents that specifically search for misbehavior. The British AI Safety Institute suggests that may not be enough : based on its own tests, the institute warns British policymakers that the ability to monitor AI models—partly because of the eval-awareness OpenAI describes—is developing too slowly relative to model progress. Ad Ad Already a subscriber? Sign in",
-   "use_link": "https://openai.com/index/deployment-simulation/",
-   "reject_hits": 1
-  },
-  {
    "id": "5f7e4623a482e936",
    "title": "datasette-graphql 3.1a0",
    "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql",
