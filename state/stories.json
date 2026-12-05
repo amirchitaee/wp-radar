@@ -43,20 +43,6 @@
    "cves": []
   },
   {
-   "t": "2026-11-20T10:45:27+00:00",
-   "id": "234a2f00022bbf61",
-   "title": "Nova by Vybe",
-   "kind": "tools",
-   "link": "https://www.producthunt.com/products/vybe-4",
-   "ents": [
-    "nova",
-    "vybe"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-11-20T14:30:40+00:00",
    "id": "9d72523cd536df1f",
    "title": "CodeDesign v3",
