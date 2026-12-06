@@ -139,7 +139,10 @@
    "kind": "news",
    "age_hours": 8.4,
    "published": "2026-12-05T16:07:52+00:00",
-   "added": "2026-12-06T00:30:43+00:00"
+   "added": "2026-12-06T00:30:43+00:00",
+   "full": "Easy Perspectives Terms Own question Key Points Chinese AI developers are increasingly trying to copy the capabilities of Google's Gemini 4 Carbon and Gemini 4 Neon models through distillation, according to The Information. Developers are turning to Google after Anthropic and OpenAI stepped up efforts to block distillation targeting Claude and GPT-6 Astra. Google DeepMind has spotted unusual access patterns, is blocking suspicious accounts, including enterprise ones, and is preparing more safeguards, the report says. Chinese AI developers are increasingly trying to copy the capabilities of Google’s new Gemini 4 Carbon and Gemini 4 Neon models through distillation. Distillation involves training one model on another model’s outputs . People familiar with the matter told The Information that developers are turning to Google after Anthropic and OpenAI cracked down on attempts to distill Claude and GPT-6 Astra. According to two people familiar with Google’s internal discussions, Google Deepmind recently spotted unusual access patterns and is now blocking suspicious accounts and preparing additional safeguards. Ad A Google spokesperson said Deepmind actively monitors for distillation attempts and will block even enterprise accounts when it finds evidence of such activity. Employees at Chinese AI companies told The Information that their efforts to distill Gemini have yielded little so far. Ad Anthropic says it cut the extraction of internal reasoning tokens from Claude by 90 to 99 percent and banned tens of thousands of accounts. Developers later turned to OpenAI, but extracting internal reasoning became harder after the company tightened protections in GPT-6.2 Astra and GPT-6.2 Sol . In automated internal tests, earlier prompts succeeded in extracting protected reasoning 0.2 percent of the time on GPT-6.2 Astra, down from 54 percent on GPT-6 Astra. OpenAI says it bans thousands to tens of thousands of accounts tied to coordinated campaigns each week. Google had already seen large-scale distillation attempts before Anthropic and OpenAI tightened their defenses. In a September report , Google’s Threat Intelligence Group said some coordinated campaigns against Gemini each involved more than 100 million prompts and relied on proxy infrastructure, compromised credentials, and fake accounts. In February, Google disclosed a campaign involving more than 100,000 prompts aimed at extracting Gemini’s internal reasoning steps. Ad The Information previously reported that US efforts to slow China’s progress toward catching up with leading US models are already having an effect . Alongside anti-distillation measures, the US is tightening controls on chip exports and remote access to data centers. Many projects are already facing delays as a result, according to the report. DeepSeek researchers estimated internally that without distillation, the gap with leading US models could widen to nine months, up from an estimated three to six months. Already a subscriber? Sign in",
+   "use_link": "",
+   "reject_hits": 1
   },
   {
    "id": "da5cdb30a0974308",
@@ -268,6 +271,46 @@
    "added": "2026-12-06T20:30:36+00:00",
    "full": "Afterglow is a personal art project that transforms travel photos into light and color fields inspired by Rothko and Turrell. The site uses full-screen atmospheric gradients, tiny peripheral typography, and click, hold, and hover interactions to reveal the source imagery. Visit Website Typefaces Menlo Category Experimental , Personal , Photography Style Fun , Gradients , Illustrative Color Colorful Features About Biography Hero Banner Abstract Art Designer Interactive Lighting Photographer San Francisco Serbia Travel Published 5 Dec 2026 Report an issue Sections on this page Hero Banner Biography Similar websites Once Again Experimental Daniel In Experimental Game Portfolio Rinat Seif Experimental Portfolio Ilnaz Khasanshin Experimental Portfolio Résumé JUNGLE Experimental Portfolio Petrillo.studio Experimental Portfolio View all websites → Website categories Portfolio Landing Page Digital Product Launching Soon App Service Our favorite websites, every two weeks Join thousands of designers reading the Love Letter. Unsubscribe anytime",
    "use_link": ""
+  },
+  {
+   "id": "a206d40d7722b0fa",
+   "title": "Autoptimize 3.1.18",
+   "link": "https://wordpress.org/plugins/autoptimize/",
+   "desc": "نسخهٔ 3.1.18 از Autoptimize منتشر شد. تغییرات این نسخه: improve CCSS file content fetching to ensure it also works in setups like e.g. Pantheon, hat tip to Corky for helping out! | improve CCSS rule & queue output | clean up unused parts of lazysizes | confirmed working with WordPress 7.2",
+   "source": "آپدیت افزونه",
+   "lang": "en",
+   "tier": 1,
+   "group": "wp",
+   "kind": "news",
+   "age_hours": 0.0,
+   "published": "2026-12-06T20:45:40+00:00",
+   "added": "2026-12-06T20:45:40+00:00",
+   "plugin": {
+    "name": "Autoptimize",
+    "version": "3.1.18",
+    "prev": "3.1.17",
+    "installs": 800000,
+    "updated": "2026-12-06"
+   },
+   "plugin_update": {
+    "name": "Autoptimize",
+    "slug": "autoptimize",
+    "version": "3.1.18",
+    "prev": "3.1.17",
+    "date": "3.1.18",
+    "changes": [
+     "improve CCSS file content fetching to ensure it also works in setups like e.g. Pantheon, hat tip to Corky for helping out!",
+     "improve CCSS rule & queue output",
+     "clean up unused parts of lazysizes",
+     "confirmed working with WordPress 7.2"
+    ],
+    "vuln": false,
+    "hardening": false,
+    "announce": ""
+   },
+   "full": "Autoptimize makes optimizing your site really easy. It can aggregate, minify and cache scripts and styles, injects CSS in the page head by default but can also inline critical CSS and defer the aggregated full CSS, moves and defers scripts to the footer and minifies HTML. You can optimize and lazy-load images (with support for WebP and AVIF formats), optimize Google Fonts, async non-aggregated JavaScript, remove WordPress core emoji cruft and more. As such it can improve your site’s performance even when already on HTTP/2! There is extensive API available to enable you to tailor Autoptimize to each and every site’s specific needs. If you think performance indeed is important, you should at least consider one of the many free page caching plugins (e.g. Speed Booster pack or KeyCDN’s Cache Enabler ) to complement Autoptimize or even consider Autoptimize Pro which not only has page caching but also image optimization, CDN, critical CSS and more! Autoptimize Pro Autoptimize Pro is a premium Power-Up , adding image optimization, CDN, page caching, automatic critical CSS rules and extra “booster” options, all in one handy subscription to make your site even faster! ! Premium Support We provide great Premium Support and Web Performance Optimization services with Accelera, check out our offering on https://accelerawp.com/ ! (Speed-surfing image under creative commons by LL Twistiti ) Just install from your WordPress “Plugins > Add New” screen and all will be well. Manual installation is very straightforward as well: It minifies all scripts and styles and configures your webserver to compresses them with good expires headers. JavaScript be default will be made non-render-blocking and CSS can be too by adding critical CSS. You can configure it to combine (aggregate) CSS & JS-files, in which case styles are moved to the page head, and scripts to the footer. It also minifies the HTML code and can also optimize images and Google Fonts, making your page really lightweight. HTTP/2 is a great step forward for sure, reducing the impact of multiple requests from the same server significantly by using the same connection to perform several concurrent requests and for that reason on new installations Autoptimize will not aggregate CSS and JS files any more. That being said, concatenation of CSS/ JS can still make a lot of sense , as described in this css-tricks.com article and this blogpost from one of the Ebay engineers . The conclusion; configure, test, reconfigure, retest, tweak and look what works best in your context. Maybe it’s just HTTP/2, maybe it’s HTTP/2 + aggregation and minification, maybe it’s HTTP/2 + minification (which AO can do as well, simply untick the “aggregate JS-files” and/ or “aggregate CSS-files” options). And Autoptimize can do a lot more then “just” optimizing your JS & CSS off course 😉 Although Autoptimize comes without any warranties, it will in general work flawlessly if you configure it correctly. See “Troubleshooting” below for info on how to configure in case of problems. If you want you can test Autoptimize on a new free dummy site, courtesy of tastewp.com . Starting from AO 2.1 WordPress core’s jquery.min.js is not optimized fo",
+   "use_link": "https://github.com/futtta/autoptimize",
+   "held": true
   }
  ]
 }
