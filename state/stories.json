@@ -161,21 +161,6 @@
    "types": []
   },
   {
-   "t": "2026-12-02T17:30:41+00:00",
-   "id": "3c5a75926a4d1739",
-   "title": "Wordfence 9.2.0",
-   "kind": "news",
-   "link": "https://wordpress.org/plugins/wordfence/",
-   "ents": [
-    "wordfence"
-   ],
-   "vers": [
-    "9.2.0"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-02T21:45:58+00:00",
    "id": "943ab3d436231c1c",
    "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
