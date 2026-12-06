@@ -160,7 +160,7 @@
    "added": "2026-12-06T00:30:43+00:00",
    "full": "Delivery service DoorDash has reported a security incident in which hackers used AI tools to access user data. The breach exposed contact details—names, email addresses, phone numbers, and delivery addresses—but not full payment or banking information or passwords, DoorDash said . DoorDash discovered the attack in November 2026, blocked the unauthorized access, and patched the vulnerability. The attackers had been probing the company's systems between October 22 and November 25. For a small number of delivery drivers, data on completed deliveries and referral bonuses was also compromised. DoorDash notified users in the US, Canada, Australia, and New Zealand, Bloomberg reported . The company's Deliveroo and Wolt brands were not affected. DoorDash declined to say how many customers were impacted, and the attackers' identity remains unknown. Ad The incident is another example of AI-powered tools being used as an attack method , a threat AI providers in particular have been warning about. DoorDash says it already uses AI to find vulnerabilities and plans to expand those efforts. The company advises users to watch for phishing attempts and never share their passwords. Ad Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "695a4739b28f9e4a",
