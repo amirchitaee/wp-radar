@@ -56,24 +56,6 @@
    "reject_hits": 2
   },
   {
-   "id": "532dbb82caf9f234",
-   "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
-   "link": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model",
-   "site": "",
-   "desc": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents created one in seven new repositories in September, and robotics dataset uploads are running at 15 times last year's pace. The article Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 7.3,
-   "published": "2026-12-04T17:12:56+00:00",
-   "added": "2026-12-05T00:30:46+00:00",
-   "full": "Easy Perspectives Terms Own question Key Points Open models now trail proprietary rivals by just two to five months on benchmarks. They're catching up fast in coding at a fraction of the cost, but still fall short on research tasks. Coding agents created one in seven new repositories in September, and robotics has climbed from 40th to second among Hugging Face's dataset categories since 2022. Nvidia chips trained over 40 percent of the platform's most-downloaded models. The chipmaker's planned $12.9 billion acquisition of Hugging Face is currently under antitrust review by the US Justice Department. Qwen3.8-27B drew more than 13,000 likes in its first month, a Hugging Face record. The platform's fall report puts open models two to five months behind proprietary systems on benchmarks and tracks a surge in coding agents and robotics data. Alibaba's Qwen3.8-27B has drawn nearly 19,000 likes since its August release, and three of Hugging Face's five most-liked models now come from China, according to its fall State of Open Source report . One model has stayed near the top for almost two years. Flux.1-dev , an image model from Freiburg-based Black Forest Labs, ranked first or second in all four snapshots in the report. Hugging Face credits updates and announcements such as Flux 3 with drawing fresh attention to the original repository, and only Qwen and Google models have more derivatives than those from Black Forest Labs. Nearly all Flux derivatives are adapters, small add-ons for customizing image styles. Ad On the independent DeepSWE software development benchmark , Z.ai's GLM-5.3 and Moonshot AI's Kimi K3 solve nearly as many tasks as Claude Fable 5 , and GLM-5.3 costs about 70 percent less per task. Ad Research is a different story. In October, Artificial Analysis added research tests that account for a quarter of its Intelligence Index score, and on those tests the best open models earn just over half as many points as Claude Opus 5.5 . Other estimates vary with the comparison. Earlier this year, Epoch AI found that Chinese models, nearly all of them open, trailed US models by seven months on average . In July, the UK AI Security Institute put the gap in cyber capabilities between open and frontier models at four to seven months , down from six to ten months in 2025. New US restrictions on Chinese AI developers could slow further gains. Ad Claude Code created the most repositories among coding agents in September, followed by Codex. Agents are also shaping what developers build, with agent tools and MCP servers now accounting for about a fifth of new Spaces, Hugging Face's small web apps, up from 3 percent in 2024. Together they make up the largest category of new Spaces. OpenRouter data shows that agent software such as OpenClaw and Hermes sends about a third of its requests to open models, with low-cost flash models from DeepSeek and Z.ai being the most popular choices. Ad Robotics rose from 40th among Hugging Face's dataset categories in 2022 to second in 2026, behind only text generation, and thousands of people now record data with their own robots. Ad Scientific data uploads grew as well. From January through November, researchers shar",
-   "use_link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-   "held": true
-  },
-  {
    "id": "d9a001803e72d3ce",
    "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
    "link": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china",

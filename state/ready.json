@@ -1,18 +1,3 @@
 {
- "items": [
-  {
-   "id": "532dbb82caf9f234",
-   "at": "2026-12-05T22:15:45+00:00",
-   "kind": "news",
-   "label": "خبر",
-   "text": "<b>📰 خبر: مدل ⁦open source⁩ علی‌بابا محبوب‌ترین مدل ⁦Hugging Face⁩ شد</b>\n\nمدل ⁦Qwen3.8-27B⁩ از علی‌بابا با نزدیک به ۱۹ هزار لایک، رکورد محبوبیت در ⁦Hugging Face⁩ را زد. گزارش پاییزی این پلتفرم می‌گوید مدل‌های ⁦open source⁩ حالا فقط دو تا پنج ماه از مدل‌های بسته عقب‌ترند.\n\n<blockquote expandable>سه مدل از پنج مدل محبوب ⁦Hugging Face⁩ از چین هستند.\nمدل‌های ⁦open source⁩ در کدنویسی با هزینه خیلی کمتر به مدل‌های بسته رسیده‌اند؛ مثلاً ⁦GLM-5.3⁩ حدود ۷۰ درصد ارزان‌تر از ⁦Claude Fable⁩ ۵ است.\nدر کارهای تحقیقاتی هنوز فاصله دارند و بهترین مدل‌های ⁦open source⁩ نصف امتیاز مدل‌های بسته را می‌گیرند.</blockquote>\n\nاطلاعات بیشتر دربارهٔ این موضوع را از <a href=\"https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model\">منبع</a> بخوانید.\n\n<i>۱۳ آذر ۱۴۰۵ · ۲۰:۴۲</i>\n\n#خبر #هوش_مصنوعی",
-   "score": 52.4,
-   "title": "مدل open source علی‌بابا محبوب‌ترین مدل Hugging Face شد",
-   "summary": "مدل Qwen3.8-27B از علی‌بابا با نزدیک به ۱۹ هزار لایک، رکورد محبوبیت در Hugging Face را زد. گزارش پاییزی این پلتفرم می‌گوید مدل‌های open source حالا فقط دو تا پنج ماه از مدل‌های بسته عقب‌ترند.",
-   "link": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model",
-   "source": "دیکودر",
-   "group": "ai",
-   "photo": ""
-  }
- ]
+ "items": []
 }
