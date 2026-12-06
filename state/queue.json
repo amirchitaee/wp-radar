@@ -236,6 +236,54 @@
    "full": "OpenAI says its AI model disproves the smooth four-dimensional Poincaré conjecture, a long-standing open problem in topology. The company presents its case in six manuscripts dated Dec. 4 , including a preprint on alphaXiv . The original Poincaré conjecture dates to 1904 and concerns three-dimensional spaces. It is one of the Millennium Prize Problems , with a solution by Grigori Perelman dating to the early 2000s. OpenAI’s work addresses the last open case of the generalized conjecture. If the result holds up, it would close a chapter spanning more than a century in topology, the study of spaces and how they deform, according to Nature . Independent review is still pending. Hamburg-based mathematician Paul Wedrich tells Nature that one of the team's two arguments appears to have been verified in Lean , a proof assistant. Stanford mathematician Ciprian Manolescu says the work draws in part on his own research but also \"involves some new ideas.\" Ad Nature reports that Levent Alpöge, a researcher at OpenAI rival Anthropic, has similar results but has yet to publish them online. Alpöge is also the author of an earlier proposed proof of the Riemann hypothesis . Ad Already a subscriber? Sign in",
    "use_link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
    "reject_hits": 2
+  },
+  {
+   "id": "bfbf65da51073b96",
+   "title": "Scaling custom Elementor development: Design systems in the Editor, MCP integration, and AI-driven RTL workflows",
+   "link": "https://elementor.com/blog/leos-case-study",
+   "site": "",
+   "desc": "How Leos Media utilizes Elementor’s global Classes and Variables alongside MCP-connected AI agents to streamline RTL development and build resilient, client-friendly editing workflows.",
+   "source": "المنتور",
+   "lang": "en",
+   "tier": 2,
+   "group": "",
+   "kind": "news",
+   "age_hours": 0.1,
+   "published": "2026-12-06T14:36:37+00:00",
+   "added": "2026-12-06T14:45:28+00:00",
+   "full": "Loading... Leos Media specializes in high-performing WordPress and Elementor websites, combining custom UI/UX design with technical SEO and performance optimization. With the introduction of Elementor’s version 4 and the Model Context Protocol (MCP), the landscape of professional site building has transformed. In this article, we share how Leos Media utilizes Elementor’s global Classes and Variables alongside MCP-connected AI agents to streamline right-to-left (RTL) development and build resilient, client-friendly editing workflows. Prior to Elementor’s Atomic Editor (version 4), maintaining global consistency across complex, multi-page websites often required repetitive widget configuration or inline CSS overrides. Version 4 introduced global Variables and CSS Classes directly into the native editor, enabling true design-system-driven development. Centralizing design tokens with Variables At Leos Media, the workflow starts by defining global Variables for brand colors, fluid typography scales, padding, and elevation shadows. Changing a single color or font token updates the entire website instantly, ensuring seamless brand alignment. Encapsulating layouts with Classes By combining Variables into reusable Elementor Classes, Leos creates modular UI components such as treatment cards or pricing tables. Apply the Class to any container or widget, and all styling properties align instantly to the site’s master system. The Model Context Protocol (MCP) bridges external AI models and Elementor’s native architecture. Rather than generating detached code or static mockups, AI agents connected via MCP can interact directly with Elementor elements, executing complex structural tasks through precise prompt commands. Automating precision RTL workflows Developing for Hebrew and Arabic requires more than flipping text alignment. It demands proper reading hierarchy, reverse-direction flexbox ordering, icon mirroring, and bidirectional typography handling (mixing Hebrew headlines with English product names or numeric prices). With the official Elementor MCP, AI agents construct native, fully configured RTL containers instantly while referencing global Classes. This reduces manual alignment tweaking by up to 70% while guaranteeing exact visual balance across all responsive breakpoints. Enabling intuitive client control & handoff A successfully delivered website should be easy for clients to maintain without risk of breaking global styles. By combining Elementor Theme Builder dynamic content with Classes, content creators can update text, swap images, or add new course modules in a clean interface while the underlying layout and branding remain perfectly locked. To implement scalable design systems with Elementor and AI agents, Leos Media utilizes a structured design-token hierarchy: Variables hold shared values, while Classes group reusable styling. A carefully named system can make the relationship between design intent and implementation easier to understand. For a new project, a starting structure might look like this: These are suggested building blocks for a new implementation, rather than a description of the current setup of the featured websites. For a",
+   "use_link": "https://github.com/elementor/elementor",
+   "held": true
+  },
+  {
+   "id": "39bc1a6c25575c7d",
+   "title": "How Nivo is rebuilding its own site with Claude and the Elementor MCP",
+   "link": "https://elementor.com/blog/mcp-nivo-case-study",
+   "site": "",
+   "desc": "Discover how Nivo agency is integrating Elementor’s official MCP connection with Claude into a live staging WordPress site and how it accelerates landing page creation while preserving existing structures and design systems.",
+   "source": "المنتور",
+   "lang": "en",
+   "tier": 2,
+   "group": "",
+   "kind": "news",
+   "age_hours": 0.4,
+   "published": "2026-12-06T14:24:01+00:00",
+   "added": "2026-12-06T14:45:28+00:00"
+  },
+  {
+   "id": "a2ff661904de0bc6",
+   "title": "Less news coverage pushed Claude users to seek more voting guidance",
+   "link": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance",
+   "site": "",
+   "desc": "About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news coverage a race or ballot measure received, the more often people asked Claude for help deciding how to vote. The article Less news coverage pushed Claude users to seek more voting guidance appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.7,
+   "published": "2026-12-06T14:01:43+00:00",
+   "added": "2026-12-06T14:45:34+00:00"
   }
  ]
 }
