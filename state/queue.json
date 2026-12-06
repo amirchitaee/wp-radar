@@ -280,7 +280,10 @@
    "kind": "news",
    "age_hours": 0.1,
    "published": "2026-12-06T09:57:43+00:00",
-   "added": "2026-12-06T10:00:55+00:00"
+   "added": "2026-12-06T10:00:55+00:00",
+   "full": "OpenAI says its AI model disproves the smooth four-dimensional Poincaré conjecture, a long-standing open problem in topology. The company presents its case in six manuscripts dated Dec. 4 , including a preprint on alphaXiv . The original Poincaré conjecture dates to 1904 and concerns three-dimensional spaces. It is one of the Millennium Prize Problems , with a solution by Grigori Perelman dating to the early 2000s. OpenAI’s work addresses the last open case of the generalized conjecture. If the result holds up, it would close a chapter spanning more than a century in topology, the study of spaces and how they deform, according to Nature . Independent review is still pending. Hamburg-based mathematician Paul Wedrich tells Nature that one of the team's two arguments appears to have been verified in Lean , a proof assistant. Stanford mathematician Ciprian Manolescu says the work draws in part on his own research but also \"involves some new ideas.\" Ad Nature reports that Levent Alpöge, a researcher at OpenAI rival Anthropic, has similar results but has yet to publish them online. Alpöge is also the author of an earlier proposed proof of the Riemann hypothesis . Ad Already a subscriber? Sign in",
+   "use_link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+   "reject_hits": 1
   }
  ]
 }
