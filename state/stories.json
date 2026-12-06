@@ -145,20 +145,6 @@
    ]
   },
   {
-   "t": "2026-12-02T09:45:29+00:00",
-   "id": "2c1bad54c3f60a89",
-   "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
-   "kind": "news",
-   "link": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them",
-   "ents": [
-    "ai-powered",
-    "google"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-02T11:01:24+00:00",
    "id": "cb426ee089081404",
    "title": "Website Inspiration: Once Again",
@@ -556,6 +542,20 @@
    "vers": [
     "3.8"
    ],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-06T10:01:11+00:00",
+   "id": "95416de82ff6e28c",
+   "title": "There is growth in WordPress and it’s coming from plugins purpose-built for AI",
+   "kind": "news",
+   "link": "https://elementor.com/blog/wordpress-ai-plugin-growth",
+   "ents": [
+    "ai",
+    "wordpress"
+   ],
+   "vers": [],
    "cves": [],
    "types": []
   }

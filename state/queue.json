@@ -116,7 +116,7 @@
    "added": "2026-12-04T12:15:35+00:00",
    "channel_skip": true,
    "skip_why": "خارج از مخاطب",
-   "skip_until": "2026-12-06T09:30:52+00:00"
+   "skip_until": "2026-12-06T22:01:03+00:00"
   },
   {
    "id": "2a15ba2b7cf3d577",
@@ -266,6 +266,39 @@
    "full": "Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . This is a beat by Simon Willison, posted on 5th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-llm/releases/tag/0.2a0",
    "reject_hits": 2
+  },
+  {
+   "id": "9831b2eedd42232f",
+   "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+   "link": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up",
+   "site": "",
+   "desc": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to have reached similar results. The article An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.1,
+   "published": "2026-12-06T09:57:43+00:00",
+   "added": "2026-12-06T10:00:55+00:00"
+  },
+  {
+   "id": "95416de82ff6e28c",
+   "title": "There is growth in WordPress and it’s coming from plugins purpose-built for AI",
+   "link": "https://elementor.com/blog/wordpress-ai-plugin-growth",
+   "site": "",
+   "desc": "Plugin installs across the WordPress repo are drifting down, but plugins built for AI and MCP are growing fast. Here's what the data shows, and what it means for WordPress.",
+   "source": "المنتور",
+   "lang": "en",
+   "tier": 2,
+   "group": "",
+   "kind": "news",
+   "age_hours": 0.4,
+   "published": "2026-12-06T09:38:24+00:00",
+   "added": "2026-12-06T10:00:49+00:00",
+   "full": "Loading... People keep talking about WordPress’s dropping market share. There are some sources that indicate that the number of WordPress sites is shrinking, but I wanted to examine our space through a different lens: via the plugin ecosystem. In May, I started tracking the WordPress.org plugin repo every day, and the cumulative findings have been interesting. Some of the numbers are slipping. Plugin installs across the repo are drifting down slowly, with small utility plugins losing the most, which may be because people are increasingly vibe coding their own plugin solutions. However, one type of plugin is growing fast: plugins built around AI and the Model Context Protocol (MCP). Plugins built for AI more than tripled their installs among the repo’s most popular plugins since May, and a new one joins that list about once a month. To me, that shows people are excited about running their sites with AI and want to do more and more of it. It’s still early days, but for WordPress as an AI-native website building platform and CMS, the trends are pointing up. Most of those AI plugins have no front end, so typical web crawls can’t detect them or identify any trends among them. This leaves the repo as the only place where their growth can be seen. If you’re new to our agent-ready series, the first post covers what agent-ready means. My last post covers the two kinds of agents a site has to be ready for, which comes up again below. To see which plugins are growing, I split the plugins in WordPress.org’s top 1,980 into three groups: The AI-native group more than tripled its installs since May. On May 21, seven AI-native plugins were in the top 1,980, with about 300K installs between them. By December 1 there were 17, with about 990K. These numbers include Angie , our agentic AI plugin. Most of that growth came from new arrivals: MCP servers, AI agents, and connectors to AI models, about one a month, most of which entered near the bottom of the list and climbed. The growth has been steady. Comparing the same plugins over four-week periods, the AI-native group consistently showed growth. In the four weeks leading up to December 1, it grew 21.0%. That number includes Angie, but without Angie the group still grew by a healthy 9.9%. However, just adding AI features to an existing plugin doesn’t guarantee growth. Over the same four weeks, plugins that added AI features or put “AI” in their names fell 0.9%, a little more than plugins with no AI angle (0.7%). Over the longer stretch from May 21 to December 1, the gap is wider: they lost 10.9% of their installs, about twice as much as plugins with no AI angle (5.5%). It appears that adding an AI feature to a plugin isn’t the key to growth; when people want AI on their site, they seem to look for plugins built for it, not for a familiar plugin that now has AI in its name. Angie climbed from #956 to #274 in the rankings since May. Among the new AI plugin arrivals, Vibe AI, an MCP server plugin, went from 10K to 100K since August. WordPress’s own MCP Adapter only arrived on WordPress.org in October, and it went from 40K to 90K in two months. The AI provider plugins for Anthropic, OpenAI, and Google, which connect",
+   "use_link": "",
+   "held": true
   }
  ]
 }
