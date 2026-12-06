@@ -175,7 +175,10 @@
    "kind": "news",
    "age_hours": 11.0,
    "published": "2026-12-05T13:32:45+00:00",
-   "added": "2026-12-06T00:30:43+00:00"
+   "added": "2026-12-06T00:30:43+00:00",
+   "full": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast Nano Banana prompted by THE DECODER OpenAI and Anthropic are debating shared limits for increasingly powerful AI models. Anthropic followed OpenAI in releasing its internal pretraining loss curve but warns against using that metric alone to measure progress. Anthropic co-founder and chief scientist Jared Kaplan shared the company’s curve for the first time in a new blog post. The metric measures how well a model predicts the next token in code it hasn’t seen during pretraining. Already a subscriber? Sign in Back to the homepage",
+   "use_link": "",
+   "reject_hits": 1
   },
   {
    "id": "a388511cbc444454",
