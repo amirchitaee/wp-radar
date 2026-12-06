@@ -537,6 +537,22 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-06T13:31:53+00:00",
+   "id": "938f9fe26eb6de0c",
+   "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+   "kind": "news",
+   "link": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents",
+   "ents": [
+    "ai",
+    "bitter",
+    "lesson",
+    "the"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }

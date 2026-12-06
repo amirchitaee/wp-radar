@@ -169,7 +169,10 @@
    "kind": "news",
    "age_hours": 4.5,
    "published": "2026-12-05T20:00:14+00:00",
-   "added": "2026-12-06T00:30:43+00:00"
+   "added": "2026-12-06T00:30:43+00:00",
+   "full": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents GPT-Image-2 prompted by THE DECODER Researchers at Microsoft and several Chinese universities built Freehand, an agent harness that leaves almost every decision to the language model. Like OpenAI Codex, Claude Code, and the Gemini CLI, Freehand provides the software around the model, sending it context, running its commands, and returning the results. Already a subscriber? Sign in Back to the homepage",
+   "use_link": "",
+   "held": true
   },
   {
    "id": "0c92568705192579",
