@@ -559,6 +559,22 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-06T16:01:33+00:00",
+   "id": "39bc1a6c25575c7d",
+   "title": "How Nivo is rebuilding its own site with Claude and the Elementor MCP",
+   "kind": "news",
+   "link": "https://elementor.com/blog/mcp-nivo-case-study",
+   "ents": [
+    "claude",
+    "elementor",
+    "mcp",
+    "nivo"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
