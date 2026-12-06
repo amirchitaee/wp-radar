@@ -161,27 +161,6 @@
    "types": []
   },
   {
-   "t": "2026-12-02T12:30:45+00:00",
-   "id": "cc18f6dc859f7cbf",
-   "title": "Elementor MCP: Official Server vs Easy MCP AI (Setup, Limits, ChatGPT/claude.ai)",
-   "kind": "news",
-   "link": "https://wpshout.com/elementor-mcp",
-   "ents": [
-    "ai",
-    "chatgpt",
-    "easy",
-    "elementor",
-    "limits",
-    "mcp",
-    "official",
-    "server",
-    "setup"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-02T13:45:29+00:00",
    "id": "6dfcbbdeee2b0b0b",
    "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
