@@ -145,22 +145,6 @@
    ]
   },
   {
-   "t": "2026-12-02T07:00:53+00:00",
-   "id": "9bf05a20f7a93dca",
-   "title": "Yoast SEO 29.0",
-   "kind": "news",
-   "link": "https://wordpress.org/plugins/wordpress-seo/",
-   "ents": [
-    "seo",
-    "yoast"
-   ],
-   "vers": [
-    "29.0"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-02T09:32:01+00:00",
    "id": "2c1bad54c3f60a89",
    "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
