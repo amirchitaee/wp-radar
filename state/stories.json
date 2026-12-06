@@ -161,23 +161,6 @@
    "types": []
   },
   {
-   "t": "2026-12-02T21:45:58+00:00",
-   "id": "943ab3d436231c1c",
-   "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
-   "kind": "news",
-   "link": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers",
-   "ents": [
-    "ai",
-    "anthropic",
-    "european",
-    "meta",
-    "openai"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-02T23:15:43+00:00",
    "id": "75fdede754b3775f",
    "title": "WordPress.com Changelog: New Block Editor Controls, Legacy Contact and Support From Your AI",
@@ -206,6 +189,23 @@
    "link": "https://www.producthunt.com/products/phanera",
    "ents": [
     "phanera"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-03T05:45:35+00:00",
+   "id": "943ab3d436231c1c",
+   "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
+   "kind": "news",
+   "link": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers",
+   "ents": [
+    "ai",
+    "anthropic",
+    "european",
+    "meta",
+    "openai"
    ],
    "vers": [],
    "cves": [],
