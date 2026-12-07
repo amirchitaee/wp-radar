@@ -174,23 +174,6 @@
    "types": []
   },
   {
-   "t": "2026-12-03T05:45:35+00:00",
-   "id": "943ab3d436231c1c",
-   "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
-   "kind": "news",
-   "link": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers",
-   "ents": [
-    "ai",
-    "anthropic",
-    "european",
-    "meta",
-    "openai"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-03T09:32:29+00:00",
    "id": "815e8581e9efb5b6",
    "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
