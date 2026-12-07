@@ -313,24 +313,6 @@
    "use_link": "",
    "reject_hits": 1,
    "held": true
-  },
-  {
-   "id": "69077603ffeb6504",
-   "title": "How Survyc built a cookie banner with the Elementor MCP",
-   "link": "https://elementor.com/blog/mcp-survyc-case-study",
-   "site": "",
-   "desc": "Survyc used the Elementor MCP to build a cookie banner from Atomic Elements, timing every step and noting where a person still steps in.",
-   "source": "المنتور",
-   "lang": "en",
-   "tier": 2,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.1,
-   "published": "2026-12-07T16:10:58+00:00",
-   "added": "2026-12-07T16:15:29+00:00",
-   "full": "Loading... “Using Elementor MCP to build our cookie banner showed us how much of the work an AI agent can already handle inside Elementor. Timing every step and noting where it still needs a human made the experiment far more useful, and we’re excited to see where it goes next.” – Arslan Ijaz, Co-founder at Survyc, WordPress specialist and SEO strategist. Survyc is an AI-first digital agency that offers web development, website maintenance, and AI visibility services to businesses and agencies. Elementor work is part of its daily routine, so when the Elementor MCP became available, the team put it on a real job: a cookie banner for survyc.com. Here’s what Survyc built, what the Elementor MCP handled, and where a person stepped in. The banner is a dark bar pinned to the bottom of the screen. It carries a one-line notice, a link to the privacy policy, and two pill buttons, Decline and Accept. It’s an Elementor Pro popup made from Atomic Elements. Both buttons close it and remember the visitor’s choice, so the bar stays away after a reload. On mobile the columns stack and the buttons run full width. Survyc gave its AI client one prompt that spelled out every value: the layout, the colors, the text, the link, the button styles, and the popup settings for width, position, overlay, close button, and entrance animation. To time each step, Survyc ran the same tool calls an AI client makes from a script. The Elementor MCP wrote the structure into the popup, published it, and applied the frame settings. Survyc measured the build step itself at under a second. The banner is native Elementor, built from Atomic Elements, so it opens in the Editor like anything built by hand. Wording, colors, and spacing stay editable there, with the visual control you already know. The prompt carries the whole banner in one place. Survyc points out that a second site gets the same banner with a couple of edits, such as the colors and the privacy link. The build took under a second. Survyc’s own time, including writing the prompt, checking the page in the browser, and one fix, came to about three minutes. Survyc reviewed the result on desktop and mobile before calling it done. The Elementor MCP did the execution, and the person directing it decided what good looked like. The first build rendered the text column only a few pixels wide, so the notice wrapped one word per line. The cause was a flex rule. The text column had no instruction to grow while the button column was told not to shrink. The fix was a single instruction to the AI client: give the text column flex-grow 1 and min-width 0, then rebuild. The rebuild took seconds. It’s a good example of the Elementor MCP’s core idea. You bring the judgment, it brings the execution. Knowing what a correct layout looks like made the fix quick. A person directs the work and checks the result. Survyc wrote the prompt, reviewed the banner on desktop and mobile, caught the layout issue, and tested the finished banner. The banner shows across the entire site, with the privacy policy page excluded so it doesn’t cover the text it links to, and it appears on page load with no delay. To test it, Survyc opened the site in a private wind",
-   "use_link": "https://github.com/elementor/elementor",
-   "held": true
   }
  ]
 }
