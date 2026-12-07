@@ -297,7 +297,7 @@
    "added": "2026-12-07T10:15:49+00:00",
    "full": "The NSA is considering restrictions on AI-assisted cryptography research. The restrictions could include security checks for AI industry employees and advance review of major research findings, Reuters reports. According to Axios , the US government and leading AI labs have been holding confidential talks on the issue since the summer. Anthropic, OpenAI, and Google reportedly told the NSA and the Center for AI Standards and Innovation about unexpectedly rapid progress on mathematical methods that could help break encryption. The companies reportedly haven't broken encryption but now think they might be able to with enough computing power. The government asked the labs to pause their work, though it's unclear whether all of them did. The NSA then issued a public warning sooner than expected, along with specific recommendations for switching to quantum-resistant encryption . OpenAI and Anthropic recently said in a joint statement that they had independently found mathematical weaknesses in parts of the internet's encryption systems. The companies said the weaknesses don't affect new standards designed to withstand attacks by quantum computers and pose no immediate threat. Ad Ad Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   }
  ]
 }
