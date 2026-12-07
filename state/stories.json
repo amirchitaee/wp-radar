@@ -504,6 +504,20 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-07T23:45:32+00:00",
+   "id": "ebacc5aff535fb1f",
+   "title": "A web app for running live transcription through Cohere Transcribe 2",
+   "kind": "tools",
+   "link": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+   "ents": [
+    "cohere",
+    "transcribe"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
