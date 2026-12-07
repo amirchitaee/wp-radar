@@ -83,24 +83,6 @@
    "reject_hits": 2
   },
   {
-   "id": "da5cdb30a0974308",
-   "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
-   "link": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries",
-   "site": "",
-   "desc": "DoorDash has disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia, and New Zealand. Names, email addresses, and delivery addresses were exposed, but payment data was not compromised, the company says. DoorDash plans to expand its own AI-driven vulnerability hunting in response. The article Doordash confirms hackers used AI tools to breach customer data across four countries appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 8.9,
-   "published": "2026-12-05T15:36:48+00:00",
-   "added": "2026-12-06T00:30:43+00:00",
-   "full": "Delivery service DoorDash has reported a security incident in which hackers used AI tools to access user data. The breach exposed contact details—names, email addresses, phone numbers, and delivery addresses—but not full payment or banking information or passwords, DoorDash said . DoorDash discovered the attack in November 2026, blocked the unauthorized access, and patched the vulnerability. The attackers had been probing the company's systems between October 22 and November 25. For a small number of delivery drivers, data on completed deliveries and referral bonuses was also compromised. DoorDash notified users in the US, Canada, Australia, and New Zealand, Bloomberg reported . The company's Deliveroo and Wolt brands were not affected. DoorDash declined to say how many customers were impacted, and the attackers' identity remains unknown. Ad The incident is another example of AI-powered tools being used as an attack method , a threat AI providers in particular have been warning about. DoorDash says it already uses AI to find vulnerabilities and plans to expand those efforts. The company advises users to watch for phishing attempts and never share their passwords. Ad Already a subscriber? Sign in",
-   "use_link": "",
-   "reject_hits": 2
-  },
-  {
    "id": "53fa0cacd05761e4",
    "title": "Website Inspiration: Afterglow",
    "link": "https://onepagelove.com/afterglow",
