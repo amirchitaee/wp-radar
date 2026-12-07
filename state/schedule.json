@@ -5,15 +5,11 @@
  "showcase": "2026-12-04T12:30:38+00:00",
  "digest_day": "2026-12-06",
  "offers": "2026-11-02T19:46:15+00:00",
- "last_provider": "groq",
+ "last_provider": "amd",
  "prov_health": {
   "google": {
    "until": "2026-11-02T21:49:49+00:00",
    "fails": 2
-  },
-  "amd": {
-   "until": "2026-12-07T16:47:57+00:00",
-   "fails": 1
   }
  },
  "report_week": "2026-50",
@@ -22,5 +18,5 @@
  "health_report_at": "2026-12-07T00:00:50+00:00",
  "health_day": "2026-12-07",
  "tools_try": "2026-12-07T17:00:55+00:00",
- "showcase_try": "2026-12-07T16:45:38+00:00"
+ "showcase_try": "2026-12-07T17:30:54+00:00"
 }
