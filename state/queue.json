@@ -294,25 +294,6 @@
    "added": "2026-12-07T13:30:50+00:00",
    "full": "“NOTREAL” is a creative studio that develops animated personalities and social-media content for AI products and agents. Its website uses provocative oversized typography, glossy chrome 3D characters, stark monochrome environments and copy that creates a futuristic, attention-driven identity. Visit Website Typefaces Helvetica Now Category Landing Page , Service Style 3D , Bold , Futuristic Color Black & White Features Footer Hero Banner Manifesto Product Mockup Team AI Agents Animations Artificial Intelligence (AI) Content Marketing Creative Studio Long Scrolling Mascot Character Memes Scrolling Gallery Social Media Campaign Published 7 Dec 2026 Report an issue Sections on this page Hero Banner Manifesto Product Mockup Team Footer Similar websites Muesli Landing Page Startup Solea App Landing Page Music Related Soma Landing Page Launching Soon Startup Sunstill App Landing Page GEOFORM® Landing Page Service Fonting App Landing Page View all websites → Website categories Portfolio Landing Page Digital Product Launching Soon App Service Our favorite websites, every two weeks Join thousands of designers reading the Love Letter. Unsubscribe anytime",
    "use_link": ""
-  },
-  {
-   "id": "1a9524341539a64d",
-   "title": "Let’s Create random() CSS Shapes",
-   "link": "https://css-tricks.com/random-css-shapes",
-   "site": "",
-   "desc": "In case you missed it, we got a new random() ! Follow along to master this new CSS feature while creating cool shapes! Let’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
-   "source": "سی‌اس‌اس تریکس",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.4,
-   "published": "2026-12-07T15:08:32+00:00",
-   "added": "2026-12-07T15:30:41+00:00",
-   "full": "NVIDIA L4 GPUs. 5-second cold starts. Scale to zero when idle. It’s me again to talk about CSS Shapes ! This time, we are going to add a touch of randomness. In case you missed it, we got a new random() function and making shapes is the perfect exercise to learn about it. Follow along to master this new CSS feature while creating cool shapes! Triangle Let’s start with the simplest shape. A polygon() with three points gets us a triangle: clip-path: polygon(x1 y1, x2 y2, x3 y3); If we consider that all the values are percentages, we can generate them using random(0%, 100%) . clip-path: polygon( random(0%, 100%) random(0%, 100%), random(0%, 100%) random(0%, 100%), random(0%, 100%) random(0%, 100%) ); We are generating 6 different values uniformly picked from the range [0% 100%] . Our first random shape is done! Hmm, not that good, right? It’s either too small, too stretched, or locked in one corner. Well, an ugly triangle! We did nothing wrong, but since we went full random, the points can be placed anywhere, so we can expect any kind of triangles, even the ugly ones. To improve this, we need to control the randomness by limiting the area of each point. In other words, we should not consider the full range [0% 100%] but a smaller and prettier one for each value. clip-path: polygon( random(30%, 70%) random(0%, 20%), random(0%, 20%) random(75%, 100%), random(80%, 100%) random(75%, 100%) ); CodePen Embed Fallback A lot better! We have a triangle that fills a bigger area and looks centered. The code should be self-explanatory, but here is another demo to illustrate the different areas where each point can be generated. The first rule when working with random is to avoid going full random. Controlling or limiting the range of the values is an important strategy to get a good visual result. It’s even better if you introduce CSS variables to have more control. We will see more elaborate examples a bit later. Speaking about variables, let’s try the following: .triangle { --r: random(75%, 100%); clip-path: polygon( random(30%, 70%) random(0%, 20% ), random(0% , 20%) var(--r), random(80%,100%) var(--r) ); } Two points share the same random() configuration, so let’s use a variable for it. What do you think about this? Will they now have the same value? It may sound surprising, but the above code is the same as the previous one. The computation of random() is done after the variable substitution, so both get a different value. This is not something new or related to random() . CSS variables have always worked that way, but since we generally deal with static values, we don’t really care about when the computation is done. This behavior can be changed if we register the value using @property : @property --r { syntax: \"<percentage>\"; inherits: true; initial-value: 0%; } .triangle { --r: random(75%, 100%); clip-path: polygon( random(30%, 70%) random(0%, 20% ), random(0% , 20%) var(--r), random(80%,100%) var(--r) ); } Now, --r is computed before the substitution. Before, after?! How to know? Yes, it can be tricky (even the Spec is hard to decipher ), but keep it simple in your mind. If the variable is not registered (the default behavior): substitute then compu",
-   "use_link": "",
-   "reject_hits": 1,
-   "held": true
   }
  ]
 }
