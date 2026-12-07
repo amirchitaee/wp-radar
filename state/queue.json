@@ -197,27 +197,6 @@
    "use_link": ""
   },
   {
-   "id": "1df613d9bd9b396b",
-   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-   "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
-   "site": "",
-   "desc": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-   "source": "تک‌کرانچ",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 1.3,
-   "published": "2026-12-05T01:29:08+00:00",
-   "added": "2026-12-05T02:46:21+00:00",
-   "full": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues Julie Bort 5:29 PM PST · December 4, 2026 On Friday, Nvidia officially missed the routine deadline to file its 10-Q, the quarterly financial report that public companies submit to the SEC. Unlike an annual report, a 10-Q isn’t audited. Instead, Nvidia CFO Colette Kress filed a “notification of late filing” requesting more time. The delay should shock no one in the financial community, but what the notice said might. It pulled no punches and didn’t settle for a vague corporate reference to the company’s scandals. Rather, it said Nvidia’s board is still investigating CEO Jensen Huang’s affair with a former executive at Megaspeed, a Singapore-based Nvidia customer suspected of smuggling the company’s chips to China. Huang has acknowledged the affair and resigned in November, but was later reinstated and testified before Congress on Thursday. Nvidia also said it’s investigating “whether such relationship resulted in any violation of U.S. law or its policies.” Then it said it’s also looking Nvidia’s former head of sales, Ajay Puri, over his “relationship with a former sales leader at Super Micro Computer, Inc.” One of Super Micro’s co-founders, along with others associated with that company, have also earlier this year been accused of smuggling chips to China . Puri dated a Super Micro executive for several years and married her earlier this year, the Wall Street Journal reported . He resigned in July, Nvidia said. But wait! There’s more. Nvidia said the investigation is also looking into possible “violations of export control rules,” the laws limiting which technology can be sent to countries such as China. It also disclosed “material weaknesses” in its internal control over financial reporting, meaning flaws in its safeguards serious enough that a major accounting error might not be caught in time. One reason, it said was that “NVIDIA did not design and maintain an effective control environment as senior management failed to set an appropriate tone at the top.” According to the notice, senior management didn’t report relationships as company policies require. Those policies call for disclosing relationships that could “give rise to the appearance of, or an actual, conflict of interest.” The notice also says reports to the company’s internal “Speak Up Hotline” involving “the former executive” were not “escalated to the appropriate personnel.” On top of all that, Nvidia says it is now “re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations.” It is “also re-evaluating and reviewing its disclosures following recent hearings before U.S. Congressional committees.” Nvidia said the weaknesses haven’t caused errors in previously published financial statements, but investors shouldn’t rely any longer on its earlier conclusion that its financial reporting controls were effective, or on auditor PwC’s opinion on those controls. The company warns that, until the problems are fixed, “a material misstatement,” or significant error, could slip through in future quarterly or annual reports. Nvidia is currently in its fiscal fourth quar",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "a388511cbc444454",
    "title": "datasette-llm 0.2a0",
    "link": "https://simonwillison.net/2026/Dec/5/datasette-llm",
@@ -264,7 +243,10 @@
    "kind": "tools",
    "age_hours": 76.9,
    "published": "2026-12-03T19:04:57+00:00",
-   "added": "2026-12-07T00:00:50+00:00"
+   "added": "2026-12-07T00:00:50+00:00",
+   "full": "The most notable features in this release for the Datasette GraphQL API endpoint plugin: Getting GraphiQL working with Datasette Lite was worthwhile because it means I can now link to live demos of different queries without needing to run a dedicated server. The README has links to those in a bunch of places now, for example this one . I had to bump to GraphiQL 4.1.2 but no later because GraphiQL versions 5 and 6 switch CodeMirror out for Monaco, and Monaco still doesn't have a good story for running on a mobile phone. This is a beat by Simon Willison, posted on 3rd December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+   "use_link": "https://github.com/simonw/datasette-graphql/pull/106",
+   "reject_hits": 1
   },
   {
    "id": "40e9c357ed240a3b",
