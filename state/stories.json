@@ -174,21 +174,6 @@
    "types": []
   },
   {
-   "t": "2026-12-03T19:15:40+00:00",
-   "id": "a64bedd92166c1a9",
-   "title": "Sucuri Security 2.8.2",
-   "kind": "news",
-   "link": "https://wordpress.org/plugins/sucuri-scanner/",
-   "ents": [
-    "sucuri"
-   ],
-   "vers": [
-    "2.8.2"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-03T20:30:58+00:00",
    "id": "1d5d69814e1320c2",
    "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
