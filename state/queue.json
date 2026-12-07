@@ -316,24 +316,6 @@
    "full": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out GITEX Global Power shortages, local protests, and vulnerable infrastructure are holding back the AI buildout, not AI models or data. At the GITEX AI Summit 2026, investor Marc Ganzi warned of a severe US power shortfall and compared Germany to a runner with one leg. Marc Ganzi, head of infrastructure investment firm DigitalBridge, talks about AI growth in terms of megawatts, permits, and fiber rather than model architectures. Asked at the GITEX AI Summit 2026 what the industry will run out of first in the next five years, Ganzi has a one-word answer: power. Already a subscriber? Sign in Back to the homepage",
    "use_link": "",
    "reject_hits": 1
-  },
-  {
-   "id": "9669aef55b058ccc",
-   "title": "How We Rebuilt WP Mayor With AI in 10 Days",
-   "link": "https://wpmayor.com/wp-mayor-rebuild",
-   "site": "",
-   "desc": "Every redesign I've been part of at WP Mayor took weeks or months. This one took ten days, built with AI on a custom block theme. Here's what changed, why we did it, and how we checked it before launch. The post \" How We Rebuilt WP Mayor With AI in 10 Days \" first appeared on WP Mayor .",
-   "source": "دبلیوپی‌مایر",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.3,
-   "published": "2026-12-07T11:11:14+00:00",
-   "added": "2026-12-07T11:30:39+00:00",
-   "full": "On November 24th, I gave Claude a simple prompt to kick-start a conversation: Can we create a block theme that recreates the exact current design of WP Mayor, including specific templates for specific post types, etc, and cleans up certain design elements, so that the website has much cleaner code and is lighter overall, resulting in better performance and SEO? All I wanted to do at that stage was test the idea before deciding whether to go all in. I didn’t know how long it would take, or how quickly I’d get to what I had in mind. Ten days later, on December 4th, the new WP Mayor went live on a custom block theme that replaced Elementor everywhere, from the article templates and landing pages to the checkout and the PDF invoices our clients receive. WP Mayor has been online since 2010, and I’ve been part of it since 2014. The site has been redesigned more than once in that time, and every round I was involved in took weeks or months from the first sketch to launch. This time, I built it with Claude , Anthropic’s AI model, which wrote and tested the code on a staging copy of the site while I decided what stayed, what went, and how the whole thing should feel. I want to explain why we made this move, what changed, and how we checked it all before launch. This is also the first article in a series I’m calling Rebuilding WP Mayor, which takes one part of the rebuild at a time, with the code and the reasoning, so you can try it on your own site. Put simply, I wanted one design system we could change in one place, pages that are easier to read, and markup that search engines and AI assistants can read and cite without effort. Elementor served us well for years. It let a small team build article templates and landing pages without waiting on a developer, and a lot of what WP Mayor became was built with it. Over those years though, the site collected too many layers, with templates made at different times, landing pages that carried their own styling, and tons of custom CSS in the Customizer that increased every time something needed adjusting. Each layer made sense to us on the day it was added, but together they meant that a simple change, like a new button style, had to be made in several places. I also wanted the site to be easy for AI assistants to browse and cite, since that’s increasingly how people look for recommendations. That meant every page stating its answer early, in clean markup that a person or a machine can follow. Before we changed anything, we also recorded 30 days of data with Vireo Analytics , our own analytics plugin built at RebelCode, which runs on every site we own. Watching how people actually read the site, including how far they scrolled and where they went next, showed us what the new design needed to do, which is why every article now puts its answer at the top and the homepage is built around what readers want to do next. Putting it all together, that summary gave me a short brief: drop anything we no longer used, keep the design clean and simple, and put readability first, both for people and for the tools that read on their behalf. The new WP Mayor design is a single system of colors, type, spacing, and cards defined",
-   "use_link": "",
-   "held": true
   }
  ]
 }

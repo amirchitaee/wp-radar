@@ -174,26 +174,6 @@
    "types": []
   },
   {
-   "t": "2026-12-03T11:45:27+00:00",
-   "id": "3d0961e09f821a9a",
-   "title": "How to Add Passkey Login to WordPress (Without Locking Yourself Out)",
-   "kind": "news",
-   "link": "https://wpmayor.com/wordpress-passkey-login",
-   "ents": [
-    "add",
-    "locking",
-    "login",
-    "out",
-    "passkey",
-    "without",
-    "wordpress",
-    "yourself"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-03T13:01:19+00:00",
    "id": "373c981e1c39f151",
    "title": "WPForms 2.0.5.3",
