@@ -2,46 +2,6 @@
  "v": 1,
  "items": [
   {
-   "id": "a206d40d7722b0fa",
-   "title": "Autoptimize 3.1.18",
-   "link": "https://wordpress.org/plugins/autoptimize/",
-   "desc": "نسخهٔ 3.1.18 از Autoptimize منتشر شد. تغییرات این نسخه: improve CCSS file content fetching to ensure it also works in setups like e.g. Pantheon, hat tip to Corky for helping out! | improve CCSS rule & queue output | clean up unused parts of lazysizes | confirmed working with WordPress 7.2",
-   "source": "آپدیت افزونه",
-   "lang": "en",
-   "tier": 1,
-   "group": "wp",
-   "kind": "news",
-   "age_hours": 0.0,
-   "published": "2026-12-06T20:45:40+00:00",
-   "added": "2026-12-06T20:45:40+00:00",
-   "plugin": {
-    "name": "Autoptimize",
-    "version": "3.1.18",
-    "prev": "3.1.17",
-    "installs": 800000,
-    "updated": "2026-12-06"
-   },
-   "plugin_update": {
-    "name": "Autoptimize",
-    "slug": "autoptimize",
-    "version": "3.1.18",
-    "prev": "3.1.17",
-    "date": "3.1.18",
-    "changes": [
-     "improve CCSS file content fetching to ensure it also works in setups like e.g. Pantheon, hat tip to Corky for helping out!",
-     "improve CCSS rule & queue output",
-     "clean up unused parts of lazysizes",
-     "confirmed working with WordPress 7.2"
-    ],
-    "vuln": false,
-    "hardening": false,
-    "announce": ""
-   },
-   "full": "Autoptimize makes optimizing your site really easy. It can aggregate, minify and cache scripts and styles, injects CSS in the page head by default but can also inline critical CSS and defer the aggregated full CSS, moves and defers scripts to the footer and minifies HTML. You can optimize and lazy-load images (with support for WebP and AVIF formats), optimize Google Fonts, async non-aggregated JavaScript, remove WordPress core emoji cruft and more. As such it can improve your site’s performance even when already on HTTP/2! There is extensive API available to enable you to tailor Autoptimize to each and every site’s specific needs. If you think performance indeed is important, you should at least consider one of the many free page caching plugins (e.g. Speed Booster pack or KeyCDN’s Cache Enabler ) to complement Autoptimize or even consider Autoptimize Pro which not only has page caching but also image optimization, CDN, critical CSS and more! Autoptimize Pro Autoptimize Pro is a premium Power-Up , adding image optimization, CDN, page caching, automatic critical CSS rules and extra “booster” options, all in one handy subscription to make your site even faster! ! Premium Support We provide great Premium Support and Web Performance Optimization services with Accelera, check out our offering on https://accelerawp.com/ ! (Speed-surfing image under creative commons by LL Twistiti ) Just install from your WordPress “Plugins > Add New” screen and all will be well. Manual installation is very straightforward as well: It minifies all scripts and styles and configures your webserver to compresses them with good expires headers. JavaScript be default will be made non-render-blocking and CSS can be too by adding critical CSS. You can configure it to combine (aggregate) CSS & JS-files, in which case styles are moved to the page head, and scripts to the footer. It also minifies the HTML code and can also optimize images and Google Fonts, making your page really lightweight. HTTP/2 is a great step forward for sure, reducing the impact of multiple requests from the same server significantly by using the same connection to perform several concurrent requests and for that reason on new installations Autoptimize will not aggregate CSS and JS files any more. That being said, concatenation of CSS/ JS can still make a lot of sense , as described in this css-tricks.com article and this blogpost from one of the Ebay engineers . The conclusion; configure, test, reconfigure, retest, tweak and look what works best in your context. Maybe it’s just HTTP/2, maybe it’s HTTP/2 + aggregation and minification, maybe it’s HTTP/2 + minification (which AO can do as well, simply untick the “aggregate JS-files” and/ or “aggregate CSS-files” options). And Autoptimize can do a lot more then “just” optimizing your JS & CSS off course 😉 Although Autoptimize comes without any warranties, it will in general work flawlessly if you configure it correctly. See “Troubleshooting” below for info on how to configure in case of problems. If you want you can test Autoptimize on a new free dummy site, courtesy of tastewp.com . Starting from AO 2.1 WordPress core’s jquery.min.js is not optimized fo",
-   "use_link": "https://github.com/futtta/autoptimize",
-   "held": true
-  },
-  {
    "id": "a2ff661904de0bc6",
    "title": "Less news coverage pushed Claude users to seek more voting guidance",
    "link": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance",

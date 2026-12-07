@@ -174,27 +174,6 @@
    "types": []
   },
   {
-   "t": "2026-12-03T04:30:37+00:00",
-   "id": "75fdede754b3775f",
-   "title": "WordPress.com Changelog: New Block Editor Controls, Legacy Contact and Support From Your AI",
-   "kind": "news",
-   "link": "https://wordpress.com/blog/2026/12/02/changelog-legacy-contact-layouts",
-   "ents": [
-    "ai",
-    "block",
-    "changelog",
-    "contact",
-    "controls",
-    "editor",
-    "legacy",
-    "support",
-    "wordpress.com"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-03T05:45:35+00:00",
    "id": "943ab3d436231c1c",
    "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
