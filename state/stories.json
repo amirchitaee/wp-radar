@@ -174,22 +174,6 @@
    "types": []
   },
   {
-   "t": "2026-12-03T09:45:28+00:00",
-   "id": "815e8581e9efb5b6",
-   "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
-   "kind": "news",
-   "link": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake",
-   "ents": [
-    "ai",
-    "famed",
-    "george",
-    "hotz"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-03T11:31:56+00:00",
    "id": "3d0961e09f821a9a",
    "title": "How to Add Passkey Login to WordPress (Without Locking Yourself Out)",
