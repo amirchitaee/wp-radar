@@ -265,6 +265,23 @@
    "age_hours": 76.9,
    "published": "2026-12-03T19:04:57+00:00",
    "added": "2026-12-07T00:00:50+00:00"
+  },
+  {
+   "id": "40e9c357ed240a3b",
+   "title": "Manna",
+   "link": "https://minimal.gallery/manna-design",
+   "site": "",
+   "desc": "",
+   "source": "مینیمال گالری",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "showcase",
+   "age_hours": 1.7,
+   "published": "2026-12-06T22:31:54+00:00",
+   "added": "2026-12-07T00:15:33+00:00",
+   "full": "Viewport: 1440x800 DPR: 1.33 Alex Alspaugh 2 years ago Cult Holdings Co. 1 year ago Websites Websites Templates Tools Architecture & interior design 123",
+   "use_link": ""
   }
  ]
 }
