@@ -282,6 +282,39 @@
    "added": "2026-12-07T00:15:33+00:00",
    "full": "Viewport: 1440x800 DPR: 1.33 Alex Alspaugh 2 years ago Cult Holdings Co. 1 year ago Websites Websites Templates Tools Architecture & interior design 123",
    "use_link": ""
+  },
+  {
+   "id": "35c4864b93062fb6",
+   "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+   "link": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley",
+   "site": "",
+   "desc": "Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and didn't talk to patients. His offhand remark went around the world. It's a good example of why you shouldn't take every prediction from Silicon Valley's AI circles at face value. The article Why you shouldn't blindly trust AI predictions from Silicon Valley appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 6.9,
+   "published": "2026-12-06T17:34:57+00:00",
+   "added": "2026-12-07T00:30:40+00:00",
+   "full": "Easy Perspectives Terms Own question In 2016, AI researcher Geoffrey Hinton predicted that AI would soon replace radiologists. The prediction went viral. Now Hinton has explained how he got it wrong, and the story is worse than you might imagine. Hinton based his entire prediction on one former PhD student. In a recent TED interview , he describes a doctor who earned a PhD in physics and went on to work as a radiologist in Alberta without talking to anyone. \"He's a charming guy, actually, but he didn't like sick people. So my model of a radiologist was him. Somebody who just looked at scans,\" Hinton says. As Hinton recalls it, the remark was never meant to be public. He made it in passing, half joking, during a talk at the hospital where his wife was being treated for cancer. That may be true, but it wasn’t the only time he made the prediction. At the 2016 Machine Learning and Market for Intelligence Conference in Toronto , he went further, saying it was \"completely obvious\" that AI would outperform radiologists and that we should stop training them. If people had taken his advice, today’s radiologist shortage would be far worse. Ad I’m not trying to dunk on Hinton here. He’s already acknowledged his mistake . But his comments are another reminder to be skeptical of predictions that come out of Silicon Valley’s AI circles, where people reinforce each other’s beliefs. That skepticism matters even more when the people making those predictions stand to make a lot of money if they’re even partly right, and when they assume their own experience is typical of everyone else’s. Ad Of course, even well-known experts are only human . When people keep asking for your opinion, you end up giving a lot of answers , and all that attention reinforces the way you see yourself . Hinton is one example. He certainly won’t be the last . Already a subscriber? Sign in",
+   "use_link": "",
+   "reject_hits": 1
+  },
+  {
+   "id": "69b3ae69388daabe",
+   "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+   "link": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it",
+   "site": "",
+   "desc": "The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on awarding the $1 million prize. The institute says mathematicians must also understand and accept the proof. It describes the review process as having an \"unhurried nature.\" The article Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 11.5,
+   "published": "2026-12-06T13:00:23+00:00",
+   "added": "2026-12-07T00:30:40+00:00"
   }
  ]
 }
