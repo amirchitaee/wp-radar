@@ -488,6 +488,37 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-07T16:15:41+00:00",
+   "id": "69077603ffeb6504",
+   "title": "How Survyc built a cookie banner with the Elementor MCP",
+   "kind": "news",
+   "link": "https://elementor.com/blog/mcp-survyc-case-study",
+   "ents": [
+    "elementor",
+    "mcp",
+    "survyc"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-07T16:15:42+00:00",
+   "id": "1a9524341539a64d",
+   "title": "Let’s Create random() CSS Shapes",
+   "kind": "news",
+   "link": "https://css-tricks.com/random-css-shapes",
+   "ents": [
+    "create",
+    "css",
+    "let",
+    "shapes"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
