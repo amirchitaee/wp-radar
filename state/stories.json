@@ -521,6 +521,23 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-07T11:32:37+00:00",
+   "id": "9669aef55b058ccc",
+   "title": "How We Rebuilt WP Mayor With AI in 10 Days",
+   "kind": "news",
+   "link": "https://wpmayor.com/wp-mayor-rebuild",
+   "ents": [
+    "ai",
+    "days",
+    "mayor",
+    "rebuilt",
+    "wp"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
