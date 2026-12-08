@@ -567,6 +567,25 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-08T20:30:42+00:00",
+   "id": "1087f03a13c94f0a",
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "kind": "tools",
+   "link": "https://simonwillison.net/2026/Dec/7/llm",
+   "ents": [
+    "advent",
+    "cli",
+    "datasette",
+    "day",
+    "llm",
+    "openai",
+    "the"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
