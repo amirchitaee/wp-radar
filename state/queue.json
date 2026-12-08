@@ -220,7 +220,8 @@
    "added": "2026-12-08T00:01:00+00:00",
    "full": "Easy Perspectives Terms Own question Australia's RMIT University designed Sans AI to keep text readable for people while making it harder for AI crawlers to extract. According to RMIT , Sans AI replaces each character with a random, hidden code. Only the font file created for that document can display those codes as the intended letters. Copy or scrape the underlying text, and you get gibberish. RMIT offers a Chrome extension for web pages. Users can select text, right-click to scramble it, and publish it with the web font. Anyone can use the extension, and it's free for RMIT staff and students. For screenplays, articles, and books in PDF format, RMIT also offers a converter that preserves line breaks and indentation. Each of the font's 395 characters is the same width as its Courier counterpart, and Sans AI supports several Indigenous Australian languages. According to RMIT, both the Chrome extension and the PDF converter run entirely on your computer. Uninstalling the extension deletes all the data it stored locally. Ad Text recognition software can still extract visible words from a screenshot. The altered character codes can also interfere with legitimate uses of the underlying text, such as copying, searching, or machine translation. RMIT says its main goal is to stop bots from passively scraping text on a large scale. Ad Switching to Sans AI won't remove copies that bots have already scraped, downloaded, or archived. But if bots haven't captured a page yet, the font is designed to protect it from future scraping. The project is another example of the arms race between humans and AI over web content. According to Cloudflare , 2026 was the first year that nonhuman sources accounted for more than half of the internet traffic it observed. Ad Already a subscriber? Sign in",
    "use_link": "",
-   "held": true
+   "posted": true,
+   "msg_id": 276
   },
   {
    "id": "1313549e70c257c8",
