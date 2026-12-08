@@ -244,52 +244,6 @@
    "added": "2026-12-08T12:00:46+00:00"
   },
   {
-   "id": "5b90c733aa9fd98c",
-   "title": "UpdraftPlus 1.26.17",
-   "link": "https://wordpress.org/plugins/updraftplus/",
-   "desc": "نسخهٔ 1.26.17 از UpdraftPlus منتشر شد. تغییرات این نسخه: SECURITY: Fix a XSS vulnerability on the ‘restore’ screen that can be triggered if an administrator begins restoring a backup after a logged-in user with subscriber+ access stores a crafted blob of >1MB in the database. Thanks to HVTLabs for the responsible disclosure via Wordfence. | FIX: Make an explicit capability check when beginning a restore, not-relying upon administrator-level nonce only. (This could rise to the level of a vulnerability in the unlikely scenario of a site owner initiating a restore, and then being relegated to a non-administrator by another site owner; the relegated administrator retains the ability to initiate a restore for 12-24 hours afterwards). Thanks to Yannael for the report. | FIX: The onboarding wizard no longer stores an entered UpdraftVault password locally; any previously saved password is removed, and a failed connection no longer shows UpdraftVault as connected | FIX: Failed “uploads” entity restorations could carry out unwanted deletions in the wp-content directory | FIX: Use WordPress’s database connection for charset manipulations when the restore falls back to wpdb | TWEAK: After a database backup, the previous character set on the database connection is restored, aiding legacy sites which intentionally corrupt UTF-8 bytes at storage-time | TWEAK: Corrected the broken placeholder in the UpdraftCentral update compatibility message so that the plugin or theme type is shown | TWEAK: Ensure the “newer version of WordPress” warning is not incorrectly displayed when restoring backups made on a WordPress release candidate (RC) | TWEAK: Resolve PHP 8.2+ deprecation messages when using Rackspace Cloud Files remote storage",
-   "source": "آپدیت افزونه",
-   "lang": "en",
-   "tier": 1,
-   "group": "wp",
-   "kind": "news",
-   "age_hours": 0.0,
-   "published": "2026-12-08T13:01:02+00:00",
-   "added": "2026-12-08T13:01:02+00:00",
-   "plugin": {
-    "name": "UpdraftPlus",
-    "version": "1.26.17",
-    "prev": "1.26.16",
-    "installs": 4000000,
-    "updated": "2026-12-08"
-   },
-   "plugin_update": {
-    "name": "UpdraftPlus",
-    "slug": "updraftplus",
-    "version": "1.26.17",
-    "prev": "1.26.16",
-    "date": "1.26.17 – 08/Dec/2026",
-    "changes": [
-     "SECURITY: Fix a XSS vulnerability on the ‘restore’ screen that can be triggered if an administrator begins restoring a backup after a logged-in user with subscriber+ access stores a crafted blob of >1MB in the database. Thanks to HVTLabs for the responsible disclosure via Wordfence.",
-     "FIX: Make an explicit capability check when beginning a restore, not-relying upon administrator-level nonce only. (This could rise to the level of a vulnerability in the unlikely scenario of a site owner initiating a restore, and then being relegated to a non-administrator by another site owner; the relegated administrator retains the ability to initiate a restore for 12-24 hours afterwards). Thanks to Yannael for the report.",
-     "FIX: The onboarding wizard no longer stores an entered UpdraftVault password locally; any previously saved password is removed, and a failed connection no longer shows UpdraftVault as connected",
-     "FIX: Failed “uploads” entity restorations could carry out unwanted deletions in the wp-content directory",
-     "FIX: Use WordPress’s database connection for charset manipulations when the restore falls back to wpdb",
-     "TWEAK: After a database backup, the previous character set on the database connection is restored, aiding legacy sites which intentionally corrupt UTF-8 bytes at storage-time",
-     "TWEAK: Corrected the broken placeholder in the UpdraftCentral update compatibility message so that the plugin or theme type is shown",
-     "TWEAK: Ensure the “newer version of WordPress” warning is not incorrectly displayed when restoring backups made on a WordPress release candidate (RC)",
-     "TWEAK: Resolve PHP 8.2+ deprecation messages when using Rackspace Cloud Files remote storage"
-    ],
-    "vuln": true,
-    "hardening": false,
-    "announce": ""
-   },
-   "full": "The UpdraftPlus Backup & Migration Plugin is trusted by the WordPress community to backup, restore and migrate their WordPress websites. UpdraftPlus is actively installed on more than 4 million websites around the world. UpdraftPlus is the world’s highest ranking and most popular scheduled backup and migration plugin. Backup to your preferred storage location and restore in just three clicks. Backup to Dropbox, Google Drive, Amazon S3 (or compatible), Rackspace Cloud, FTP, DreamObjects, Openstack Swift or email. The paid version also allows you to backup to Microsoft OneDrive, Microsoft Azure, Google Cloud, Backblaze B2, SFTP, SCP, pCloud, WebDAV or UpdraftVault, our integrated storage option for UpdraftPlus. Backup manually or schedule to run every 2, 4, 8 or 12 hours, daily, weekly, monthly or fortnightly. Your WordPress website is vulnerable. Your site may get hacked. Something could go wrong with an update or your server could crash. You might need to reverse a change made or a mistake caused by human error. Whatever the reason, you can restore your WordPress website in just a few clicks with UpdraftPlus. Choose which components to restore (e.g. plugins, themes, database etc.), click again to restore, then click again to return to the main screen. It’s easy to migrate your WordPress website to another web host, server or domain with this free version of UpdraftPlus. To migrate, simply download your database, plugins, themes etc. from the source site, then upload them into your destination site. When migrating, a built-in search-and-replace engine identifies old strings and replaces these to reflect the new location. UpdraftPlus saves you time and reduces the risk of broken links or missing files associated with manual migrations. Writing a reliable backup and migration plugin that ‘just works’ consistently across millions of different WordPress deployments is hard. UpdraftPlus is relied upon to do exactly that. We’re trusted and actively deployed on more websites around the world than any other WordPress backup and migration plugin. The free version of UpdraftPlus will back up and migrate your website perfectly well. However if you need more features and options you can purchase our Premium version. Backup and Migrate with UpdraftPlus Premium, and: Get automatic backups before updates. Restore the very latest version if a WordPress or plugin update breaks your site. Backup Incrementally. Changes are added to the master, saving server resources vs repeatedly backing up in full. Get more remote storage options including Microsoft OneDrive, SFTP, Microsoft Azure, WebDAV, Google Cloud, SCP, Backblaze and pCloud. Get 1GB of integrated storage with UpdraftVault for 99.999% reliability, redundancy and scalability. Get more control over how many backups are stored in a specified interval. Restore from other backup plugins including BackWPup, BackupWordPress, Simple Backups and more. Run backups at set times e.g. during periods of low traffic. Backup to more than one location for added protection. Get detailed reports. Includes cryptographic checksums so you can verify the integrity of the backup files and more. Get Premium migration. Migrating to",
-   "use_link": "",
-   "msg_id": 280,
-   "posted": true
-  },
-  {
    "id": "60abed1305c582de",
    "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
    "link": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive",
