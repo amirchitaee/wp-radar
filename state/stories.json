@@ -532,6 +532,20 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-08T00:30:46+00:00",
+   "id": "2f9ccdae5d651ab7",
+   "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+   "kind": "tools",
+   "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+   "ents": [
+    "copilot",
+    "fusion"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }

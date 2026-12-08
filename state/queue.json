@@ -284,6 +284,42 @@
    "channel_skip": true,
    "skip_why": "خارج از مخاطب",
    "skip_until": "2026-12-08T12:01:03+00:00"
+  },
+  {
+   "id": "2f9ccdae5d651ab7",
+   "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+   "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+   "site": "",
+   "desc": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.",
+   "source": "گیت‌هاب بلاگ",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 7.6,
+   "published": "2026-12-07T16:54:29+00:00",
+   "added": "2026-12-08T00:30:37+00:00",
+   "full": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. An hour-long coding task can take hundreds of model calls. Most of them are routine: read a file, run a test, fix an import. A few decide whether the task succeeds. Send every call to the most capable model and you overpay for the routine ones. Send every call to an efficient model and the hard ones may fail. The engineering problem is telling them apart, turn by turn, without the decision costing more than it saves. That's the problem GitHub Copilot Fusion is built to solve. On the independent Artificial Analysis Coding Agent Index, Copilot Fusion Max ranks first, at about a third of the cost per task of Claude Code with Claude Opus 5.5 (max). On Terminal-Bench 4.1, Copilot Fusion Max achieved a 71.2% resolution rate, 5.4 percentage points ahead of leading frontier models Opus 5.5 and Fable 5.2, while costing 88% less than Fable 5.2 and 57% less than Opus 5.5. Copilot Fusion grew out of Project HydraFusion , our research preview, and is now generally available on all Copilot plans. You pick an effort level (Standard, High, or Max). For every turn, Copilot Fusion decides which models to use, how they work together, and how hard each one should think. Which level should you choose? Use Fusion Standard for everyday edits, questions, and quick fixes. Use Fusion High for most feature work and debugging. Save Fusion Max for long, multi-step work such as large refactors, migrations, or hard terminal tasks, where getting it right matters more than cost. Whichever level you pick, Copilot Fusion still adapts turn by turn, so easy steps stay cheap. With agentic coding, the best answer to your problem may involve more than one model. Instead of picking a single model for each prompt, Copilot Fusion picks a plan: a workflow pattern, plus a model and a reasoning effort for each role in it. Counting models and reasoning efforts per role, there are tens of thousands of possible plans. Effort levels make that space tractable. Each level is a cost weight plus a set of allowed plans: Fusion Standard allows a handful of efficient plans, Fusion High is a good middle ground, while Fusion Max opens up more than 150, including the strongest models at their highest reasoning effort. Within a level, Copilot Fusion scores the turn's requirements and walks an ordered decision table to pick the plan. Figure 1. How Copilot Fusion works: routing scores what the turn needs, and the effort level's decision table picks the workflow, models, and reasoning effort for each role. Providers cache each model's processed conversation and bill cached reads at about a tenth of the fresh price. Moving a long session to a different model re-bills its entire history. The hidden cost in multi-model systems is the prompt cache. Our early telemetry showed that only about one in 10 same-model turns for one model family started with a full cache hit, against nearly nine in 10 when that model ran on its own. This was caused by the conversation prefix changing as work moved between roles. That ",
+   "use_link": "",
+   "held": true
+  },
+  {
+   "id": "a388511cbc444454",
+   "title": "datasette-llm 0.2a0",
+   "link": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+   "site": "",
+   "desc": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , l",
+   "source": "سایمون ویلیسون",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 49.3,
+   "published": "2026-12-05T23:12:52+00:00",
+   "added": "2026-12-08T00:30:37+00:00",
+   "full": "Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . This is a beat by Simon Willison, posted on 5th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+   "use_link": "https://github.com/datasette/datasette-llm/releases/tag/0.2a0",
+   "reject_hits": 1
   }
  ]
 }

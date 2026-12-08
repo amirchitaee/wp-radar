@@ -27,6 +27,20 @@
    "source": "دیکودر",
    "group": "ai",
    "photo": ""
+  },
+  {
+   "id": "2f9ccdae5d651ab7",
+   "at": "2026-12-08T00:30:46+00:00",
+   "kind": "tools",
+   "label": "ابزار",
+   "text": "<b>🛠 ابزار: ⁦GitHub Copilot Fusion⁩ حالا برای همه باز است؛ مدل را خودش انتخاب می‌کند</b>\n\nحالا می‌شود از ⁦Copilot Fusion⁩ روی همه پلن‌های ⁦GitHub⁩ استفاده کرد. این ابزار برای هر مرحله از کار، مدل و میزان تلاش را خودش انتخاب می‌کند تا کارهای ساده ارزان تمام شوند و کارهای سخت درست جواب بگیرند.\n\n<blockquote expandable>در بنچمارک مستقل ⁦Artificial Analysis⁩، رتبه اول را گرفته و هزینه هر کارش حدود یک‌سوم ⁦Claude Code⁩ با ⁦Opus⁩ ۵.۵ است.\nسه سطح تلاش دارد: ⁦Standard⁩ برای تغییرهای روزمره، ⁦High⁩ برای کارهای معمول و ⁦Max⁩ برای بازنویسی بزرگ.\nنسخه رایگان ⁦GitHub Copilot⁩ هم این قابلیت را دارد، ولی سهمیه استفاده محدود است.\nنسخه ۱.۰</blockquote>\n\nاطلاعات بیشتر دربارهٔ این موضوع را از <a href=\"https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost\">منبع</a> بخوانید.\n\n<i>۱۶ آذر ۱۴۰۵ · ۲۰:۲۴</i>\n\n#ابزار #هوش_مصنوعی",
+   "score": 65.3,
+   "title": "GitHub Copilot Fusion حالا برای همه باز است؛ مدل را خودش انتخاب می‌کند",
+   "summary": "حالا می‌شود از Copilot Fusion روی همه پلن‌های GitHub استفاده کرد. این ابزار برای هر مرحله از کار، مدل و میزان تلاش را خودش انتخاب می‌کند تا کارهای ساده ارزان تمام شوند و کارهای سخت درست جواب بگیرند.",
+   "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+   "source": "گیت‌هاب بلاگ",
+   "group": "",
+   "photo": ""
   }
  ]
 }
