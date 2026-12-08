@@ -190,21 +190,6 @@
    "types": []
   },
   {
-   "t": "2026-12-04T20:45:43+00:00",
-   "id": "d75a151fb41d0502",
-   "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
-   "kind": "news",
-   "link": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings",
-   "ents": [
-    "chrome",
-    "google",
-    "march"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-05T00:01:06+00:00",
    "id": "51955a69b5a3c9b1",
    "title": "Google Search Console AI Insights",
@@ -216,6 +201,21 @@
     "google",
     "insights",
     "search"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-05T04:30:37+00:00",
+   "id": "d75a151fb41d0502",
+   "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+   "kind": "news",
+   "link": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings",
+   "ents": [
+    "chrome",
+    "google",
+    "march"
    ],
    "vers": [],
    "cves": [],
