@@ -551,6 +551,39 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-08T16:01:27+00:00",
+   "id": "3d7fef97badac700",
+   "title": "Rank Math 1.0.284",
+   "kind": "news",
+   "link": "https://wordpress.org/plugins/seo-by-rank-math/",
+   "ents": [
+    "math",
+    "rank"
+   ],
+   "vers": [
+    "1.0.284"
+   ],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-08T16:01:28+00:00",
+   "id": "f0c4e5eb2e42a7eb",
+   "title": "AI is accelerating vulnerability research. Can WordPress security keep up?",
+   "kind": "news",
+   "link": "https://kinsta.com/blog/wordpress-vulnerability-protection-ai",
+   "ents": [
+    "ai",
+    "can",
+    "wordpress"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": [
+    "rce"
+   ]
   }
  ]
 }
