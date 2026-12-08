@@ -190,22 +190,6 @@
    "types": []
   },
   {
-   "t": "2026-12-04T16:00:54+00:00",
-   "id": "901e9a09204ada7a",
-   "title": "Strings in text-overflow: A Win for Truncated Text",
-   "kind": "news",
-   "link": "https://css-tricks.com/css-text-overflow-strings",
-   "ents": [
-    "strings",
-    "text",
-    "truncated",
-    "win"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-04T19:31:07+00:00",
    "id": "51958354d27159fe",
    "title": "What’s New in WordPress 7.2: Improved editor, new design tools, new APIs, and more developer updates",

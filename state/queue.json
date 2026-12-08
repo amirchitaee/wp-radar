@@ -275,64 +275,6 @@
    "full": "About The Author Luke (they/them) is Lead Design Advocate @ zeroheight. When they’re not enthusing about DesignOps, they are playing in bands, drawing silly things, or writing … More about Luke ↬ Weekly tips on front-end & UX . Trusted by 182,000+ folks. This article has been kindly supported by our dear friends at zeroheight , who help teams document their entire design system in one place and keep it in sync so people and AI tools always work from the same source of truth. Thank you! For most of the last decade, the design system has been the thing everyone agreed was important and nobody wanted to fund. Our small design system teams have been constantly battling to make people care about what we’re doing, and trying to justify our existence. Then, everyone started building with AI. Folks who had never opened a code editor are now making stupid amounts of prototypes, and a fair chunk of it is ending up as real product code. In zeroheight’s State of AI in Design Systems report this year, 82% of the 123 practitioners we surveyed said their team uses AI in some form, and 61% said that use had gone up significantly in the last year. The trouble is what comes out the other end. 59% told us UI is being built outside the design system, and half said other teams’ AI use is causing real problems. The top worry people had about AI was the quality of what it produces, which even surpassed their worries about their own job security. So who do you call when everything being built needs to be consistent and good, all at once? All of a sudden, our unloved design system has become the saviour. It’s the one place that already says what “right” looks like, and the quickest way to get an agent to build the right thing is to tell it what the right thing is. Cue a frantic scramble to get that context in front of the tools. Nearly half the teams in the survey (48%) already run an MCP server. However, only 17% rate their documentation as “very AI-ready”, so a lot of us have laid the pipe before checking whether it’s liquid gold or poop flowing through it. Surely there was a way to build something that would check how agent-ready your documentation is? In October of this year, I released DS ARC , a free tool that points an AI agent at your design system documentation and asks it the things a developer would ask. Which component do I use for this? What props does it take? Which token is the border colour? It gives you an audit of machine-readability using a rubric based on the Design System Documentation Spec, and provides you with the transcripts of how the agents ran against your documentation. I expected the failures to be about plumbing. Most of the advice on making a design system “AI-ready” is about plumbing (MCP servers, llms.txt files, token pipelines, component contracts), and it’s largely good advice. However, after around 1,000 runs against hundreds of design systems, the thing that kept tripping the agent up was the writing . The docs had been written for a reader who already knew most of the answers. That reader is us, of course. We skim the page, then message the person who built the thing. An agent does none of that. It reads what’s on the page, take",
    "use_link": "",
    "reject_hits": 2
-  },
-  {
-   "id": "3d7fef97badac700",
-   "title": "Rank Math 1.0.284",
-   "link": "https://wordpress.org/plugins/seo-by-rank-math/",
-   "desc": "نسخهٔ 1.0.284 از Rank Math منتشر شد. تغییرات این نسخه: Fixed anchor links in the Table of Contents Block , which were not working because IDs were not being added to the headings. | Fixed Compatibility issue with Polylang where the canonical URL of secondary-language homepages and posts pages was incorrect. | Strengthened the security of the plugin. Thanks to Patchstack for revealing it responsibly.",
-   "source": "آپدیت افزونه",
-   "lang": "en",
-   "tier": 1,
-   "group": "wp",
-   "kind": "news",
-   "age_hours": 0.0,
-   "published": "2026-12-08T14:45:33+00:00",
-   "added": "2026-12-08T14:45:33+00:00",
-   "plugin": {
-    "name": "Rank Math",
-    "version": "1.0.284",
-    "prev": "1.0.283",
-    "installs": 4000000,
-    "updated": "2026-12-08"
-   },
-   "plugin_update": {
-    "name": "Rank Math",
-    "slug": "seo-by-rank-math",
-    "version": "1.0.284",
-    "prev": "1.0.283",
-    "date": "1.0.284 [Dec 8, 2026]",
-    "changes": [
-     "Fixed anchor links in the Table of Contents Block , which were not working because IDs were not being added to the headings.",
-     "Fixed Compatibility issue with Polylang where the canonical URL of secondary-language homepages and posts pages was incorrect.",
-     "Strengthened the security of the plugin. Thanks to Patchstack for revealing it responsibly."
-    ],
-    "vuln": false,
-    "hardening": false,
-    "announce": ""
-   },
-   "full": "Rank Math SEO helps you stay ahead of competitors with AI-powered SEO tools built for today’s search engines and AI assistants. The plugin brings powerful AI SEO tools right into WordPress . It helps you optimize content, include Schema Markup, add smart internal links, target the right keywords, run SEO checks, and more. Over 4 million WordPress websites trust Rank Math to grow their organic traffic faster. If you know you could be doing more for your website’s SEO but don’t have the time, Rank Math SEO is exactly what you need . Features | Why Choose Rank Math? | Compare | Screenshots | Benefits ➜ AI Visibility score to monitor your brand’s visibility ➜ Track how ChatGPT and Gemini mention your brand ➜ Monitor your brand’s sentiment across AI responses ➜ See how you compare against your competitors in AI Search ➜ Access complete transcripts of AI responses ➜ Check your brand’s AI Visibility across different countries Learn more about AI Visibility ➜ ➜ View every internal and external link on your site from one dashboard ➜ Update hundreds of links at once instead of editing pages one by one ➜ Get smart link suggestions as you write, right inside the editor ➜ Monitor broken links, redirects, and overall link health ➜ Automatically link keyword variations to the right pages ➜ Get related post suggestions that keep readers on your site longer ➜ Find pages nobody links to and reconnect them to the rest of your site ➜ Export your link data for reports or audits Learn more about AI Link Genius ➜ Get Started with Content AI for FREE and enjoy: ➜ 40+ AI Tools Built for SEO ➜ Use AI SEO to write high-quality content ➜ Fix SEO Issues in One Click ➜ Generate AI Image Alt Text Instantly ➜ Get Instant SEO Help with RankBot ➜ Full Control via Role Manager Learn more about Content AI ➜ See the features only Rank Math offers, and find out why it’s the right SEO plugin for you . ✔ Intuitive Setup Wizard that configures Rank Math automatically for your site ✔ 16+ Schema types to add rich results in a few clicks ✔ Optimize post for unlimited focus keywords (5 by default, unlimited with this filter ) ✔ Content AI to help you write SEO-friendly content ✔ Google Search Console integration ✔ Google Analytics Integration ✔ LSI keyword suggestions to attract more traffic ✔ XML Sitemap with custom post type support ✔ Detailed content analysis with actionable SEO recommendations ✔ 30+ SEO tests with 1-click ✔ Module based system, enable only what you need ✔ SEO optimized breadcrumbs with theme support ✔ Smart Redirection manager to create redirects at scale ✔ Built-in 404 monitor to catch and fix broken links ✔ Internal link suggestions ✔ Role Manager to control what each team member can access ✔ Automatic ALT Text and Title tags for every image ✔ WordPress Multisite support ✔ Fastest SEO plugin with barely any impact on site speed ✔ WooCommerce SEO with automatic Schema and meta tags ✔ Elementor SEO with native integration ✔ Divi SEO with native integration ✔ Local SEO tools to help nearby customers find your business ✔ Google AMP SEO with SEO data added automatically to AMP pages ✔ bbPress & BuddyPress SEO support with Q&A Schema ✔ 1-Click Import from Yoast ✔ 1-Clic",
-   "use_link": "https://github.com/rankmath/content-analyzer",
-   "held": true
-  },
-  {
-   "id": "f0c4e5eb2e42a7eb",
-   "title": "AI is accelerating vulnerability research. Can WordPress security keep up?",
-   "link": "https://kinsta.com/blog/wordpress-vulnerability-protection-ai",
-   "site": "",
-   "desc": "In October 2026, two critical PHP vulnerabilities, collectively known as PHP2Shell, put WordPress websites at risk of remote code execution. Before the official security updates became ...",
-   "source": "کینستا",
-   "lang": "en",
-   "tier": 2,
-   "group": "",
-   "kind": "news",
-   "age_hours": 3.5,
-   "published": "2026-12-08T12:30:10+00:00",
-   "added": "2026-12-08T16:00:46+00:00",
-   "full": "In October 2026, two critical PHP vulnerabilities, collectively known as PHP2Shell , put WordPress websites at risk of remote code execution. Before the official security updates became available, attackers were already sending requests designed to exploit the flaws, and Kinsta’s engineering and security teams were working to protect the websites on our platform. The response involved activating emergency Cloudflare firewall rules, adjusting PHP configurations, and monitoring targeted environments while our engineers prepared to deploy the security updates. Within three days of the public disclosure of PHP2Shell, our Cloudflare protections had blocked more than 550,000 requests targeting the vulnerabilities, and we had deployed the necessary PHP patches across our hosting infrastructure, with no evidence of successful breaches. We documented the work in our PHP2Shell incident report , including how our engineers responded as new attack techniques emerged and how the fixes were rolled out across hundreds of thousands of containers. The incident showed one challenge that security teams deal with on a regular basis: attackers don’t always wait for a software fix to come out, let alone for everyone to have it installed. Organisations must find ways to protect their systems while developers prepare fixes and administrators deploy them. While PHP2Shell wasn’t a WordPress-specific vulnerability, the same challenge is especially relevant to WordPress, where thousands of plugins and themes add more software that needs monitoring and maintenance. AI coding assistants are also making it easier to analyze unfamiliar code, investigate vulnerabilities, and automate parts of exploit development, potentially reducing the work required to turn a newly discovered weakness into an attack. So what does this mean for organisations that run WordPress websites and how can they change their security practices as the time between vulnerability discovery and exploitation gets shorter and shorter? The speed at which attackers respond to newly disclosed vulnerabilities is not entirely new, but recent research provides a clearer picture of how little time website owners sometimes have. According to Patchstack’s State of WordPress Security in 2026 report, researchers identified 11,334 vulnerabilities across the WordPress ecosystem in 2025, representing a 42% increase from the previous year. Of those, 4,124 were considered serious enough to require mitigation rules through Patchstack’s RapidMitigate technology . The report also analyzed how quickly attackers began exploiting disclosed vulnerabilities. For a subset of heavily exploited vulnerabilities accounting for approximately 95% of the observed exploitation activity, the activity-weighted median time to first exploitation was five hours. That doesn’t mean that all WordPress vulnerabilities are exploited within five hours, but it demonstrates how quickly attackers can move when a vulnerability is an attractive target. Another case was in September 2026 when a critical WordPress core vulnerability, CVE-2026-87902, was disclosed and patched. The vulnerability impacted how WordPress handled page templates and could allow a",
-   "use_link": "https://www.anthropic.com/research/discovering-vulnerabilities-with-claude",
-   "msg_id": 282,
-   "posted": true
   }
  ]
 }
