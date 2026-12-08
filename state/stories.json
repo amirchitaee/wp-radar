@@ -190,21 +190,6 @@
    "types": []
   },
   {
-   "t": "2026-12-04T13:45:28+00:00",
-   "id": "0b2713b1e3f47bdf",
-   "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
-   "kind": "news",
-   "link": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform",
-   "ents": [
-    "ai",
-    "instagram",
-    "meta"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-04T15:46:18+00:00",
    "id": "901e9a09204ada7a",
    "title": "Strings in text-overflow: A Win for Truncated Text",
