@@ -275,6 +275,83 @@
    "full": "About The Author Luke (they/them) is Lead Design Advocate @ zeroheight. When they’re not enthusing about DesignOps, they are playing in bands, drawing silly things, or writing … More about Luke ↬ Weekly tips on front-end & UX . Trusted by 182,000+ folks. This article has been kindly supported by our dear friends at zeroheight , who help teams document their entire design system in one place and keep it in sync so people and AI tools always work from the same source of truth. Thank you! For most of the last decade, the design system has been the thing everyone agreed was important and nobody wanted to fund. Our small design system teams have been constantly battling to make people care about what we’re doing, and trying to justify our existence. Then, everyone started building with AI. Folks who had never opened a code editor are now making stupid amounts of prototypes, and a fair chunk of it is ending up as real product code. In zeroheight’s State of AI in Design Systems report this year, 82% of the 123 practitioners we surveyed said their team uses AI in some form, and 61% said that use had gone up significantly in the last year. The trouble is what comes out the other end. 59% told us UI is being built outside the design system, and half said other teams’ AI use is causing real problems. The top worry people had about AI was the quality of what it produces, which even surpassed their worries about their own job security. So who do you call when everything being built needs to be consistent and good, all at once? All of a sudden, our unloved design system has become the saviour. It’s the one place that already says what “right” looks like, and the quickest way to get an agent to build the right thing is to tell it what the right thing is. Cue a frantic scramble to get that context in front of the tools. Nearly half the teams in the survey (48%) already run an MCP server. However, only 17% rate their documentation as “very AI-ready”, so a lot of us have laid the pipe before checking whether it’s liquid gold or poop flowing through it. Surely there was a way to build something that would check how agent-ready your documentation is? In October of this year, I released DS ARC , a free tool that points an AI agent at your design system documentation and asks it the things a developer would ask. Which component do I use for this? What props does it take? Which token is the border colour? It gives you an audit of machine-readability using a rubric based on the Design System Documentation Spec, and provides you with the transcripts of how the agents ran against your documentation. I expected the failures to be about plumbing. Most of the advice on making a design system “AI-ready” is about plumbing (MCP servers, llms.txt files, token pipelines, component contracts), and it’s largely good advice. However, after around 1,000 runs against hundreds of design systems, the thing that kept tripping the agent up was the writing . The docs had been written for a reader who already knew most of the answers. That reader is us, of course. We skim the page, then message the person who built the thing. An agent does none of that. It reads what’s on the page, take",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "4eebde82069e58fd",
+   "title": "Elementor 4.4.3",
+   "link": "https://wordpress.org/plugins/elementor/",
+   "desc": "نسخهٔ 4.4.3 از Elementor منتشر شد. تغییرات این نسخه: Fix: Pages marked as noindex in SEOPress may still be accessible through Agent Ready ( #38259 ) | Fix: Agent Ready bot access settings may not correctly apply crawler restrictions in robots.txt ( #38262 ) | Fix: Agent Ready Markdown content may be cached and displayed to regular website visitors ( #38284 ) | Fix: Elementor menu styles may unintentionally affect other WordPress Admin menu items | Fix: Elementor top bar may display English text instead of the selected language in some locales",
+   "source": "آپدیت افزونه",
+   "lang": "en",
+   "tier": 1,
+   "group": "wp",
+   "kind": "news",
+   "age_hours": 0.0,
+   "published": "2026-12-08T14:45:33+00:00",
+   "added": "2026-12-08T14:45:33+00:00",
+   "plugin": {
+    "name": "Elementor",
+    "version": "4.4.3",
+    "prev": "4.4.2",
+    "installs": 10000000,
+    "updated": "2026-12-08"
+   },
+   "plugin_update": {
+    "name": "Elementor",
+    "slug": "elementor",
+    "version": "4.4.3",
+    "prev": "4.4.2",
+    "date": "4.4.3 – 2026-12-08",
+    "changes": [
+     "Fix: Pages marked as noindex in SEOPress may still be accessible through Agent Ready ( #38259 )",
+     "Fix: Agent Ready bot access settings may not correctly apply crawler restrictions in robots.txt ( #38262 )",
+     "Fix: Agent Ready Markdown content may be cached and displayed to regular website visitors ( #38284 )",
+     "Fix: Elementor menu styles may unintentionally affect other WordPress Admin menu items",
+     "Fix: Elementor top bar may display English text instead of the selected language in some locales"
+    ],
+    "vuln": false,
+    "hardening": false,
+    "announce": ""
+   },
+   "full": "Elementor, the leading WordPress website creation platform, empowers you to build professional, pixel-perfect websites seamlessly with its no-code, drag-and-drop Atomic Editor. Supporting the full website lifecycle, Elementor lets you build, optimize, and manage your website with extended capabilities such as agentic AI creation, native MCP connection, image optimization, transactional email delivery, accessibility tools, performance boosters, and more. Build beautiful websites for humans, while making sure AI agents can find, read, and act on them too. Elementor generates the files agents look for, like llms.txt, agent discovery files, markdown files and WebMCP tools, straight from your content, with a free Agent Ready score and a fix for every check that fails. Elementor is now in version 4, with a new generation of performance-first atomic building blocks that put you in control of every part of your site. Define your global design systems and reusable components once, and they apply everywhere instantly – turning hours or even days of work into single clicks. Connect your favorite AI tools, including Claude, Codex, and Cursor, directly to your Elementor sites. The Elementor MCP acts as a new execution layer, turning plain-language prompts into real, fully editable Elementor structures, layouts, and design systems while keeping you in complete control. Unlock all Pro features with Elementor Pro . Need fast and secure cloud hosting for your Elementor site? Try out Elementor Host Powered by Google Cloud & Cloudflare. 4.9/5 TrustPilot score. Access a suite of free widgets and tools built to support your website creation process: High-performing websites : Website performance affects your visitors’ experience and search result ranking. Elementor, in partnership with Google Chrome, continuously improves performance without compromising design. Create unparalleled websites while saving time, money and resources with Elementor Pro ’s full website builder. Get access to 100+ professional widgets, features, and tools. Editor Pro design widgets: Editor Pro theme widgets: Build and customize all the key parts of your website including headers, footers, 404 page, global archives, and more. Editor Pro WooCommerce widgets: Design and customize a complete online shopping experience across your entire website. Build professional websites with Elementor Pro Elementor places a strong emphasis on security, backed by industry certifications such as ISO/IEC 27001, ISO/IEC 27017, ISO/IEC 27018, ISO/IEC 27701, and SOC 2 Type II. These certifications reflect our commitment to robust security measures and recognized industry standards. We encourage ethical security research through our Bug Bounty program . We work with leading bug bounty services so researchers can report vulnerabilities in our service backed by a triage team available 24/7/365. For more information: Trust Center . Elementor offers accessibility tools and enhancements to help you provide a better experience for all users. Including HTML5 semantics, full keyboard navigation menus, ongoing improvements of features and widgets. Elementor supports multiple languages, typographies, and RTL, with editor",
+   "use_link": "https://github.com/elementor/elementor",
+   "held": true
+  },
+  {
+   "id": "3d7fef97badac700",
+   "title": "Rank Math 1.0.284",
+   "link": "https://wordpress.org/plugins/seo-by-rank-math/",
+   "desc": "نسخهٔ 1.0.284 از Rank Math منتشر شد. تغییرات این نسخه: Fixed anchor links in the Table of Contents Block , which were not working because IDs were not being added to the headings. | Fixed Compatibility issue with Polylang where the canonical URL of secondary-language homepages and posts pages was incorrect. | Strengthened the security of the plugin. Thanks to Patchstack for revealing it responsibly.",
+   "source": "آپدیت افزونه",
+   "lang": "en",
+   "tier": 1,
+   "group": "wp",
+   "kind": "news",
+   "age_hours": 0.0,
+   "published": "2026-12-08T14:45:33+00:00",
+   "added": "2026-12-08T14:45:33+00:00",
+   "plugin": {
+    "name": "Rank Math",
+    "version": "1.0.284",
+    "prev": "1.0.283",
+    "installs": 4000000,
+    "updated": "2026-12-08"
+   },
+   "plugin_update": {
+    "name": "Rank Math",
+    "slug": "seo-by-rank-math",
+    "version": "1.0.284",
+    "prev": "1.0.283",
+    "date": "1.0.284 [Dec 8, 2026]",
+    "changes": [
+     "Fixed anchor links in the Table of Contents Block , which were not working because IDs were not being added to the headings.",
+     "Fixed Compatibility issue with Polylang where the canonical URL of secondary-language homepages and posts pages was incorrect.",
+     "Strengthened the security of the plugin. Thanks to Patchstack for revealing it responsibly."
+    ],
+    "vuln": false,
+    "hardening": false,
+    "announce": ""
+   }
   }
  ]
 }

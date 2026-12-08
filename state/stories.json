@@ -536,6 +536,21 @@
    "types": [
     "xss"
    ]
+  },
+  {
+   "t": "2026-12-08T14:45:55+00:00",
+   "id": "4eebde82069e58fd",
+   "title": "Elementor 4.4.3",
+   "kind": "news",
+   "link": "https://wordpress.org/plugins/elementor/",
+   "ents": [
+    "elementor"
+   ],
+   "vers": [
+    "4.4.3"
+   ],
+   "cves": [],
+   "types": []
   }
  ]
 }
