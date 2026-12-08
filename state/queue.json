@@ -266,6 +266,24 @@
    "full": "Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . This is a beat by Simon Willison, posted on 5th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-llm/releases/tag/0.2a0",
    "reject_hits": 2
+  },
+  {
+   "id": "5fc49da2a0f8a93f",
+   "title": "Suno wants to label AI music by human effort but won't explain how it measures creativity",
+   "link": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity",
+   "site": "",
+   "desc": "Suno is rolling out new transparency features over the coming weeks. The article Suno wants to label AI music by human effort but won't explain how it measures creativity appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.1,
+   "published": "2026-12-08T08:52:05+00:00",
+   "added": "2026-12-08T09:00:55+00:00",
+   "full": "Suno is rolling out new transparency features over the coming weeks. The company calls them \"Liner Notes\" - private, read-only links that show how much human effort and input went into a given track. Users decide whether to share these with platforms, distributors, or collaborators. Songs that meet a verifiable minimum of human creativity can also earn a \"Human-authored\" badge. Suno thinks tracks made with very little human involvement, like a single prompt, need a simple label. But artists should get to choose how much they reveal about their process. The company doesn't explain how it actually measures human contribution. The announcement comes in response to YouTube's decision to cut fully AI-generated tracks from YouTube Music and Premium payouts. Tidal went even further, banning such songs from the platform entirely . CEO Mikey Shulman says he supports YouTube's move in principle. \"We also believe monetizability of music should be determined by human effort and intent, not purely the tools they use,\" he writes. Ad Suno had already announced download limits and transparency tools back in August, designed to help other platforms identify AI-generated songs. The company is also facing legal heat. A Munich district court ruled against Suno in a lawsuit filed by GEMA , Germany's music rights organization, for copyright infringement. Ad Already a subscriber? Sign in",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
