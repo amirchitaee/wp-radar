@@ -534,6 +534,23 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-08T13:01:15+00:00",
+   "id": "5b90c733aa9fd98c",
+   "title": "UpdraftPlus 1.26.17",
+   "kind": "news",
+   "link": "https://wordpress.org/plugins/updraftplus/",
+   "ents": [
+    "updraftplus"
+   ],
+   "vers": [
+    "1.26.17"
+   ],
+   "cves": [],
+   "types": [
+    "xss"
+   ]
   }
  ]
 }

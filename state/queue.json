@@ -130,24 +130,6 @@
    "skip_permanent": true
   },
   {
-   "id": "69b3ae69388daabe",
-   "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
-   "link": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it",
-   "site": "",
-   "desc": "The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on awarding the $1 million prize. The institute says mathematicians must also understand and accept the proof. It describes the review process as having an \"unhurried nature.\" The article Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 11.5,
-   "published": "2026-12-06T13:00:23+00:00",
-   "added": "2026-12-07T00:30:40+00:00",
-   "full": "The Clay Mathematics Institute calls the announcement of a proof of the Riemann hypothesis \"a moment of enormous historic significance.\" But it says formal verification alone isn't enough to win the $1 million prize. The institute is responding to a proof by Anthropic mathematician Levent Alpöge , which has been formally verified . Mathematicians must also understand the proof, and it must gain broad acceptance, the institute says . The Millennium Prize rules date back to a time when computers were far less powerful and formal proof verification was less advanced. But the institute says that it stands by its principles despite \"the dramatic increase in the power of artificial intelligence.\" The institute expects the work of understanding the proof to be \"arduous\" but sees value in an\"unhurried review.\" In September 2026, the institute responded to reports of a solution to the Navier-Stokes problem. That proof is also under review , and the institute says it’s \"a pleasure\" to see mathematicians deepen their understanding of it. \"We now look forward to following the struggle to establish a rigorous human understanding of the Riemann Hypothesis.\" Ad Ad Already a subscriber? Sign in",
-   "use_link": "",
-   "reject_hits": 2
-  },
-  {
    "id": "1313549e70c257c8",
    "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
    "link": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver",
@@ -208,7 +190,7 @@
    "added": "2026-12-08T00:01:00+00:00",
    "channel_skip": true,
    "skip_why": "خارج از مخاطب",
-   "skip_until": "2026-12-08T12:01:03+00:00"
+   "skip_until": "2026-12-09T01:01:05+00:00"
   },
   {
    "id": "a388511cbc444454",
@@ -260,6 +242,103 @@
    "age_hours": 12.1,
    "published": "2026-12-07T23:57:32+00:00",
    "added": "2026-12-08T12:00:46+00:00"
+  },
+  {
+   "id": "5b90c733aa9fd98c",
+   "title": "UpdraftPlus 1.26.17",
+   "link": "https://wordpress.org/plugins/updraftplus/",
+   "desc": "نسخهٔ 1.26.17 از UpdraftPlus منتشر شد. تغییرات این نسخه: SECURITY: Fix a XSS vulnerability on the ‘restore’ screen that can be triggered if an administrator begins restoring a backup after a logged-in user with subscriber+ access stores a crafted blob of >1MB in the database. Thanks to HVTLabs for the responsible disclosure via Wordfence. | FIX: Make an explicit capability check when beginning a restore, not-relying upon administrator-level nonce only. (This could rise to the level of a vulnerability in the unlikely scenario of a site owner initiating a restore, and then being relegated to a non-administrator by another site owner; the relegated administrator retains the ability to initiate a restore for 12-24 hours afterwards). Thanks to Yannael for the report. | FIX: The onboarding wizard no longer stores an entered UpdraftVault password locally; any previously saved password is removed, and a failed connection no longer shows UpdraftVault as connected | FIX: Failed “uploads” entity restorations could carry out unwanted deletions in the wp-content directory | FIX: Use WordPress’s database connection for charset manipulations when the restore falls back to wpdb | TWEAK: After a database backup, the previous character set on the database connection is restored, aiding legacy sites which intentionally corrupt UTF-8 bytes at storage-time | TWEAK: Corrected the broken placeholder in the UpdraftCentral update compatibility message so that the plugin or theme type is shown | TWEAK: Ensure the “newer version of WordPress” warning is not incorrectly displayed when restoring backups made on a WordPress release candidate (RC) | TWEAK: Resolve PHP 8.2+ deprecation messages when using Rackspace Cloud Files remote storage",
+   "source": "آپدیت افزونه",
+   "lang": "en",
+   "tier": 1,
+   "group": "wp",
+   "kind": "news",
+   "age_hours": 0.0,
+   "published": "2026-12-08T13:01:02+00:00",
+   "added": "2026-12-08T13:01:02+00:00",
+   "plugin": {
+    "name": "UpdraftPlus",
+    "version": "1.26.17",
+    "prev": "1.26.16",
+    "installs": 4000000,
+    "updated": "2026-12-08"
+   },
+   "plugin_update": {
+    "name": "UpdraftPlus",
+    "slug": "updraftplus",
+    "version": "1.26.17",
+    "prev": "1.26.16",
+    "date": "1.26.17 – 08/Dec/2026",
+    "changes": [
+     "SECURITY: Fix a XSS vulnerability on the ‘restore’ screen that can be triggered if an administrator begins restoring a backup after a logged-in user with subscriber+ access stores a crafted blob of >1MB in the database. Thanks to HVTLabs for the responsible disclosure via Wordfence.",
+     "FIX: Make an explicit capability check when beginning a restore, not-relying upon administrator-level nonce only. (This could rise to the level of a vulnerability in the unlikely scenario of a site owner initiating a restore, and then being relegated to a non-administrator by another site owner; the relegated administrator retains the ability to initiate a restore for 12-24 hours afterwards). Thanks to Yannael for the report.",
+     "FIX: The onboarding wizard no longer stores an entered UpdraftVault password locally; any previously saved password is removed, and a failed connection no longer shows UpdraftVault as connected",
+     "FIX: Failed “uploads” entity restorations could carry out unwanted deletions in the wp-content directory",
+     "FIX: Use WordPress’s database connection for charset manipulations when the restore falls back to wpdb",
+     "TWEAK: After a database backup, the previous character set on the database connection is restored, aiding legacy sites which intentionally corrupt UTF-8 bytes at storage-time",
+     "TWEAK: Corrected the broken placeholder in the UpdraftCentral update compatibility message so that the plugin or theme type is shown",
+     "TWEAK: Ensure the “newer version of WordPress” warning is not incorrectly displayed when restoring backups made on a WordPress release candidate (RC)",
+     "TWEAK: Resolve PHP 8.2+ deprecation messages when using Rackspace Cloud Files remote storage"
+    ],
+    "vuln": true,
+    "hardening": false,
+    "announce": ""
+   },
+   "full": "The UpdraftPlus Backup & Migration Plugin is trusted by the WordPress community to backup, restore and migrate their WordPress websites. UpdraftPlus is actively installed on more than 4 million websites around the world. UpdraftPlus is the world’s highest ranking and most popular scheduled backup and migration plugin. Backup to your preferred storage location and restore in just three clicks. Backup to Dropbox, Google Drive, Amazon S3 (or compatible), Rackspace Cloud, FTP, DreamObjects, Openstack Swift or email. The paid version also allows you to backup to Microsoft OneDrive, Microsoft Azure, Google Cloud, Backblaze B2, SFTP, SCP, pCloud, WebDAV or UpdraftVault, our integrated storage option for UpdraftPlus. Backup manually or schedule to run every 2, 4, 8 or 12 hours, daily, weekly, monthly or fortnightly. Your WordPress website is vulnerable. Your site may get hacked. Something could go wrong with an update or your server could crash. You might need to reverse a change made or a mistake caused by human error. Whatever the reason, you can restore your WordPress website in just a few clicks with UpdraftPlus. Choose which components to restore (e.g. plugins, themes, database etc.), click again to restore, then click again to return to the main screen. It’s easy to migrate your WordPress website to another web host, server or domain with this free version of UpdraftPlus. To migrate, simply download your database, plugins, themes etc. from the source site, then upload them into your destination site. When migrating, a built-in search-and-replace engine identifies old strings and replaces these to reflect the new location. UpdraftPlus saves you time and reduces the risk of broken links or missing files associated with manual migrations. Writing a reliable backup and migration plugin that ‘just works’ consistently across millions of different WordPress deployments is hard. UpdraftPlus is relied upon to do exactly that. We’re trusted and actively deployed on more websites around the world than any other WordPress backup and migration plugin. The free version of UpdraftPlus will back up and migrate your website perfectly well. However if you need more features and options you can purchase our Premium version. Backup and Migrate with UpdraftPlus Premium, and: Get automatic backups before updates. Restore the very latest version if a WordPress or plugin update breaks your site. Backup Incrementally. Changes are added to the master, saving server resources vs repeatedly backing up in full. Get more remote storage options including Microsoft OneDrive, SFTP, Microsoft Azure, WebDAV, Google Cloud, SCP, Backblaze and pCloud. Get 1GB of integrated storage with UpdraftVault for 99.999% reliability, redundancy and scalability. Get more control over how many backups are stored in a specified interval. Restore from other backup plugins including BackWPup, BackupWordPress, Simple Backups and more. Run backups at set times e.g. during periods of low traffic. Backup to more than one location for added protection. Get detailed reports. Includes cryptographic checksums so you can verify the integrity of the backup files and more. Get Premium migration. Migrating to",
+   "use_link": "",
+   "msg_id": 280,
+   "posted": true
+  },
+  {
+   "id": "60abed1305c582de",
+   "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
+   "link": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive",
+   "site": "",
+   "desc": "Harvard geneticist David Sinclair says longevity research is having its \"ChatGPT moment.\" Using AI, his lab screened 65 billion virtual molecules for rejuvenation compounds in just a few weeks instead of 160 years. But Sinclair is a controversial figure among his peers and has deep financial ties to the industry. The article AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.0,
+   "published": "2026-12-08T12:59:58+00:00",
+   "added": "2026-12-08T13:00:59+00:00"
+  },
+  {
+   "id": "1a221250ddb09413",
+   "title": "What If Your WordPress Agency Cut Its Team in Half?",
+   "link": "https://thewpminute.com/what-if-your-wordpress-agency-cut-its-team-in-half",
+   "site": "",
+   "desc": "What if growing your agency actually meant getting smaller? In this episode of Agency Action, Kurt von Ahnen and Toby Cryns tackle a question that’s becoming harder for WordPress agency owners to ignore: What would happen if you cut your team, services, and processes by 40–50%? With AI changing how websites are built, maintained, and […]",
+   "source": "دبلیوپی مینت",
+   "lang": "en",
+   "tier": 2,
+   "group": "",
+   "kind": "news",
+   "age_hours": 0.3,
+   "published": "2026-12-08T12:45:00+00:00",
+   "added": "2026-12-08T13:00:54+00:00",
+   "full": "Follow the show in your app Apple Podcasts (Agency Action) YouTube (Agency Action) Overcast (Agency Action) RSS (Agency Action) What if growing your agency actually meant getting smaller? In this episode of Agency Action, Kurt von Ahnen and Toby Cryns tackle a question that’s becoming harder for WordPress agency owners to ignore: What would happen if you cut your team, services, and processes by 40–50%? With AI changing how websites are built, maintained, and supported, the traditional agency model may be due for a serious rethink. Are multiple layers of project management still necessary? Could a handful of experienced generalists accomplish what once required a team of 15? And are recurring maintenance plans still profitable when security updates and unexpected emergencies keep interrupting the work? Kurt and Toby get into the management tax, the value of human expertise, the future of WordPress maintenance, and why great customer support might be a better business opportunity than building another website. They also explore what a lean, AI-assisted agency could look like, how much quality businesses should be willing to sacrifice for efficiency, and whether agency owners are sometimes getting in their own way by caring too much. The future of the WordPress agency might not be about hiring more people. It might be about building a smaller, smarter business. New articles and episodes, plus the week’s WordPress news. A five-minute read. Free.",
+   "use_link": "",
+   "reject_hits": 1
+  },
+  {
+   "id": "bb2be3c32438d90e",
+   "title": "How To Make Your Design System Documentation AI-Ready",
+   "link": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready",
+   "site": "",
+   "desc": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
+   "source": "اسمشینگ",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "news",
+   "age_hours": 3.0,
+   "published": "2026-12-08T10:00:00+00:00",
+   "added": "2026-12-08T13:00:52+00:00",
+   "full": "About The Author Luke (they/them) is Lead Design Advocate @ zeroheight. When they’re not enthusing about DesignOps, they are playing in bands, drawing silly things, or writing … More about Luke ↬ Weekly tips on front-end & UX . Trusted by 182,000+ folks. This article has been kindly supported by our dear friends at zeroheight , who help teams document their entire design system in one place and keep it in sync so people and AI tools always work from the same source of truth. Thank you! For most of the last decade, the design system has been the thing everyone agreed was important and nobody wanted to fund. Our small design system teams have been constantly battling to make people care about what we’re doing, and trying to justify our existence. Then, everyone started building with AI. Folks who had never opened a code editor are now making stupid amounts of prototypes, and a fair chunk of it is ending up as real product code. In zeroheight’s State of AI in Design Systems report this year, 82% of the 123 practitioners we surveyed said their team uses AI in some form, and 61% said that use had gone up significantly in the last year. The trouble is what comes out the other end. 59% told us UI is being built outside the design system, and half said other teams’ AI use is causing real problems. The top worry people had about AI was the quality of what it produces, which even surpassed their worries about their own job security. So who do you call when everything being built needs to be consistent and good, all at once? All of a sudden, our unloved design system has become the saviour. It’s the one place that already says what “right” looks like, and the quickest way to get an agent to build the right thing is to tell it what the right thing is. Cue a frantic scramble to get that context in front of the tools. Nearly half the teams in the survey (48%) already run an MCP server. However, only 17% rate their documentation as “very AI-ready”, so a lot of us have laid the pipe before checking whether it’s liquid gold or poop flowing through it. Surely there was a way to build something that would check how agent-ready your documentation is? In October of this year, I released DS ARC , a free tool that points an AI agent at your design system documentation and asks it the things a developer would ask. Which component do I use for this? What props does it take? Which token is the border colour? It gives you an audit of machine-readability using a rubric based on the Design System Documentation Spec, and provides you with the transcripts of how the agents ran against your documentation. I expected the failures to be about plumbing. Most of the advice on making a design system “AI-ready” is about plumbing (MCP servers, llms.txt files, token pipelines, component contracts), and it’s largely good advice. However, after around 1,000 runs against hundreds of design systems, the thing that kept tripping the agent up was the writing . The docs had been written for a reader who already knew most of the answers. That reader is us, of course. We skim the page, then message the person who built the thing. An agent does none of that. It reads what’s on the page, take",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
