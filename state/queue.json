@@ -148,24 +148,6 @@
    "reject_hits": 2
   },
   {
-   "id": "2f16e512c7df4702",
-   "title": "Pangram's own CEO says people trust the AI detector more than they should",
-   "link": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should",
-   "site": "",
-   "desc": "Even Pangram CEO Max Spero says the detector isn't perfectly accurate. Its weakest spot is mixed human-AI writing, where it got the classification right only 65 percent of the time in the company's own tests. That's a problem, because mixed writing is likely how most people use AI. The article Pangram's own CEO says people trust the AI detector more than they should appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 18.3,
-   "published": "2026-12-06T11:44:43+00:00",
-   "added": "2026-12-07T06:00:53+00:00",
-   "full": "Easy Perspectives Terms Own question Even Pangram CEO Max Spero warns against taking the AI detector's results at face value. Pangram fails precisely where accuracy matters in everyday AI use. Pangram CEO Max Spero writes on X that many people \"seem to think the detector is perfectly accurate,\" which isn't even true for its \"flagship\" case, detecting entirely human-written text; Spero puts its false positive rate at one in 10,000. Independent tests likewise found that Pangram is good at recognizing writing that's entirely human. For entirely AI-generated writing, Spero puts the error rate below 2 percent when the initial text generated from a prompt serves as the \"ground truth.\" More detailed prompts or several rounds of feedback can lower the score, he writes. But Pangram struggles with \"mixed text,\" when people and AI work on the same text, whether that involves help with phrasing, a few bullet points, or several rounds of revisions. In Pangram's own tests, the detector correctly classified only 65.17 percent of those texts as mixed. It labeled nearly 28 percent as human-written and about 7 percent as entirely AI-generated. When human-written and AI-generated sentences alternated, Pangram correctly classified only 75 percent of individual tokens. Even worse, Spero acknowledges that Pangram can overestimate how much of a text came from AI but strikes his usual paternalistic tone when discussing those cases. \"These are also some of the trickiest cases to adjudicate: it is easy for someone to underestimate the degree of influence AI had on their final text.\" People mainly use Pangram to call others out or accuse them of using AI without disclosing it , which makes these error rates especially troubling. Writing with some help from AI is likely the norm, yet Pangram reports scores for those texts even when it's clear the scores are often wrong. Over the weekend, computer scientist Eric S. Raymond sharply criticized the detector , prompting Spero's response. LessWrong rejected a post Raymond submitted after an automated Pangram check flagged it as containing AI-generated text. Raymond writes that he wrote the article himself, using AI only for research and loosely following what it turned up. In Raymond's view, if Pangram worked as well as claimed, it would have flagged the passages that resembled an AI conversation and someone else's tweet and classified the rest as human-written. Instead, he writes, the results were \"nearly the inverse,\" with an \"almost perfect negative correlation.\" \"My conclusion is that Pangram is completely, utterly useless. It projects an authority it doesn't have. Do not rely on it,\" Raymond writes. Pangram also recently faced another controversy in the literary world . Already a subscriber? Sign in",
-   "use_link": "",
-   "reject_hits": 2
-  },
-  {
    "id": "1313549e70c257c8",
    "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
    "link": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver",
@@ -265,23 +247,19 @@
    "reject_hits": 2
   },
   {
-   "id": "56bb3f4fcae88a8b",
-   "title": "How to Give Your AI-Built Website a Real Business Backend With Wix Headless",
-   "link": "https://wpmayor.com/wix-headless-ai-built-website-backend",
+   "id": "1087f03a13c94f0a",
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "link": "https://simonwillison.net/2026/Dec/7/llm",
    "site": "",
-   "desc": "AI coding tools can build a good-looking site in minutes, but they can't take an order or a booking on their own. I built a ceramics studio site with one prompt and connected it to Wix Headless for the store, bookings and checkout. The post \" How to Give Your AI-Built Website a Real Business Backend With Wix Headless \" first appeared on WP Mayor .",
-   "source": "دبلیوپی‌مایر",
+   "desc": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well. The second is the llm openai endpoint command, which can be. used to ru",
+   "source": "سایمون ویلیسون",
    "lang": "en",
    "tier": 3,
    "group": "",
-   "kind": "news",
-   "age_hours": 1.5,
-   "published": "2026-12-08T10:00:00+00:00",
-   "added": "2026-12-08T11:30:38+00:00",
-   "full": "If you’ve been building with Claude Code or Cursor, you’ll know how quickly they turn a prompt into a good-looking site. A homepage, a product grid and a booking page can all be ready in minutes. Getting that site to run a business is harder. There’s no checkout, no booking calendar that knows when the owner is free, and nowhere to update a price without asking you to change the code. Wix Headless is Wix’s answer to that. It lets you keep building the frontend with your AI tool of choice, while Wix handles the store, bookings, content, checkout and hosting behind it. If you’ve worked with headless WordPress, the idea will feel familiar, just with Wix’s business features as the backend. To test it, I built a site for a small ceramics studio that sells its pieces online and runs weekly pottery classes, starting from a single prompt. I’ll be honest: I expected a generic template. What came back 24 minutes later looked like a real studio’s website, with a working shop, class bookings and content the owner can edit. This guide is for freelancers and developers who already use AI coding tools and want a quick way to give client projects a working store and bookings. Wix Headless lets you use Wix’s business features, including its store, bookings, events, CMS and checkout, as the backend for a website you build with your own tools. Wix sums it up as “the backend for any business, connected in one prompt.” You stay in control of the frontend, while Wix handles the parts that are tedious to build and risky to get wrong, like orders, inventory, live availability, payments and hosting. You can let an AI agent build and host the whole site on Wix (Wix-managed), or connect a frontend you host yourself (self-managed, covered further down). I’m using the Wix-managed route, since it’s the quickest way from an idea to a live site. Wix Headless works with AI coding tools through a skill file that tells the agent how to create the Wix project, install the business features and deploy the site. It supports Claude Code, Cursor, Codex and GitHub Copilot, and once connected, the agent can call Wix’s APIs straight from the chat, as you’ll see in the steps below. Wix Headless and headless WordPress both separate the frontend from the backend, but they suit different projects. Headless WordPress gives you full control over the CMS and hosting, which makes it a great fit for content-heavy sites and teams already invested in WordPress. A headless WooCommerce store means wiring up the REST API or WPGraphQL, hosting WordPress and the frontend separately, and adding plugins for bookings or events. Wix Headless comes with all of that connected, so I see it as another option for smaller AI-built projects where business features matter more than CMS flexibility. To build with Wix Headless, you need a free Wix account, Node.js 24 or later, an AI coding tool such as Claude Code or Cursor, and a short description of the business. My build took 24 minutes from the first prompt to a live URL. The agent then spent another 5 minutes checking and polishing the live site. The quickest way to start is from the Wix Headless page itself, which sends your prompt straight to your AI coding",
-   "use_link": "",
-   "posted": true,
-   "msg_id": 279
+   "kind": "tools",
+   "age_hours": 12.1,
+   "published": "2026-12-07T23:57:32+00:00",
+   "added": "2026-12-08T12:00:46+00:00"
   }
  ]
 }
