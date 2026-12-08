@@ -602,6 +602,23 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-08T21:01:13+00:00",
+   "id": "ceb0715bccf84915",
+   "title": "What’s New in WordPress 7.2? (Features & Screenshots)",
+   "kind": "news",
+   "link": "https://www.wpbeginner.com/news/whats-new-in-wordpress-7-2-features-screenshots",
+   "ents": [
+    "features",
+    "screenshots",
+    "wordpress"
+   ],
+   "vers": [
+    "7.2"
+   ],
+   "cves": [],
+   "types": []
   }
  ]
 }
