@@ -166,27 +166,6 @@
    "reject_hits": 2
   },
   {
-   "id": "9831b2eedd42232f",
-   "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
-   "link": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up",
-   "site": "",
-   "desc": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to have reached similar results. The article An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.1,
-   "published": "2026-12-06T09:57:43+00:00",
-   "added": "2026-12-06T10:00:55+00:00",
-   "full": "OpenAI says its AI model disproves the smooth four-dimensional Poincaré conjecture, a long-standing open problem in topology. The company presents its case in six manuscripts dated Dec. 4 , including a preprint on alphaXiv . The original Poincaré conjecture dates to 1904 and concerns three-dimensional spaces. It is one of the Millennium Prize Problems , with a solution by Grigori Perelman dating to the early 2000s. OpenAI’s work addresses the last open case of the generalized conjecture. If the result holds up, it would close a chapter spanning more than a century in topology, the study of spaces and how they deform, according to Nature . Independent review is still pending. Hamburg-based mathematician Paul Wedrich tells Nature that one of the team's two arguments appears to have been verified in Lean , a proof assistant. Stanford mathematician Ciprian Manolescu says the work draws in part on his own research but also \"involves some new ideas.\" Ad Nature reports that Levent Alpöge, a researcher at OpenAI rival Anthropic, has similar results but has yet to publish them online. Alpöge is also the author of an earlier proposed proof of the Riemann hypothesis . Ad Already a subscriber? Sign in",
-   "use_link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "1313549e70c257c8",
    "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
    "link": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver",
@@ -284,6 +263,52 @@
    "full": "Suno is rolling out new transparency features over the coming weeks. The company calls them \"Liner Notes\" - private, read-only links that show how much human effort and input went into a given track. Users decide whether to share these with platforms, distributors, or collaborators. Songs that meet a verifiable minimum of human creativity can also earn a \"Human-authored\" badge. Suno thinks tracks made with very little human involvement, like a single prompt, need a simple label. But artists should get to choose how much they reveal about their process. The company doesn't explain how it actually measures human contribution. The announcement comes in response to YouTube's decision to cut fully AI-generated tracks from YouTube Music and Premium payouts. Tidal went even further, banning such songs from the platform entirely . CEO Mikey Shulman says he supports YouTube's move in principle. \"We also believe monetizability of music should be determined by human effort and intent, not purely the tools they use,\" he writes. Ad Suno had already announced download limits and transparency tools back in August, designed to help other platforms identify AI-generated songs. The company is also facing legal heat. A Munich district court ruled against Suno in a lawsuit filed by GEMA , Germany's music rights organization, for copyright infringement. Ad Already a subscriber? Sign in",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "561558ab262bbbe8",
+   "title": "Polylang 3.9.3",
+   "link": "https://wordpress.org/plugins/polylang/",
+   "desc": "نسخهٔ 3.9.3 از Polylang منتشر شد. تغییرات این نسخه: Security: Fix shortcode injection in language switcher. Reported by Santh via Patchstack. | Security: Fix a stored XSS in the search block exploitable by a contributor. Reported by Santh via Patchstack. | Security: Fix a broken access control allowing a contributor to create broken languages. Reported by dzaku via Patchstack. | Add compatibility with WordPress 7.2 #3207, #3208 | Pro: Fix login redirect for deactivated languages when using multiple domains #3201 | Pro: Fix plugin sidebar in block editor for WP 6.8 and WP 6.9 #3211 | Pro: Fix machine translated strings registered through WPML API not saved #3229 | Fix flags incorrectly displayed for some themes in Safari #2048 | Fix fatal error when saving translations of deleted or modified source strings #2060",
+   "source": "آپدیت افزونه",
+   "lang": "en",
+   "tier": 1,
+   "group": "wp",
+   "kind": "news",
+   "age_hours": 0.0,
+   "published": "2026-12-08T10:30:50+00:00",
+   "added": "2026-12-08T10:30:50+00:00",
+   "plugin": {
+    "name": "Polylang",
+    "version": "3.9.3",
+    "prev": "3.9.2",
+    "installs": 900000,
+    "updated": "2026-12-08"
+   },
+   "plugin_update": {
+    "name": "Polylang",
+    "slug": "polylang",
+    "version": "3.9.3",
+    "prev": "3.9.2",
+    "date": "3.9.3 (2026-12-08)",
+    "changes": [
+     "Security: Fix shortcode injection in language switcher. Reported by Santh via Patchstack.",
+     "Security: Fix a stored XSS in the search block exploitable by a contributor. Reported by Santh via Patchstack.",
+     "Security: Fix a broken access control allowing a contributor to create broken languages. Reported by dzaku via Patchstack.",
+     "Add compatibility with WordPress 7.2 #3207, #3208",
+     "Pro: Fix login redirect for deactivated languages when using multiple domains #3201",
+     "Pro: Fix plugin sidebar in block editor for WP 6.8 and WP 6.9 #3211",
+     "Pro: Fix machine translated strings registered through WPML API not saved #3229",
+     "Fix flags incorrectly displayed for some themes in Safari #2048",
+     "Fix fatal error when saving translations of deleted or modified source strings #2060"
+    ],
+    "vuln": true,
+    "hardening": false,
+    "announce": ""
+   },
+   "full": "With Polylang fully integrated to WordPress and using only its built-in core features (taxonomies), keep steady performances on your site and create a multilingual site featuring from just one extra language to 10 or more depending on your needs. There is no limit in the number of languages added and WordPress’ language packs are automatically downloaded when ready. Depending on the type of site you have built or are planning to build, a combination of plugins from the list below might be of interest. All plugins include a wizard allowing to setup them in just a few clicks. Polylang and Polylang Pro share the same core providing features such as: Helps optimizing the time spent translating your site with some very useful extra features such as: Add-on for the compatibility with WooCommerce which provides features such as: Thanks a lot to all translators who help translating Polylang . Thanks a lot to Alex Lopez for the design of the logo. Wherever third party code has been used, credit has been given in the code’s comments. The Polylang languages admin panel The Strings translations admin panel Multilingual media library The Edit Post screen with the Languages metabox Blocks This plugin provides 2 blocks.",
+   "use_link": "",
+   "msg_id": 278,
+   "posted": true
   }
  ]
 }
