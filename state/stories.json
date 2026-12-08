@@ -518,6 +518,20 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-08T00:01:14+00:00",
+   "id": "3be711fd50846c26",
+   "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+   "kind": "news",
+   "link": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots",
+   "ents": [
+    "ai",
+    "sans"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
