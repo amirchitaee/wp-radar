@@ -316,6 +316,23 @@
    "age_hours": 4.0,
    "published": "2026-12-08T14:45:43+00:00",
    "added": "2026-12-08T18:45:30+00:00"
+  },
+  {
+   "id": "47326a26ae6d95e3",
+   "title": "How to set up marketing automation in WooCommerce",
+   "link": "https://woocommerce.com/posts/marketing-automation-woocommerce",
+   "site": "",
+   "desc": "Learn how to set up marketing automation in WooCommerce to streamline customer follow-ups, keep tools in sync, and save your team valuable time.",
+   "source": "ووکامرس",
+   "lang": "en",
+   "tier": 1,
+   "group": "",
+   "kind": "news",
+   "age_hours": 1.1,
+   "published": "2026-12-08T19:07:30+00:00",
+   "added": "2026-12-08T20:15:30+00:00",
+   "full": "By David Callaway • Dec 8, 2026",
+   "use_link": "https://wordpress.org/support/plugin/woocommerce/"
   }
  ]
 }
