@@ -174,24 +174,6 @@
    "types": []
   },
   {
-   "t": "2026-12-04T04:30:37+00:00",
-   "id": "762878c732907a21",
-   "title": "WordPress MCP Is Now Free on Every WordPress.com Plan",
-   "kind": "news",
-   "link": "https://wordpress.com/blog/2026/12/04/free-wordpress-mcp",
-   "ents": [
-    "every",
-    "is",
-    "mcp",
-    "plan",
-    "wordpress",
-    "wordpress.com"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-04T05:45:28+00:00",
    "id": "1d5d69814e1320c2",
    "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
