@@ -568,6 +568,22 @@
    "types": [
     "rce"
    ]
+  },
+  {
+   "t": "2026-12-08T17:15:53+00:00",
+   "id": "f4f00f19a42ae521",
+   "title": "WordPress 7.2 “Vince”",
+   "kind": "news",
+   "link": "https://wordpress.org/news/2026/12/vince",
+   "ents": [
+    "vince",
+    "wordpress"
+   ],
+   "vers": [
+    "7.2"
+   ],
+   "cves": [],
+   "types": []
   }
  ]
 }
