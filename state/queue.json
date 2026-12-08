@@ -265,50 +265,22 @@
    "reject_hits": 2
   },
   {
-   "id": "561558ab262bbbe8",
-   "title": "Polylang 3.9.3",
-   "link": "https://wordpress.org/plugins/polylang/",
-   "desc": "نسخهٔ 3.9.3 از Polylang منتشر شد. تغییرات این نسخه: Security: Fix shortcode injection in language switcher. Reported by Santh via Patchstack. | Security: Fix a stored XSS in the search block exploitable by a contributor. Reported by Santh via Patchstack. | Security: Fix a broken access control allowing a contributor to create broken languages. Reported by dzaku via Patchstack. | Add compatibility with WordPress 7.2 #3207, #3208 | Pro: Fix login redirect for deactivated languages when using multiple domains #3201 | Pro: Fix plugin sidebar in block editor for WP 6.8 and WP 6.9 #3211 | Pro: Fix machine translated strings registered through WPML API not saved #3229 | Fix flags incorrectly displayed for some themes in Safari #2048 | Fix fatal error when saving translations of deleted or modified source strings #2060",
-   "source": "آپدیت افزونه",
+   "id": "56bb3f4fcae88a8b",
+   "title": "How to Give Your AI-Built Website a Real Business Backend With Wix Headless",
+   "link": "https://wpmayor.com/wix-headless-ai-built-website-backend",
+   "site": "",
+   "desc": "AI coding tools can build a good-looking site in minutes, but they can't take an order or a booking on their own. I built a ceramics studio site with one prompt and connected it to Wix Headless for the store, bookings and checkout. The post \" How to Give Your AI-Built Website a Real Business Backend With Wix Headless \" first appeared on WP Mayor .",
+   "source": "دبلیوپی‌مایر",
    "lang": "en",
-   "tier": 1,
-   "group": "wp",
+   "tier": 3,
+   "group": "",
    "kind": "news",
-   "age_hours": 0.0,
-   "published": "2026-12-08T10:30:50+00:00",
-   "added": "2026-12-08T10:30:50+00:00",
-   "plugin": {
-    "name": "Polylang",
-    "version": "3.9.3",
-    "prev": "3.9.2",
-    "installs": 900000,
-    "updated": "2026-12-08"
-   },
-   "plugin_update": {
-    "name": "Polylang",
-    "slug": "polylang",
-    "version": "3.9.3",
-    "prev": "3.9.2",
-    "date": "3.9.3 (2026-12-08)",
-    "changes": [
-     "Security: Fix shortcode injection in language switcher. Reported by Santh via Patchstack.",
-     "Security: Fix a stored XSS in the search block exploitable by a contributor. Reported by Santh via Patchstack.",
-     "Security: Fix a broken access control allowing a contributor to create broken languages. Reported by dzaku via Patchstack.",
-     "Add compatibility with WordPress 7.2 #3207, #3208",
-     "Pro: Fix login redirect for deactivated languages when using multiple domains #3201",
-     "Pro: Fix plugin sidebar in block editor for WP 6.8 and WP 6.9 #3211",
-     "Pro: Fix machine translated strings registered through WPML API not saved #3229",
-     "Fix flags incorrectly displayed for some themes in Safari #2048",
-     "Fix fatal error when saving translations of deleted or modified source strings #2060"
-    ],
-    "vuln": true,
-    "hardening": false,
-    "announce": ""
-   },
-   "full": "With Polylang fully integrated to WordPress and using only its built-in core features (taxonomies), keep steady performances on your site and create a multilingual site featuring from just one extra language to 10 or more depending on your needs. There is no limit in the number of languages added and WordPress’ language packs are automatically downloaded when ready. Depending on the type of site you have built or are planning to build, a combination of plugins from the list below might be of interest. All plugins include a wizard allowing to setup them in just a few clicks. Polylang and Polylang Pro share the same core providing features such as: Helps optimizing the time spent translating your site with some very useful extra features such as: Add-on for the compatibility with WooCommerce which provides features such as: Thanks a lot to all translators who help translating Polylang . Thanks a lot to Alex Lopez for the design of the logo. Wherever third party code has been used, credit has been given in the code’s comments. The Polylang languages admin panel The Strings translations admin panel Multilingual media library The Edit Post screen with the Languages metabox Blocks This plugin provides 2 blocks.",
+   "age_hours": 1.5,
+   "published": "2026-12-08T10:00:00+00:00",
+   "added": "2026-12-08T11:30:38+00:00",
+   "full": "If you’ve been building with Claude Code or Cursor, you’ll know how quickly they turn a prompt into a good-looking site. A homepage, a product grid and a booking page can all be ready in minutes. Getting that site to run a business is harder. There’s no checkout, no booking calendar that knows when the owner is free, and nowhere to update a price without asking you to change the code. Wix Headless is Wix’s answer to that. It lets you keep building the frontend with your AI tool of choice, while Wix handles the store, bookings, content, checkout and hosting behind it. If you’ve worked with headless WordPress, the idea will feel familiar, just with Wix’s business features as the backend. To test it, I built a site for a small ceramics studio that sells its pieces online and runs weekly pottery classes, starting from a single prompt. I’ll be honest: I expected a generic template. What came back 24 minutes later looked like a real studio’s website, with a working shop, class bookings and content the owner can edit. This guide is for freelancers and developers who already use AI coding tools and want a quick way to give client projects a working store and bookings. Wix Headless lets you use Wix’s business features, including its store, bookings, events, CMS and checkout, as the backend for a website you build with your own tools. Wix sums it up as “the backend for any business, connected in one prompt.” You stay in control of the frontend, while Wix handles the parts that are tedious to build and risky to get wrong, like orders, inventory, live availability, payments and hosting. You can let an AI agent build and host the whole site on Wix (Wix-managed), or connect a frontend you host yourself (self-managed, covered further down). I’m using the Wix-managed route, since it’s the quickest way from an idea to a live site. Wix Headless works with AI coding tools through a skill file that tells the agent how to create the Wix project, install the business features and deploy the site. It supports Claude Code, Cursor, Codex and GitHub Copilot, and once connected, the agent can call Wix’s APIs straight from the chat, as you’ll see in the steps below. Wix Headless and headless WordPress both separate the frontend from the backend, but they suit different projects. Headless WordPress gives you full control over the CMS and hosting, which makes it a great fit for content-heavy sites and teams already invested in WordPress. A headless WooCommerce store means wiring up the REST API or WPGraphQL, hosting WordPress and the frontend separately, and adding plugins for bookings or events. Wix Headless comes with all of that connected, so I see it as another option for smaller AI-built projects where business features matter more than CMS flexibility. To build with Wix Headless, you need a free Wix account, Node.js 24 or later, an AI coding tool such as Claude Code or Cursor, and a short description of the business. My build took 24 minutes from the first prompt to a live URL. The agent then spent another 5 minutes checking and polishing the live site. The quickest way to start is from the Wix Headless page itself, which sends your prompt straight to your AI coding",
    "use_link": "",
-   "msg_id": 278,
-   "posted": true
+   "held": true
   }
  ]
 }

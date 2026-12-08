@@ -174,22 +174,6 @@
    "types": []
   },
   {
-   "t": "2026-12-04T11:15:28+00:00",
-   "id": "c8cac8eabcaf0554",
-   "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-   "kind": "news",
-   "link": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor",
-   "ents": [
-    "alibaba",
-    "qwen"
-   ],
-   "vers": [
-    "0.55"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-04T11:30:56+00:00",
    "id": "15682ecae8941a51",
    "title": "Website Inspiration: Gaspard Courrier",
@@ -530,6 +514,26 @@
    "types": [
     "xss"
    ]
+  },
+  {
+   "t": "2026-12-08T11:30:49+00:00",
+   "id": "56bb3f4fcae88a8b",
+   "title": "How to Give Your AI-Built Website a Real Business Backend With Wix Headless",
+   "kind": "news",
+   "link": "https://wpmayor.com/wix-headless-ai-built-website-backend",
+   "ents": [
+    "ai-built",
+    "backend",
+    "business",
+    "give",
+    "headless",
+    "real",
+    "website",
+    "wix"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
