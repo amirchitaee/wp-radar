@@ -613,6 +613,21 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-09T14:31:41+00:00",
+   "id": "bf305cc907ebbcc3",
+   "title": "WordPress now optimizes images upon upload. Image Optimizer does your entire library in one click.",
+   "kind": "news",
+   "link": "https://elementor.com/blog/image-optimization-in-wordpress-vs-image-optimizer",
+   "ents": [
+    "image",
+    "optimizer",
+    "wordpress"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
