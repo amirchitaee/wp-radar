@@ -418,7 +418,7 @@
    "added": "2026-12-09T19:01:02+00:00",
    "full": "OpenAI trained an internal AI model to use simulations to improve designs across several engineering disciplines. The training included tasks in fluid mechanics, structural mechanics, and robotics. OpenAI says it then tested the model on tasks it hadn’t seen during training. These included reducing drag on a car, designing a bicycle frame that could withstand different loads, and building a robotic hand that could manipulate objects. Simulation software scored each design on how well it met the task’s requirements. With more time to reason, the internal model’s average score rose from 0.26 to 0.52. Astra's scores stayed between 0.21 and 0.25 on the same tasks. \"We see this as unlocking exciting frontier capabilities for our next generation of models,\" OpenAI writes. The company doesn't say whether Astra trained on comparable tasks. The internal model clearly benefited more from additional computing time, but how much of that advantage came from its specialized training remains unclear. Already a subscriber? Sign in",
    "use_link": "https://openai.com/index/mazda-openai-automotive-design-astra/",
-   "reject_hits": 1
+   "reject_hits": 2
   }
  ]
 }
