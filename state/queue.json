@@ -422,7 +422,7 @@
    "added": "2026-12-09T00:15:27+00:00",
    "full": "Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . This is a beat by Simon Willison, posted on 5th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-llm/releases/tag/0.2a0",
-   "reject_hits": 1
+   "reject_hits": 2
   }
  ]
 }
