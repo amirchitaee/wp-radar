@@ -374,46 +374,6 @@
    "full": "NVIDIA L4 GPUs. 5-second cold starts. Scale to zero when idle. Brevity is always a good bargain in coding, if haggled right. If leaner piece of code performs better, or just as well, a longer one for the same purpose or outcome, it could be the better choice. “Could” doing some lifting there, as that may not always be the case. You still want to choose the right tool for whatever specific task you’re tackling. That said, here a few modern CSS rules — or at least modern ways of using existing ones — I have found that make my code cleaner and more concise in 2026 than previous approaches I’ve relied on in the past. It’s not like any of the past approaches are “wrong” but some newer CSS features make writing it a lot more fun for me in my everyday work. Maybe you use them, too, or they’ll become new resources in your tool belt for certain things you hadn’t thought of. offset There are plenty of ways to position an element on a page, e.g., columns, flex, anchors, etc., and all of them have their upsides. Our job is to pick the best one for a particular use case. For example, if you’re already reaching for CSS Grid , Flexbox , or Anchor Positioning for a task, that will certainly influence your positioning direction. Whenever I need to put up an element over its container’s edge, I reach for the offset property. offset is not traditionally built for layouts. Rather, it’s part of the CSS Motion Path specification that lets us animate and position elements along a defined path instead of simple straight lines. Some of those paths are from the reference boxes, like the border box, where the box’s edges serve as the path for an element to be moved along. That’s what makes offset very useful when it comes to edge placement. One line is all it usually takes: offset: content-box 0% -90deg / right bottom /* offset: \\[offset-path\\] [offset-distance] [offset-rotate] / [offset-anchor] 0% can be left out since it's the default for offset-distance */ Look at how we can position something like text right up against an element’s content box with that alone: align-content The align-content property, like offset , is nothing new. It came with the Flexbox over a decade ago for aligning wrapped lines of items as a group. It also became part of Grid for aligning content inside a grid item’s box. Fast-forward to a couple of years ago and this property has made its way to block containers . We really needed that. It used to be that aligning a content vertically in a box involved using the box’s height as the text’s line-height value. And for multi-line text, stuff it with padding above and below. Not ideal, but we worked with what we had. So, today, do you need anything aligned in a block element’s box? One line will do, as it should’ve been all along: blockquote { align-content: center; } And that’s just one of the many, many ways to center things in CSS . attr() Did you know that the attr() function has existed since the 1990s? I didn’t. But it’s gotten a supercharge in recent days and now supports type casting , i.e., fetching attribute values as more than string type. That means the function can handle values for things like <color> , <percentage> , and <integer> n",
    "use_link": "",
    "reject_hits": 2
-  },
-  {
-   "id": "8dcfbb0f7bf04573",
-   "title": "Wordfence 9.2.1",
-   "link": "https://wordpress.org/plugins/wordfence/",
-   "desc": "نسخهٔ 9.2.1 از Wordfence منتشر شد. تغییرات این نسخه: Improvement: Better accuracy with the SQLi parser to reduce false positives | Improvement: Updated GeoIP database | Improvement: Updated CA certificate database | Fix: Reduce unnecessary logging/reporting on some sites",
-   "source": "آپدیت افزونه",
-   "lang": "en",
-   "tier": 1,
-   "group": "wp",
-   "kind": "news",
-   "age_hours": 0.0,
-   "published": "2026-12-09T17:15:52+00:00",
-   "added": "2026-12-09T17:15:52+00:00",
-   "plugin": {
-    "name": "Wordfence",
-    "version": "9.2.1",
-    "prev": "9.2.0",
-    "installs": 5000000,
-    "updated": "2026-12-09"
-   },
-   "plugin_update": {
-    "name": "Wordfence",
-    "slug": "wordfence",
-    "version": "9.2.1",
-    "prev": "9.2.0",
-    "date": "9.2.1 – December 9, 2026",
-    "changes": [
-     "Improvement: Better accuracy with the SQLi parser to reduce false positives",
-     "Improvement: Updated GeoIP database",
-     "Improvement: Updated CA certificate database",
-     "Fix: Reduce unnecessary logging/reporting on some sites"
-    ],
-    "vuln": true,
-    "hardening": false,
-    "announce": ""
-   },
-   "full": "WordPress security requires a team of dedicated analysts researching the latest malware variants and WordPress exploits, turning them into firewall rules and malware signatures, and releasing those to customers in real-time. Choose the right protection for you: Wordfence Free, Premium, Care or Response Wordfence is widely acknowledged as the number one WordPress security research team in the World. Our plugin provides a comprehensive suite of security features, and our team’s research is what powers our plugin and provides the level of security that we are known for. At Wordfence, WordPress security isn’t a division of our business – WordPress security is all we do. We employ a global 24-hour dedicated incident response team that provides our priority customers with a 1 hour response time for any security incident. The sun never sets on our global security team and we run a sophisticated threat intelligence platform to aggregate, analyze and produce ground breaking security research on the newest security threats. Wordfence Security includes an endpoint firewall, malware scanner, robust login security features, live traffic views, and more. Our Threat Defense Feed arms Wordfence with the newest firewall rules, malware signatures, and malicious IP addresses it needs to keep your website safe. Rounded out by passkeys, 2FA, and a suite of additional features, Wordfence is the most comprehensive WordPress security solution available. The dashboard gives you an overview of your site’s security including notifications, attack statistics and Wordfence feature status. The firewall protects your site from common types of attacks and known security vulnerabilities. The Wordfence Security Scanner lets you know if your site has been compromised and alerts you to other security issues that need to be addressed. Wordfence is highly configurable, with a deep set of options available for each feature. High level scan options are shown above. Brute Force Protection features protect you from password guessing attacks. Block attackers by IP, Country, IP range, Hostname, Browser or Referrer. The Wordfence Live Traffic view shows you real-time activity on your site including bot traffic and exploit attempts. Take login security to the next level with Two-Factor Authentication. Logging in is easy with Wordfence 2FA. Installation Secure your website using the following steps to install Wordfence: To install Wordfence on WordPress Multi-Site installations: Visit our website to access our official documentation which includes security feature descriptions, common solutions and comprehensive help. The WordPress security plugin provides the best protection available for your website. Powered by the constantly updated Threat Defense Feed, Wordfence Firewall stops you from getting hacked. Wordfence Scan leverages the same proprietary feed, alerting you quickly about security issues or if your site is compromised. The Live Traffic view gives you real-time visibility into traffic and hack attempts on your website. A deep set of additional tools round out the most comprehensive WordPress security solution available. We offer a Premium API key that gives you real-time update",
-   "use_link": "",
-   "held": true
   }
  ]
 }
