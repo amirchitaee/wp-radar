@@ -439,6 +439,24 @@
    "published": "2026-12-09T00:28:41+00:00",
    "added": "2026-12-09T01:30:37+00:00",
    "reject_hits": 2
+  },
+  {
+   "id": "00137960fb52e092",
+   "title": "Burbia",
+   "link": "https://minimal.gallery/burbia",
+   "site": "",
+   "desc": "",
+   "source": "مینیمال گالری",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "showcase",
+   "age_hours": 0.3,
+   "published": "2026-12-09T03:57:09+00:00",
+   "added": "2026-12-09T04:15:32+00:00",
+   "full": "Viewport: 1440x800 DPR: 1.33 Date of Birth 3 weeks ago Websites Websites Templates Tools Architecture & interior design 123",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
