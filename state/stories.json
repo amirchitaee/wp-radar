@@ -209,21 +209,6 @@
    "types": []
   },
   {
-   "t": "2026-12-05T04:30:37+00:00",
-   "id": "d75a151fb41d0502",
-   "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
-   "kind": "news",
-   "link": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings",
-   "ents": [
-    "chrome",
-    "google",
-    "march"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-05T12:01:44+00:00",
    "id": "1c7ba3f6968afe79",
    "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
