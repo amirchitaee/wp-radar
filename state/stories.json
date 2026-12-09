@@ -57,18 +57,6 @@
    "cves": []
   },
   {
-   "t": "2026-11-24T01:01:01+00:00",
-   "id": "480c7f59bbc97a69",
-   "title": "llm-gemini 0.38.1",
-   "kind": "tools",
-   "link": "https://simonwillison.net/2026/Nov/20/llm-gemini",
-   "ents": [],
-   "vers": [
-    "0.38.1"
-   ],
-   "cves": []
-  },
-  {
    "t": "2026-11-24T05:45:25+00:00",
    "id": "289c8aeddacd50cf",
    "title": "datasette-charts 0.1a0",
@@ -78,6 +66,19 @@
    "vers": [
     "0.1"
    ],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-11-24T07:00:46+00:00",
+   "id": "480c7f59bbc97a69",
+   "title": "افزونه llm-gemini سطح استدلال xhigh را برای دو مدل Gemini 4 فعال کرد",
+   "kind": "tools",
+   "link": "https://simonwillison.net/2026/Nov/20/llm-gemini",
+   "ents": [
+    "gemini"
+   ],
+   "vers": [],
    "cves": [],
    "types": []
   },
