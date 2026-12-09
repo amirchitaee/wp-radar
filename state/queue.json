@@ -95,24 +95,6 @@
    "skip_permanent": true
   },
   {
-   "id": "344a69f2ec0758b7",
-   "title": "Website Inspiration: Port Research",
-   "link": "https://onepagelove.com/port-research",
-   "site": "https://portresearch.co",
-   "desc": "Port Research helps B2B SaaS marketing teams conduct surveys, publish research reports, and distribute findings across channels. This website has a custom-drawn mascot called “Carry The Pigeon” and uses theatrical curtains and textured illustrations, making technical research more playful. Full Review",
-   "source": "وان‌پیج‌لاو",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "showcase",
-   "age_hours": 10.4,
-   "published": "2026-12-08T10:19:12+00:00",
-   "added": "2026-12-08T20:45:41+00:00",
-   "full": "Port Research helps B2B SaaS marketing teams conduct surveys, publish research reports, and distribute findings across channels. This website has a custom-drawn mascot called “Carry The Pigeon” and uses theatrical curtains and textured illustrations, making technical research more playful. Visit Website Built with Readymag Tech HTML , Lottie Typefaces Clifton , Sonny Gothic Category Landing Page , Service , Startup Style Bold , Fun , Illustrative Color Colorful , Lime , Pink Features Biography Call-To-Action Footer Contact Form Pricing Table Scroll Hint Services List Testimonial Slider B2B Consulting Content Marketing Data Analysis Horizontal Parallax Scrolling Long Scrolling Research Survey Published 8 Dec 2026 Report an issue Sections on this page Scroll Hint Contact Form Biography Services List Testimonial Slider Pricing Table Call-To-Action Footer Similar websites “NOTREAL” Landing Page Service Muesli Landing Page Startup Solea App Landing Page Music Related Soma Landing Page Launching Soon Startup Sunstill App Landing Page GEOFORM® Landing Page Service View all websites → Website categories Portfolio Landing Page Digital Product Launching Soon App Service Our favorite websites, every two weeks Join thousands of designers reading the Love Letter. Unsubscribe anytime",
-   "use_link": "",
-   "held": true
-  },
-  {
    "id": "bb2be3c32438d90e",
    "title": "How To Make Your Design System Documentation AI-Ready",
    "link": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready",
@@ -421,6 +403,21 @@
    "full": "Viewport: 1440x800 DPR: 1.33 Date of Birth 3 weeks ago Websites Websites Templates Tools Architecture & interior design 123",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "a98f047f19cc5223",
+   "title": "AI systems raise more money and collect more signatures than seasoned pros",
+   "link": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros",
+   "site": "",
+   "desc": "The UK's AI Security Institute reviewed two years of research on AI influence involving more than 80,000 participants. Language models outperformed world champion debaters and professional fundraisers, and a 10-minute AI conversation doubled the share of people who signed a petition. In some cases, the models' edge came down to speed. The article AI systems raise more money and collect more signatures than seasoned pros appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 18.9,
+   "published": "2026-12-08T12:07:50+00:00",
+   "added": "2026-12-09T07:01:03+00:00"
   }
  ]
 }
