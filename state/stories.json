@@ -625,6 +625,35 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-09T11:46:37+00:00",
+   "id": "71564fd012686ac9",
+   "title": "Smush 4.4.1",
+   "kind": "news",
+   "link": "https://wordpress.org/plugins/wp-smushit/",
+   "ents": [
+    "smush"
+   ],
+   "vers": [
+    "4.4.1"
+   ],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-09T11:46:45+00:00",
+   "id": "5b4dab42340a3b4b",
+   "title": "Node.js December 2026 Security Release: 17 Vulnerabilities Fixed",
+   "kind": "security",
+   "link": "https://patchstack.com/articles/nodejs-december-2026-security-release",
+   "ents": [
+    "december",
+    "node.js"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
