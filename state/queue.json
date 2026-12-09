@@ -388,7 +388,7 @@
    "added": "2026-12-09T18:30:49+00:00",
    "full": "Google began rolling out its Gemini agent to businesses worldwide on Wednesday. The agent supports Anthropic models, with OpenAI models to follow. Google is also introducing specialized AI assistants called \"Minis.\" Existing Workspace customers will get access in the coming weeks. The cloud agent integrates with Google Workspace and can connect to Microsoft 365, Salesforce, and Slack. Gemini powers the agent itself. Google says the agent is designed to select a model for each task automatically. At launch, it can choose from smaller Gemini models or, if an administrator enables Claude, models from Anthropic. Google plans to offer OpenAI models on a trial basis starting December 14. Minis are supposed to handle support work such as preparing client briefings and logging expenses. Google is rolling out preview access to personal and team Minis over 10 days starting today. Team Minis get their own company email addresses and, according to Google, can join group chats, track projects, and suggest edits to drafts. Customers can pay for what they use or choose a subscription with a usage allowance and a cap. Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "55e327dde743e5da",
