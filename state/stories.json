@@ -610,6 +610,21 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-09T09:15:46+00:00",
+   "id": "60129267c4731e5a",
+   "title": "Build a WooCommerce store with the Elementor MCP",
+   "kind": "news",
+   "link": "https://elementor.com/blog/woocommerce-builder-mcp-and-more",
+   "ents": [
+    "elementor",
+    "mcp",
+    "woocommerce"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
