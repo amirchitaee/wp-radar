@@ -185,24 +185,6 @@
    "added": "2026-12-08T00:01:00+00:00"
   },
   {
-   "id": "2d20729840891fb5",
-   "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
-   "link": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check",
-   "site": "",
-   "desc": "Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews with \"shocking insights.\" At the same time, he complains of a wave of hostile AI cyberattacks on his companies and threatens to sue major AI providers if they fail on security. The article Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 8.4,
-   "published": "2026-12-07T15:37:59+00:00",
-   "added": "2026-12-08T00:01:00+00:00",
-   "channel_skip": true,
-   "skip_why": "خارج از مخاطب",
-   "skip_until": "2026-12-10T01:45:38+00:00"
-  },
-  {
    "id": "c06e0feab8be9a53",
    "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
    "link": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent",
@@ -388,6 +370,24 @@
    "age_hours": 19.8,
    "published": "2026-12-08T10:56:11-08:00",
    "added": "2026-12-09T14:45:32+00:00",
+   "reject_hits": 1
+  },
+  {
+   "id": "6af2c61f202b0039",
+   "title": "7 CSS Features I Use For Writing Concise Code",
+   "link": "https://css-tricks.com/7-css-features-for-concise-code",
+   "site": "",
+   "desc": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past. 7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+   "source": "سی‌اس‌اس تریکس",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "news",
+   "age_hours": 0.7,
+   "published": "2026-12-09T15:05:36+00:00",
+   "added": "2026-12-09T15:45:31+00:00",
+   "full": "NVIDIA L4 GPUs. 5-second cold starts. Scale to zero when idle. Brevity is always a good bargain in coding, if haggled right. If leaner piece of code performs better, or just as well, a longer one for the same purpose or outcome, it could be the better choice. “Could” doing some lifting there, as that may not always be the case. You still want to choose the right tool for whatever specific task you’re tackling. That said, here a few modern CSS rules — or at least modern ways of using existing ones — I have found that make my code cleaner and more concise in 2026 than previous approaches I’ve relied on in the past. It’s not like any of the past approaches are “wrong” but some newer CSS features make writing it a lot more fun for me in my everyday work. Maybe you use them, too, or they’ll become new resources in your tool belt for certain things you hadn’t thought of. offset There are plenty of ways to position an element on a page, e.g., columns, flex, anchors, etc., and all of them have their upsides. Our job is to pick the best one for a particular use case. For example, if you’re already reaching for CSS Grid , Flexbox , or Anchor Positioning for a task, that will certainly influence your positioning direction. Whenever I need to put up an element over its container’s edge, I reach for the offset property. offset is not traditionally built for layouts. Rather, it’s part of the CSS Motion Path specification that lets us animate and position elements along a defined path instead of simple straight lines. Some of those paths are from the reference boxes, like the border box, where the box’s edges serve as the path for an element to be moved along. That’s what makes offset very useful when it comes to edge placement. One line is all it usually takes: offset: content-box 0% -90deg / right bottom /* offset: \\[offset-path\\] [offset-distance] [offset-rotate] / [offset-anchor] 0% can be left out since it's the default for offset-distance */ Look at how we can position something like text right up against an element’s content box with that alone: align-content The align-content property, like offset , is nothing new. It came with the Flexbox over a decade ago for aligning wrapped lines of items as a group. It also became part of Grid for aligning content inside a grid item’s box. Fast-forward to a couple of years ago and this property has made its way to block containers . We really needed that. It used to be that aligning a content vertically in a box involved using the box’s height as the text’s line-height value. And for multi-line text, stuff it with padding above and below. Not ideal, but we worked with what we had. So, today, do you need anything aligned in a block element’s box? One line will do, as it should’ve been all along: blockquote { align-content: center; } And that’s just one of the many, many ways to center things in CSS . attr() Did you know that the attr() function has existed since the 1990s? I didn’t. But it’s gotten a supercharge in recent days and now supports type casting , i.e., fetching attribute values as more than string type. That means the function can handle values for things like <color> , <percentage> , and <integer> n",
+   "use_link": "",
    "reject_hits": 1
   }
  ]
