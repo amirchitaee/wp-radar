@@ -137,25 +137,6 @@
    "skip_permanent": true
   },
   {
-   "id": "1087f03a13c94f0a",
-   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-   "link": "https://simonwillison.net/2026/Dec/7/llm",
-   "site": "",
-   "desc": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well. The second is the llm openai endpoint command, which can be. used to ru",
-   "source": "سایمون ویلیسون",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "tools",
-   "age_hours": 12.1,
-   "published": "2026-12-07T23:57:32+00:00",
-   "added": "2026-12-08T12:00:46+00:00",
-   "full": "7th December 2026 - Link Blog The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) . I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well. The second is the llm openai endpoint command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to uvx you don't even need to install LLM first. Here's the command I use in the video to have Qwen 4 35B-A3B running locally via llama-server describe a photograph I took of some pelicans: uvx llm openai endpoint http://localhost:8080/v1 \\ --model Qwen4-35B-A3B \\ 'describe this photo' -a pelicans.jpg --responses The video also includes a demo of a feature I added to datasette-llm today: an interface for managing with models are available within LLM for which purposes. This is a link post by Simon Willison, posted on 7th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
-   "use_link": "",
-   "posted": true,
-   "msg_id": 288
-  },
-  {
    "id": "1313549e70c257c8",
    "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
    "link": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver",
@@ -318,7 +299,10 @@
    "kind": "news",
    "age_hours": 4.7,
    "published": "2026-12-08T19:18:26+00:00",
-   "added": "2026-12-09T00:01:01+00:00"
+   "added": "2026-12-09T00:01:01+00:00",
+   "full": "Easy Perspectives Terms Own question Key Points Google has introduced Nano Banana 3, an image model designed to split an image into three to six separate layers, generate transparent backgrounds in RGBA PNG format, and export editable SVG graphics. According to Google, users can edit individual objects, text, and backgrounds without regenerating the entire image. Nano Banana 3 generates 1K images by default, supports native 2K output, and can upscale images to 8K. The model is rolling out worldwide across Google services. Google is releasing Nano Banana 3, an image model designed to do more than generate images from prompts. It's built for professional image production. The worldwide rollout is underway, according to Google. Users 18 and older get access in the Gemini app . In Google Search , the model is available to signed-in users 18 and older in countries and languages where AI Mode is available. Gemini Notebook uses the model to create comics. Google AI Pro, Ultra, and AI Pro for Education subscribers also get access in Google Pics , Docs, Slides, and Drive, initially in English. Pro and Ultra subscribers get additional tools in Google Flow . Both the new image editor and the Flow tools are launching on the web. Developers can use Nano Banana 3 in Google Antigravity, on the Gemini API's paid tier, or in Google AI Studio with a paid API key or a Google AI Pro or Ultra subscription. For businesses, the model is launching through the API in Gemini for Business . Google will gradually add it to the Gemini for Business agent and Google Ads, as well as to Google Pics, Docs, Slides, and Drive on select Workspace Business and Enterprise plans. According to Google, Nano Banana 3 is designed to recognize objects, backgrounds, and text so users can edit each separately. For example, you can replace a poster headline without disturbing the layout, move a product and have the lighting adjust automatically, or export a logo without its background. The API offers the full feature set, though Google notes that features vary across its consumer apps. Google is also bringing Nano Banana 3 to third-party creative platforms, including Adobe Firefly, Figma Weave, Comfy (ComfyUI), and Unreal Engine. Google DeepMind's model page lists Artlist, Flora AI, Magnific (Freepik), Picsart, Pixelcut, and Klipy as additional partners. A new object segmentation feature is designed to let users isolate parts of an image with pixel-level precision by tapping, sketching, or entering a text command. According to the developer documentation , the model can extract a single object, multiple objects, or a region the user marks and place the selection on a transparent background. For tighter control, users can supply a binary PNG mask. The model can edit areas marked in white but leaves areas marked in black untouched. In a single request, Nano Banana 3 can split a finished image into three to six full-canvas layers, separating the background, objects, and text, for example. According to Google, the model automatically fills in areas hidden behind other elements. Native support for transparency in RGBA PNG files lets users create stickers and icons, extract subjects from existin",
+   "use_link": "https://developers.openai.com/api/docs/models/gpt-image-2.6-flare?site_locale=en",
+   "held": true
   },
   {
    "id": "c06e0feab8be9a53",
