@@ -233,7 +233,7 @@
    "added": "2026-12-09T00:15:27+00:00",
    "channel_skip": true,
    "skip_why": "بی‌ربط به ابزار سایت",
-   "skip_until": "2026-12-09T12:15:28+00:00"
+   "skip_until": "2026-12-10T02:45:33+00:00"
   },
   {
    "id": "a388511cbc444454",
@@ -375,22 +375,19 @@
    "reject_hits": 2
   },
   {
-   "id": "bf305cc907ebbcc3",
-   "title": "WordPress now optimizes images upon upload. Image Optimizer does your entire library in one click.",
-   "link": "https://elementor.com/blog/image-optimization-in-wordpress-vs-image-optimizer",
+   "id": "1b1060a3575b27df",
+   "title": "E-ROE Website Check-up",
+   "link": "https://www.producthunt.com/products/e-roe-website-check-up",
    "site": "",
-   "desc": "Reducing image weight is one of the fastest ways to speed up a WordPress site. WordPress 7.2 optimizes new uploads. But what about the images you already have on your site?",
-   "source": "المنتور",
+   "desc": "Seven HTML checks before you publish a webpage Discussion | Link",
+   "source": "پروداکت هانت",
    "lang": "en",
-   "tier": 2,
+   "tier": 3,
    "group": "",
-   "kind": "news",
-   "age_hours": 0.7,
-   "published": "2026-12-09T13:45:53+00:00",
-   "added": "2026-12-09T14:30:40+00:00",
-   "full": "Loading... WordPress 7.2 brings a welcome change to image handling. Uploads are processed in the author’s browser, so large files stop timing out and every thumbnail size gets generated along the way. It’s a solid baseline. This post covers what to expect from 7.2, where it stops, and how Image Optimizer completes the picture for your whole site. Since 7.1, WordPress has been moving image processing from your server to the browser. Version 7.2 extends it from the block editor to the Media Library, Add New, and the media modal. That means nearly every new upload now gets resized, compressed, and cut into thumbnails before it reaches your server. The practical wins are clear. Large uploads no longer hit PHP memory limits or timeouts. JPEGs come out about 15% smaller than before. iPhone HEIC photos convert to JPEG, and animated formats keep their animation in the smaller sizes. A few details are worth knowing. This runs in Chrome and Edge 137 or later, over HTTPS. Other browsers use the server path as before. Processing applies to new uploads only, with one quality setting for every image, and no dashboard or stats. WebP and AVIF stay off by default. You can turn them on with a filter or the free Modern Image Formats plugin, again for new uploads only. Images are usually the heaviest part of a page. They drive Largest Contentful Paint, one of the Core Web Vitals that Google measures, and they shape how fast your pages feel on mobile. Lighter images mean faster load times, steadier rankings, and fewer visitors leaving before the page appears. That’s why image optimization stays one of the most direct performance wins on any WordPress site. The question is how much of your site it reaches, and how much control you have over the result. Your library holds the images that carry the most weight. Product photos, hero banners, years of blog posts. WordPress 7.2 won’t touch any of them. Image Optimizer processes your entire existing library in one bulk action. It runs in the background, so you can close the tab and keep working. Each image is compressed, resized, and converted to WebP or AVIF, and your pages load faster without you re-uploading a single file. When processing happens in the browser, the result depends on who is uploading, which browser they use, and how powerful their device is. A client on Safari, a writer on Firefox, or a contributor on an older laptop gets a different outcome than you do on Chrome. Image Optimizer processes images in Elementor’s cloud. Every author, on every browser and device, gets the same optimized file. Your results become predictable across your whole team and every client site you manage. A single quality value for every image is a fine default. It’s less fine when a photography portfolio and a plain icon set share the same site. With Image Optimizer, you choose lossless or lossy compression. You set the maximum width, and you pick which thumbnail sizes to optimize. Change your mind later and re-optimize the library with the new settings. Image Optimizer converts your images to WebP or AVIF with one setting, for new and existing images alike. No filters, no extra plugin, no code. Visitors on browsers that can’t ",
-   "use_link": "",
-   "held": true
+   "kind": "tools",
+   "age_hours": 19.8,
+   "published": "2026-12-08T10:56:11-08:00",
+   "added": "2026-12-09T14:45:32+00:00"
   }
  ]
 }
