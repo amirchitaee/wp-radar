@@ -371,6 +371,21 @@
    "age_hours": 1.2,
    "published": "2026-12-09T17:17:03+00:00",
    "added": "2026-12-09T18:30:49+00:00"
+  },
+  {
+   "id": "d4c3ec0d365e41cf",
+   "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
+   "link": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities",
+   "site": "",
+   "desc": "OpenAI trained an internal AI model to optimize engineering designs autonomously in simulations of fluid mechanics, structural mechanics, and robotics. With more time to reason, its average score on previously unseen tasks doubled from 0.26 to 0.52. OpenAI sees the approach as a way to unlock \"exciting frontier capabilities for our next generation of models.\" The article OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\" appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.2,
+   "published": "2026-12-09T18:51:07+00:00",
+   "added": "2026-12-09T19:01:02+00:00"
   }
  ]
 }
