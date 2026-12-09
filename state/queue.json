@@ -203,48 +203,6 @@
    "skip_until": "2026-12-09T13:30:42+00:00"
   },
   {
-   "id": "825d05c9f785a80a",
-   "title": "The Perception of WordPress During the Rise of AI",
-   "link": "https://thewpminute.com/the-perception-of-wordpress-during-the-rise-of-ai",
-   "site": "",
-   "desc": "Brian Gardner spent part of the morning of his interview with The WP Minute working on a theme. “I’m not afraid to admit it,” he said. Twenty years into WordPress, he also said he doesn’t think he’s “ever been more in love with design and WordPress and themes” than he is right now. That’s an […]",
-   "source": "دبلیوپی مینت",
-   "lang": "en",
-   "tier": 2,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.5,
-   "published": "2026-12-07T12:45:00+00:00",
-   "added": "2026-12-07T13:15:32+00:00",
-   "full": "Brian Gardner spent part of the morning of his interview with The WP Minute working on a theme. “I’m not afraid to admit it,” he said. Twenty years into WordPress, he also said he doesn’t think he’s “ever been more in love with design and WordPress and themes” than he is right now. That’s an… Brian Gardner spent part of the morning of his interview with The WP Minute working on a theme. “I’m not afraid to admit it,” he said. Twenty years into WordPress, he also said he doesn’t think he’s “ever been more in love with design and WordPress and themes” than he is right now. That’s an odd thing to hear in 2026, after years of talk about leaving WordPress, and now about an AI prompt that spits out an HTML file. Brian has watched all of it from the inside, from the StudioPress and Genesis years to leading developer relations at WP Engine. Brian uses AI for strategy, for design and, as he put it, for therapy. What he doesn’t do is let it finish the job. “I feel like I have a creative director now with AI,” he said, and the human part of the loop is the part he protects: “I never just ship slop. I never just ship without authoring.” He’ll ask for five versions of something and pick the one he’s willing to put his name on. The model can organize his rambling. It doesn’t get to choose. The slop problem is real. Brian’s fix is to decide in advance what his work looks like. For the theme he’s building, Suede, he keeps a design markdown file that he calls “basically like my manifesto of design,” paired with choices locked into theme.json. His palette has always been black, white and one accent color. When the model drifts, he tells it to run the output back through the manifesto. If you want something other than the average of everything a model has seen, you have to write down who you are before you start. Five years ago, Brian asked a real estate agent for her website and she gave him her Facebook page. He judged her for it, then caught himself repeating the “digital sharecropping” warnings of twenty years ago. For her business, the page worked. His version of the lesson now: “websites aren’t what they used to be and they never will be again.” “I can create a website and so can my agent,” he said. Brochure sites can be vibe-coded, and he’s fine with that. But enterprise and mid-market customers “are never gonna vibe code a website,” he said. Brian pointed to Miriam Schwab’s WordCamp US talk, and to the article she wrote afterward: WordPress is ready for the agentic web, but the ecosystem isn’t. His first reaction was to take offense. Then he decided she was right. “WordPress has laid the foundation,” he said. “They’ve put the outlet in the wall for the ecosystem to build things to plug into it.” He still meets people who dismiss the block editor. His question is simple: when did you last use it? They’re judging, he said, by “when it was announced and the first couple of iterations.” When a “WordPress is cooked” take starts to sound like propaganda for selling a migration business, he’ll “tune you out and continue to cheer for it.” Brian is neither a skeptic nor a convert. He has a fixed point of view and keeps checking whether the tools have changed. Jud",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
-   "id": "cd6006bc01095450",
-   "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
-   "link": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident",
-   "site": "",
-   "desc": "G42 CEO Peng Xiao says there's no reliable way to contain a new generation of autonomous AI systems and warns that a serious incident in cybersecurity or biotechnology is only a matter of time. Meanwhile, G42 is expanding its data center infrastructure in the United Arab Emirates to help make the country a global AI hub. The article G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 1.2,
-   "published": "2026-12-07T12:04:44+00:00",
-   "added": "2026-12-07T13:15:34+00:00",
-   "full": "Easy Perspectives Terms Own question Key Points At the GITEX AI Summit 2026, G42 CEO Peng Xiao warned about the hard-to-control dangers of autonomous AI systems and stressed the need to tightly align models with human values while setting clear technical boundaries. Xiao singled out autonomous AI agents and recursive self-improvement as major risks that could threaten digital infrastructure. He doesn't expect binding global rules until a serious cybersecurity or biotech incident forces action. Despite those safety concerns, G42 and the UAE government are aggressively expanding data centers and network infrastructure to position the country as a global hub for AI capacity and open models. G42 CEO Peng Xiao warned at the GITEX AI Summit 2026 that autonomous AI systems could cause widespread harm. Yet he defends the United Arab Emirates' push to accelerate AI adoption and is pressing ahead with G42's data center expansion. Peng Xiao, CEO of Abu Dhabi-based G42, compared the current state of AI to an old alchemy story at the GITEX AI Summit 2026. In the tale, one scientist invents a substance that melts everything it touches, and another asks what he plans to keep it in. For Xiao, that punch line captures the AI industry's central dilemma. Humanity is developing or discovering a new form of intelligence that is growing harder to control, with no reliable vessel to hold it, he said. Before AI can deliver on its big promises to society, the first priority has to be coexisting safely with these systems and preventing concrete incidents or harm. Xiao named alignment with core humanist values and containment of powerful AI as the two top priorities. Digital infrastructure posed the most urgent problem, according to Xiao. AI tokens could quickly permeate both math and digital systems, he said. Because modern cybersecurity rests on math, the digital world would need to be rebuilt from the ground up before the combination of robotics and AI reaches the physical world. Agentic AI systems, which act on their own and can trigger unintended consequences, carry particular risk, Xiao said. As an example, he pointed to a careless bank employee instructing a model connected to the entire bank to protect financial management against attacks \"at any cost.\" That instruction could directly disrupt trading, account management, and customer service. Recursive self-improvement (RSI), in which models develop their own successors without human involvement, makes that control problem worse, according to Xiao. That kind of optimization might no longer serve human interests, making human experts more important than ever. At MBZUAI, an AI university where Xiao serves on the board, half of the resources devoted to building models go toward alignment, he added. Xiao also outlined a structure that flips traditional corporate hierarchies on their head. Instead of one manager overseeing nine or 10 employees, organizations would need \"inverted pyramids,\" with nine supervisors for every AI worker and another 81 overseeing them. In practice, that means devoting more and more computing power just to monitor other computing power. The G42 CEO doubted that international policymakers wo",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "c06e0feab8be9a53",
    "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
    "link": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent",
@@ -360,47 +318,7 @@
    "added": "2026-12-09T10:30:48+00:00",
    "full": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds Nano Banana Pro promtped by THE DECODER Autonomous AI agents have turned vulnerability discovery into a commodity, but companies are still weeks behind on fixes. An analysis by Software Analyst Cyber Research (SACR) traces the gap to unclear ownership, security checks that give companies a false sense of protection, and a fragmented security market. Attackers continue to gain ground over defenders, according to a market analysis by Sean Sosnowski, a former U.S. Marine Corps intelligence analyst, for SACR, an independent research and advisory firm. Already a subscriber? Sign in Back to the homepage",
    "use_link": "",
-   "reject_hits": 1
-  },
-  {
-   "id": "71564fd012686ac9",
-   "title": "Smush 4.4.1",
-   "link": "https://wordpress.org/plugins/wp-smushit/",
-   "desc": "نسخهٔ 4.4.1 از Smush منتشر شد. تغییرات این نسخه: Fix: Image is not lazyloaded when image finishes with uppercase .JPG extension | Fix: Lazyload not working for the front page when it displays latest posts | Fix: Security hardening",
-   "source": "آپدیت افزونه",
-   "lang": "en",
-   "tier": 1,
-   "group": "wp",
-   "kind": "news",
-   "age_hours": 0.0,
-   "published": "2026-12-09T11:46:30+00:00",
-   "added": "2026-12-09T11:46:30+00:00",
-   "plugin": {
-    "name": "Smush",
-    "version": "4.4.1",
-    "prev": "4.3.7",
-    "installs": 900000,
-    "updated": "2026-12-09"
-   },
-   "plugin_update": {
-    "name": "Smush",
-    "slug": "wp-smushit",
-    "version": "4.4.1",
-    "prev": "4.3.7",
-    "date": "4.4.1 ( 2026-12-09 )",
-    "changes": [
-     "Fix: Image is not lazyloaded when image finishes with uppercase .JPG extension",
-     "Fix: Lazyload not working for the front page when it displays latest posts",
-     "Fix: Security hardening"
-    ],
-    "vuln": false,
-    "hardening": true,
-    "announce": ""
-   },
-   "full": "Compress images, optimize images, and enable image lazy load automatically with the powerful Smush image optimizer to keep your WordPress site fast, without losing quality. Smush makes it easy to optimize images, compress images, and deliver images faster across your entire WordPress site. This all-in-one image optimizer automatically reduces image file sizes, enables image lazy load, and serves modern formats like WebP and AVIF, all without breaking image quality or adding extra work. Whether you’re running a blog, store, or portfolio, Smush helps you optimize images at scale and keep your site fast with a trusted WordPress image optimizer. Trusted by 1+ Million Sites | 4.8/5 Star Rating Get everything you need to optimize images and speed up your site. Smush works out of the box with no complicated setup – just install and let it handle the rest. Reduce image file size automatically while keeping your images sharp and clear. Smush is an easy-to-use image optimizer which let’s you compress images using both lossless and lossy compression, giving you the best balance of quality and performance without extra work. You can also compress images outside the media library using Directory Smush, making it easy to optimize images stored in theme folders, plugins, or other directories on your server. Enable image lazy load across your site so images load only when needed. This image optimizer improves initial page speed and creates a smoother experience for visitors without extra configuration. Convert images to WebP and AVIF and serve them automatically to supported browsers. Smush helps you optimize images using next-gen formats to reduce file size and improve load times across your WordPress site. Serve images through a global image CDN to reduce latency and improve load times for visitors around the world. Eliminate common PageSpeed warnings and improve layout stability with automatic image sizing. Smush dynamically resizes images to perfectly fit their containers, regardless of original size, helping fix the “Properly size images” warning in Google PageSpeed Insights. It also automatically adds missing width and height attributes to your images, improving rendering speed and reducing layout shifts. This helps you meet the “Ensure images have explicit width and height” recommendation without any manual work. Smush works across your whole site as a powerful image optimizer to optimize images as you upload them and maintain performance over time without manual work. Smush improves page speed and overall performance by reducing image weight and improving how images are delivered. Smush is built to work with your current WordPress setup, including popular themes, page builders, and plugins. You don’t need to be a performance expert to optimize images with Smush image optimizer. There are plenty of image optimization plugins, but Smush focuses on making it easy to optimize images, compress images, and improve performance without complexity. As a leading WordPress image optimizer, Smush gives you powerful optimization tools without the technical hassle. Install Smush, activate it, and start to compress images, optimize images, and enable image lazy loa",
-   "use_link": "",
-   "posted": true,
-   "msg_id": 292
+   "reject_hits": 2
   },
   {
    "id": "5ff2ddfd41bc7faa",
@@ -418,7 +336,25 @@
    "added": "2026-12-09T11:45:41+00:00",
    "full": "The emails landing in WP Mayor’s inbox over the past few months follow a pattern, and three of the latest ones show it well. I’ve removed the names, because in truth, the people who sent them were polite and most of them have built something useful, so this isn’t a critique of their products in any way. There’s nothing wrong with asking, and in most cases these are fair questions that any founder with a new product would put to a publication. What interests me is the assumption that sits behind all three messages, which is that coverage costs a publication nothing to produce, so a free license for a product we most likely won’t use or a share of sales that may never happen is a fair exchange for it. I understand where it comes from, because I’m on the other side of it too. I’ve been at WP Mayor since 2014, have used WordPress for roughly 20 years, and at RebelCode we build plugins of our own, including WP RSS Aggregator , Spotlight , Vireo Analytics , and Sigil . Every one of those plugins started at zero installs. We write about them here because we’ve spent more than 16 years building the media side of our business, and it would make little sense to own a publication and not use it. Even so, owning WP Mayor has never guaranteed us a mention anywhere else, and when we want another platform’s audience, we’re in the same position as everyone who emails us on a daily basis So this is my attempt to answer a few questions honestly: The expectation of free WordPress plugin coverage comes from an ecosystem where distribution, software, and help have always been free. WordPress.org hosts your plugin, puts it in front of every site’s dashboard search, and charges nothing for it. Business Bloomer has written about developers reaching 10,000 active installs without doing any marketing at all . Our own Spotlight plugin went from zero to 10,000 users in nine months , and I wrote at the time about how much work that took. When growth stories like these are the ones you hear most often, paying for attention feels like something other industries do. Price plays a part as well. A marketer quoted in a WP Tavern piece on announcing plugins pointed out that many developers can’t see why they’d spend money on something they give away, even though a download of a free plugin is still a sale that has to be won. The free version is a commercial decision in its own right, which we covered in Bait-and-Switch Freemium . Freemius makes a related point in its marketing handbook for plugin developers , where it says developers tend to avoid marketing because the return is uncertain, and uncertainty is exactly what people who write code for a living are trained to remove. There’s a cultural layer on top of that. WordPress.org treats compensated reviews in the plugin directory as a violation , and rightly so, because those reviews are meant to be users describing their own experience. I think that rule gets carried over in people’s minds to independent publications, where the situation is different. A user review costs the user five minutes, while an article costs a publication days of work, and somebody has to fund those days. No marketing channel offers a WordPress plugi",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
+  },
+  {
+   "id": "2037c7ab2ac138a7",
+   "title": "#245 – Ross Morsali on How WordPress Might Adapt to Automated Browsing",
+   "link": "https://wptavern.com/podcast/245-ross-morsali-on-how-wordpress-might-adapt-to-automated-browsing",
+   "site": "",
+   "desc": "The podcast today is focused upon the intersection of AI and WordPress. I'm joined by Ross Morsali, creator of the popular Search and Filter plugin and lead developer. He talks about advances like WebMCP, which enables agents to efficiently interact with websites, streamlining tasks such as product filtering. We also got into other subjects, including the potential reduction in traditional website engagement, challenges for businesses and developers, cognitive overload, authenticity concerns, and the need for regulation amid rapid AI adoption, while also noting the exciting opportunities these",
+   "source": "تاورن",
+   "lang": "en",
+   "tier": 2,
+   "group": "",
+   "kind": "news",
+   "age_hours": 0.0,
+   "published": "2026-12-09T13:00:00+00:00",
+   "added": "2026-12-09T13:00:52+00:00",
+   "channel_skip": true,
+   "skip_why": "پادکست یا وبینار",
+   "skip_until": "2026-12-10T01:01:05+00:00"
   }
  ]
 }
