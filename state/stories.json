@@ -621,6 +621,23 @@
    "types": [
     "sqli"
    ]
+  },
+  {
+   "t": "2026-12-09T20:30:51+00:00",
+   "id": "fb071fcb115fe61b",
+   "title": "ACF 6.8.13",
+   "kind": "news",
+   "link": "https://wordpress.org/plugins/advanced-custom-fields/",
+   "ents": [
+    "acf"
+   ],
+   "vers": [
+    "6.8.13"
+   ],
+   "cves": [],
+   "types": [
+    "xss"
+   ]
   }
  ]
 }

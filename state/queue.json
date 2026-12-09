@@ -415,7 +415,56 @@
    "kind": "news",
    "age_hours": 0.2,
    "published": "2026-12-09T18:51:07+00:00",
-   "added": "2026-12-09T19:01:02+00:00"
+   "added": "2026-12-09T19:01:02+00:00",
+   "full": "OpenAI trained an internal AI model to use simulations to improve designs across several engineering disciplines. The training included tasks in fluid mechanics, structural mechanics, and robotics. OpenAI says it then tested the model on tasks it hadn’t seen during training. These included reducing drag on a car, designing a bicycle frame that could withstand different loads, and building a robotic hand that could manipulate objects. Simulation software scored each design on how well it met the task’s requirements. With more time to reason, the internal model’s average score rose from 0.26 to 0.52. Astra's scores stayed between 0.21 and 0.25 on the same tasks. \"We see this as unlocking exciting frontier capabilities for our next generation of models,\" OpenAI writes. The company doesn't say whether Astra trained on comparable tasks. The internal model clearly benefited more from additional computing time, but how much of that advantage came from its specialized training remains unclear. Already a subscriber? Sign in",
+   "use_link": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+   "reject_hits": 1
+  },
+  {
+   "id": "fb071fcb115fe61b",
+   "title": "ACF 6.8.13",
+   "link": "https://wordpress.org/plugins/advanced-custom-fields/",
+   "desc": "نسخهٔ 6.8.13 از ACF منتشر شد. تغییرات این نسخه: Security – Improved HTML escaping and DOM handling in ACF’s field JavaScript to prevent potential stored XSS vulnerabilities | Security – Hardened JavaScript form serialization, Link fields, Flexible Content fields, and ACF Blocks V3 to prevent client-side prototype pollution | Security – Hardened WYSIWYG field markup rendering to prevent potential HTML attribute injection and PHP 8 errors from special characters in field names | Security – Front-end forms registered with acf_register_form() now require a valid render token (controlled by acf/form/primary_ttl ) matching the form’s ID and target post_id . Allowing a registered form’s target to change between render and submit can be enabled with the new acf/form/allow_registered_target_change filter. Thanks to Michael Kim (@seslo82) for the responsible disclosure | Security – Front-end acf_form() tokens are now bound to the current site on multisite networks and enforce stricter validation. Setting acf/form/meta_ttl to 0 or less now disables sibling-form token merging without affecting the primary form. Sites that cache pages containing front-end forms should clear their page cache after updating | Security – Front-end acf_form() submissions and AJAX field validation now scope validation to fields granted by the rendered form or editable by the current user, with consistent capability and field group checks across form contexts. Custom forms that call acf/validate_save_post without an acf_form() token can opt out with the new acf/form/skip_ajax_grant_check filter | Security – AJAX field validation now enforces a default limit of 100 unlisted top-level field keys per request (customizable with the new acf/validate_save_post/max_keys filter; server-signed form keys do not count toward the limit). In ACF PRO, ACF Blocks now validate, save, and generate JSON-LD only for fields belonging to the block’s field groups or local fields, customizable with the acf/form/block/allowed_field_keys filter | Security – Block editor metabox validation handling now verifies request nonces and post edit permissions, ensuring field validation cannot be bypassed | Security – acf_form() now validates the request host when building its default post-submission return URL, falling back to home_url() unless the host is permitted by WordPress’s allowed_redirect_hosts filter",
+   "source": "آپدیت افزونه",
+   "lang": "en",
+   "tier": 1,
+   "group": "wp",
+   "kind": "news",
+   "age_hours": 0.0,
+   "published": "2026-12-09T20:30:44+00:00",
+   "added": "2026-12-09T20:30:44+00:00",
+   "plugin": {
+    "name": "ACF",
+    "version": "6.8.13",
+    "prev": "6.8.12",
+    "installs": 2000000,
+    "updated": "2026-12-09"
+   },
+   "plugin_update": {
+    "name": "ACF",
+    "slug": "advanced-custom-fields",
+    "version": "6.8.13",
+    "prev": "6.8.12",
+    "date": "6.8.13",
+    "changes": [
+     "Security – Improved HTML escaping and DOM handling in ACF’s field JavaScript to prevent potential stored XSS vulnerabilities",
+     "Security – Hardened JavaScript form serialization, Link fields, Flexible Content fields, and ACF Blocks V3 to prevent client-side prototype pollution",
+     "Security – Hardened WYSIWYG field markup rendering to prevent potential HTML attribute injection and PHP 8 errors from special characters in field names",
+     "Security – Front-end forms registered with acf_register_form() now require a valid render token (controlled by acf/form/primary_ttl ) matching the form’s ID and target post_id . Allowing a registered form’s target to change between render and submit can be enabled with the new acf/form/allow_registered_target_change filter. Thanks to Michael Kim (@seslo82) for the responsible disclosure",
+     "Security – Front-end acf_form() tokens are now bound to the current site on multisite networks and enforce stricter validation. Setting acf/form/meta_ttl to 0 or less now disables sibling-form token merging without affecting the primary form. Sites that cache pages containing front-end forms should clear their page cache after updating",
+     "Security – Front-end acf_form() submissions and AJAX field validation now scope validation to fields granted by the rendered form or editable by the current user, with consistent capability and field group checks across form contexts. Custom forms that call acf/validate_save_post without an acf_form() token can opt out with the new acf/form/skip_ajax_grant_check filter",
+     "Security – AJAX field validation now enforces a default limit of 100 unlisted top-level field keys per request (customizable with the new acf/validate_save_post/max_keys filter; server-signed form keys do not count toward the limit). In ACF PRO, ACF Blocks now validate, save, and generate JSON-LD only for fields belonging to the block’s field groups or local fields, customizable with the acf/form/block/allowed_field_keys filter",
+     "Security – Block editor metabox validation handling now verifies request nonces and post edit permissions, ensuring field validation cannot be bypassed",
+     "Security – acf_form() now validates the request host when building its default post-submission return URL, falling back to home_url() unless the host is permitted by WordPress’s allowed_redirect_hosts filter"
+    ],
+    "vuln": true,
+    "hardening": true,
+    "announce": ""
+   },
+   "full": "Advanced Custom Fields (ACF®) turns WordPress sites into a fully-fledged content management system by giving you all the tools to do more with your data. Use the ACF plugin to take full control of your WordPress edit screens, custom field data, and more. Add fields on demand. The ACF field builder allows you to quickly and easily add fields to WP edit screens with only the click of a few buttons! Whether it’s something simple like adding an “author” field to a book review post, or something more complex like the structured data needs of an ecommerce site or marketplace, ACF makes adding fields to your content model easy. Add them anywhere. Fields can be added all over WordPress including posts, pages, users, taxonomy terms, media, comments and even custom options pages! It couldn’t be simpler to bring structure to the WordPress content creation experience. Show them everywhere. Load and display your custom field values in any theme template file with our hassle-free, developer friendly functions! Whether you need to display a single value or generate content based on a more complex query, the out-of-the-box functions of ACF make templating a dream for developers of all levels of experience. Any Content, Fast. Turning WordPress into a true content management system is not just about custom fields. Creating new custom post types and taxonomies is an essential part of building custom WordPress sites. Registering post types and taxonomies is now possible right in the ACF UI, speeding up the content modeling workflow without the need to touch code or use another plugin. Simply beautiful and intentionally accessible. For content creators and those tasked with data entry, the field user experience is as intuitive as they could desire while fitting neatly into the native WordPress experience. Accessibility standards are regularly reviewed and applied, ensuring ACF is able to empower as close to anyone as possible. Documentation and developer guides. Over 10 plus years of vibrant community contribution alongside an ongoing commitment to clear documentation means that you’ll be able to find the guidance you need to build what you want. The Advanced Custom Fields plugin is also available in a professional version which includes more fields, more functionality, and more flexibility. The ACF PRO plugin features: Registering Custom Post Types From your WordPress dashboard Support Forums. Our ACF Community Forums provide a great resource for searching and finding previously answered and asked support questions. You may create a new thread on these forums, however, it is not guaranteed that you will receive an answer from our support team. This is more of an area for ACF developers to talk to one another, post ideas, plugins and provide basic help. View the Support Forum Our plugin’s non-minified JS and CSS files are available on GitHub . ACF includes an optional email signup to receive plugin updates and news. No data is collected unless you choose to subscribe. Your email is stored in accordance with WP Engine’s Privacy Policy .",
+   "use_link": "https://wordpress.org/support/forums/",
+   "msg_id": 295,
+   "posted": true
   }
  ]
 }
