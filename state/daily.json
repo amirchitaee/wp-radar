@@ -1,9 +1,10 @@
 {
  "date": "2026-12-09",
- "count": 3,
+ "count": 4,
  "kinds": {
   "news": 2,
   "ai": 1,
-  "showcase": 1
+  "showcase": 1,
+  "tools": 1
  }
 }
