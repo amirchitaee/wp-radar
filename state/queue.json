@@ -323,24 +323,6 @@
    "skip_permanent": true
   },
   {
-   "id": "85cf07db3615298b",
-   "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
-   "link": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory",
-   "site": "",
-   "desc": "Anthropic now bars the use of Claude for cryptanalysis after reports that AI models found a weakness in widely used internet encryption. It warns that its filters could also block number theory research. Meanwhile, Anthropic mathematician Levent Alpöge has announced more AI-assisted proofs, calling the result of his work with Claude “quite sci-fi to actually have in hand.” The article Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 3.0,
-   "published": "2026-12-08T21:03:07+00:00",
-   "added": "2026-12-09T00:01:01+00:00",
-   "full": "Easy Perspectives Terms Own question Key Points Anthropic has tightened its usage policy to bar people from using Claude for cryptanalysis, whether to break widely used encryption or to solve the mathematical problems its security depends on. The New York Times reported that models from Anthropic and OpenAI found a weakness in elliptic curve cryptography, which secures Bitcoin, bank transactions, and communications platforms, among other things. Just days after his verified AI-assisted proof of the Riemann hypothesis, Anthropic mathematician Levent Alpöge announced that he had used Claude to solve several other major problems in number theory. Anthropic has banned the use of Claude for cryptanalysis after reports that AI models found a weakness in widely used internet encryption. The company warns that its filters could also block work in number theory. Around the same time, Anthropic mathematician Levent Alpöge announced plans to publish a series of new AI-assisted proofs. Anthropic's usage policy now prohibits using Claude to develop methods for breaking widely used encryption or to solve the mathematical problems that keep it secure. The company cites rapid gains in the mathematical abilities of modern language models . According to Anthropic's changelog , the expanded filters are already active for Claude Opus 5.5, Fable 5.2, and Mythos 5.2. The company expects them to affect fewer than 0.006 percent of Opus sessions. They apply to all customers, including participants in the Cyber Verification Program . Flagged requests will appear under the category \"cryptanalysis.\" The policy still allows developers to add encryption to apps, work on noncryptographic quantum algorithms, and fix bugs in existing cryptographic code. Anthropic acknowledges that the filters could block permitted work, including the development of new cryptographic methods and research in number theory and complexity theory. Users can report false positives in Claude Code with /feedback . The restrictions follow recent advances in models trained on complex math. The New York Times reported that models from Anthropic and OpenAI found a weakness in elliptic curve cryptography, which secures cryptocurrencies such as Bitcoin, bank transactions, and some communications platforms. In a joint statement over the weekend, OpenAI and Anthropic described \"weaknesses in parts of the cryptography that protects the internet.\" Neither company specified what kind of weakness the models might have found. The Times, citing people familiar with the matter, reported that Anthropic first found the weakness in October and that OpenAI largely replicated the finding in November. The discoveries alarmed the Trump administration, the paper reported. US security agencies fear AI could one day break a form of encryption long considered virtually unbreakable and used to protect state secrets and other sensitive data. As Anthropic restricts the use of Claude for cryptanalysis, Levent Alpöge claims that he and an \"anonymous-for-now colleague\" used Claude to solve several major problems in number theory . Alpöge is the Anthropic mathematician behind the Riemann result . The post lists eight topics, includ",
-   "use_link": "https://www.anthropic.com/legal/aup",
-   "held": true
-  },
-  {
    "id": "3a7af17ff15d7e4e",
    "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
    "link": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model",
