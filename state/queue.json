@@ -17,7 +17,10 @@
    "added": "2026-12-08T20:15:30+00:00",
    "full": "By David Callaway • Dec 8, 2026",
    "use_link": "https://wordpress.org/support/plugin/woocommerce/",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "2023bad9f424adf6",
@@ -35,7 +38,10 @@
    "added": "2026-12-08T18:45:30+00:00",
    "full": "[Danny:] Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code , which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t necessarily suppress the desire to learn how to code, a stance that’s slightly more hopeful than others. And Kevin’s right, there have been many different pathways to learning how to code over the years, and this is just another one. Mine was Myspace. Not entirely unrelated: Ahmad Shadeed talked about the web losing its personality , AI’s undeniable role in that, but also where it’s useful. As somebody who’s sick of hearing about the hype as well as the hate, I find these kinds of views a bit more appetizing. Anyway, regardless of what your front-end learning path looks like, this issue of What’s !important is pretty stacked and definitely for you! Agents can’t see the rendered UI or are too slow to check it at scale. Chromatic’s new Codex and Claude Code plugins fix that, with related visual diffs grouped so you review them together. Join the live session to see it in action, Q&A, and a peek at what’s next. What happens when an anchored element becomes anchored to something else? How do its styles change, can we add new styles, and can they be animated during the switch? Preethi Sam explored the concept of motion design with anchor positioning , answering those questions. Also, in a follow-up article, Preethi tackled elastic stretching with anchor positioning . This is a very cool concept with room for more experimentation, I bet. Patrick Brosset gave us the lowdown on CSS mixins — what they are ( @mixin and @apply ) and what they do, plus plenty of demos and a Mixin Zen Garden. I’ve been wondering for a while now what the next big thing in CSS will be. Well, I think it’ll be CSS mixins. Roma Komarov took Patrick’s work a bit further, talking about ways to use CSS mixins with scoped CSS . Something that I’ve been hearing a lot of lately is CSS mixins being the final nail in the coffin for SASS. What do you think? I’m afraid of CSS shapes. That includes border-shape , clip-path , weird background hacks, and every flavor of SVG. I echo Roma Komarov’s sentiment that rect() , circle() , xywh() and so on are simple enough, but everything else makes me anxious. corner-shape clicked with me though, and now it’s my go-to for CSS shapes. For Roma it’s boolean operations (i.e., union, subtract, intersect, and exclude, as seen in vector-based design tools). Read all about Roma’s thoughts on the idea of CSS boolean operations and CSS shapes in general. Take a look at Noam Rosenthal’s proposal for repeating segments in shape() . That in itself is interesting enough, but it kinda turned into a discussion about how loops could work in CSS. The discussion seems fixated on a loop() function, which sounds like a good idea to me. As Bramus pointed out , a CSS feature that’s recently gone from being a proposal to being on the standards track is pointer-driven animations (meaning, animations that are based on the position of the pointer). This was to be expected after scroll-driven animations and scroll-triggered animations . Brecht De Ruy",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "254e12fd8533b1ec",
@@ -53,7 +59,10 @@
    "added": "2026-12-08T20:45:40+00:00",
    "full": "Baseten Baseten is an AI infrastructure platform for companies building AI products that runs open-source and custom models, combining dedicated inference, model APIs, training, agent sandboxes, and usage governance with multi-cloud failover.",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "60abed1305c582de",
@@ -185,7 +194,10 @@
    "added": "2026-12-09T00:15:27+00:00",
    "full": "Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . This is a beat by Simon Willison, posted on 5th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-llm/releases/tag/0.2a0",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "2d74c5b20ea51c3f",
@@ -201,7 +213,10 @@
    "age_hours": 1.0,
    "published": "2026-12-09T00:28:41+00:00",
    "added": "2026-12-09T01:30:37+00:00",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "00137960fb52e092",
@@ -252,7 +267,10 @@
    "added": "2026-12-09T10:30:48+00:00",
    "full": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds Nano Banana Pro promtped by THE DECODER Autonomous AI agents have turned vulnerability discovery into a commodity, but companies are still weeks behind on fixes. An analysis by Software Analyst Cyber Research (SACR) traces the gap to unclear ownership, security checks that give companies a false sense of protection, and a fragmented security market. Attackers continue to gain ground over defenders, according to a market analysis by Sean Sosnowski, a former U.S. Marine Corps intelligence analyst, for SACR, an independent research and advisory firm. Already a subscriber? Sign in Back to the homepage",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "5ff2ddfd41bc7faa",
@@ -270,7 +288,10 @@
    "added": "2026-12-09T11:45:41+00:00",
    "full": "The emails landing in WP Mayor’s inbox over the past few months follow a pattern, and three of the latest ones show it well. I’ve removed the names, because in truth, the people who sent them were polite and most of them have built something useful, so this isn’t a critique of their products in any way. There’s nothing wrong with asking, and in most cases these are fair questions that any founder with a new product would put to a publication. What interests me is the assumption that sits behind all three messages, which is that coverage costs a publication nothing to produce, so a free license for a product we most likely won’t use or a share of sales that may never happen is a fair exchange for it. I understand where it comes from, because I’m on the other side of it too. I’ve been at WP Mayor since 2014, have used WordPress for roughly 20 years, and at RebelCode we build plugins of our own, including WP RSS Aggregator , Spotlight , Vireo Analytics , and Sigil . Every one of those plugins started at zero installs. We write about them here because we’ve spent more than 16 years building the media side of our business, and it would make little sense to own a publication and not use it. Even so, owning WP Mayor has never guaranteed us a mention anywhere else, and when we want another platform’s audience, we’re in the same position as everyone who emails us on a daily basis So this is my attempt to answer a few questions honestly: The expectation of free WordPress plugin coverage comes from an ecosystem where distribution, software, and help have always been free. WordPress.org hosts your plugin, puts it in front of every site’s dashboard search, and charges nothing for it. Business Bloomer has written about developers reaching 10,000 active installs without doing any marketing at all . Our own Spotlight plugin went from zero to 10,000 users in nine months , and I wrote at the time about how much work that took. When growth stories like these are the ones you hear most often, paying for attention feels like something other industries do. Price plays a part as well. A marketer quoted in a WP Tavern piece on announcing plugins pointed out that many developers can’t see why they’d spend money on something they give away, even though a download of a free plugin is still a sale that has to be won. The free version is a commercial decision in its own right, which we covered in Bait-and-Switch Freemium . Freemius makes a related point in its marketing handbook for plugin developers , where it says developers tend to avoid marketing because the return is uncertain, and uncertainty is exactly what people who write code for a living are trained to remove. There’s a cultural layer on top of that. WordPress.org treats compensated reviews in the plugin directory as a violation , and rightly so, because those reviews are meant to be users describing their own experience. I think that rule gets carried over in people’s minds to independent publications, where the situation is different. A user review costs the user five minutes, while an article costs a publication days of work, and somebody has to fund those days. No marketing channel offers a WordPress plugi",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "2037c7ab2ac138a7",
@@ -306,7 +327,10 @@
    "added": "2026-12-09T13:45:29+00:00",
    "full": "About The Author Cosima has been an editor at SmashingMag since 2013. Whenever she’s not writing articles for the weekly Smashing Newsletter , she’s probably working on a … More about Cosima ↬ Weekly tips on front-end & UX . Trusted by 182,000+ folks. When we talk about design systems, we often focus on the rather technical side of things: How do we name our tokens? How do we structure our Figma libraries? How do we design a component API? The human side of design systems, the processes and culture that shape and mature the system are often not part of the discussion. For our brand-new book, “ Maturing Design Systems ”, we’ve teamed up with Ben Callahan to change that. Maturing Design Systems is your practical guide to funding, leading, or working on a design system . Instead of treating systems as a purely technical investment, it focuses on the people, culture, and hidden forces that determine whether a system delivers real value . Through clear mental models and a maturity framework, the book helps teams of all sizes understand where they are, where they’re headed, and how to build a sustainable, human-centered program that lasts. Jump to table of contents ↓ High-quality hardcover. Free worldwide shipping starting March 2027. 100 days money-back-guarantee. DRM-free, of course. ePUB, Kindle, PDF. Included with your Smashing Membership. Download PDF , ePUB , Kindle . Thanks for being smashing! ❤️ Design systems don’t succeed on components alone. Maturing Design Systems reframes systems work as an organizational practice , grounded in culture, sustainability, and change management. Drawing on years of research, coaching, and consulting, the book introduces a maturity model that reveals common origin stories, the four stages of maturity, and the patterns that help teams evolve from first release to enduring impact . You will explore the anatomy of a design system, learn how culture shapes outcomes, and get practical guidance for the challenges at each stage — from building v1 and growing healthy adoption to navigating “the teenage years” and ultimately running a stable, influential system. Written by Ben Callahan. 309 pages. Print shipping in March 2027 . eBook now available for download. Read an excerpt from the book . Maturing Design Systems is for anyone… The book will give you the mental models to make sense of the chaos . From the anatomy of a design system to the culture of your organization, each section unpacks the less-considered aspects of systems work that truly make or break your approach. High-quality hardcover. Free worldwide shipping starting March 2027. 100 days money-back-guarantee. DRM-free, of course. ePUB, Kindle, PDF. Included with your Smashing Membership. Download PDF , ePUB , Kindle . Thanks for being smashing! ❤️ Ben Callahan is an author, design system researcher, coach, and speaker. He founded Redwoods , a design system community, and The Question , a weekly forum for collaborative learning. As a founding partner at Sparkbox , he helps organizations embed human-centered culture into their design systems. His work bridges people and systems, emphasizing sustainable growth, team alignment, and meaningful impact in tech",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "1b1060a3575b27df",
@@ -322,7 +346,10 @@
    "age_hours": 19.8,
    "published": "2026-12-08T10:56:11-08:00",
    "added": "2026-12-09T14:45:32+00:00",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "6af2c61f202b0039",
@@ -340,7 +367,10 @@
    "added": "2026-12-09T15:45:31+00:00",
    "full": "NVIDIA L4 GPUs. 5-second cold starts. Scale to zero when idle. Brevity is always a good bargain in coding, if haggled right. If leaner piece of code performs better, or just as well, a longer one for the same purpose or outcome, it could be the better choice. “Could” doing some lifting there, as that may not always be the case. You still want to choose the right tool for whatever specific task you’re tackling. That said, here a few modern CSS rules — or at least modern ways of using existing ones — I have found that make my code cleaner and more concise in 2026 than previous approaches I’ve relied on in the past. It’s not like any of the past approaches are “wrong” but some newer CSS features make writing it a lot more fun for me in my everyday work. Maybe you use them, too, or they’ll become new resources in your tool belt for certain things you hadn’t thought of. offset There are plenty of ways to position an element on a page, e.g., columns, flex, anchors, etc., and all of them have their upsides. Our job is to pick the best one for a particular use case. For example, if you’re already reaching for CSS Grid , Flexbox , or Anchor Positioning for a task, that will certainly influence your positioning direction. Whenever I need to put up an element over its container’s edge, I reach for the offset property. offset is not traditionally built for layouts. Rather, it’s part of the CSS Motion Path specification that lets us animate and position elements along a defined path instead of simple straight lines. Some of those paths are from the reference boxes, like the border box, where the box’s edges serve as the path for an element to be moved along. That’s what makes offset very useful when it comes to edge placement. One line is all it usually takes: offset: content-box 0% -90deg / right bottom /* offset: \\[offset-path\\] [offset-distance] [offset-rotate] / [offset-anchor] 0% can be left out since it's the default for offset-distance */ Look at how we can position something like text right up against an element’s content box with that alone: align-content The align-content property, like offset , is nothing new. It came with the Flexbox over a decade ago for aligning wrapped lines of items as a group. It also became part of Grid for aligning content inside a grid item’s box. Fast-forward to a couple of years ago and this property has made its way to block containers . We really needed that. It used to be that aligning a content vertically in a box involved using the box’s height as the text’s line-height value. And for multi-line text, stuff it with padding above and below. Not ideal, but we worked with what we had. So, today, do you need anything aligned in a block element’s box? One line will do, as it should’ve been all along: blockquote { align-content: center; } And that’s just one of the many, many ways to center things in CSS . attr() Did you know that the attr() function has existed since the 1990s? I didn’t. But it’s gotten a supercharge in recent days and now supports type casting , i.e., fetching attribute values as more than string type. That means the function can handle values for things like <color> , <percentage> , and <integer> n",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "7cc4dbe59d7505c6",
