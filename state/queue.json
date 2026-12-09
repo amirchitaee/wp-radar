@@ -254,7 +254,7 @@
    "added": "2026-12-08T00:01:00+00:00",
    "channel_skip": true,
    "skip_why": "خارج از مخاطب",
-   "skip_until": "2026-12-09T01:01:05+00:00"
+   "skip_until": "2026-12-09T13:30:42+00:00"
   },
   {
    "id": "825d05c9f785a80a",
@@ -423,6 +423,22 @@
    "full": "Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . This is a beat by Simon Willison, posted on 5th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-llm/releases/tag/0.2a0",
    "reject_hits": 2
+  },
+  {
+   "id": "2d74c5b20ea51c3f",
+   "title": "This Village in Japan Is Bringing WordPress to a Classroom of Over-50s",
+   "link": "https://wordpress.com/blog/2026/12/09/digital-literacy-japan",
+   "site": "",
+   "desc": "A village of fewer than 600 people is making room for a second act. Kaito Hanamori shares how its digital-literacy partnership with Automattic began.",
+   "source": "وردپرس دات کام",
+   "lang": "en",
+   "tier": 2,
+   "group": "",
+   "kind": "news",
+   "age_hours": 1.0,
+   "published": "2026-12-09T00:28:41+00:00",
+   "added": "2026-12-09T01:30:37+00:00",
+   "reject_hits": 1
   }
  ]
 }
