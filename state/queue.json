@@ -200,7 +200,7 @@
    "added": "2026-12-08T00:01:00+00:00",
    "channel_skip": true,
    "skip_why": "خارج از مخاطب",
-   "skip_until": "2026-12-09T13:30:42+00:00"
+   "skip_until": "2026-12-10T01:45:38+00:00"
   },
   {
    "id": "c06e0feab8be9a53",
@@ -355,6 +355,24 @@
    "channel_skip": true,
    "skip_why": "پادکست یا وبینار",
    "skip_until": "2026-12-10T01:01:05+00:00"
+  },
+  {
+   "id": "32e2a65cb58d6c89",
+   "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+   "link": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release",
+   "site": "",
+   "desc": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. Pre-order the print edition or get the eBook right away.",
+   "source": "اسمشینگ",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "news",
+   "age_hours": 2.8,
+   "published": "2026-12-09T11:00:00+00:00",
+   "added": "2026-12-09T13:45:29+00:00",
+   "full": "About The Author Cosima has been an editor at SmashingMag since 2013. Whenever she’s not writing articles for the weekly Smashing Newsletter , she’s probably working on a … More about Cosima ↬ Weekly tips on front-end & UX . Trusted by 182,000+ folks. When we talk about design systems, we often focus on the rather technical side of things: How do we name our tokens? How do we structure our Figma libraries? How do we design a component API? The human side of design systems, the processes and culture that shape and mature the system are often not part of the discussion. For our brand-new book, “ Maturing Design Systems ”, we’ve teamed up with Ben Callahan to change that. Maturing Design Systems is your practical guide to funding, leading, or working on a design system . Instead of treating systems as a purely technical investment, it focuses on the people, culture, and hidden forces that determine whether a system delivers real value . Through clear mental models and a maturity framework, the book helps teams of all sizes understand where they are, where they’re headed, and how to build a sustainable, human-centered program that lasts. Jump to table of contents ↓ High-quality hardcover. Free worldwide shipping starting March 2027. 100 days money-back-guarantee. DRM-free, of course. ePUB, Kindle, PDF. Included with your Smashing Membership. Download PDF , ePUB , Kindle . Thanks for being smashing! ❤️ Design systems don’t succeed on components alone. Maturing Design Systems reframes systems work as an organizational practice , grounded in culture, sustainability, and change management. Drawing on years of research, coaching, and consulting, the book introduces a maturity model that reveals common origin stories, the four stages of maturity, and the patterns that help teams evolve from first release to enduring impact . You will explore the anatomy of a design system, learn how culture shapes outcomes, and get practical guidance for the challenges at each stage — from building v1 and growing healthy adoption to navigating “the teenage years” and ultimately running a stable, influential system. Written by Ben Callahan. 309 pages. Print shipping in March 2027 . eBook now available for download. Read an excerpt from the book . Maturing Design Systems is for anyone… The book will give you the mental models to make sense of the chaos . From the anatomy of a design system to the culture of your organization, each section unpacks the less-considered aspects of systems work that truly make or break your approach. High-quality hardcover. Free worldwide shipping starting March 2027. 100 days money-back-guarantee. DRM-free, of course. ePUB, Kindle, PDF. Included with your Smashing Membership. Download PDF , ePUB , Kindle . Thanks for being smashing! ❤️ Ben Callahan is an author, design system researcher, coach, and speaker. He founded Redwoods , a design system community, and The Question , a weekly forum for collaborative learning. As a founding partner at Sparkbox , he helps organizations embed human-centered culture into their design systems. His work bridges people and systems, emphasizing sustainable growth, team alignment, and meaningful impact in tech",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
