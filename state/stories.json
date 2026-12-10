@@ -650,6 +650,23 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-10T11:01:12+00:00",
+   "id": "bf83ce6cbdcc5e0e",
+   "title": "PHP 8.6 benchmarks: The state of PHP performance across 13 CMSs and frameworks",
+   "kind": "news",
+   "link": "https://kinsta.com/blog/php-benchmarks",
+   "ents": [
+    "cmss",
+    "php",
+    "the"
+   ],
+   "vers": [
+    "8.6"
+   ],
+   "cves": [],
+   "types": []
   }
  ]
 }
