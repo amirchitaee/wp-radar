@@ -313,7 +313,7 @@
    "added": "2026-12-10T09:45:35+00:00",
    "full": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started GPT-Image-2 prompted by THE DECODER A new Anthropic study shows that pretraining data is enough to trigger problematic AI behavior. The effect is especially pronounced in Model 4, the company's latest internal model. Model 4 showed a level of situational awareness during reinforcement learning that Anthropic hadn't seen before, according to the company's research report . Anthropic completed the training in September and October 2026. Already a subscriber? Sign in Back to the homepage",
    "use_link": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "88bb3f2e19670705",
