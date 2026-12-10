@@ -435,6 +435,45 @@
    "full": "Easy Perspectives Terms Own question AI models are reshaping research by making vast public archives searchable. One researcher needed just a few hours to uncover a previously overlooked object. According to Anthropic , the researcher used Claude Fable 5.2 to spot a dwarf planet candidate in under five hours in the Milky Way’s band, where bright background stars make searches especially hard. Claude coded a shift-and-stack method that shifts individual images along up to 25,000 possible paths and combines them to reveal faint signals. Initial detections came from 2019–2023 TESS space telescope observations, before archival data from Pan-STARRS, ZTF, and the Isaac Newton and Subaru telescopes independently confirmed the find. The measurements went to the Minor Planet Center. Ad The object measures an estimated 700 to 900 km across, about one-third the size of Pluto, and ranks roughly 20th among known candidates. At its farthest point, it's nearly twice as far from the Sun as Pluto. Ad Meanwhile, an MIT team led by Te Han independently spotted the same object, internally called TESS TNO-2. The group used AI models like Claude and Codex to write analysis code and generate figures, though AI didn’t guide the search itself. Together, both teams measured the orbit four times more precisely. Coming after amateur astronomers used OpenAI models to find possible exoplanets in old NASA data , the find again shows that rapid AI analysis could uncover more discoveries in existing archives. Ad Already a subscriber? Sign in",
    "use_link": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
    "reject_hits": 1
+  },
+  {
+   "id": "ef1124ccedda94bb",
+   "title": "WooCommerce 11.3.2",
+   "link": "https://wordpress.org/plugins/woocommerce/",
+   "desc": "نسخهٔ 11.3.2 از WooCommerce منتشر شد. تغییرات این نسخه: Fix – Avoid a PHP 8.5 deprecation when checking whether Store API session state changed during checkout. #71442 | Fix – Stop the Checkout block from intermittently showing a “Your cart changed during checkout” error when the page loads. #71861 | Fix – Strengthen iAPI checks. #72113",
+   "source": "آپدیت افزونه",
+   "lang": "en",
+   "tier": 1,
+   "group": "wp",
+   "kind": "news",
+   "age_hours": 0.0,
+   "published": "2026-12-10T19:00:59+00:00",
+   "added": "2026-12-10T19:00:59+00:00",
+   "plugin": {
+    "name": "WooCommerce",
+    "version": "11.3.2",
+    "prev": "11.3.1",
+    "installs": 7000000,
+    "updated": "2026-12-10"
+   },
+   "plugin_update": {
+    "name": "WooCommerce",
+    "slug": "woocommerce",
+    "version": "11.3.2",
+    "prev": "11.3.1",
+    "date": "11.3.2 2026-12-10",
+    "changes": [
+     "Fix – Avoid a PHP 8.5 deprecation when checking whether Store API session state changed during checkout. #71442",
+     "Fix – Stop the Checkout block from intermittently showing a “Your cart changed during checkout” error when the page loads. #71861",
+     "Fix – Strengthen iAPI checks. #72113"
+    ],
+    "vuln": false,
+    "hardening": false,
+    "announce": ""
+   },
+   "full": "WooCommerce is the open-source ecommerce platform for WordPress. Our core platform is free, flexible, and amplified by a global community. The freedom of open-source means you retain full ownership of your store’s content and data forever. Whether you’re launching a business, taking brick-and-mortar retail online, or developing sites for clients, use WooCommerce for a store that powerfully blends content and commerce. Built-in tools and popular integrations help you efficiently manage your business operations. Many services are free to add with a single click via the optional Setup Wizard . WooCommerce means business. Keep tabs on the performance metrics most important to you with a powerful and flexible central dashboard built into WooCommerce. Expand your audience across marketing and social channels with Google Ads , HubSpot , Mailchimp , and Facebook integrations. You can always check out the in-dashboard Marketing Hub for fresh ideas and tips to help you succeed. Enhance store functionality with hundreds of free and paid extensions from the WooCommerce Marketplace . Our developers vet each new extension and regularly review existing extensions to maintain Marketplace quality standards. We are actively looking for products that help store builders create successful stores . Manage your store from anywhere with the free WooCommerce mobile app (Android and iOS). Spoiler alert: Keep an ear out for the slightly addictive “cha-ching” notification sound each time you make a new sale! With WooCommerce , your data belongs to you. Always. If you opt to share usage data with us, you can feel confident knowing that it’s anonymized and kept secure. Choose to opt-out at any time without impacting your store. Unlike hosted ecommerce solutions, WooCommerce store data is future-proof; you’re free to export all your content and take your site to any platform you choose. No restrictions. Developers can use WooCommerce to create, customize, and scale a store to meet a client’s exact specifications, making enhancements through extensions or custom solutions. The core platform is tested rigorously and often, supported by a dedicated development team working across time zones. Comprehensive documentation is updated with each release, empowering you to build exactly the store required. WooCommerce has a large, passionate community dedicated to helping merchants succeed – and it’s growing fast. There are WooCommerce Meetups in locations around the world that you can attend for free and even get involved in running. These events are a great way to learn from others, share your expertise, and connect with like-minded folks. WooCommerce also has a regular presence at WordCamps across the globe – we’d love to meet you. WooCommerce is developed and supported by Automattic, the creators of WordPress.com and Jetpack. We also have hundreds of independent contributors, and there’s always room for more. Head to the WooCommerce GitHub Repository to find out how you can pitch in. WooCommerce is translated into multiple languages, including Danish, Ukrainian, and Persian. Help localize WooCommerce even further by adding your locale – visit translate.wordpress.org . You can c",
+   "use_link": "",
+   "held": true
   }
  ]
 }
