@@ -385,7 +385,7 @@
    "added": "2026-12-10T13:45:32+00:00",
    "full": "AI adoption is rising. Many agencies are responding by adding AI wherever tasks slow them down. However, using more AI doesn’t guarantee higher-quality work. The goal is to know where AI helps a workflow, then measure whether it improves your output. Afterward, you can repeat what works across your team. This post follows a client website change from request to release. Throughout, it shows how DevKinsta and Kinsta’s staging environment fit into the process. AI promises to make you more efficient, cut costs, and give you better results. The Federal Reserve Bank of Atlanta’s Firm Data on AI report polls around 6,000 executives in the UK, US, Germany, and Australia. It finds that around 70% of businesses use AI. However, more than 80% of these firms report no impact on employment or productivity over the past three years. The same study finds that executives use AI for only 1.5 hours per week on average. A quarter use no AI. A separate study looks at agency processes. The 2026 Agency Happiness Report from awork notes only 16% of German agency employees strongly agree that their structures and processes are enough to integrate AI in a responsible way. Adoption alone can’t tell you whether AI improves your output. Instead, you have to compare results with and without using AI. Without an adoption plan, individual team members use AI for their own tasks. A common outcome is that one person integrates AI into the existing workflow and sees benefits, while the rest of the team lags behind. AI enterprise vendor Writer’s 2026 survey polls 2,400 executives and employees at firms with over 100 staff members. Only 29% of leaders see significant returns from generative AI . However, nearly 90% of leaders report that “AI super users” are at least five times more productive than other staff. The AI Productivity Paradox report from Faros AI shows the same pattern for software teams, using telemetry from over 10,000 developers in about 1,250 teams: While this data covers software teams, the same question applies to agency work: Who reviews what AI produces and how long does this take? A team member who brings in an AI tool is working outside of the documented process. The gains are real, but only belong to this team member for a specific task. A team can treat this as a win for everyone, but copying this approach to others fails because it only fits the individual’s habits. The solution is to look at where AI works for the team member, test it within a workflow, then roll it out to the whole team. AI boosts productivity for specific tasks, but only when you use it in the right way. Stanford’s AI Index for 2026 shows productivity gains across a number of business tasks: support agents resolve about 15% more issues per hour, developers complete 26% more pull requests, and ad-creation teams produce 50% more per worker. However, the same report notes that gains are smaller when a task requires deeper reasoning. This is the opposite of what a team wants from AI: help with the hardest work. For any task within your workflow, first decide what type it is: Within an agency, plugin and theme updates, status updates, and report generation are ‘checkable’ tasks. Client ",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "9f60058f177a30e6",
@@ -400,7 +400,28 @@
    "kind": "news",
    "age_hours": 1.0,
    "published": "2026-12-10T12:46:43+00:00",
-   "added": "2026-12-10T13:45:37+00:00"
+   "added": "2026-12-10T13:45:37+00:00",
+   "full": "Easy Perspectives Terms Own question Key Points Weight Space Labs’ new model, Theta, was trained on the weights of 50,000 AI models to serve as a foundation model for neural networks. It halves the size of other networks, reconstructs them, and automatically groups them by function. By operating in a compressed space, Theta also speeds up training: in one test, an image recognition model reached its target nearly three times faster than with conventional methods. A new AI model has studied 50,000 others. It can compress neural networks, reconstruct them, and train them faster. St. Gallen, Switzerland-based startup Weight Space Labs has introduced Theta, an AI model trained on other AI models. It reads their weights—the numbers encoding what a trained network has learned. In its announcement , the team calls Theta the first foundation model for neural networks. It compresses a network to half its size and rebuilds it from that compact form. Image generators like Stable Diffusion work similarly: instead of manipulating individual pixels, they operate in a compressed space where small shifts yield meaningful changes in the image. Theta aims to create that same kind of space for neural networks. The team trained Theta on 50,000 models selected from more than three million Hugging Face uploads using a custom scoring system that weighs downloads, likes, and documentation quality, among other factors. The dataset spans language, image, speech recognition, audio, time-series, and reinforcement learning models. The training set leaves out very large language models. Most of its models top out at three billion parameters. Theta itself comes in three sizes, with 200 million, 1 billion, and 3 billion parameters. Training the largest took about 10 days on a single server with eight Nvidia H100 GPUs. Theta automatically groups models by function: language models cluster together, and variants of the same base model land nearby. That could make it easier to search platforms like Hugging Face and trace a model’s lineage. Compression comes at a cost, however. ResNet-50, a widely used image recognition network, normally classifies three out of four test images correctly; after passing through Theta, it gets just three out of five right. A few quick refinement steps bring accuracy back to about two-thirds. The team says the method also works on networks Theta never saw during training and on a small language model. Model size matters. While the two smaller versions produce unusable results on some image networks, the largest at least partially reconstructs them. According to the developers, comparison tests suggest scaling Theta up pays off more than training it longer. Though Theta wasn’t built for it, the team also uses it to train new networks by shifting a network’s position in Theta’s compressed space instead of adjusting its weights directly. A small image recognition network hit its target nearly three times faster than with conventional training, though the speedup was much smaller for two other networks. When the team swapped Theta’s decoder for a random mapping, the small image network still trained faster than usual, while the other two slowed down. ",
+   "use_link": "",
+   "reject_hits": 1
+  },
+  {
+   "id": "58997858bdd71402",
+   "title": "10 Best About Us Page Examples (and How to Create Your Own)",
+   "link": "https://www.wpbeginner.com/showcase/best-about-us-page-examples-and-how-to-create-your-own",
+   "site": "",
+   "desc": "A good About Us page tells visitors who you are, who you help, and why they should trust you. Many About pages skip that and talk about the business without saying much about the people behind it. Below, I’ll show you some real examples, explain…",
+   "source": "دبلیوپی بگینر",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "news",
+   "age_hours": 0.1,
+   "published": "2026-12-10T14:27:21+00:00",
+   "added": "2026-12-10T14:30:45+00:00",
+   "channel_skip": true,
+   "skip_why": "فهرست پیوند",
+   "skip_until": "2026-12-11T02:30:52+00:00"
   }
  ]
 }
