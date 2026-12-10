@@ -382,7 +382,7 @@
    "added": "2026-12-10T13:45:37+00:00",
    "full": "Easy Perspectives Terms Own question Key Points Weight Space Labs’ new model, Theta, was trained on the weights of 50,000 AI models to serve as a foundation model for neural networks. It halves the size of other networks, reconstructs them, and automatically groups them by function. By operating in a compressed space, Theta also speeds up training: in one test, an image recognition model reached its target nearly three times faster than with conventional methods. A new AI model has studied 50,000 others. It can compress neural networks, reconstruct them, and train them faster. St. Gallen, Switzerland-based startup Weight Space Labs has introduced Theta, an AI model trained on other AI models. It reads their weights—the numbers encoding what a trained network has learned. In its announcement , the team calls Theta the first foundation model for neural networks. It compresses a network to half its size and rebuilds it from that compact form. Image generators like Stable Diffusion work similarly: instead of manipulating individual pixels, they operate in a compressed space where small shifts yield meaningful changes in the image. Theta aims to create that same kind of space for neural networks. The team trained Theta on 50,000 models selected from more than three million Hugging Face uploads using a custom scoring system that weighs downloads, likes, and documentation quality, among other factors. The dataset spans language, image, speech recognition, audio, time-series, and reinforcement learning models. The training set leaves out very large language models. Most of its models top out at three billion parameters. Theta itself comes in three sizes, with 200 million, 1 billion, and 3 billion parameters. Training the largest took about 10 days on a single server with eight Nvidia H100 GPUs. Theta automatically groups models by function: language models cluster together, and variants of the same base model land nearby. That could make it easier to search platforms like Hugging Face and trace a model’s lineage. Compression comes at a cost, however. ResNet-50, a widely used image recognition network, normally classifies three out of four test images correctly; after passing through Theta, it gets just three out of five right. A few quick refinement steps bring accuracy back to about two-thirds. The team says the method also works on networks Theta never saw during training and on a small language model. Model size matters. While the two smaller versions produce unusable results on some image networks, the largest at least partially reconstructs them. According to the developers, comparison tests suggest scaling Theta up pays off more than training it longer. Though Theta wasn’t built for it, the team also uses it to train new networks by shifting a network’s position in Theta’s compressed space instead of adjusting its weights directly. A small image recognition network hit its target nearly three times faster than with conventional training, though the speedup was much smaller for two other networks. When the team swapped Theta’s decoder for a random mapping, the small image network still trained faster than usual, while the other two slowed down. ",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "58997858bdd71402",
@@ -416,7 +416,7 @@
    "age_hours": 0.1,
    "published": "2026-12-10T15:11:28+00:00",
    "added": "2026-12-10T15:15:45+00:00",
-   "reject_hits": 1
+   "reject_hits": 2
   }
  ]
 }
