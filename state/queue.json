@@ -349,7 +349,7 @@
    "added": "2026-12-10T12:30:46+00:00",
    "full": "Black Forest Labs is buying Zurich-based startup mimic robotics and launching its own robotics division. Black Forest Labs says more than 60 people will join Black Forest Labs Robotics, including specialists from ETH Zurich, Google DeepMind, and Tesla's Optimus program. The team plans to deploy complete robotic systems on factory floors, using hardware it builds itself. It will also release FLUX models for robot control as open weights, through an API, and as a closed enterprise product. \"The smartest play in robotics today is to own frontier intelligence, while also owning the full stack, including hardware and deployment,\" says Mimic CEO Elvis Nava. The two companies already work together: their FLUX-mimic model controls robots that Audi is testing and deploying. FLUX-mimic-x also ranks first among real-time models on Nvidia’s RoboLab benchmark . With its new Zurich site joining Freiburg and San Francisco, Black Forest Labs grows to more than 175 employees. For Black Forest Labs, the deal is the next step in a strategic shift . The startup got its start in image and video models, a crowded market with low prices and less and less to set one model apart from another. The growing robotics market, with industrial applications worth billions, could prove more lucrative. What links the two fields is vision, which agentic capabilities can turn into action. But frontier models from the major Western AI labs are pushing into this market, too. Ad Ad Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "ab069fba28d1771a",
