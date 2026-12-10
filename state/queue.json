@@ -92,7 +92,7 @@
    "added": "2026-12-09T13:00:52+00:00",
    "channel_skip": true,
    "skip_why": "پادکست یا وبینار",
-   "skip_until": "2026-12-10T13:01:15+00:00"
+   "skip_until": "2026-12-11T01:45:43+00:00"
   },
   {
    "id": "32e2a65cb58d6c89",
@@ -368,6 +368,39 @@
    "age_hours": 0.5,
    "published": "2026-12-10T11:58:48+00:00",
    "added": "2026-12-10T12:30:46+00:00"
+  },
+  {
+   "id": "ab069fba28d1771a",
+   "title": "The teams winning with AI aren’t the ones using the most AI",
+   "link": "https://kinsta.com/blog/ai-workflows-for-agencies",
+   "site": "",
+   "desc": "AI adoption is rising. Many agencies are responding by adding AI wherever tasks slow them down. However, using more AI doesn’t guarantee higher-quality work. The goal ...",
+   "source": "کینستا",
+   "lang": "en",
+   "tier": 2,
+   "group": "",
+   "kind": "news",
+   "age_hours": 0.5,
+   "published": "2026-12-10T13:15:07+00:00",
+   "added": "2026-12-10T13:45:32+00:00",
+   "full": "AI adoption is rising. Many agencies are responding by adding AI wherever tasks slow them down. However, using more AI doesn’t guarantee higher-quality work. The goal is to know where AI helps a workflow, then measure whether it improves your output. Afterward, you can repeat what works across your team. This post follows a client website change from request to release. Throughout, it shows how DevKinsta and Kinsta’s staging environment fit into the process. AI promises to make you more efficient, cut costs, and give you better results. The Federal Reserve Bank of Atlanta’s Firm Data on AI report polls around 6,000 executives in the UK, US, Germany, and Australia. It finds that around 70% of businesses use AI. However, more than 80% of these firms report no impact on employment or productivity over the past three years. The same study finds that executives use AI for only 1.5 hours per week on average. A quarter use no AI. A separate study looks at agency processes. The 2026 Agency Happiness Report from awork notes only 16% of German agency employees strongly agree that their structures and processes are enough to integrate AI in a responsible way. Adoption alone can’t tell you whether AI improves your output. Instead, you have to compare results with and without using AI. Without an adoption plan, individual team members use AI for their own tasks. A common outcome is that one person integrates AI into the existing workflow and sees benefits, while the rest of the team lags behind. AI enterprise vendor Writer’s 2026 survey polls 2,400 executives and employees at firms with over 100 staff members. Only 29% of leaders see significant returns from generative AI . However, nearly 90% of leaders report that “AI super users” are at least five times more productive than other staff. The AI Productivity Paradox report from Faros AI shows the same pattern for software teams, using telemetry from over 10,000 developers in about 1,250 teams: While this data covers software teams, the same question applies to agency work: Who reviews what AI produces and how long does this take? A team member who brings in an AI tool is working outside of the documented process. The gains are real, but only belong to this team member for a specific task. A team can treat this as a win for everyone, but copying this approach to others fails because it only fits the individual’s habits. The solution is to look at where AI works for the team member, test it within a workflow, then roll it out to the whole team. AI boosts productivity for specific tasks, but only when you use it in the right way. Stanford’s AI Index for 2026 shows productivity gains across a number of business tasks: support agents resolve about 15% more issues per hour, developers complete 26% more pull requests, and ad-creation teams produce 50% more per worker. However, the same report notes that gains are smaller when a task requires deeper reasoning. This is the opposite of what a team wants from AI: help with the hardest work. For any task within your workflow, first decide what type it is: Within an agency, plugin and theme updates, status updates, and report generation are ‘checkable’ tasks. Client ",
+   "use_link": "",
+   "reject_hits": 1
+  },
+  {
+   "id": "9f60058f177a30e6",
+   "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
+   "link": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model",
+   "site": "",
+   "desc": "Swiss startup Weight Space Labs has introduced Theta, an AI model trained on the weights of 50,000 neural networks. It can halve a model’s size, reconstruct it, and train new networks nearly three times as fast, with the long-term goal of making conventional training largely unnecessary. The article How a Swiss startup turned 50,000 neural networks into training data for a single AI model appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 1.0,
+   "published": "2026-12-10T12:46:43+00:00",
+   "added": "2026-12-10T13:45:37+00:00"
   }
  ]
 }
