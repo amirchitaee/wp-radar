@@ -400,6 +400,55 @@
    "channel_skip": true,
    "skip_why": "بی‌ربط به ابزار سایت",
    "skip_until": "2026-12-10T12:00:51+00:00"
+  },
+  {
+   "id": "f523ce1b443ac301",
+   "title": "Gift a Website to the Dreamer in Your Life",
+   "link": "https://wordpress.com/blog/2026/12/09/gift-a-website",
+   "site": "",
+   "desc": "They have the idea. Give them a year of WordPress.com to help them get started.",
+   "source": "وردپرس دات کام",
+   "lang": "en",
+   "tier": 2,
+   "group": "",
+   "kind": "news",
+   "age_hours": 1.6,
+   "published": "2026-12-09T22:56:30+00:00",
+   "added": "2026-12-10T00:30:38+00:00",
+   "reject_hits": 1
+  },
+  {
+   "id": "a1ac1d500978ff83",
+   "title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
+   "link": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use",
+   "site": "",
+   "desc": "OpenAI’s textGrain detects its watermark in about 90 percent of unedited, watermarked GPT-5.4 samples. Randomly deleting 20 percent of the words drops detection to 47 percent. Replacing about 6 percent with synonyms drops it to 80 percent. Those rates are probably too low for routine use, and OpenAI acknowledges a trade-off between reliable detection and text quality. The article OpenAI's ChatGPT text watermark is too unreliable for everyday use appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 4.1,
+   "published": "2026-12-09T20:27:00+00:00",
+   "added": "2026-12-10T00:30:43+00:00",
+   "full": "Easy Perspectives Terms Own question Some edits make OpenAI's textGrain watermark much harder to detect. OpenAI probably doesn't mind. OpenAI's textGrain detects its watermark in about 90 percent of the unedited, watermarked GPT-5.4 texts in a newly published, expanded study . When researchers delete 20 percent of the words at random, the detection rate drops to 47.26 percent, compared with 43.45 percent for Google Deepmind's SynthID-Text and 38.78 percent for TextSeal. When the researchers replace about 6 percent of the words with synonyms, textGrain still detects 80.37 percent of the watermarked texts. OpenAI makes the code available on GitHub under the Apache License 2.0 . Detection rates on edited text are poor and probably too low for everyday use, especially compared with the rates that systems such as Pangram claim . But Pangram falls short on revised text, too . Watermarks designed for detection ought to fare better on edited text, and that's most likely what policymakers expect . Still, the technologies aren't directly comparable in every respect, and deleting words at random, as in OpenAI's test, isn't the same as editing for length. Ad The study's authors point to a trade-off between reliable detection and varied, high-quality responses. With textGrain, they write, researchers can adjust on a continuous scale how tightly the watermark constrains the model's random selection of tokens. On the tasks the authors tested, they found that watermarked responses came close in quality to those generated without a watermark. Ad OpenAI probably has little incentive to offer a particularly sophisticated detection system. Many people probably use AI for at least some of their writing, even when doing so is frowned upon. In a 2023 survey of ChatGPT users , nearly 30 percent of respondents said they'd use the service less often if OpenAI introduced watermarks and a competitor didn't. The survey is several years old, but the circumstances in which people use ChatGPT probably haven't changed much. If anything, that concern may be stronger now. Ad OpenAI may be doing only what it has to. Unlike Anthropic , OpenAI made its watermark mandatory only in the EU . Still, the watermark in older Claude models is easy to get around, too . Already a subscriber? Sign in",
+   "use_link": "https://github.com/openai/textgrain",
+   "held": true
+  },
+  {
+   "id": "f4133de2433e5de7",
+   "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
+   "link": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time",
+   "site": "",
+   "desc": "The CIA is sharing top-secret intelligence on China’s AI research with leading US companies like OpenAI, Anthropic, and Google, according to The Washington Post. A new unit was created specifically for the effort. The shift breaks with a longstanding rule against sharing espionage findings with private companies. The article The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 5.3,
+   "published": "2026-12-09T19:14:55+00:00",
+   "added": "2026-12-10T00:30:43+00:00"
   }
  ]
 }

@@ -638,6 +638,20 @@
    "types": [
     "xss"
    ]
+  },
+  {
+   "t": "2026-12-10T00:30:52+00:00",
+   "id": "a1ac1d500978ff83",
+   "title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
+   "kind": "news",
+   "link": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use",
+   "ents": [
+    "chatgpt",
+    "openai"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
