@@ -417,6 +417,37 @@
    "published": "2026-12-10T15:11:28+00:00",
    "added": "2026-12-10T15:15:45+00:00",
    "reject_hits": 2
+  },
+  {
+   "id": "d1ff52a4f4d8acc2",
+   "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
+   "link": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data",
+   "site": "",
+   "desc": "A researcher used Anthropic's Claude Fable 5.2 to find a dwarf planet candidate in public astronomy archives in under five hours. The object is an estimated 700 to 900 kilometers across, roughly one-third the size of Pluto, and was independently confirmed by an MIT team. More overlooked objects are likely hiding in existing data archives, waiting to be found by AI. The article Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.1,
+   "published": "2026-12-10T16:40:59+00:00",
+   "added": "2026-12-10T16:45:44+00:00"
+  },
+  {
+   "id": "955a3dfc36aa43eb",
+   "title": "Your Newsletter Emails Now Look Like Your Site",
+   "link": "https://wordpress.com/blog/2026/12/10/newsletter-email-design",
+   "site": "",
+   "desc": "Your site’s colors and fonts can now carry through to your newsletter, with automatic matching for block themes and options to customize.",
+   "source": "وردپرس دات کام",
+   "lang": "en",
+   "tier": 2,
+   "group": "",
+   "kind": "news",
+   "age_hours": 1.8,
+   "published": "2026-12-10T15:00:00+00:00",
+   "added": "2026-12-10T16:45:35+00:00",
+   "held": true
   }
  ]
 }

@@ -158,22 +158,6 @@
    "types": []
   },
   {
-   "t": "2026-12-06T16:15:26+00:00",
-   "id": "39bc1a6c25575c7d",
-   "title": "How Nivo is rebuilding its own site with Claude and the Elementor MCP",
-   "kind": "news",
-   "link": "https://elementor.com/blog/mcp-nivo-case-study",
-   "ents": [
-    "claude",
-    "elementor",
-    "mcp",
-    "nivo"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-06T20:45:49+00:00",
    "id": "a206d40d7722b0fa",
    "title": "Autoptimize 3.1.18",
@@ -647,6 +631,22 @@
     "events",
     "fits",
     "page"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-10T16:46:06+00:00",
+   "id": "955a3dfc36aa43eb",
+   "title": "Your Newsletter Emails Now Look Like Your Site",
+   "kind": "news",
+   "link": "https://wordpress.com/blog/2026/12/10/newsletter-email-design",
+   "ents": [
+    "emails",
+    "like",
+    "look",
+    "newsletter"
    ],
    "vers": [],
    "cves": [],
