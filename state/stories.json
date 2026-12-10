@@ -667,6 +667,26 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-10T12:30:55+00:00",
+   "id": "f56f607bf2a70a1f",
+   "title": "Discover EventKoi: An Events Calendar That Fits Your Page Builder",
+   "kind": "news",
+   "link": "https://wpmayor.com/discover-eventkoi",
+   "ents": [
+    "an",
+    "builder",
+    "calendar",
+    "discover",
+    "eventkoi",
+    "events",
+    "fits",
+    "page"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }

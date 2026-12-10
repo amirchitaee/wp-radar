@@ -407,6 +407,39 @@
    "full": "9th December 2026 - Link Blog Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) . datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps . Since these are local models, all of this can run entirely offline once the models themselves have been installed. Here's the command I ran on my Mac to start Datasette with the necessary plugins (and the bundled copy of llama-server ): uvx --with datasette-apps \\ --with datasette-llama-server-mac \\ --with datasette-agent \\ datasette content.db --root --internal internal.db You can grab the content.db database I used with: wget https://datasette.io/content.db This is a link post by Simon Willison, posted on 9th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://huggingface.co/Qwen/Qwen3.5-4B",
    "reject_hits": 2
+  },
+  {
+   "id": "7a89a71d7a02c0bb",
+   "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
+   "link": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics",
+   "site": "",
+   "desc": "Black Forest Labs is buying Zurich-based robotics startup mimic robotics and launching a robotics division with more than 60 specialists, including talent from ETH Zurich, Google DeepMind, and Tesla’s Optimus program. The team plans to deliver complete robotic systems, hardware included, to industrial customers. The article AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.5,
+   "published": "2026-12-10T11:58:48+00:00",
+   "added": "2026-12-10T12:30:46+00:00"
+  },
+  {
+   "id": "f56f607bf2a70a1f",
+   "title": "Discover EventKoi: An Events Calendar That Fits Your Page Builder",
+   "link": "https://wpmayor.com/discover-eventkoi",
+   "site": "",
+   "desc": "Most event plugins look like a different site from the rest of your pages. EventKoi plugs into Elementor, Divi, Bricks, and Beaver Builder, sells tickets through WooCommerce, and brings your events over from The Events Calendar. The post \" Discover EventKoi: An Events Calendar That Fits Your Page Builder \" first appeared on WP Mayor .",
+   "source": "دبلیوپی‌مایر",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "news",
+   "age_hours": 2.5,
+   "published": "2026-12-10T10:00:00+00:00",
+   "added": "2026-12-10T12:30:43+00:00",
+   "full": "Most event plugins look like a different site from the rest of your pages. EventKoi plugs into Elementor, Divi, Bricks, and Beaver Builder, sells tickets through WooCommerce, and brings your events over from The Events Calendar. Paid: This article was produced as part of our paid services. The opinions and analysis are our own. See our editorial standards (opens in a new tab) . If you build client sites in Elementor, Divi, Bricks, or Beaver Builder, you’ve probably had the moment where the events calendar is the one part of the site that doesn’t look like the rest. The plugin ships its own templates, the builder can’t reach the event data, and you end up overriding CSS on an event page you can’t edit visually. The other common situation is a site that’s been running The Events Calendar for years and now feels heavier than it needs to, with a move put off because hundreds of events, venues, and organizers would have to come across by hand. EventKoi is a newer WordPress events plugin built around both problems: it plugs into the page builder you already use, and it comes with an importer for The Events Calendar. EventKoi is an events calendar plugin for WordPress that handles event pages, calendar and list views, RSVPs, and ticket sales. It comes in two versions: EventKoi Lite, which is free on WordPress.org , and EventKoi Pro, which adds recurring events, unlimited calendars, custom fields, and deeper page builder features. The plugin’s pitch is speed and restraint. EventKoi describes itself as a fast, modern calendar that looks good out of the box, aimed at developers, agencies, and small businesses who find older event plugins bloated. The calendar is responsive and keyboard accessible with ARIA labels, and every event page gets JSON-LD structured data automatically, so events can appear in Google’s event results without extra setup. EventKoi works with both block themes and classic themes. On a block theme, you edit the event template in the Site Editor like any other template. On a classic theme, you use the plugin’s blocks or the [eventkoi_calendar] shortcode, and the event page can be adjusted through template files. It also sits alongside the plugins most sites already run. Ticket sales go through WooCommerce in Lite, so any WooCommerce payment gateway works, including Stripe and PayPal, and EventKoi doesn’t take a cut of ticket sales. Fields from ACF, Pods, and Meta Box show up in the event editor, and date, time, location, and timezone variables are available in Rank Math and Yoast titles and descriptions. EventKoi supports Elementor, Divi 4 and 5, Beaver Builder, and Bricks with native widgets, modules, and elements rather than a shortcode dropped into a text box. In the free version, that means calendar and event data widgets in each builder, so you can place a calendar or show an event’s date, location, or description using the builder’s own styling controls. EventKoi Pro goes further. It connects each builder’s template system to your events, so you design the single event page once in Elementor, Bricks, Divi, or Beaver Builder (with Beaver Themer) and EventKoi uses it for every event. It also exposes event data as dynamic tags, w",
+   "use_link": "https://wordpress.org/plugins/eventkoi-lite/",
+   "held": true
   }
  ]
 }
