@@ -17,7 +17,10 @@
    "added": "2026-12-09T19:01:02+00:00",
    "full": "OpenAI trained an internal AI model to use simulations to improve designs across several engineering disciplines. The training included tasks in fluid mechanics, structural mechanics, and robotics. OpenAI says it then tested the model on tasks it hadn’t seen during training. These included reducing drag on a car, designing a bicycle frame that could withstand different loads, and building a robotic hand that could manipulate objects. Simulation software scored each design on how well it met the task’s requirements. With more time to reason, the internal model’s average score rose from 0.26 to 0.52. Astra's scores stayed between 0.21 and 0.25 on the same tasks. \"We see this as unlocking exciting frontier capabilities for our next generation of models,\" OpenAI writes. The company doesn't say whether Astra trained on comparable tasks. The internal model clearly benefited more from additional computing time, but how much of that advantage came from its specialized training remains unclear. Already a subscriber? Sign in",
    "use_link": "https://openai.com/index/mazda-openai-automotive-design-astra/",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "7cc4dbe59d7505c6",
@@ -35,7 +38,10 @@
    "added": "2026-12-09T18:30:49+00:00",
    "full": "Google began rolling out its Gemini agent to businesses worldwide on Wednesday. The agent supports Anthropic models, with OpenAI models to follow. Google is also introducing specialized AI assistants called \"Minis.\" Existing Workspace customers will get access in the coming weeks. The cloud agent integrates with Google Workspace and can connect to Microsoft 365, Salesforce, and Slack. Gemini powers the agent itself. Google says the agent is designed to select a model for each task automatically. At launch, it can choose from smaller Gemini models or, if an administrator enables Claude, models from Anthropic. Google plans to offer OpenAI models on a trial basis starting December 14. Minis are supposed to handle support work such as preparing client briefings and logging expenses. Google is rolling out preview access to personal and team Minis over 10 days starting today. Team Minis get their own company email addresses and, according to Google, can join group chats, track projects, and suggest edits to drafts. Customers can pay for what they use or choose a subscription with a usage allowance and a cap. Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "55e327dde743e5da",
@@ -53,7 +59,10 @@
    "added": "2026-12-09T18:30:49+00:00",
    "full": "Gemini 4 Carbon showed the largest gain from practice on the EBR-bench board game benchmark, improving 80 percent as much as the average human player. After eight unscored practice rounds of the board game Earthborne Rangers, Gemini 4 Carbon completed 7.2 more objectives than without practice. The 13 human players averaged nine more, according to Epoch AI . By November 2026, Gemini 4 Neon and Claude Fable 5.2 gained 5.0 and 4.4 objectives, respectively. GPT-5.6 Sol gained 2.4 and Claude Fable 5 gained 1.3. Like human players, AI models discover the game’s objectives through trial and error. Earlier models often failed to improve with practice because they took notes on irrelevant details. They also skipped their notes 15 percent of the time after their conversation history was compressed . But newer models keep track of objectives, powerful cards, and rewards. They find tasks 62 percent more efficiently, update their notes four times as often, and almost always check them after compression. The test has limits. Human players initially struggle with the rules, while current models already complete 15 to 18 of the 21 objectives without practice. Because the models’ parameters stay fixed, the benchmark tells us more about how well they accumulate facts than how much their playing skills improve. Epoch AI plans to develop new tests to address those limits. Ad Ad Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 1,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "6af2c61f202b0039",
@@ -173,7 +182,10 @@
    "added": "2026-12-09T04:15:32+00:00",
    "full": "Viewport: 1440x800 DPR: 1.33 Date of Birth 3 weeks ago Websites Websites Templates Tools Architecture & interior design 123",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "2d74c5b20ea51c3f",
@@ -195,27 +207,6 @@
    "skip_permanent": true
   },
   {
-   "id": "47326a26ae6d95e3",
-   "title": "How to set up marketing automation in WooCommerce",
-   "link": "https://woocommerce.com/posts/marketing-automation-woocommerce",
-   "site": "",
-   "desc": "Learn how to set up marketing automation in WooCommerce to streamline customer follow-ups, keep tools in sync, and save your team valuable time.",
-   "source": "ووکامرس",
-   "lang": "en",
-   "tier": 1,
-   "group": "",
-   "kind": "news",
-   "age_hours": 1.1,
-   "published": "2026-12-08T19:07:30+00:00",
-   "added": "2026-12-08T20:15:30+00:00",
-   "full": "By David Callaway • Dec 8, 2026",
-   "use_link": "https://wordpress.org/support/plugin/woocommerce/",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "ea9365aaf40a5383",
    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
    "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
@@ -231,7 +222,10 @@
    "added": "2026-12-10T00:00:51+00:00",
    "full": "Back to Articles a]:hidden\"> Agents That Wake Up: How CUGA Listens, Acts and Reports Back Enterprise Article Published December 9, 2026 Upvote 7 +1 Anupama Murthi anupamamurthi Follow ibm-research Jim Laredo laredoj Follow ibm-research Sami Marreed samimarreed Follow ibm-research :last-child]:mb-0\"> It is easy to get a CUGA agent off the ground, now you want it to wake up periodically work without a prompt and send the result to the chat app that your team uses, let us show you how! Friday, 09:00. Three pull requests in cuga-agent still wait for a review. Since yesterday, contributors opened six PRs and eight issues. The CUGA maintainers know this before they open GitHub. The daily report is in their Discord, and each new issue was in the feed in less than 30 minutes. Nobody asked. An agent woke up, read the repositories, told the team and went back to sleep. Most AI agents wait in a chat window. They answer only when a person types. They are good listeners, but they never speak first. But most work that we give to an agent is not a question. That is what this post is about: agents that start from a signal, not a prompt, and answer in the chat app your team already uses . In this post, the chat app is Discord. The same agent also works in Slack, WhatsApp, Telegram and the CUGA web chat. Our example in this post is the GitHub Watcher: a CUGA agent that monitors the CUGA repositories on GitHub and reports to the team in Discord. The table below shows what it changes. This work started after OpenClaw became popular in early 2026. OpenClaw showed that many people want a personal agent that is always on and talks to them in Telegram. We asked how the same idea can work for teams in an enterprise: with shared automations, read-only access and an admin who can see each run. CUGA events and channels are our first answer. CUGA in brief CUGA , the Configurable Generalist Agent, is an open-source agent harness from IBM. It makes a plan, runs tools and code, and checks each step. CUGA reached #1 on AppWorld and WebArena . Tools ( OpenAPI , MCP , LangChain ), policies, sub-agents and model settings are included. You write only the agent: pip install cuga . Two new parts give CUGA ears and a voice: One day with the GitHub Watcher The Watcher monitors the CUGA repositories and sends reports to a Discord server with three channels. It only reads GitHub. It does not comment, add labels or merge. Think of it as the teammate who reads every notification, so you do not have to. Four events can wake it up. ⏰ At 09:00, the clock wakes it (CRON). The agent posts the daily report in #cuga-news: 🔔 GitHub wakes CUGA (PUSH). Someone stars cuga-apps . GitHub sends a webhook, and about a minute later the agent posts one line: 🔁 Every 30 minutes, a check wakes CUGA (POLL). Most checks find no change, and the agent posts nothing. Work is happening, only relevant information is posted. In this example, one issue opened and one issue closed. A 1.5-second check found the two changes without an LLM: 💬 A person wakes it (chat). In #ask-cuga, a maintainer asks the bot about a repository. The bot replies \"On it\" immediately. The answer comes later in the same thread: Other questi",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "9a633cb62f88c438",
@@ -265,7 +259,10 @@
    "age_hours": 1.6,
    "published": "2026-12-09T22:56:30+00:00",
    "added": "2026-12-10T00:30:38+00:00",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "f4133de2433e5de7",
@@ -331,7 +328,10 @@
    "added": "2026-12-10T10:45:30+00:00",
    "full": "9th December 2026 - Link Blog Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) . datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps . Since these are local models, all of this can run entirely offline once the models themselves have been installed. Here's the command I ran on my Mac to start Datasette with the necessary plugins (and the bundled copy of llama-server ): uvx --with datasette-apps \\ --with datasette-llama-server-mac \\ --with datasette-agent \\ datasette content.db --root --internal internal.db You can grab the content.db database I used with: wget https://datasette.io/content.db This is a link post by Simon Willison, posted on 9th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://huggingface.co/Qwen/Qwen3.5-4B",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "7a89a71d7a02c0bb",
@@ -364,7 +364,10 @@
    "added": "2026-12-10T13:45:32+00:00",
    "full": "AI adoption is rising. Many agencies are responding by adding AI wherever tasks slow them down. However, using more AI doesn’t guarantee higher-quality work. The goal is to know where AI helps a workflow, then measure whether it improves your output. Afterward, you can repeat what works across your team. This post follows a client website change from request to release. Throughout, it shows how DevKinsta and Kinsta’s staging environment fit into the process. AI promises to make you more efficient, cut costs, and give you better results. The Federal Reserve Bank of Atlanta’s Firm Data on AI report polls around 6,000 executives in the UK, US, Germany, and Australia. It finds that around 70% of businesses use AI. However, more than 80% of these firms report no impact on employment or productivity over the past three years. The same study finds that executives use AI for only 1.5 hours per week on average. A quarter use no AI. A separate study looks at agency processes. The 2026 Agency Happiness Report from awork notes only 16% of German agency employees strongly agree that their structures and processes are enough to integrate AI in a responsible way. Adoption alone can’t tell you whether AI improves your output. Instead, you have to compare results with and without using AI. Without an adoption plan, individual team members use AI for their own tasks. A common outcome is that one person integrates AI into the existing workflow and sees benefits, while the rest of the team lags behind. AI enterprise vendor Writer’s 2026 survey polls 2,400 executives and employees at firms with over 100 staff members. Only 29% of leaders see significant returns from generative AI . However, nearly 90% of leaders report that “AI super users” are at least five times more productive than other staff. The AI Productivity Paradox report from Faros AI shows the same pattern for software teams, using telemetry from over 10,000 developers in about 1,250 teams: While this data covers software teams, the same question applies to agency work: Who reviews what AI produces and how long does this take? A team member who brings in an AI tool is working outside of the documented process. The gains are real, but only belong to this team member for a specific task. A team can treat this as a win for everyone, but copying this approach to others fails because it only fits the individual’s habits. The solution is to look at where AI works for the team member, test it within a workflow, then roll it out to the whole team. AI boosts productivity for specific tasks, but only when you use it in the right way. Stanford’s AI Index for 2026 shows productivity gains across a number of business tasks: support agents resolve about 15% more issues per hour, developers complete 26% more pull requests, and ad-creation teams produce 50% more per worker. However, the same report notes that gains are smaller when a task requires deeper reasoning. This is the opposite of what a team wants from AI: help with the hardest work. For any task within your workflow, first decide what type it is: Within an agency, plugin and theme updates, status updates, and report generation are ‘checkable’ tasks. Client ",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "9f60058f177a30e6",
@@ -382,7 +385,10 @@
    "added": "2026-12-10T13:45:37+00:00",
    "full": "Easy Perspectives Terms Own question Key Points Weight Space Labs’ new model, Theta, was trained on the weights of 50,000 AI models to serve as a foundation model for neural networks. It halves the size of other networks, reconstructs them, and automatically groups them by function. By operating in a compressed space, Theta also speeds up training: in one test, an image recognition model reached its target nearly three times faster than with conventional methods. A new AI model has studied 50,000 others. It can compress neural networks, reconstruct them, and train them faster. St. Gallen, Switzerland-based startup Weight Space Labs has introduced Theta, an AI model trained on other AI models. It reads their weights—the numbers encoding what a trained network has learned. In its announcement , the team calls Theta the first foundation model for neural networks. It compresses a network to half its size and rebuilds it from that compact form. Image generators like Stable Diffusion work similarly: instead of manipulating individual pixels, they operate in a compressed space where small shifts yield meaningful changes in the image. Theta aims to create that same kind of space for neural networks. The team trained Theta on 50,000 models selected from more than three million Hugging Face uploads using a custom scoring system that weighs downloads, likes, and documentation quality, among other factors. The dataset spans language, image, speech recognition, audio, time-series, and reinforcement learning models. The training set leaves out very large language models. Most of its models top out at three billion parameters. Theta itself comes in three sizes, with 200 million, 1 billion, and 3 billion parameters. Training the largest took about 10 days on a single server with eight Nvidia H100 GPUs. Theta automatically groups models by function: language models cluster together, and variants of the same base model land nearby. That could make it easier to search platforms like Hugging Face and trace a model’s lineage. Compression comes at a cost, however. ResNet-50, a widely used image recognition network, normally classifies three out of four test images correctly; after passing through Theta, it gets just three out of five right. A few quick refinement steps bring accuracy back to about two-thirds. The team says the method also works on networks Theta never saw during training and on a small language model. Model size matters. While the two smaller versions produce unusable results on some image networks, the largest at least partially reconstructs them. According to the developers, comparison tests suggest scaling Theta up pays off more than training it longer. Though Theta wasn’t built for it, the team also uses it to train new networks by shifting a network’s position in Theta’s compressed space instead of adjusting its weights directly. A small image recognition network hit its target nearly three times faster than with conventional training, though the speedup was much smaller for two other networks. When the team swapped Theta’s decoder for a random mapping, the small image network still trained faster than usual, while the other two slowed down. ",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "58997858bdd71402",
@@ -416,7 +422,10 @@
    "age_hours": 0.1,
    "published": "2026-12-10T15:11:28+00:00",
    "added": "2026-12-10T15:15:45+00:00",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "d1ff52a4f4d8acc2",
@@ -435,46 +444,6 @@
    "full": "Easy Perspectives Terms Own question AI models are reshaping research by making vast public archives searchable. One researcher needed just a few hours to uncover a previously overlooked object. According to Anthropic , the researcher used Claude Fable 5.2 to spot a dwarf planet candidate in under five hours in the Milky Way’s band, where bright background stars make searches especially hard. Claude coded a shift-and-stack method that shifts individual images along up to 25,000 possible paths and combines them to reveal faint signals. Initial detections came from 2019–2023 TESS space telescope observations, before archival data from Pan-STARRS, ZTF, and the Isaac Newton and Subaru telescopes independently confirmed the find. The measurements went to the Minor Planet Center. Ad The object measures an estimated 700 to 900 km across, about one-third the size of Pluto, and ranks roughly 20th among known candidates. At its farthest point, it's nearly twice as far from the Sun as Pluto. Ad Meanwhile, an MIT team led by Te Han independently spotted the same object, internally called TESS TNO-2. The group used AI models like Claude and Codex to write analysis code and generate figures, though AI didn’t guide the search itself. Together, both teams measured the orbit four times more precisely. Coming after amateur astronomers used OpenAI models to find possible exoplanets in old NASA data , the find again shows that rapid AI analysis could uncover more discoveries in existing archives. Ad Already a subscriber? Sign in",
    "use_link": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
    "reject_hits": 1
-  },
-  {
-   "id": "ef1124ccedda94bb",
-   "title": "WooCommerce 11.3.2",
-   "link": "https://wordpress.org/plugins/woocommerce/",
-   "desc": "نسخهٔ 11.3.2 از WooCommerce منتشر شد. تغییرات این نسخه: Fix – Avoid a PHP 8.5 deprecation when checking whether Store API session state changed during checkout. #71442 | Fix – Stop the Checkout block from intermittently showing a “Your cart changed during checkout” error when the page loads. #71861 | Fix – Strengthen iAPI checks. #72113",
-   "source": "آپدیت افزونه",
-   "lang": "en",
-   "tier": 1,
-   "group": "wp",
-   "kind": "news",
-   "age_hours": 0.0,
-   "published": "2026-12-10T19:00:59+00:00",
-   "added": "2026-12-10T19:00:59+00:00",
-   "plugin": {
-    "name": "WooCommerce",
-    "version": "11.3.2",
-    "prev": "11.3.1",
-    "installs": 7000000,
-    "updated": "2026-12-10"
-   },
-   "plugin_update": {
-    "name": "WooCommerce",
-    "slug": "woocommerce",
-    "version": "11.3.2",
-    "prev": "11.3.1",
-    "date": "11.3.2 2026-12-10",
-    "changes": [
-     "Fix – Avoid a PHP 8.5 deprecation when checking whether Store API session state changed during checkout. #71442",
-     "Fix – Stop the Checkout block from intermittently showing a “Your cart changed during checkout” error when the page loads. #71861",
-     "Fix – Strengthen iAPI checks. #72113"
-    ],
-    "vuln": false,
-    "hardening": false,
-    "announce": ""
-   },
-   "full": "WooCommerce is the open-source ecommerce platform for WordPress. Our core platform is free, flexible, and amplified by a global community. The freedom of open-source means you retain full ownership of your store’s content and data forever. Whether you’re launching a business, taking brick-and-mortar retail online, or developing sites for clients, use WooCommerce for a store that powerfully blends content and commerce. Built-in tools and popular integrations help you efficiently manage your business operations. Many services are free to add with a single click via the optional Setup Wizard . WooCommerce means business. Keep tabs on the performance metrics most important to you with a powerful and flexible central dashboard built into WooCommerce. Expand your audience across marketing and social channels with Google Ads , HubSpot , Mailchimp , and Facebook integrations. You can always check out the in-dashboard Marketing Hub for fresh ideas and tips to help you succeed. Enhance store functionality with hundreds of free and paid extensions from the WooCommerce Marketplace . Our developers vet each new extension and regularly review existing extensions to maintain Marketplace quality standards. We are actively looking for products that help store builders create successful stores . Manage your store from anywhere with the free WooCommerce mobile app (Android and iOS). Spoiler alert: Keep an ear out for the slightly addictive “cha-ching” notification sound each time you make a new sale! With WooCommerce , your data belongs to you. Always. If you opt to share usage data with us, you can feel confident knowing that it’s anonymized and kept secure. Choose to opt-out at any time without impacting your store. Unlike hosted ecommerce solutions, WooCommerce store data is future-proof; you’re free to export all your content and take your site to any platform you choose. No restrictions. Developers can use WooCommerce to create, customize, and scale a store to meet a client’s exact specifications, making enhancements through extensions or custom solutions. The core platform is tested rigorously and often, supported by a dedicated development team working across time zones. Comprehensive documentation is updated with each release, empowering you to build exactly the store required. WooCommerce has a large, passionate community dedicated to helping merchants succeed – and it’s growing fast. There are WooCommerce Meetups in locations around the world that you can attend for free and even get involved in running. These events are a great way to learn from others, share your expertise, and connect with like-minded folks. WooCommerce also has a regular presence at WordCamps across the globe – we’d love to meet you. WooCommerce is developed and supported by Automattic, the creators of WordPress.com and Jetpack. We also have hundreds of independent contributors, and there’s always room for more. Head to the WooCommerce GitHub Repository to find out how you can pitch in. WooCommerce is translated into multiple languages, including Danish, Ukrainian, and Persian. Help localize WooCommerce even further by adding your locale – visit translate.wordpress.org . You can c",
-   "use_link": "",
-   "posted": true,
-   "msg_id": 302
   }
  ]
 }
