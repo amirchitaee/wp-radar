@@ -346,7 +346,10 @@
    "kind": "news",
    "age_hours": 0.5,
    "published": "2026-12-10T11:58:48+00:00",
-   "added": "2026-12-10T12:30:46+00:00"
+   "added": "2026-12-10T12:30:46+00:00",
+   "full": "Black Forest Labs is buying Zurich-based startup mimic robotics and launching its own robotics division. Black Forest Labs says more than 60 people will join Black Forest Labs Robotics, including specialists from ETH Zurich, Google DeepMind, and Tesla's Optimus program. The team plans to deploy complete robotic systems on factory floors, using hardware it builds itself. It will also release FLUX models for robot control as open weights, through an API, and as a closed enterprise product. \"The smartest play in robotics today is to own frontier intelligence, while also owning the full stack, including hardware and deployment,\" says Mimic CEO Elvis Nava. The two companies already work together: their FLUX-mimic model controls robots that Audi is testing and deploying. FLUX-mimic-x also ranks first among real-time models on Nvidia’s RoboLab benchmark . With its new Zurich site joining Freiburg and San Francisco, Black Forest Labs grows to more than 175 employees. For Black Forest Labs, the deal is the next step in a strategic shift . The startup got its start in image and video models, a crowded market with low prices and less and less to set one model apart from another. The growing robotics market, with industrial applications worth billions, could prove more lucrative. What links the two fields is vision, which agentic capabilities can turn into action. But frontier models from the major Western AI labs are pushing into this market, too. Ad Ad Already a subscriber? Sign in",
+   "use_link": "",
+   "reject_hits": 1
   },
   {
    "id": "ab069fba28d1771a",
@@ -444,6 +447,51 @@
    "full": "Easy Perspectives Terms Own question AI models are reshaping research by making vast public archives searchable. One researcher needed just a few hours to uncover a previously overlooked object. According to Anthropic , the researcher used Claude Fable 5.2 to spot a dwarf planet candidate in under five hours in the Milky Way’s band, where bright background stars make searches especially hard. Claude coded a shift-and-stack method that shifts individual images along up to 25,000 possible paths and combines them to reveal faint signals. Initial detections came from 2019–2023 TESS space telescope observations, before archival data from Pan-STARRS, ZTF, and the Isaac Newton and Subaru telescopes independently confirmed the find. The measurements went to the Minor Planet Center. Ad The object measures an estimated 700 to 900 km across, about one-third the size of Pluto, and ranks roughly 20th among known candidates. At its farthest point, it's nearly twice as far from the Sun as Pluto. Ad Meanwhile, an MIT team led by Te Han independently spotted the same object, internally called TESS TNO-2. The group used AI models like Claude and Codex to write analysis code and generate figures, though AI didn’t guide the search itself. Together, both teams measured the orbit four times more precisely. Coming after amateur astronomers used OpenAI models to find possible exoplanets in old NASA data , the find again shows that rapid AI analysis could uncover more discoveries in existing archives. Ad Already a subscriber? Sign in",
    "use_link": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
    "reject_hits": 2
+  },
+  {
+   "id": "ccb3fae71644c53b",
+   "title": "LiteSpeed Cache 7.9.5",
+   "link": "https://wordpress.org/plugins/litespeed-cache/",
+   "desc": "نسخهٔ 7.9.5 از LiteSpeed Cache منتشر شد. تغییرات این نسخه: 🌱 FPO (Beta) Full Page Optimization to maximize the page score. | Cloud Queue services now pause instead of dropping unsent items while an earlier request is unfinished. | Cloud Queue services send all due pages per cron run, and keep a page QUIC.cloud refused for rate limiting. | Page Optimize Fixed a duplicate key database error on long URLs. (oblivyoung) | Page Optimize Fixed images not loading on pages with a self-closing style tag in an inline SVG. (ww1way) | Page Optimize Fixed UCSS being skipped and CCSS marked as failed when a valid stylesheet starts and ends with a comment. | Purge Fixed purges made during WP-Cron not reaching the server. (PR#1109) | Cloud Fixed an empty usage response not clearing the earlier balance. | Media Fixed WebP/AVIF replacement in nested WooCommerce gallery slides.",
+   "source": "آپدیت افزونه",
+   "lang": "en",
+   "tier": 1,
+   "group": "wp",
+   "kind": "news",
+   "age_hours": 0.0,
+   "published": "2026-12-10T21:15:36+00:00",
+   "added": "2026-12-10T21:15:36+00:00",
+   "plugin": {
+    "name": "LiteSpeed Cache",
+    "version": "7.9.5",
+    "prev": "7.9.4",
+    "installs": 7000000,
+    "updated": "2026-12-10"
+   },
+   "plugin_update": {
+    "name": "LiteSpeed Cache",
+    "slug": "litespeed-cache",
+    "version": "7.9.5",
+    "prev": "7.9.4",
+    "date": "7.9.5 – Dec 10 2026",
+    "changes": [
+     "🌱 FPO (Beta) Full Page Optimization to maximize the page score.",
+     "Cloud Queue services now pause instead of dropping unsent items while an earlier request is unfinished.",
+     "Cloud Queue services send all due pages per cron run, and keep a page QUIC.cloud refused for rate limiting.",
+     "Page Optimize Fixed a duplicate key database error on long URLs. (oblivyoung)",
+     "Page Optimize Fixed images not loading on pages with a self-closing style tag in an inline SVG. (ww1way)",
+     "Page Optimize Fixed UCSS being skipped and CCSS marked as failed when a valid stylesheet starts and ends with a comment.",
+     "Purge Fixed purges made during WP-Cron not reaching the server. (PR#1109)",
+     "Cloud Fixed an empty usage response not clearing the earlier balance.",
+     "Media Fixed WebP/AVIF replacement in nested WooCommerce gallery slides."
+    ],
+    "vuln": false,
+    "hardening": false,
+    "announce": ""
+   },
+   "full": "LiteSpeed Cache for WordPress (LSCWP) is an all-in-one site acceleration plugin, featuring an exclusive server-level cache and a collection of optimization features. LSCWP supports WordPress Multisite and is compatible with most popular plugins, including WooCommerce, bbPress, and Yoast SEO. LiteSpeed Cache for WordPress is compatible with ClassicPress. General Features may be used by anyone with any web server (LiteSpeed, Apache, NGINX, etc.). LiteSpeed Exclusive Features require one of the following: OpenLiteSpeed, commercial LiteSpeed products, LiteSpeed-powered hosting, or QUIC.cloud CDN. Why? + This service is not provided by the LSCache plugin, nor is it guaranteed to be installed by your service provider. However, the plugin is compatible with the service if it is in use on your site. * Feature not available in OpenLiteSpeed The vast majority of plugins and themes are compatible with LSCache. Our API is available for those that are not. Use the API to customize smart purging, customize cache rules, create cache varies, and make WP nonce cacheable, among other things. This plugin includes some suggested text that you can add to your site’s Privacy Policy via the Guide in the WordPress Privacy settings. For your own information: LiteSpeed Cache for WordPress potentially stores a duplicate copy of every web page on display on your site. The pages are stored locally on the system where LiteSpeed server software is installed and are not transferred to or accessed by LiteSpeed employees in any way, except as necessary in providing routine technical support if you request it. All cache files are temporary, and may easily be purged before their natural expiration, if necessary, via a Purge All command. It is up to individual site administrators to come up with their own cache expiration rules. In addition to caching, our WordPress plugin has online features provided by QUIC.cloud for Image Optimization and Page Optimization services. When one of these optimizations is requested, data is transmitted to a remote QUIC.cloud server, processed, and then transmitted back for use on your site. QUIC.cloud keeps copies of that data for up to 7 days and then permanently deletes it. Similarly, the WordPress plugin has a Reporting feature whereby a site owner can transmit an environment report to LiteSpeed so that we may better provide technical support. None of these features collects any visitor data. Only server and site data are involved. QUIC.cloud CDN, if enabled, uses LSCache technology to access your site, and serve your content from remote global nodes. Your data is not accessed by QUIC.cloud employees in any way, except as necessary in providing maintenance or technical support. Please see the QUIC.cloud Privacy Policy for our complete Privacy/GDPR statement. Plugin Benchmarks Admin – Dashboard Admin – Image Optimization Admin – Crawler Admin Settings – Cache Admin Settings – Page Optimization Admin Settings – CDN Admin Settings – DB Optimizer Admin Settings – Toolbox Cache Miss Example Cache Hit Example Show all 11 screenshots Installation View detailed documentation . This plugin communicates with your LiteSpeed Web Server and its built-in pag",
+   "use_link": "https://github.com/litespeedtech/lscache_wp",
+   "held": true
   }
  ]
 }
