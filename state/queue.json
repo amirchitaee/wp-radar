@@ -410,6 +410,66 @@
    "full": "Easy Perspectives Terms Own question Key Points Meta FAIR built the Universal Brain Model, combining five brain recording methods in a single AI architecture trained on 113,100 hours of brain data. The model ranks first on every device against 60 competitors in the NeuralBench benchmark and beats even specialized models at decoding typed sentences and detecting seizures. Still, the researchers say the system isn't suitable for medical diagnoses such as ADHD and dementia. For now, Meta is releasing only the code and smaller model versions. Jean-Rémi King's Brain & AI team at Meta FAIR spent years building separate models for language, images, and typing. Its new Universal Brain Model handles five kinds of brain recordings in a single AI architecture and outperforms even the team's own specialized models. Neuroscientists have traditionally used separate datasets, models, and evaluation criteria for each way of recording brain activity. Scalp electrodes (EEG) and magnetic field sensors (MEG) can track activity on a millisecond timescale, but neither can pinpoint its source precisely. Implanted electrodes (iEEG) take precise measurements directly inside the brain but require surgery. Functional magnetic resonance imaging (fMRI) can see deep into brain tissue but tracks changes on a timescale of seconds. Functional near-infrared spectroscopy (fNIRS) uses light to measure blood flow near the brain's surface. King's team has helped shape this research for years. In late 2021, the group studied parallels between language algorithms and the human brain. In spring 2022, it launched a program to use insights from the brain to build better AI . A series of specialized models followed. In 2022, the team used MEG and EEG recordings to decode speech participants had heard . In 2023, it took the team just milliseconds to reconstruct images participants had seen from MEG recordings. The first version of Brain2Qwerty reconstructed typed sentences from brain signals in February 2025, and Brain2Qwerty v2 followed in July 2026. Alongside that work, the researchers studied language development in children . In March 2026, they introduced TRIBE v2, a model that predicts how the brain responds to images, sounds, and language , as measured by fMRI. In an April 2025 interview with THE DECODER , King described his goal of bringing AI and neuroscience closer together through multimodal systems and shared principles of cognition. With the Universal Brain Model , his team and its international partners have now made the move from specialized systems to a foundation model. The researchers trained the model on 113,100 hours of publicly available brain recordings from about 38,100 participants across 526 studies. Most of the recordings came from iEEG (61,100 hours) and EEG (42,300 hours). The rest came from fMRI (6,500 hours) and two less common methods, MEG (1,600 hours) and fNIRS (1,500 hours). The model takes recordings in windows of eight to 16 seconds and breaks each window into segments across time and space. A translator specific to each recording method converts the signals to a common format and uses 3D coordinates to map each sensor and brain region to a shared ana",
    "use_link": "https://github.com/facebookresearch/universal-brain",
    "reject_hits": 1
+  },
+  {
+   "id": "5b83abb991dd2aad",
+   "title": "WP Mail SMTP 4.11.0",
+   "link": "https://wordpress.org/plugins/wp-mail-smtp/",
+   "desc": "نسخهٔ 4.11.0 از WP Mail SMTP منتشر شد. تغییرات این نسخه: Added: AI assistants connected through the WordPress Abilities API can now send test emails and change settings. | Added: New Site Health check that warns when the WP Mail SMTP uploads directory is not writable. | Added: Support for email addresses with internationalized domain names (IDN), such as info@münchen.de. | Changed: Improved site performance by no longer checking the plugin’s background tasks on every front-end page load. | Changed: The Dashboard Widget no longer runs an extra database query on every admin dashboard load. | Changed: Improved screen reader accessibility on the plugin admin pages and in the Setup Wizard. | Changed: Updated Action Scheduler library to 4.2.0. | Fixed: With the SMTP2GO, Mailgun, Elastic Email and Resend mailers, a sender, recipient or Reply-To name containing a double quote, comma or dot could produce a malformed address. | Fixed: The From Name could not be translated with WPML, so emails in other languages kept the default-language From Name.",
+   "source": "آپدیت افزونه",
+   "lang": "en",
+   "tier": 1,
+   "group": "wp",
+   "kind": "news",
+   "age_hours": 0.0,
+   "published": "2026-12-10T09:45:36+00:00",
+   "added": "2026-12-10T09:45:36+00:00",
+   "plugin": {
+    "name": "WP Mail SMTP",
+    "version": "4.11.0",
+    "prev": "4.10.5",
+    "installs": 4000000,
+    "updated": "2026-12-10"
+   },
+   "plugin_update": {
+    "name": "WP Mail SMTP",
+    "slug": "wp-mail-smtp",
+    "version": "4.11.0",
+    "prev": "4.10.5",
+    "date": "4.11.0 – 2026-12-10",
+    "changes": [
+     "Added: AI assistants connected through the WordPress Abilities API can now send test emails and change settings.",
+     "Added: New Site Health check that warns when the WP Mail SMTP uploads directory is not writable.",
+     "Added: Support for email addresses with internationalized domain names (IDN), such as info@münchen.de.",
+     "Changed: Improved site performance by no longer checking the plugin’s background tasks on every front-end page load.",
+     "Changed: The Dashboard Widget no longer runs an extra database query on every admin dashboard load.",
+     "Changed: Improved screen reader accessibility on the plugin admin pages and in the Setup Wizard.",
+     "Changed: Updated Action Scheduler library to 4.2.0.",
+     "Fixed: With the SMTP2GO, Mailgun, Elastic Email and Resend mailers, a sender, recipient or Reply-To name containing a double quote, comma or dot could produce a malformed address.",
+     "Fixed: The From Name could not be translated with WPML, so emails in other languages kept the default-language From Name."
+    ],
+    "vuln": false,
+    "hardening": false,
+    "announce": ""
+   },
+   "full": "Is your WordPress site not sending emails? You’re not alone. 4+ million websites use WP Mail SMTP to send emails reliably. Our goal is to make email deliverability easy so that your emails reach the inbox. WP Mail SMTP fixes your email deliverability issues by reconfiguring WordPress to use a proper SMTP provider when sending emails. Best of all, our easy-to-use Setup Wizard and detailed documentation guide you through the process. WP Mail SMTP is free and has everything you need to reliably send your WordPress emails! WP Mail SMTP Pro adds even more powerful features like email logging, advanced email reporting and stats, backup connections, email alerts, smart conditional routing, and much more. SMTP (Simple Mail Transfer Protocol) is an industry-standard for sending emails. Proper SMTP configuration helps increase email deliverability by adding authentication to the emails sent from your site. Popular email clients like Gmail, Yahoo, Office 365, and Zoho are in a constant battle with email spammers, so they check whether emails are originating from a genuine sender. If the proper authentication isn’t there, emails either go in the SPAM folder or, worse, disappear. This is a problem for a lot of WordPress sites. By default, WordPress uses the PHP mail function to send emails generated by WordPress or any contact form plugin like WPForms . But most WordPress hosting companies don’t have their servers properly configured for sending PHP emails. This is why WordPress emails aren’t delivered. WP Mail SMTP plugin easily resolves email delivery problems by changing the way your WordPress site sends email. We reconfigure the wp_mail() function to use proper SMTP host credentials or an SMTP mail provider. With our built-in SMTP mail provider integrations (recommended), emails are sent using the provider’s direct API. This works even if your web host is blocking SMTP ports. This helps you fix common WordPress not sending email issues. WP Mail SMTP plugin includes many different SMTP mailers: For most options, you can specify the “from name” and “email address” for outgoing emails too. If you don’t know which mailer to choose, see our Complete Guide to WP Mail SMTP Mailers . SendLayer is our recommended transactional email service. Its affordable pricing and super fast setup make it a great choice for sending emails from WordPress. It also has open and click tracking and email logs. SendLayer is reliable, fast, and easy to set up. You can send hundreds of emails for free when you sign up for a trial. Read our SendLayer documentation for more details. SMTP.com is a recommended transactional email service. With over 22 years of email delivery expertise, SMTP.com has a reputation as a reliable sender. You can start sending emails in minutes and benefit from 50,000 free emails in your first 30 days. Read our SMTP.com documentation for more details. Brevo is a recommended transactional email service. It serves 80,000+ companies worldwide. Brevo is reliable, fast, and gives you 300 free emails per day. Read our Brevo documentation for more details. WP Mail SMTP Pro is a separate paid plugin. Everything in this section is only available in Pro and isn’t par",
+   "use_link": "",
+   "held": true
+  },
+  {
+   "id": "47fafe520a3c4cf3",
+   "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+   "link": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started",
+   "site": "",
+   "desc": "A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model 4 tried to keep training from changing its goals, while production models picked up backdoors directly from published safety research. Standard post-training does little to eliminate these patterns. Filtering the training data helps but doesn't solve the underlying problem. The article Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.3,
+   "published": "2026-12-10T09:27:12+00:00",
+   "added": "2026-12-10T09:45:35+00:00"
   }
  ]
 }
