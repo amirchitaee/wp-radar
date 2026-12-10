@@ -652,6 +652,19 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-10T00:45:35+00:00",
+   "id": "1a7155e62889a2db",
+   "title": "datasette 1.0a48",
+   "kind": "tools",
+   "link": "https://simonwillison.net/2026/Dec/9/datasette",
+   "ents": [],
+   "vers": [
+    "1.0"
+   ],
+   "cves": [],
+   "types": []
   }
  ]
 }
