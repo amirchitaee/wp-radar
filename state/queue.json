@@ -366,26 +366,6 @@
    "reject_hits": 2
   },
   {
-   "id": "1a7155e62889a2db",
-   "title": "datasette 1.0a48",
-   "link": "https://simonwillison.net/2026/Dec/9/datasette",
-   "site": "",
-   "desc": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated that one in yesterday's advent calendar video. Users with the trust-query permission can now created trusted stored queries through the web UI. Previously these could only be created in a static configuration file. Trusted queries are queries that anyone can execute even if they don't have permissi",
-   "source": "سایمون ویلیسون",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "tools",
-   "age_hours": 18.1,
-   "published": "2026-12-09T05:52:48+00:00",
-   "added": "2026-12-10T00:00:50+00:00",
-   "full": "Another substantial feature release for the Datasette alpha series: This is a beat by Simon Willison, posted on 9th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
-   "use_link": "https://github.com/simonw/datasette/pull/3174",
-   "reject_hits": 1,
-   "posted": true,
-   "msg_id": 297
-  },
-  {
    "id": "9a633cb62f88c438",
    "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
    "link": "https://simonwillison.net/2026/Dec/9/dbshare-town",
