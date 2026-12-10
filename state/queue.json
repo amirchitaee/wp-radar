@@ -270,27 +270,6 @@
    "reject_hits": 2
   },
   {
-   "id": "1a221250ddb09413",
-   "title": "What If Your WordPress Agency Cut Its Team in Half?",
-   "link": "https://thewpminute.com/what-if-your-wordpress-agency-cut-its-team-in-half",
-   "site": "",
-   "desc": "What if growing your agency actually meant getting smaller? In this episode of Agency Action, Kurt von Ahnen and Toby Cryns tackle a question that’s becoming harder for WordPress agency owners to ignore: What would happen if you cut your team, services, and processes by 40–50%? With AI changing how websites are built, maintained, and […]",
-   "source": "دبلیوپی مینت",
-   "lang": "en",
-   "tier": 2,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.3,
-   "published": "2026-12-08T12:45:00+00:00",
-   "added": "2026-12-08T13:00:54+00:00",
-   "full": "Follow the show in your app Apple Podcasts (Agency Action) YouTube (Agency Action) Overcast (Agency Action) RSS (Agency Action) What if growing your agency actually meant getting smaller? In this episode of Agency Action, Kurt von Ahnen and Toby Cryns tackle a question that’s becoming harder for WordPress agency owners to ignore: What would happen if you cut your team, services, and processes by 40–50%? With AI changing how websites are built, maintained, and supported, the traditional agency model may be due for a serious rethink. Are multiple layers of project management still necessary? Could a handful of experienced generalists accomplish what once required a team of 15? And are recurring maintenance plans still profitable when security updates and unexpected emergencies keep interrupting the work? Kurt and Toby get into the management tax, the value of human expertise, the future of WordPress maintenance, and why great customer support might be a better business opportunity than building another website. They also explore what a lean, AI-assisted agency could look like, how much quality businesses should be willing to sacrifice for efficiency, and whether agency owners are sometimes getting in their own way by caring too much. The future of the WordPress agency might not be about hiring more people. It might be about building a smaller, smarter business. New articles and episodes, plus the week’s WordPress news. A five-minute read. Free.",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "ea9365aaf40a5383",
    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
    "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
@@ -422,24 +401,6 @@
    "age_hours": 0.5,
    "published": "2026-12-10T11:58:48+00:00",
    "added": "2026-12-10T12:30:46+00:00"
-  },
-  {
-   "id": "f56f607bf2a70a1f",
-   "title": "Discover EventKoi: An Events Calendar That Fits Your Page Builder",
-   "link": "https://wpmayor.com/discover-eventkoi",
-   "site": "",
-   "desc": "Most event plugins look like a different site from the rest of your pages. EventKoi plugs into Elementor, Divi, Bricks, and Beaver Builder, sells tickets through WooCommerce, and brings your events over from The Events Calendar. The post \" Discover EventKoi: An Events Calendar That Fits Your Page Builder \" first appeared on WP Mayor .",
-   "source": "دبلیوپی‌مایر",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 2.5,
-   "published": "2026-12-10T10:00:00+00:00",
-   "added": "2026-12-10T12:30:43+00:00",
-   "full": "Most event plugins look like a different site from the rest of your pages. EventKoi plugs into Elementor, Divi, Bricks, and Beaver Builder, sells tickets through WooCommerce, and brings your events over from The Events Calendar. Paid: This article was produced as part of our paid services. The opinions and analysis are our own. See our editorial standards (opens in a new tab) . If you build client sites in Elementor, Divi, Bricks, or Beaver Builder, you’ve probably had the moment where the events calendar is the one part of the site that doesn’t look like the rest. The plugin ships its own templates, the builder can’t reach the event data, and you end up overriding CSS on an event page you can’t edit visually. The other common situation is a site that’s been running The Events Calendar for years and now feels heavier than it needs to, with a move put off because hundreds of events, venues, and organizers would have to come across by hand. EventKoi is a newer WordPress events plugin built around both problems: it plugs into the page builder you already use, and it comes with an importer for The Events Calendar. EventKoi is an events calendar plugin for WordPress that handles event pages, calendar and list views, RSVPs, and ticket sales. It comes in two versions: EventKoi Lite, which is free on WordPress.org , and EventKoi Pro, which adds recurring events, unlimited calendars, custom fields, and deeper page builder features. The plugin’s pitch is speed and restraint. EventKoi describes itself as a fast, modern calendar that looks good out of the box, aimed at developers, agencies, and small businesses who find older event plugins bloated. The calendar is responsive and keyboard accessible with ARIA labels, and every event page gets JSON-LD structured data automatically, so events can appear in Google’s event results without extra setup. EventKoi works with both block themes and classic themes. On a block theme, you edit the event template in the Site Editor like any other template. On a classic theme, you use the plugin’s blocks or the [eventkoi_calendar] shortcode, and the event page can be adjusted through template files. It also sits alongside the plugins most sites already run. Ticket sales go through WooCommerce in Lite, so any WooCommerce payment gateway works, including Stripe and PayPal, and EventKoi doesn’t take a cut of ticket sales. Fields from ACF, Pods, and Meta Box show up in the event editor, and date, time, location, and timezone variables are available in Rank Math and Yoast titles and descriptions. EventKoi supports Elementor, Divi 4 and 5, Beaver Builder, and Bricks with native widgets, modules, and elements rather than a shortcode dropped into a text box. In the free version, that means calendar and event data widgets in each builder, so you can place a calendar or show an event’s date, location, or description using the builder’s own styling controls. EventKoi Pro goes further. It connects each builder’s template system to your events, so you design the single event page once in Elementor, Bricks, Divi, or Beaver Builder (with Beaver Themer) and EventKoi uses it for every event. It also exposes event data as dynamic tags, w",
-   "use_link": "https://wordpress.org/plugins/eventkoi-lite/",
-   "held": true
   }
  ]
 }
