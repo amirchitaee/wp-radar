@@ -431,7 +431,10 @@
    "kind": "news",
    "age_hours": 0.1,
    "published": "2026-12-10T16:40:59+00:00",
-   "added": "2026-12-10T16:45:44+00:00"
+   "added": "2026-12-10T16:45:44+00:00",
+   "full": "Easy Perspectives Terms Own question AI models are reshaping research by making vast public archives searchable. One researcher needed just a few hours to uncover a previously overlooked object. According to Anthropic , the researcher used Claude Fable 5.2 to spot a dwarf planet candidate in under five hours in the Milky Way’s band, where bright background stars make searches especially hard. Claude coded a shift-and-stack method that shifts individual images along up to 25,000 possible paths and combines them to reveal faint signals. Initial detections came from 2019–2023 TESS space telescope observations, before archival data from Pan-STARRS, ZTF, and the Isaac Newton and Subaru telescopes independently confirmed the find. The measurements went to the Minor Planet Center. Ad The object measures an estimated 700 to 900 km across, about one-third the size of Pluto, and ranks roughly 20th among known candidates. At its farthest point, it's nearly twice as far from the Sun as Pluto. Ad Meanwhile, an MIT team led by Te Han independently spotted the same object, internally called TESS TNO-2. The group used AI models like Claude and Codex to write analysis code and generate figures, though AI didn’t guide the search itself. Together, both teams measured the orbit four times more precisely. Coming after amateur astronomers used OpenAI models to find possible exoplanets in old NASA data , the find again shows that rapid AI analysis could uncover more discoveries in existing archives. Ad Already a subscriber? Sign in",
+   "use_link": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+   "reject_hits": 1
   }
  ]
 }
