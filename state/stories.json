@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "t": "2026-11-09T15:45:37+00:00",
+   "t": "2026-11-09T16:00:50+00:00",
    "id": "f86d5f8581cb62a0",
    "title": "Website Inspiration: La Coignardière",
    "kind": "showcase",
@@ -12,7 +12,8 @@
     "website"
    ],
    "vers": [],
-   "cves": []
+   "cves": [],
+   "types": []
   },
   {
    "t": "2026-11-12T21:00:59+00:00",
