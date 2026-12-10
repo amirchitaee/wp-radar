@@ -306,27 +306,6 @@
    "added": "2026-12-09T07:01:03+00:00"
   },
   {
-   "id": "bb2be3c32438d90e",
-   "title": "How To Make Your Design System Documentation AI-Ready",
-   "link": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready",
-   "site": "",
-   "desc": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
-   "source": "اسمشینگ",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 3.0,
-   "published": "2026-12-08T10:00:00+00:00",
-   "added": "2026-12-08T13:00:52+00:00",
-   "full": "About The Author Luke (they/them) is Lead Design Advocate @ zeroheight. When they’re not enthusing about DesignOps, they are playing in bands, drawing silly things, or writing … More about Luke ↬ Weekly tips on front-end & UX . Trusted by 182,000+ folks. This article has been kindly supported by our dear friends at zeroheight , who help teams document their entire design system in one place and keep it in sync so people and AI tools always work from the same source of truth. Thank you! For most of the last decade, the design system has been the thing everyone agreed was important and nobody wanted to fund. Our small design system teams have been constantly battling to make people care about what we’re doing, and trying to justify our existence. Then, everyone started building with AI. Folks who had never opened a code editor are now making stupid amounts of prototypes, and a fair chunk of it is ending up as real product code. In zeroheight’s State of AI in Design Systems report this year, 82% of the 123 practitioners we surveyed said their team uses AI in some form, and 61% said that use had gone up significantly in the last year. The trouble is what comes out the other end. 59% told us UI is being built outside the design system, and half said other teams’ AI use is causing real problems. The top worry people had about AI was the quality of what it produces, which even surpassed their worries about their own job security. So who do you call when everything being built needs to be consistent and good, all at once? All of a sudden, our unloved design system has become the saviour. It’s the one place that already says what “right” looks like, and the quickest way to get an agent to build the right thing is to tell it what the right thing is. Cue a frantic scramble to get that context in front of the tools. Nearly half the teams in the survey (48%) already run an MCP server. However, only 17% rate their documentation as “very AI-ready”, so a lot of us have laid the pipe before checking whether it’s liquid gold or poop flowing through it. Surely there was a way to build something that would check how agent-ready your documentation is? In October of this year, I released DS ARC , a free tool that points an AI agent at your design system documentation and asks it the things a developer would ask. Which component do I use for this? What props does it take? Which token is the border colour? It gives you an audit of machine-readability using a rubric based on the Design System Documentation Spec, and provides you with the transcripts of how the agents ran against your documentation. I expected the failures to be about plumbing. Most of the advice on making a design system “AI-ready” is about plumbing (MCP servers, llms.txt files, token pipelines, component contracts), and it’s largely good advice. However, after around 1,000 runs against hundreds of design systems, the thing that kept tripping the agent up was the writing . The docs had been written for a reader who already knew most of the answers. That reader is us, of course. We skim the page, then message the person who built the thing. An agent does none of that. It reads what’s on the page, take",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "ea9365aaf40a5383",
    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
    "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
@@ -412,52 +391,6 @@
    "reject_hits": 1
   },
   {
-   "id": "5b83abb991dd2aad",
-   "title": "WP Mail SMTP 4.11.0",
-   "link": "https://wordpress.org/plugins/wp-mail-smtp/",
-   "desc": "نسخهٔ 4.11.0 از WP Mail SMTP منتشر شد. تغییرات این نسخه: Added: AI assistants connected through the WordPress Abilities API can now send test emails and change settings. | Added: New Site Health check that warns when the WP Mail SMTP uploads directory is not writable. | Added: Support for email addresses with internationalized domain names (IDN), such as info@münchen.de. | Changed: Improved site performance by no longer checking the plugin’s background tasks on every front-end page load. | Changed: The Dashboard Widget no longer runs an extra database query on every admin dashboard load. | Changed: Improved screen reader accessibility on the plugin admin pages and in the Setup Wizard. | Changed: Updated Action Scheduler library to 4.2.0. | Fixed: With the SMTP2GO, Mailgun, Elastic Email and Resend mailers, a sender, recipient or Reply-To name containing a double quote, comma or dot could produce a malformed address. | Fixed: The From Name could not be translated with WPML, so emails in other languages kept the default-language From Name.",
-   "source": "آپدیت افزونه",
-   "lang": "en",
-   "tier": 1,
-   "group": "wp",
-   "kind": "news",
-   "age_hours": 0.0,
-   "published": "2026-12-10T09:45:36+00:00",
-   "added": "2026-12-10T09:45:36+00:00",
-   "plugin": {
-    "name": "WP Mail SMTP",
-    "version": "4.11.0",
-    "prev": "4.10.5",
-    "installs": 4000000,
-    "updated": "2026-12-10"
-   },
-   "plugin_update": {
-    "name": "WP Mail SMTP",
-    "slug": "wp-mail-smtp",
-    "version": "4.11.0",
-    "prev": "4.10.5",
-    "date": "4.11.0 – 2026-12-10",
-    "changes": [
-     "Added: AI assistants connected through the WordPress Abilities API can now send test emails and change settings.",
-     "Added: New Site Health check that warns when the WP Mail SMTP uploads directory is not writable.",
-     "Added: Support for email addresses with internationalized domain names (IDN), such as info@münchen.de.",
-     "Changed: Improved site performance by no longer checking the plugin’s background tasks on every front-end page load.",
-     "Changed: The Dashboard Widget no longer runs an extra database query on every admin dashboard load.",
-     "Changed: Improved screen reader accessibility on the plugin admin pages and in the Setup Wizard.",
-     "Changed: Updated Action Scheduler library to 4.2.0.",
-     "Fixed: With the SMTP2GO, Mailgun, Elastic Email and Resend mailers, a sender, recipient or Reply-To name containing a double quote, comma or dot could produce a malformed address.",
-     "Fixed: The From Name could not be translated with WPML, so emails in other languages kept the default-language From Name."
-    ],
-    "vuln": false,
-    "hardening": false,
-    "announce": ""
-   },
-   "full": "Is your WordPress site not sending emails? You’re not alone. 4+ million websites use WP Mail SMTP to send emails reliably. Our goal is to make email deliverability easy so that your emails reach the inbox. WP Mail SMTP fixes your email deliverability issues by reconfiguring WordPress to use a proper SMTP provider when sending emails. Best of all, our easy-to-use Setup Wizard and detailed documentation guide you through the process. WP Mail SMTP is free and has everything you need to reliably send your WordPress emails! WP Mail SMTP Pro adds even more powerful features like email logging, advanced email reporting and stats, backup connections, email alerts, smart conditional routing, and much more. SMTP (Simple Mail Transfer Protocol) is an industry-standard for sending emails. Proper SMTP configuration helps increase email deliverability by adding authentication to the emails sent from your site. Popular email clients like Gmail, Yahoo, Office 365, and Zoho are in a constant battle with email spammers, so they check whether emails are originating from a genuine sender. If the proper authentication isn’t there, emails either go in the SPAM folder or, worse, disappear. This is a problem for a lot of WordPress sites. By default, WordPress uses the PHP mail function to send emails generated by WordPress or any contact form plugin like WPForms . But most WordPress hosting companies don’t have their servers properly configured for sending PHP emails. This is why WordPress emails aren’t delivered. WP Mail SMTP plugin easily resolves email delivery problems by changing the way your WordPress site sends email. We reconfigure the wp_mail() function to use proper SMTP host credentials or an SMTP mail provider. With our built-in SMTP mail provider integrations (recommended), emails are sent using the provider’s direct API. This works even if your web host is blocking SMTP ports. This helps you fix common WordPress not sending email issues. WP Mail SMTP plugin includes many different SMTP mailers: For most options, you can specify the “from name” and “email address” for outgoing emails too. If you don’t know which mailer to choose, see our Complete Guide to WP Mail SMTP Mailers . SendLayer is our recommended transactional email service. Its affordable pricing and super fast setup make it a great choice for sending emails from WordPress. It also has open and click tracking and email logs. SendLayer is reliable, fast, and easy to set up. You can send hundreds of emails for free when you sign up for a trial. Read our SendLayer documentation for more details. SMTP.com is a recommended transactional email service. With over 22 years of email delivery expertise, SMTP.com has a reputation as a reliable sender. You can start sending emails in minutes and benefit from 50,000 free emails in your first 30 days. Read our SMTP.com documentation for more details. Brevo is a recommended transactional email service. It serves 80,000+ companies worldwide. Brevo is reliable, fast, and gives you 300 free emails per day. Read our Brevo documentation for more details. WP Mail SMTP Pro is a separate paid plugin. Everything in this section is only available in Pro and isn’t par",
-   "use_link": "",
-   "posted": true,
-   "msg_id": 298
-  },
-  {
    "id": "47fafe520a3c4cf3",
    "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
    "link": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started",
@@ -471,6 +404,24 @@
    "age_hours": 0.3,
    "published": "2026-12-10T09:27:12+00:00",
    "added": "2026-12-10T09:45:35+00:00"
+  },
+  {
+   "id": "88bb3f2e19670705",
+   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+   "link": "https://simonwillison.net/2026/Dec/9/running-local-llms",
+   "site": "",
+   "desc": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps . Since these are local models, all of this can run entirely offline once the models themselves have been",
+   "source": "سایمون ویلیسون",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 10.8,
+   "published": "2026-12-09T23:56:27+00:00",
+   "added": "2026-12-10T10:45:30+00:00",
+   "full": "9th December 2026 - Link Blog Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) . datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps . Since these are local models, all of this can run entirely offline once the models themselves have been installed. Here's the command I ran on my Mac to start Datasette with the necessary plugins (and the bundled copy of llama-server ): uvx --with datasette-apps \\ --with datasette-llama-server-mac \\ --with datasette-agent \\ datasette content.db --root --internal internal.db You can grab the content.db database I used with: wget https://datasette.io/content.db This is a link post by Simon Willison, posted on 9th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+   "use_link": "https://huggingface.co/Qwen/Qwen3.5-4B",
+   "reject_hits": 1
   }
  ]
 }

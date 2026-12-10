@@ -159,20 +159,6 @@
    "types": []
   },
   {
-   "t": "2026-12-06T10:15:27+00:00",
-   "id": "95416de82ff6e28c",
-   "title": "There is growth in WordPress and it’s coming from plugins purpose-built for AI",
-   "kind": "news",
-   "link": "https://elementor.com/blog/wordpress-ai-plugin-growth",
-   "ents": [
-    "ai",
-    "wordpress"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-06T13:31:53+00:00",
    "id": "938f9fe26eb6de0c",
    "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
