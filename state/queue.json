@@ -327,27 +327,6 @@
    "skip_permanent": true
   },
   {
-   "id": "5fc49da2a0f8a93f",
-   "title": "Suno wants to label AI music by human effort but won't explain how it measures creativity",
-   "link": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity",
-   "site": "",
-   "desc": "Suno is rolling out new transparency features over the coming weeks. The article Suno wants to label AI music by human effort but won't explain how it measures creativity appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.1,
-   "published": "2026-12-08T08:52:05+00:00",
-   "added": "2026-12-08T09:00:55+00:00",
-   "full": "Suno is rolling out new transparency features over the coming weeks. The company calls them \"Liner Notes\" - private, read-only links that show how much human effort and input went into a given track. Users decide whether to share these with platforms, distributors, or collaborators. Songs that meet a verifiable minimum of human creativity can also earn a \"Human-authored\" badge. Suno thinks tracks made with very little human involvement, like a single prompt, need a simple label. But artists should get to choose how much they reveal about their process. The company doesn't explain how it actually measures human contribution. The announcement comes in response to YouTube's decision to cut fully AI-generated tracks from YouTube Music and Premium payouts. Tidal went even further, banning such songs from the platform entirely . CEO Mikey Shulman says he supports YouTube's move in principle. \"We also believe monetizability of music should be determined by human effort and intent, not purely the tools they use,\" he writes. Ad Suno had already announced download limits and transparency tools back in August, designed to help other platforms identify AI-generated songs. The company is also facing legal heat. A Munich district court ruled against Suno in a lawsuit filed by GEMA , Germany's music rights organization, for copyright infringement. Ad Already a subscriber? Sign in",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "ea9365aaf40a5383",
    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
    "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
@@ -413,6 +392,24 @@
    "age_hours": 5.3,
    "published": "2026-12-09T19:14:55+00:00",
    "added": "2026-12-10T00:30:43+00:00"
+  },
+  {
+   "id": "cf2104577f432ae6",
+   "title": "Meta brings the foundation model approach behind modern AI to brain research",
+   "link": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research",
+   "site": "",
+   "desc": "Meta FAIR is breaking down device silos in brain research with its new Universal Brain Model, a single foundation model that combines five previously separate recording methods. Trained on 113,100 hours of brain recordings, the generalist model beats specialized systems and, according to Meta, shows cross-device scaling laws for the first time. The researchers say the AI isn't suitable for real-world medical diagnoses, though. The article Meta brings the foundation model approach behind modern AI to brain research appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.5,
+   "published": "2026-12-10T08:32:45+00:00",
+   "added": "2026-12-10T09:00:53+00:00",
+   "full": "Easy Perspectives Terms Own question Key Points Meta FAIR built the Universal Brain Model, combining five brain recording methods in a single AI architecture trained on 113,100 hours of brain data. The model ranks first on every device against 60 competitors in the NeuralBench benchmark and beats even specialized models at decoding typed sentences and detecting seizures. Still, the researchers say the system isn't suitable for medical diagnoses such as ADHD and dementia. For now, Meta is releasing only the code and smaller model versions. Jean-Rémi King's Brain & AI team at Meta FAIR spent years building separate models for language, images, and typing. Its new Universal Brain Model handles five kinds of brain recordings in a single AI architecture and outperforms even the team's own specialized models. Neuroscientists have traditionally used separate datasets, models, and evaluation criteria for each way of recording brain activity. Scalp electrodes (EEG) and magnetic field sensors (MEG) can track activity on a millisecond timescale, but neither can pinpoint its source precisely. Implanted electrodes (iEEG) take precise measurements directly inside the brain but require surgery. Functional magnetic resonance imaging (fMRI) can see deep into brain tissue but tracks changes on a timescale of seconds. Functional near-infrared spectroscopy (fNIRS) uses light to measure blood flow near the brain's surface. King's team has helped shape this research for years. In late 2021, the group studied parallels between language algorithms and the human brain. In spring 2022, it launched a program to use insights from the brain to build better AI . A series of specialized models followed. In 2022, the team used MEG and EEG recordings to decode speech participants had heard . In 2023, it took the team just milliseconds to reconstruct images participants had seen from MEG recordings. The first version of Brain2Qwerty reconstructed typed sentences from brain signals in February 2025, and Brain2Qwerty v2 followed in July 2026. Alongside that work, the researchers studied language development in children . In March 2026, they introduced TRIBE v2, a model that predicts how the brain responds to images, sounds, and language , as measured by fMRI. In an April 2025 interview with THE DECODER , King described his goal of bringing AI and neuroscience closer together through multimodal systems and shared principles of cognition. With the Universal Brain Model , his team and its international partners have now made the move from specialized systems to a foundation model. The researchers trained the model on 113,100 hours of publicly available brain recordings from about 38,100 participants across 526 studies. Most of the recordings came from iEEG (61,100 hours) and EEG (42,300 hours). The rest came from fMRI (6,500 hours) and two less common methods, MEG (1,600 hours) and fNIRS (1,500 hours). The model takes recordings in windows of eight to 16 seconds and breaks each window into segments across time and space. A translator specific to each recording method converts the signals to a common format and uses 3D coordinates to map each sensor and brain region to a shared ana",
+   "use_link": "https://github.com/facebookresearch/universal-brain",
+   "reject_hits": 1
   }
  ]
 }
