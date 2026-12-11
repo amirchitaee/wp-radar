@@ -698,6 +698,23 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-11T01:02:07+00:00",
+   "id": "e93512d8b729da98",
+   "title": "WordPress Agent Credits: What’s Included in Your Plan",
+   "kind": "news",
+   "link": "https://wordpress.com/blog/2026/12/10/wordpress-agent-ai-credits",
+   "ents": [
+    "agent",
+    "credits",
+    "included",
+    "plan",
+    "wordpress"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }

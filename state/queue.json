@@ -509,6 +509,22 @@
    "age_hours": 25.7,
    "published": "2026-12-09T22:49:53+00:00",
    "added": "2026-12-11T00:30:48+00:00"
+  },
+  {
+   "id": "e93512d8b729da98",
+   "title": "WordPress Agent Credits: What’s Included in Your Plan",
+   "link": "https://wordpress.com/blog/2026/12/10/wordpress-agent-ai-credits",
+   "site": "",
+   "desc": "Your WordPress Agent usage now has a visible balance. See what’s included in your plan and what happens when you need more credits.",
+   "source": "وردپرس دات کام",
+   "lang": "en",
+   "tier": 2,
+   "group": "",
+   "kind": "news",
+   "age_hours": 1.7,
+   "published": "2026-12-10T23:17:17+00:00",
+   "added": "2026-12-11T01:00:51+00:00",
+   "held": true
   }
  ]
 }
