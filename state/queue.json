@@ -370,24 +370,6 @@
    "skip_until": "2026-12-11T12:30:49+00:00"
   },
   {
-   "id": "91a47f99934d7218",
-   "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
-   "link": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors",
-   "site": "",
-   "desc": "Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech recognition models that are faster, more accurate, and up to 36 percent cheaper than their predecessors. The live model ranks third on Artificial Analysis's streaming benchmark, with its word error rate down to 2.58 percent. The article Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 3.3,
-   "published": "2026-12-10T20:55:33+00:00",
-   "added": "2026-12-11T00:15:37+00:00",
-   "full": "Google has released two new speech recognition models. Under a new naming scheme, Gemini Transcribe 1 and Gemini Transcribe Live 1 replace Gemini 3.5 Transcribe and Gemini 3.5 Transcribe Live, according to Artificial Analysis . Google says both models are faster, more accurate, and cheaper. Gemini Transcribe Live 1 ranks third on Artificial Analysis's streaming leaderboard. Its word error rate for the final transcript drops from 4.00 percent to 2.58 percent, and results arrive 0.33 seconds after the speaker stops, down from 0.40 seconds. At $6.40 per 1,000 minutes, it also costs 29 percent less than its predecessor. Gemini Transcribe 1 ranks ninth on the overall speech recognition leaderboard, cutting its word error rate by 16 percent to 2.18 percent. It transcribes audio at 145 times real time and costs $3.20 per 1,000 minutes, 36 percent less than its predecessor. Rivals like MAI-Transcribe-2 and Grok Voice Transcribe 2.0 are faster, but Transcribe 1 can distinguish up to eight speakers at once. Both models are available now to developers via the Gemini API and Google AI Studio , and to businesses in Gemini for business via its API and console . For consumers, both models are in the Gemini app and power automatic captions on YouTube for all videos, including Shorts. They are also rolling out to Chrome and Google Antigravity . Already a subscriber? Sign in",
-   "use_link": "",
-   "held": true
-  },
-  {
    "id": "be188a8d7f752e80",
    "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
    "link": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist",

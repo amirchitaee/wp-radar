@@ -1,20 +1,6 @@
 {
  "items": [
   {
-   "id": "91a47f99934d7218",
-   "at": "2026-12-11T00:15:47+00:00",
-   "kind": "news",
-   "label": "آپدیت",
-   "text": "<b>🔄 آپدیت: ⁦Gemini Transcribe⁩ — مدل تشخیص گفتار گوگل ارزان‌تر و دقیق‌تر شد</b>\n\nگوگل دو مدل تشخیص گفتار جدید به نام ⁦Gemini Transcribe⁩ ۱ و ⁦Gemini Transcribe Live⁩ ۱ منتشر کرده. این مدل‌ها سریع‌تر و دقیق‌تر از قبل هستند و قیمتشان تا ۳۶ درصد کمتر شده. برای کسی که ویدیو یا پادکست در سایتش دارد، یعنی زیرنویس خودکار با هزینه کمتر و خطای کمتر.\n\n<blockquote expandable>مدل زنده در بنچمارک استریمینگ ⁦Artificial Analysis⁩ رتبه سوم را گرفته و خطای کلمات را از ۴ درصد به ۲.۵۸ درصد رسانده.\nمدل معمولی می‌تواند همزمان صدای هشت نفر را از هم جدا کند.\nهر دو مدل از طریق ⁦Gemini API⁩ و ⁦Google AI Studio⁩ در دسترس توسعه‌دهنده‌هاست و زیرنویس خودکار یوتیوب را هم همین مدل‌ها می‌سازند.\n۳.۲ دلار به ازای هر هزار دقیقه</blockquote>\n\nاطلاعات بیشتر دربارهٔ این موضوع را از <a href=\"https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors\">منبع</a> بخوانید.\n\n<i>۲۰ آذر ۱۴۰۵ · ۰۰:۲۵</i>\n\n#آپدیت #هوش_مصنوعی",
-   "score": 69.1,
-   "title": "مدل تشخیص گفتار گوگل ارزان‌تر و دقیق‌تر شد",
-   "summary": "گوگل دو مدل تشخیص گفتار جدید به نام Gemini Transcribe 1 و Gemini Transcribe Live 1 منتشر کرده. این مدل‌ها سریع‌تر و دقیق‌تر از قبل هستند و قیمتشان تا ۳۶ درصد کمتر شده. برای کسی که ویدیو یا پادکست در سایتش دارد، یعنی زیرنویس خودکار با هزینه کمتر و خطای کمتر.",
-   "link": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors",
-   "source": "دیکودر",
-   "group": "ai",
-   "photo": ""
-  },
-  {
    "id": "e93512d8b729da98",
    "at": "2026-12-11T01:02:07+00:00",
    "kind": "news",
