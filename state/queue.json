@@ -514,7 +514,7 @@
    "added": "2026-12-11T00:30:48+00:00",
    "full": "The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API endpoints for loading new models and checking on the server status... which enabled this new Datasette plugin. Install datasette-llama-server and Datasette gains a new page for managing a llama-server subprocess, including selecting which models are loading and even installing new ones from Hugging Face: There's a full demo of the plugin in the latest Datasette Advent calendar video . This is a beat by Simon Willison, posted on 9th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/ggml-org/llama.cpp",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "e93512d8b729da98",
