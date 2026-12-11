@@ -395,6 +395,24 @@
    "channel_skip": true,
    "skip_why": "خارج از مخاطب",
    "skip_until": "2026-12-11T20:45:45+00:00"
+  },
+  {
+   "id": "2d54a50132f2ad83",
+   "title": "The Best Privacy-Friendly Analytics Plugins for WordPress in 2026",
+   "link": "https://wpmayor.com/privacy-friendly-analytics-plugins-wordpress",
+   "site": "",
+   "desc": "Google Analytics asks for a cookie banner and your visitors' data in return for reports most site owners never open. These six privacy-friendly plugins keep your stats in your own database, and they differ more than their listings suggest. The post \" The Best Privacy-Friendly Analytics Plugins for WordPress in 2026 \" first appeared on WP Mayor .",
+   "source": "دبلیوپی‌مایر",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "news",
+   "age_hours": 2.0,
+   "published": "2026-12-11T10:00:00+00:00",
+   "added": "2026-12-11T12:00:55+00:00",
+   "full": "Best for most WordPress sites Self-hosted analytics with one-click setup, a free Search Console connection and goal tracking. Best for lightweight setups Minimal, fast analytics that shows pageviews, referrers and top content, and imports history from seven other tools. Best for seeing human vs AI traffic Cookieless analytics that separates human, bot and AI traffic and imports your Google Analytics history. Google Analytics gives you more data than most site owners will ever use, and it asks for a lot in return: a cookie banner, a privacy policy explaining where your visitors’ data goes, and Google knowing more about your audience than you do. Plenty of WordPress site owners have decided that trade isn’t worth it anymore. They don’t need audience segments or attribution modeling. They want to know how many people visited, what they read, where they came from, and whether last week beat the week before. Privacy-friendly analytics plugins fill that gap. They keep the data in your own database, and set up the right way, they don’t need a consent banner for basic stats. “Privacy-friendly” now covers a dozen or more plugins, though, and they differ more than their listings suggest. Some are cookieless out of the box, while others set a cookie until you change a setting. Some can bring your old data with you, and most can’t. Below are the six worth your attention in 2026, what each does best, and how to choose between them. Before the list, it’s worth agreeing on what you’re shopping for, because the label gets stretched. Self-hosted. Your visitor data lives in your WordPress database and goes nowhere else. A plugin that sends pageviews to an outside service might still be a fine product, but it isn’t the same thing. Cookieless. No cookie means no cookie banner for basic analytics, which is the benefit most people are after. Check the default, though: several popular plugins set a cookie until you switch to cookieless mode in their settings. No personal data kept. Most of these plugins count visitors by hashing an IP address with a salt that changes daily, so nobody can be followed from one day to the next. That’s what makes consent-free tracking legitimate rather than a loophole. The tradeoff: if a plugin can’t link a visitor across days, it can’t tell you how many unique people visited this month. Any cookieless tool that shows that number over a long range is adding up daily counts. For the legal side, our guide to surviving GDPR as a WordPress user is a good place to start, and if you do end up needing a consent banner, our Complianz review covers the best-known option. All six have a free version. Prices, defaults and features come from each plugin’s WordPress.org listing and pricing page. The picks below run from the lightest, simplest setups to the heaviest. Burst Statistics was founded by the people behind Really Simple SSL and is now part of TeamUpdraft, the UpdraftPlus company. It’s the most pleasant of these to look at. Setup takes one click, and the free version includes one goal and a Search Console connection, which is generous at this price. Burst sets a cookie by default because its team considers it more accurate. Its FAQ says so ",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
