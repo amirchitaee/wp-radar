@@ -682,6 +682,22 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-11T00:15:47+00:00",
+   "id": "91a47f99934d7218",
+   "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+   "kind": "news",
+   "link": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors",
+   "ents": [
+    "gemini",
+    "google",
+    "live",
+    "transcribe"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
