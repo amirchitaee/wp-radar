@@ -1,3 +1,18 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "244848c45d07c313",
+   "at": "2026-12-11T10:45:49+00:00",
+   "kind": "news",
+   "label": "آپدیت",
+   "text": "<b>🔄 آپدیت: مدل زبانی ⁦Flung 8B⁩ متن را مثل تصویر از نویز می‌سازد</b>\n\n‏⁦Black Forest Labs⁩ مدل زبانی ⁦Flung 8B⁩ را منتشر کرده که به‌جای نوشتن کلمه‌به‌کلمه، متن را مثل تولید تصویر از نویز می‌سازد. برای کسی که با هوش مصنوعی محتوا تولید می‌کند، یعنی سرعت تولید بالاتر با کیفیت یکسان.\n\n<blockquote expandable>این مدل در هر بار پردازش تا ۶.۵ توکن تولید می‌کند و کیفیت خروجی در سرعت بالا افت نمی‌کند.\nآموزش پس از انتشار، پاسخ‌های اشتباه در یک آزمون دانش را از ۹۷ درصد به ۳۴ درصد رسانده.\nمدل برای پژوهشگران روی ⁦Hugging Face⁩ در دسترس است.\nهدف بلندمدت، ساخت مدلی است که هم متن و هم تصویر را یکجا مدیریت کند.\nنسخه 8⁦B⁩</blockquote>\n\nاطلاعات بیشتر دربارهٔ این موضوع را از <a href=\"https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique\">منبع</a> بخوانید.\n\n<i>۱۹ آذر ۱۴۰۵ · ۲۳:۰۵</i>\n\n#آپدیت #هوش_مصنوعی",
+   "score": 54.2,
+   "title": "مدل زبانی Flung 8B متن را مثل تصویر از نویز می‌سازد",
+   "summary": "Black Forest Labs مدل زبانی Flung 8B را منتشر کرده که به‌جای نوشتن کلمه‌به‌کلمه، متن را مثل تولید تصویر از نویز می‌سازد. برای کسی که با هوش مصنوعی محتوا تولید می‌کند، یعنی سرعت تولید بالاتر با کیفیت یکسان.",
+   "link": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique",
+   "source": "دیکودر",
+   "group": "ai",
+   "photo": ""
+  }
+ ]
 }

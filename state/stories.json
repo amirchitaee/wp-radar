@@ -706,6 +706,23 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-11T10:45:49+00:00",
+   "id": "244848c45d07c313",
+   "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+   "kind": "news",
+   "link": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique",
+   "ents": [
+    "black",
+    "flung",
+    "flux",
+    "forest",
+    "labs"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
