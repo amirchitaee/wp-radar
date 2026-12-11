@@ -71,19 +71,6 @@
    "cves": []
   },
   {
-   "t": "2026-11-26T04:30:37+00:00",
-   "id": "3b1f8072ba2915b1",
-   "title": "datasette-charts 0.2a0",
-   "kind": "tools",
-   "link": "https://simonwillison.net/2026/Nov/24/datasette-charts",
-   "ents": [],
-   "vers": [
-    "0.2"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-11-29T02:45:42+00:00",
    "id": "71c7aad5f1d4cec4",
    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
