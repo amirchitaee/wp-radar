@@ -1,19 +1,6 @@
 {
  "items": [
   {
-   "t": "2026-11-10T09:30:37+00:00",
-   "id": "f86d5f8581cb62a0",
-   "title": "سایت La Coignardière با طراحی مینیمالیست و مونوفارک",
-   "kind": "showcase",
-   "link": "https://onepagelove.com/la-coignardiere",
-   "ents": [
-    "la"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-11-12T21:00:59+00:00",
    "id": "53731472ff3ba7e8",
    "title": "Website Inspiration: Justin Schüler",
@@ -700,6 +687,21 @@
     "kyrylo",
     "orlov",
     "website"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-11T09:31:10+00:00",
+   "id": "be188a8d7f752e80",
+   "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+   "kind": "news",
+   "link": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist",
+   "ents": [
+    "anthropic",
+    "claude",
+    "duet"
    ],
    "vers": [],
    "cves": [],
