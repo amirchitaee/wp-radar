@@ -114,7 +114,10 @@
    "added": "2026-12-10T12:30:46+00:00",
    "full": "Black Forest Labs is buying Zurich-based startup mimic robotics and launching its own robotics division. Black Forest Labs says more than 60 people will join Black Forest Labs Robotics, including specialists from ETH Zurich, Google DeepMind, and Tesla's Optimus program. The team plans to deploy complete robotic systems on factory floors, using hardware it builds itself. It will also release FLUX models for robot control as open weights, through an API, and as a closed enterprise product. \"The smartest play in robotics today is to own frontier intelligence, while also owning the full stack, including hardware and deployment,\" says Mimic CEO Elvis Nava. The two companies already work together: their FLUX-mimic model controls robots that Audi is testing and deploying. FLUX-mimic-x also ranks first among real-time models on Nvidia’s RoboLab benchmark . With its new Zurich site joining Freiburg and San Francisco, Black Forest Labs grows to more than 175 employees. For Black Forest Labs, the deal is the next step in a strategic shift . The startup got its start in image and video models, a crowded market with low prices and less and less to set one model apart from another. The growing robotics market, with industrial applications worth billions, could prove more lucrative. What links the two fields is vision, which agentic capabilities can turn into action. But frontier models from the major Western AI labs are pushing into this market, too. Ad Ad Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "47fafe520a3c4cf3",
@@ -132,7 +135,10 @@
    "added": "2026-12-10T09:45:35+00:00",
    "full": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started GPT-Image-2 prompted by THE DECODER A new Anthropic study shows that pretraining data is enough to trigger problematic AI behavior. The effect is especially pronounced in Model 4, the company's latest internal model. Model 4 showed a level of situational awareness during reinforcement learning that Anthropic hadn't seen before, according to the company's research report . Anthropic completed the training in September and October 2026. Already a subscriber? Sign in Back to the homepage",
    "use_link": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "cf2104577f432ae6",
@@ -150,7 +156,10 @@
    "added": "2026-12-10T09:00:53+00:00",
    "full": "Easy Perspectives Terms Own question Key Points Meta FAIR built the Universal Brain Model, combining five brain recording methods in a single AI architecture trained on 113,100 hours of brain data. The model ranks first on every device against 60 competitors in the NeuralBench benchmark and beats even specialized models at decoding typed sentences and detecting seizures. Still, the researchers say the system isn't suitable for medical diagnoses such as ADHD and dementia. For now, Meta is releasing only the code and smaller model versions. Jean-Rémi King's Brain & AI team at Meta FAIR spent years building separate models for language, images, and typing. Its new Universal Brain Model handles five kinds of brain recordings in a single AI architecture and outperforms even the team's own specialized models. Neuroscientists have traditionally used separate datasets, models, and evaluation criteria for each way of recording brain activity. Scalp electrodes (EEG) and magnetic field sensors (MEG) can track activity on a millisecond timescale, but neither can pinpoint its source precisely. Implanted electrodes (iEEG) take precise measurements directly inside the brain but require surgery. Functional magnetic resonance imaging (fMRI) can see deep into brain tissue but tracks changes on a timescale of seconds. Functional near-infrared spectroscopy (fNIRS) uses light to measure blood flow near the brain's surface. King's team has helped shape this research for years. In late 2021, the group studied parallels between language algorithms and the human brain. In spring 2022, it launched a program to use insights from the brain to build better AI . A series of specialized models followed. In 2022, the team used MEG and EEG recordings to decode speech participants had heard . In 2023, it took the team just milliseconds to reconstruct images participants had seen from MEG recordings. The first version of Brain2Qwerty reconstructed typed sentences from brain signals in February 2025, and Brain2Qwerty v2 followed in July 2026. Alongside that work, the researchers studied language development in children . In March 2026, they introduced TRIBE v2, a model that predicts how the brain responds to images, sounds, and language , as measured by fMRI. In an April 2025 interview with THE DECODER , King described his goal of bringing AI and neuroscience closer together through multimodal systems and shared principles of cognition. With the Universal Brain Model , his team and its international partners have now made the move from specialized systems to a foundation model. The researchers trained the model on 113,100 hours of publicly available brain recordings from about 38,100 participants across 526 studies. Most of the recordings came from iEEG (61,100 hours) and EEG (42,300 hours). The rest came from fMRI (6,500 hours) and two less common methods, MEG (1,600 hours) and fNIRS (1,500 hours). The model takes recordings in windows of eight to 16 seconds and breaks each window into segments across time and space. A translator specific to each recording method converts the signals to a common format and uses 3D coordinates to map each sensor and brain region to a shared ana",
    "use_link": "https://github.com/facebookresearch/universal-brain",
-   "reject_hits": 1
+   "reject_hits": 1,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "f523ce1b443ac301",
@@ -172,21 +181,6 @@
    "skip_permanent": true
   },
   {
-   "id": "f4133de2433e5de7",
-   "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
-   "link": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time",
-   "site": "",
-   "desc": "The CIA is sharing top-secret intelligence on China’s AI research with leading US companies like OpenAI, Anthropic, and Google, according to The Washington Post. A new unit was created specifically for the effort. The shift breaks with a longstanding rule against sharing espionage findings with private companies. The article The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 5.3,
-   "published": "2026-12-09T19:14:55+00:00",
-   "added": "2026-12-10T00:30:43+00:00"
-  },
-  {
    "id": "9a633cb62f88c438",
    "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
    "link": "https://simonwillison.net/2026/Dec/9/dbshare-town",
@@ -202,7 +196,9 @@
    "added": "2026-12-10T00:00:50+00:00",
    "channel_skip": true,
    "skip_why": "بی‌ربط به ابزار سایت",
-   "skip_until": "2026-12-11T12:30:49+00:00"
+   "skip_until": "2026-12-11T12:30:49+00:00",
+   "digest_sent": true,
+   "skip_permanent": true
   },
   {
    "id": "88bb3f2e19670705",
@@ -220,7 +216,10 @@
    "added": "2026-12-11T00:30:48+00:00",
    "full": "9th December 2026 - Link Blog Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) . datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps . Since these are local models, all of this can run entirely offline once the models themselves have been installed. Here's the command I ran on my Mac to start Datasette with the necessary plugins (and the bundled copy of llama-server ): uvx --with datasette-apps \\ --with datasette-llama-server-mac \\ --with datasette-agent \\ datasette content.db --root --internal internal.db You can grab the content.db database I used with: wget https://datasette.io/content.db This is a link post by Simon Willison, posted on 9th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://huggingface.co/Qwen/Qwen3.5-4B",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "eb05ed311a74e114",
@@ -238,7 +237,10 @@
    "added": "2026-12-11T00:30:48+00:00",
    "full": "A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination with a single command: uvx --with datasette-llama-server-mac \\ --with datasette-apps --with datasette-agent \\ datasette --root --internal internal.db Running that command on a Mac should bring up a Datasette server that runs the bundled llama-server binary and provides a UI for installing and running local models. This is a beat by Simon Willison, posted on 9th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/ggml-org/llama.cpp",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "24dfa296ca639314",
@@ -256,7 +258,10 @@
    "added": "2026-12-11T00:30:48+00:00",
    "full": "The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API endpoints for loading new models and checking on the server status... which enabled this new Datasette plugin. Install datasette-llama-server and Datasette gains a new page for managing a llama-server subprocess, including selecting which models are loading and even installing new ones from Hugging Face: There's a full demo of the plugin in the latest Datasette Advent calendar video . This is a beat by Simon Willison, posted on 9th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/ggml-org/llama.cpp",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "b72d6aa86d52b5b1",
@@ -274,7 +279,10 @@
    "added": "2026-12-11T07:15:27+00:00",
    "full": "Put Framer’s Agent to work with AI workflows",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "b276a875d4d0c0e5",
@@ -310,7 +318,10 @@
    "added": "2026-12-11T12:00:55+00:00",
    "full": "Best for most WordPress sites Self-hosted analytics with one-click setup, a free Search Console connection and goal tracking. Best for lightweight setups Minimal, fast analytics that shows pageviews, referrers and top content, and imports history from seven other tools. Best for seeing human vs AI traffic Cookieless analytics that separates human, bot and AI traffic and imports your Google Analytics history. Google Analytics gives you more data than most site owners will ever use, and it asks for a lot in return: a cookie banner, a privacy policy explaining where your visitors’ data goes, and Google knowing more about your audience than you do. Plenty of WordPress site owners have decided that trade isn’t worth it anymore. They don’t need audience segments or attribution modeling. They want to know how many people visited, what they read, where they came from, and whether last week beat the week before. Privacy-friendly analytics plugins fill that gap. They keep the data in your own database, and set up the right way, they don’t need a consent banner for basic stats. “Privacy-friendly” now covers a dozen or more plugins, though, and they differ more than their listings suggest. Some are cookieless out of the box, while others set a cookie until you change a setting. Some can bring your old data with you, and most can’t. Below are the six worth your attention in 2026, what each does best, and how to choose between them. Before the list, it’s worth agreeing on what you’re shopping for, because the label gets stretched. Self-hosted. Your visitor data lives in your WordPress database and goes nowhere else. A plugin that sends pageviews to an outside service might still be a fine product, but it isn’t the same thing. Cookieless. No cookie means no cookie banner for basic analytics, which is the benefit most people are after. Check the default, though: several popular plugins set a cookie until you switch to cookieless mode in their settings. No personal data kept. Most of these plugins count visitors by hashing an IP address with a salt that changes daily, so nobody can be followed from one day to the next. That’s what makes consent-free tracking legitimate rather than a loophole. The tradeoff: if a plugin can’t link a visitor across days, it can’t tell you how many unique people visited this month. Any cookieless tool that shows that number over a long range is adding up daily counts. For the legal side, our guide to surviving GDPR as a WordPress user is a good place to start, and if you do end up needing a consent banner, our Complianz review covers the best-known option. All six have a free version. Prices, defaults and features come from each plugin’s WordPress.org listing and pricing page. The picks below run from the lightest, simplest setups to the heaviest. Burst Statistics was founded by the people behind Really Simple SSL and is now part of TeamUpdraft, the UpdraftPlus company. It’s the most pleasant of these to look at. Setup takes one click, and the free version includes one goal and a Search Console connection, which is generous at this price. Burst sets a cookie by default because its team considers it more accurate. Its FAQ says so ",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "716e5c513e038ca6",
@@ -376,7 +387,10 @@
    "added": "2026-12-11T16:30:47+00:00",
    "full": "About The Author Soumyo Chaki is the Head of Service Delivery & Growth at Webskitters Technology Solutions, where he works at the intersection of UI/UX, web design, brand … More about Soumyo ↬ Weekly tips on front-end & UX . Trusted by 182,000+ folks. How To Measure UX and Design Impact, 8h video + UX training Celebrating 10 million developers Meet AI 2027 Conference, December 1, 2026. Design Patterns For AI Interfaces, 30 lessons + UX training How To Measure UX and Design Impact, 8h video + UX training UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore how these styles shape modern interfaces, where they work best, and how to combine their strengths to create engaging, accessible, and user-friendly digital experiences. Remember when digital interfaces used to look like the real world? Buttons looked like physical buttons, calendars resembled leather-bound planners, and icons had textures that made them feel almost tangible. Then came Flat Design, which stripped away much of that visual decoration in favor of simplicity and clarity. But design has a habit of coming full circle. Apple’s introduction of Liquid Glass in June 2025 brought translucent surfaces, dynamic reflections, fluid motion, and layered visual effects back into the spotlight. Released with iOS 26 on September 15, 2025, the design language extended across Apple’s major software platforms, including iPadOS, macOS, watchOS, and tvOS. More than a year later, Liquid Glass continues to evolve. Apple has refined its appearance in response to user feedback, introducing additional controls that let people adjust the level of transparency and visual density. Now, this is more than another visual makeover. It raises an important question for designers: To understand this shift, we need to look beyond Apple’s latest design decisions. The evolution of user interfaces has never been a straight line. Skeuomorphism, flat design, neumorphism, and glassmorphism have each influenced how people interact with digital products. Each brought something valuable to the table, along with its own usability challenges. And here’s the interesting part: none of these design styles has become completely irrelevant. The real lesson is that design trends may change, but effective interaction remains essential . A beautiful interface means little if users cannot understand it, navigate it, or complete their intended actions. So, is flat design dead? Is glassmorphism the future? And should designers embrace the latest visual trends or stick to what works? Let’s explore how we got here, what these design movements teach us, and why combining the right elements of different styles might be the secret to creating better interactive experiences. Below you’ll find quick jumps to particular styles that you might need. Or skip the table of contents . A comprehensive understanding of the history of UI design can help us understand the UI design needs and practices today. The evolution of UI design can be traced back to three major periods: Our earliest ancestors used drawings to r",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "ab338dccaee20eb2",
