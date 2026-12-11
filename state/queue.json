@@ -406,6 +406,36 @@
    "age_hours": 0.2,
    "published": "2026-12-11T17:47:29+00:00",
    "added": "2026-12-11T18:00:54+00:00"
+  },
+  {
+   "id": "5500ca9b28f65598",
+   "title": "Midjourney is back with a major V9 update to its AI image generator",
+   "link": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator",
+   "site": "",
+   "desc": "Midjourney is moving all users to V9, an image model that handles longer prompts, generates typography and diagrams, and offers a Thinking mode for complex tasks. The update also includes a new 4K upscaler and an editing model that keeps faces consistent. A redesigned web interface with live previews launches alongside V9. The article Midjourney is back with a major V9 update to its AI image generator appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.5,
+   "published": "2026-12-11T19:43:33+00:00",
+   "added": "2026-12-11T20:15:37+00:00"
+  },
+  {
+   "id": "891a234f842e927b",
+   "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+   "link": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029",
+   "site": "",
+   "desc": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. Without targeted measures to slow things down, they found, AI models could far surpass human experts as early as the end of 2028. Even freezing computing power would do little to stop AI development once it starts feeding on itself. The article Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029 appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.8,
+   "published": "2026-12-11T19:28:21+00:00",
+   "added": "2026-12-11T20:15:37+00:00"
   }
  ]
 }
