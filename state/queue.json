@@ -187,27 +187,6 @@
    "added": "2026-12-10T00:30:43+00:00"
   },
   {
-   "id": "d4c3ec0d365e41cf",
-   "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
-   "link": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities",
-   "site": "",
-   "desc": "OpenAI trained an internal AI model to optimize engineering designs autonomously in simulations of fluid mechanics, structural mechanics, and robotics. With more time to reason, its average score on previously unseen tasks doubled from 0.26 to 0.52. OpenAI sees the approach as a way to unlock \"exciting frontier capabilities for our next generation of models.\" The article OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\" appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.2,
-   "published": "2026-12-09T18:51:07+00:00",
-   "added": "2026-12-09T19:01:02+00:00",
-   "full": "OpenAI trained an internal AI model to use simulations to improve designs across several engineering disciplines. The training included tasks in fluid mechanics, structural mechanics, and robotics. OpenAI says it then tested the model on tasks it hadn’t seen during training. These included reducing drag on a car, designing a bicycle frame that could withstand different loads, and building a robotic hand that could manipulate objects. Simulation software scored each design on how well it met the task’s requirements. With more time to reason, the internal model’s average score rose from 0.26 to 0.52. Astra's scores stayed between 0.21 and 0.25 on the same tasks. \"We see this as unlocking exciting frontier capabilities for our next generation of models,\" OpenAI writes. The company doesn't say whether Astra trained on comparable tasks. The internal model clearly benefited more from additional computing time, but how much of that advantage came from its specialized training remains unclear. Already a subscriber? Sign in",
-   "use_link": "https://openai.com/index/mazda-openai-automotive-design-astra/",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "9a633cb62f88c438",
    "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
    "link": "https://simonwillison.net/2026/Dec/9/dbshare-town",
