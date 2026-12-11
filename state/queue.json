@@ -54,7 +54,7 @@
    "added": "2026-12-10T14:30:45+00:00",
    "channel_skip": true,
    "skip_why": "فهرست پیوند",
-   "skip_until": "2026-12-11T20:45:45+00:00"
+   "skip_until": "2026-12-12T09:00:59+00:00"
   },
   {
    "id": "ab069fba28d1771a",
@@ -300,7 +300,7 @@
    "added": "2026-12-11T08:00:55+00:00",
    "channel_skip": true,
    "skip_why": "خارج از مخاطب",
-   "skip_until": "2026-12-11T20:45:45+00:00"
+   "skip_until": "2026-12-12T09:00:59+00:00"
   },
   {
    "id": "2d54a50132f2ad83",
@@ -420,7 +420,10 @@
    "kind": "news",
    "age_hours": 0.5,
    "published": "2026-12-11T19:43:33+00:00",
-   "added": "2026-12-11T20:15:37+00:00"
+   "added": "2026-12-11T20:15:37+00:00",
+   "full": "Yes, Midjourney is still around. The company is moving everyone to its new V9 image model and revamping its website. Midjourney says V9 handles much longer, more complex prompts and renders finer details. It can now generate typography, entire paragraphs of text, and simple diagrams. For more demanding tasks, there's a new Thinking mode. A new editing model keeps faces and characters more consistent across scenes. A 4K upscaler replaces the 2K version, producing more detail while staying closer to the low-resolution original. V9 carries over many V8.2 features, including image prompts, Remix, and native --hd support. The new --tile x and --tile y parameters create patterns that repeat in only one direction. The --tile parameter still repeats them in both. Midjourney says existing personalizations, moodboards, and sref codes should remain fully compatible. The company plans more updates in the new year. Ad Midjourney is also rolling out a redesigned web interface with a live preview that shows images as you type in the prompt bar. You can now create and organize images in the same view, and the new folders can be shared and used in collaborative workspaces. You can switch back to V8.2 or the old web interface at any time. Already a subscriber? Sign in",
+   "use_link": "",
+   "held": true
   },
   {
    "id": "891a234f842e927b",

@@ -133,22 +133,6 @@
    "types": []
   },
   {
-   "t": "2026-12-07T17:45:31+00:00",
-   "id": "1a9524341539a64d",
-   "title": "Let’s Create random() CSS Shapes",
-   "kind": "news",
-   "link": "https://css-tricks.com/random-css-shapes",
-   "ents": [
-    "create",
-    "css",
-    "let",
-    "shapes"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-07T23:45:32+00:00",
    "id": "ebacc5aff535fb1f",
    "title": "A web app for running live transcription through Cohere Transcribe 2",
@@ -687,6 +671,21 @@
     "flux",
     "forest",
     "labs"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-11T21:01:09+00:00",
+   "id": "5500ca9b28f65598",
+   "title": "Midjourney is back with a major V9 update to its AI image generator",
+   "kind": "news",
+   "link": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator",
+   "ents": [
+    "ai",
+    "midjourney",
+    "v9"
    ],
    "vers": [],
    "cves": [],
