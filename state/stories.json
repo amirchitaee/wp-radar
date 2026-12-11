@@ -688,6 +688,22 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-11T08:15:52+00:00",
+   "id": "485c24755f0d0f4a",
+   "title": "Website Inspiration: Kyrylo Orlov",
+   "kind": "showcase",
+   "link": "https://onepagelove.com/kyrylo-orlov",
+   "ents": [
+    "inspiration",
+    "kyrylo",
+    "orlov",
+    "website"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }

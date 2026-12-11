@@ -1,3 +1,18 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "485c24755f0d0f4a",
+   "at": "2026-12-11T08:15:52+00:00",
+   "kind": "showcase",
+   "label": "نمایشگاه",
+   "text": "<b>🖼 نمایشگاه: ⁦Kyrylo Orlov⁩ — پورتفولیوی شخصی با طراحی سه‌بعدی و حس کشوهای کشو</b>\n\nسایت شخصی ⁦Kyrylo Orlov⁩، طراح و توسعه‌دهنده ساکن نیویورک، با طراحی اختصاصی و قبل از هوش مصنوعی ساخته شده. جابه‌جایی بین پروژه‌ها سریع است و انگار کشوهای یک میز را باز و بسته می‌کنی.\n\n<blockquote expandable>طراحی مینیمال با رنگ‌های سیاه و سفید و تایپوگرافی برجسته.\nساخته شده با ⁦Next.js⁩ و ⁦Three.js⁩ که المان‌های سه‌بعدی را ممکن کرده.\nبرای دیدن ایده‌های چیدمان و حرکت در سایت‌های شخصی ارزش دیدن دارد.</blockquote>\n\nدیدن سایت از این آدرس:\n<a href=\"https://www.kyryloorlov.com\">https://www.kyryloorlov.com</a>\n\nاطلاعات بیشتر دربارهٔ این موضوع را از <a href=\"https://onepagelove.com/kyrylo-orlov\">منبع</a> بخوانید.\n\n<i>۱۹ آذر ۱۴۰۵ · ۱۳:۵۰</i>\n\n#نمایشگاه #طراحی_سایت",
+   "score": 47.9,
+   "title": "پورتفولیوی شخصی با طراحی سه‌بعدی و حس کشوهای کشو",
+   "summary": "سایت شخصی Kyrylo Orlov، طراح و توسعه‌دهنده ساکن نیویورک، با طراحی اختصاصی و قبل از هوش مصنوعی ساخته شده. جابه‌جایی بین پروژه‌ها سریع است و انگار کشوهای یک میز را باز و بسته می‌کنی.",
+   "link": "https://onepagelove.com/kyrylo-orlov",
+   "source": "وان‌پیج‌لاو",
+   "group": "",
+   "photo": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=628,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/kyryloorlov-portfolio-preview.png"
+  }
+ ]
 }
