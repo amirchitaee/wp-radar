@@ -208,27 +208,6 @@
    "skip_permanent": true
   },
   {
-   "id": "7cc4dbe59d7505c6",
-   "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
-   "link": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates",
-   "site": "",
-   "desc": "Google is rolling out its Gemini agent to businesses worldwide, allowing it to use Anthropic's Claude and OpenAI models alongside its own. New \"Minis\" are designed to act as AI teammates with their own company email addresses. The article Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.5,
-   "published": "2026-12-09T17:59:47+00:00",
-   "added": "2026-12-09T18:30:49+00:00",
-   "full": "Google began rolling out its Gemini agent to businesses worldwide on Wednesday. The agent supports Anthropic models, with OpenAI models to follow. Google is also introducing specialized AI assistants called \"Minis.\" Existing Workspace customers will get access in the coming weeks. The cloud agent integrates with Google Workspace and can connect to Microsoft 365, Salesforce, and Slack. Gemini powers the agent itself. Google says the agent is designed to select a model for each task automatically. At launch, it can choose from smaller Gemini models or, if an administrator enables Claude, models from Anthropic. Google plans to offer OpenAI models on a trial basis starting December 14. Minis are supposed to handle support work such as preparing client briefings and logging expenses. Google is rolling out preview access to personal and team Minis over 10 days starting today. Team Minis get their own company email addresses and, according to Google, can join group chats, track projects, and suggest edits to drafts. Customers can pay for what they use or choose a subscription with a usage allowance and a cap. Already a subscriber? Sign in",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "9a633cb62f88c438",
    "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
    "link": "https://simonwillison.net/2026/Dec/9/dbshare-town",
@@ -419,6 +398,21 @@
    "full": "About The Author Soumyo Chaki is the Head of Service Delivery & Growth at Webskitters Technology Solutions, where he works at the intersection of UI/UX, web design, brand … More about Soumyo ↬ Weekly tips on front-end & UX . Trusted by 182,000+ folks. How To Measure UX and Design Impact, 8h video + UX training Celebrating 10 million developers Meet AI 2027 Conference, December 1, 2026. Design Patterns For AI Interfaces, 30 lessons + UX training How To Measure UX and Design Impact, 8h video + UX training UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore how these styles shape modern interfaces, where they work best, and how to combine their strengths to create engaging, accessible, and user-friendly digital experiences. Remember when digital interfaces used to look like the real world? Buttons looked like physical buttons, calendars resembled leather-bound planners, and icons had textures that made them feel almost tangible. Then came Flat Design, which stripped away much of that visual decoration in favor of simplicity and clarity. But design has a habit of coming full circle. Apple’s introduction of Liquid Glass in June 2025 brought translucent surfaces, dynamic reflections, fluid motion, and layered visual effects back into the spotlight. Released with iOS 26 on September 15, 2025, the design language extended across Apple’s major software platforms, including iPadOS, macOS, watchOS, and tvOS. More than a year later, Liquid Glass continues to evolve. Apple has refined its appearance in response to user feedback, introducing additional controls that let people adjust the level of transparency and visual density. Now, this is more than another visual makeover. It raises an important question for designers: To understand this shift, we need to look beyond Apple’s latest design decisions. The evolution of user interfaces has never been a straight line. Skeuomorphism, flat design, neumorphism, and glassmorphism have each influenced how people interact with digital products. Each brought something valuable to the table, along with its own usability challenges. And here’s the interesting part: none of these design styles has become completely irrelevant. The real lesson is that design trends may change, but effective interaction remains essential . A beautiful interface means little if users cannot understand it, navigate it, or complete their intended actions. So, is flat design dead? Is glassmorphism the future? And should designers embrace the latest visual trends or stick to what works? Let’s explore how we got here, what these design movements teach us, and why combining the right elements of different styles might be the secret to creating better interactive experiences. Below you’ll find quick jumps to particular styles that you might need. Or skip the table of contents . A comprehensive understanding of the history of UI design can help us understand the UI design needs and practices today. The evolution of UI design can be traced back to three major periods: Our earliest ancestors used drawings to r",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "ab338dccaee20eb2",
+   "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+   "link": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code",
+   "site": "",
+   "desc": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. Instead of relying on internal numerical representations, it uses SVG and a custom audio format called CodeAudio. Every element remains editable. The team has yet to share benchmarks or details about the model itself. The article Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.2,
+   "published": "2026-12-11T17:47:29+00:00",
+   "added": "2026-12-11T18:00:54+00:00"
   }
  ]
 }
