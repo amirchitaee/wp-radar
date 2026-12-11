@@ -412,26 +412,7 @@
    "added": "2026-12-10T00:00:50+00:00",
    "channel_skip": true,
    "skip_why": "بی‌ربط به ابزار سایت",
-   "skip_until": "2026-12-10T12:00:51+00:00"
-  },
-  {
-   "id": "2d74c5b20ea51c3f",
-   "title": "This Village in Japan Is Bringing WordPress to a Classroom of Over-50s",
-   "link": "https://wordpress.com/blog/2026/12/09/digital-literacy-japan",
-   "site": "",
-   "desc": "A village of fewer than 600 people is making room for a second act. Kaito Hanamori shares how its digital-literacy partnership with Automattic began.",
-   "source": "وردپرس دات کام",
-   "lang": "en",
-   "tier": 2,
-   "group": "",
-   "kind": "news",
-   "age_hours": 1.0,
-   "published": "2026-12-09T00:28:41+00:00",
-   "added": "2026-12-09T01:30:37+00:00",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
+   "skip_until": "2026-12-11T12:30:49+00:00"
   },
   {
    "id": "91a47f99934d7218",
@@ -480,6 +461,54 @@
    "age_hours": 4.7,
    "published": "2026-12-10T19:35:48+00:00",
    "added": "2026-12-11T00:15:37+00:00"
+  },
+  {
+   "id": "88bb3f2e19670705",
+   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+   "link": "https://simonwillison.net/2026/Dec/9/running-local-llms",
+   "site": "",
+   "desc": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps . Since these are local models, all of this can run entirely offline once the models themselves have been",
+   "source": "سایمون ویلیسون",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 24.6,
+   "published": "2026-12-09T23:56:27+00:00",
+   "added": "2026-12-11T00:30:48+00:00",
+   "full": "9th December 2026 - Link Blog Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) . datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps . Since these are local models, all of this can run entirely offline once the models themselves have been installed. Here's the command I ran on my Mac to start Datasette with the necessary plugins (and the bundled copy of llama-server ): uvx --with datasette-apps \\ --with datasette-llama-server-mac \\ --with datasette-agent \\ datasette content.db --root --internal internal.db You can grab the content.db database I used with: wget https://datasette.io/content.db This is a link post by Simon Willison, posted on 9th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+   "use_link": "https://huggingface.co/Qwen/Qwen3.5-4B",
+   "reject_hits": 1
+  },
+  {
+   "id": "eb05ed311a74e114",
+   "title": "datasette-llama-server-mac 1.1.1a0",
+   "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac",
+   "site": "",
+   "desc": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination with a single command: uvx --with datasette-llama-server-mac \\ --with datasette-apps --with datasette-agent \\ datasette --root --internal internal.db Running that command on a Mac should bring up a Datasette server that runs the bundled llama-server binary and provides a UI for installing and running l",
+   "source": "سایمون ویلیسون",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 25.5,
+   "published": "2026-12-09T22:58:54+00:00",
+   "added": "2026-12-11T00:30:48+00:00"
+  },
+  {
+   "id": "24dfa296ca639314",
+   "title": "datasette-llama-server 0.1a0",
+   "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server",
+   "site": "",
+   "desc": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API endpoints for loading new models and checking on the server status... which enabled this new Datasette plugin. Install datasette-llama-server and Datasette gains a new page for managing a llama-server subprocess, including selecting which models are loading and even installing new ones from Hugging Face: Th",
+   "source": "سایمون ویلیسون",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 25.7,
+   "published": "2026-12-09T22:49:53+00:00",
+   "added": "2026-12-11T00:30:48+00:00"
   }
  ]
 }
