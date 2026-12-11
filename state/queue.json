@@ -487,6 +487,21 @@
    "full": "Put Framer’s Agent to work with AI workflows",
    "use_link": "",
    "reject_hits": 1
+  },
+  {
+   "id": "b276a875d4d0c0e5",
+   "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+   "link": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy",
+   "site": "",
+   "desc": "Getty Images has lost its UK copyright appeal against Stability AI. The appeals court ruled unanimously that the model weights contain no copies of the training material—and without a copy, there’s no infringing copy. Still, the ruling is far from the last word on AI and copyright. The article UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 13.0,
+   "published": "2026-12-10T19:01:31+00:00",
+   "added": "2026-12-11T08:00:55+00:00"
   }
  ]
 }
