@@ -289,27 +289,6 @@
    "skip_until": "2026-12-11T20:45:45+00:00"
   },
   {
-   "id": "32e2a65cb58d6c89",
-   "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
-   "link": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release",
-   "site": "",
-   "desc": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. Pre-order the print edition or get the eBook right away.",
-   "source": "اسمشینگ",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 2.8,
-   "published": "2026-12-09T11:00:00+00:00",
-   "added": "2026-12-09T13:45:29+00:00",
-   "full": "About The Author Cosima has been an editor at SmashingMag since 2013. Whenever she’s not writing articles for the weekly Smashing Newsletter , she’s probably working on a … More about Cosima ↬ Weekly tips on front-end & UX . Trusted by 182,000+ folks. When we talk about design systems, we often focus on the rather technical side of things: How do we name our tokens? How do we structure our Figma libraries? How do we design a component API? The human side of design systems, the processes and culture that shape and mature the system are often not part of the discussion. For our brand-new book, “ Maturing Design Systems ”, we’ve teamed up with Ben Callahan to change that. Maturing Design Systems is your practical guide to funding, leading, or working on a design system . Instead of treating systems as a purely technical investment, it focuses on the people, culture, and hidden forces that determine whether a system delivers real value . Through clear mental models and a maturity framework, the book helps teams of all sizes understand where they are, where they’re headed, and how to build a sustainable, human-centered program that lasts. Jump to table of contents ↓ High-quality hardcover. Free worldwide shipping starting March 2027. 100 days money-back-guarantee. DRM-free, of course. ePUB, Kindle, PDF. Included with your Smashing Membership. Download PDF , ePUB , Kindle . Thanks for being smashing! ❤️ Design systems don’t succeed on components alone. Maturing Design Systems reframes systems work as an organizational practice , grounded in culture, sustainability, and change management. Drawing on years of research, coaching, and consulting, the book introduces a maturity model that reveals common origin stories, the four stages of maturity, and the patterns that help teams evolve from first release to enduring impact . You will explore the anatomy of a design system, learn how culture shapes outcomes, and get practical guidance for the challenges at each stage — from building v1 and growing healthy adoption to navigating “the teenage years” and ultimately running a stable, influential system. Written by Ben Callahan. 309 pages. Print shipping in March 2027 . eBook now available for download. Read an excerpt from the book . Maturing Design Systems is for anyone… The book will give you the mental models to make sense of the chaos . From the anatomy of a design system to the culture of your organization, each section unpacks the less-considered aspects of systems work that truly make or break your approach. High-quality hardcover. Free worldwide shipping starting March 2027. 100 days money-back-guarantee. DRM-free, of course. ePUB, Kindle, PDF. Included with your Smashing Membership. Download PDF , ePUB , Kindle . Thanks for being smashing! ❤️ Ben Callahan is an author, design system researcher, coach, and speaker. He founded Redwoods , a design system community, and The Question , a weekly forum for collaborative learning. As a founding partner at Sparkbox , he helps organizations embed human-centered culture into their design systems. His work bridges people and systems, emphasizing sustainable growth, team alignment, and meaningful impact in tech",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "9a633cb62f88c438",
    "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
    "link": "https://simonwillison.net/2026/Dec/9/dbshare-town",
@@ -326,24 +305,6 @@
    "channel_skip": true,
    "skip_why": "بی‌ربط به ابزار سایت",
    "skip_until": "2026-12-11T12:30:49+00:00"
-  },
-  {
-   "id": "244848c45d07c313",
-   "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
-   "link": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique",
-   "site": "",
-   "desc": "Black Forest Labs has released Flung 8B, its first language model. Instead of writing one word at a time, it shapes text from noise the way an image generator does. The Freiburg company's model produces up to 6.5 tokens per pass with less quality loss than comparable diffusion models. The long-term goal: a single model that handles both text and images. The article Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 4.7,
-   "published": "2026-12-10T19:35:48+00:00",
-   "added": "2026-12-11T00:15:37+00:00",
-   "full": "Easy Perspectives Terms Own question Key Points Black Forest Labs has released Flung 8B, its first language model. Like an image generator, it builds text step by step from noisy sequences of numbers. It works on multiple positions in a text block at once, generating up to 6.5 tokens per pass while keeping output quality steady at high speeds. Post-training cut wrong answers on a knowledge test from 97 percent to 34 percent. The model is available to researchers on Hugging Face. Black Forest Labs has built its first language model the same way it builds images—from noise. Flung 8B generates up to 6.5 tokens per pass and loses less quality at high speeds than comparable diffusion models. Black Forest Labs has released Flung 8B, its first language model—a name combining “Flux” and “Language.” Flung is a diffusion language model, applying the principle behind modern image generators to text. An image model like Flux starts with pure noise and removes it step by step until an image emerges. A diffusion language model does the same with an entire passage of text. Most language models write autoregressively, from left to right, taking a full pass for each token. A diffusion model works on many positions at once, generating several tokens per pass while still revising earlier ones. Flung writes in 128-token blocks, using the prompt and existing text to generate each new block. Text diffusion is still young. Early research dates to 2022, but the approach didn’t draw wide attention until 2025. Early that year, startup Inception introduced Mercury , a family of diffusion language models initially focused on coding. Google DeepMind followed in May 2025 with Gemini Diffusion . Smaller diffusion models can now rival conventional models of similar size. On coding tests, Mercury Coder performed roughly on par with Gemini 2.0 Flash-Lite and GPT-4o-mini. Diffusion models still can’t match large autoregressive models, but they are faster. That speed could pay off in coding, where frameworks and standard structures often make long stretches similar enough to generate in parallel. Most diffusion language models learn by filling in blanks, masking words during training and learning to restore them. Flung instead represents each word as a sequence of numbers and adds noise to it, much as Flux adds noise to an image’s pixels. Black Forest Labs trained Flung from scratch on roughly a trillion tokens from open datasets, whereas many comparable models start from a pretrained conventional language model. The only component Flung borrows is Qwen3 ’s tokenizer. During training, Flung adds varying amounts of noise to a passage’s number sequences, then tries to recover the original words. With little noise, the word comes through almost unchanged. With heavy noise, the model has to rely on context to figure out what belongs there—and that’s when it learns language. According to the paper , image-generation settings didn’t work for text at first. The word vectors grew during training until noise barely obscured them. Even at 90 percent noise, the model could identify 71 percent of words directly, needing little context. Black Forest Labs instead fixes vector magnitude at a ",
-   "use_link": "https://huggingface.co/black-forest-labs/flung-8b",
-   "held": true
   },
   {
    "id": "88bb3f2e19670705",
