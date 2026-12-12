@@ -279,6 +279,21 @@
    "age_hours": 0.2,
    "published": "2026-12-12T17:18:55+00:00",
    "added": "2026-12-12T17:30:47+00:00"
+  },
+  {
+   "id": "098fb6f7736bce2d",
+   "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+   "link": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts",
+   "site": "",
+   "desc": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tasks. The article OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.3,
+   "published": "2026-12-12T18:41:18+00:00",
+   "added": "2026-12-12T19:00:51+00:00"
   }
  ]
 }
