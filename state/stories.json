@@ -161,23 +161,6 @@
    "types": []
   },
   {
-   "t": "2026-12-08T13:01:15+00:00",
-   "id": "5b90c733aa9fd98c",
-   "title": "UpdraftPlus 1.26.17",
-   "kind": "news",
-   "link": "https://wordpress.org/plugins/updraftplus/",
-   "ents": [
-    "updraftplus"
-   ],
-   "vers": [
-    "1.26.17"
-   ],
-   "cves": [],
-   "types": [
-    "xss"
-   ]
-  },
-  {
    "t": "2026-12-08T14:45:55+00:00",
    "id": "4eebde82069e58fd",
    "title": "Elementor 4.4.3",
@@ -685,6 +668,19 @@
    "vers": [
     "6.3"
    ],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-12T13:16:16+00:00",
+   "id": "23d460a4f02acbc1",
+   "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+   "kind": "news",
+   "link": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models",
+   "ents": [
+    "molmo"
+   ],
+   "vers": [],
    "cves": [],
    "types": []
   }
