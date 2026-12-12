@@ -328,6 +328,39 @@
    "channel_skip": true,
    "skip_why": "خارج از مخاطب",
    "skip_until": "2026-12-12T23:45:33+00:00"
+  },
+  {
+   "id": "f8f29f089046b119",
+   "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+   "link": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds",
+   "site": "",
+   "desc": "OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv. Researchers analyzed 1,950 supplier relationships and found that an outage or data tampering at a company like Scale AI could affect several competing developers at once. The supply network also splits along national lines into US and Chinese clusters. The article OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.2,
+   "published": "2026-12-12T12:20:45+00:00",
+   "added": "2026-12-12T12:30:53+00:00",
+   "full": "Leading AI developers such as OpenAI, Google, and Anthropic rely on the same small group of companies to supply and prepare their training data. Researchers documented the overlap in a study posted on arXiv . They drew on public reports, company disclosures, and technical documents to analyze 1,950 supplier relationships among 1,386 companies and found more overlap than expected. The researchers warned that an outage or data tampering at a shared supplier could affect several competing developers at once. Reusing models trained on faulty data could spread those errors further, they noted. Training on the same data may also help explain why AI models are becoming more alike . The study also found that the supply network splits along national lines, centered mainly on US and Chinese companies. Firms in mainland China rely more heavily on domestic workers and in-house suppliers or ones they partly own. US developers are more likely to use independent firms and workers abroad. Direct business between the two groups is rare: US companies primarily sell Chinese buyers access to models, while Chinese suppliers mainly provide data or data preparation services to US buyers. Already a subscriber? Sign in",
+   "use_link": "",
+   "reject_hits": 1
+  },
+  {
+   "id": "fca20814fc56037d",
+   "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+   "link": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money",
+   "site": "",
+   "desc": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a customer, Claude made the most sales, and Gemini misrepresented an account holder's identity. The article Real-world business test shows leading AI agents still cannot turn a profit appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.5,
+   "published": "2026-12-12T11:58:53+00:00",
+   "added": "2026-12-12T12:30:53+00:00"
   }
  ]
 }
