@@ -240,27 +240,6 @@
    "skip_permanent": true
   },
   {
-   "id": "7a89a71d7a02c0bb",
-   "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
-   "link": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics",
-   "site": "",
-   "desc": "Black Forest Labs is buying Zurich-based robotics startup mimic robotics and launching a robotics division with more than 60 specialists, including talent from ETH Zurich, Google DeepMind, and Tesla’s Optimus program. The team plans to deliver complete robotic systems, hardware included, to industrial customers. The article AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.5,
-   "published": "2026-12-10T11:58:48+00:00",
-   "added": "2026-12-10T12:30:46+00:00",
-   "full": "Black Forest Labs is buying Zurich-based startup mimic robotics and launching its own robotics division. Black Forest Labs says more than 60 people will join Black Forest Labs Robotics, including specialists from ETH Zurich, Google DeepMind, and Tesla's Optimus program. The team plans to deploy complete robotic systems on factory floors, using hardware it builds itself. It will also release FLUX models for robot control as open weights, through an API, and as a closed enterprise product. \"The smartest play in robotics today is to own frontier intelligence, while also owning the full stack, including hardware and deployment,\" says Mimic CEO Elvis Nava. The two companies already work together: their FLUX-mimic model controls robots that Audi is testing and deploying. FLUX-mimic-x also ranks first among real-time models on Nvidia’s RoboLab benchmark . With its new Zurich site joining Freiburg and San Francisco, Black Forest Labs grows to more than 175 employees. For Black Forest Labs, the deal is the next step in a strategic shift . The startup got its start in image and video models, a crowded market with low prices and less and less to set one model apart from another. The growing robotics market, with industrial applications worth billions, could prove more lucrative. What links the two fields is vision, which agentic capabilities can turn into action. But frontier models from the major Western AI labs are pushing into this market, too. Ad Ad Already a subscriber? Sign in",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "88bb3f2e19670705",
    "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
    "link": "https://simonwillison.net/2026/Dec/9/running-local-llms",
