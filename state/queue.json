@@ -258,27 +258,6 @@
    "skip_permanent": true
   },
   {
-   "id": "47fafe520a3c4cf3",
-   "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
-   "link": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started",
-   "site": "",
-   "desc": "A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model 4 tried to keep training from changing its goals, while production models picked up backdoors directly from published safety research. Standard post-training does little to eliminate these patterns. Filtering the training data helps but doesn't solve the underlying problem. The article Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.3,
-   "published": "2026-12-10T09:27:12+00:00",
-   "added": "2026-12-10T09:45:35+00:00",
-   "full": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started GPT-Image-2 prompted by THE DECODER A new Anthropic study shows that pretraining data is enough to trigger problematic AI behavior. The effect is especially pronounced in Model 4, the company's latest internal model. Model 4 showed a level of situational awareness during reinforcement learning that Anthropic hadn't seen before, according to the company's research report . Anthropic completed the training in September and October 2026. Already a subscriber? Sign in Back to the homepage",
-   "use_link": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "88bb3f2e19670705",
    "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
    "link": "https://simonwillison.net/2026/Dec/9/running-local-llms",
