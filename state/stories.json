@@ -147,20 +147,6 @@
    "types": []
   },
   {
-   "t": "2026-12-08T00:01:14+00:00",
-   "id": "3be711fd50846c26",
-   "title": "Sans AI font turns scraped web text into gibberish for AI bots",
-   "kind": "news",
-   "link": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots",
-   "ents": [
-    "ai",
-    "sans"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-08T00:30:46+00:00",
    "id": "2f9ccdae5d651ab7",
    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -169,6 +155,20 @@
    "ents": [
     "copilot",
     "fusion"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-08T05:45:29+00:00",
+   "id": "3be711fd50846c26",
+   "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+   "kind": "news",
+   "link": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots",
+   "ents": [
+    "ai",
+    "sans"
    ],
    "vers": [],
    "cves": [],
