@@ -161,23 +161,7 @@
    "types": []
   },
   {
-   "t": "2026-12-08T16:15:30+00:00",
-   "id": "3d7fef97badac700",
-   "title": "Rank Math 1.0.284",
-   "kind": "news",
-   "link": "https://wordpress.org/plugins/seo-by-rank-math/",
-   "ents": [
-    "math",
-    "rank"
-   ],
-   "vers": [
-    "1.0.284"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
-   "t": "2026-12-08T17:15:53+00:00",
+   "t": "2026-12-08T17:30:37+00:00",
    "id": "f4f00f19a42ae521",
    "title": "WordPress 7.2 “Vince”",
    "kind": "news",
