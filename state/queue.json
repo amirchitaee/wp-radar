@@ -180,24 +180,6 @@
    "skip_permanent": true
   },
   {
-   "id": "58997858bdd71402",
-   "title": "10 Best About Us Page Examples (and How to Create Your Own)",
-   "link": "https://www.wpbeginner.com/showcase/best-about-us-page-examples-and-how-to-create-your-own",
-   "site": "",
-   "desc": "A good About Us page tells visitors who you are, who you help, and why they should trust you. Many About pages skip that and talk about the business without saying much about the people behind it. Below, I’ll show you some real examples, explain…",
-   "source": "دبلیوپی بگینر",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.1,
-   "published": "2026-12-10T14:27:21+00:00",
-   "added": "2026-12-10T14:30:45+00:00",
-   "channel_skip": true,
-   "skip_why": "فهرست پیوند",
-   "skip_until": "2026-12-12T22:15:34+00:00"
-  },
-  {
    "id": "88bb3f2e19670705",
    "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
    "link": "https://simonwillison.net/2026/Dec/9/running-local-llms",
