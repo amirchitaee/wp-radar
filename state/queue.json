@@ -2,24 +2,6 @@
  "v": 1,
  "items": [
   {
-   "id": "5500ca9b28f65598",
-   "title": "Midjourney is back with a major V9 update to its AI image generator",
-   "link": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator",
-   "site": "",
-   "desc": "Midjourney is moving all users to V9, an image model that handles longer prompts, generates typography and diagrams, and offers a Thinking mode for complex tasks. The update also includes a new 4K upscaler and an editing model that keeps faces consistent. A redesigned web interface with live previews launches alongside V9. The article Midjourney is back with a major V9 update to its AI image generator appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.5,
-   "published": "2026-12-11T19:43:33+00:00",
-   "added": "2026-12-11T20:15:37+00:00",
-   "full": "Yes, Midjourney is still around. The company is moving everyone to its new V9 image model and revamping its website. Midjourney says V9 handles much longer, more complex prompts and renders finer details. It can now generate typography, entire paragraphs of text, and simple diagrams. For more demanding tasks, there's a new Thinking mode. A new editing model keeps faces and characters more consistent across scenes. A 4K upscaler replaces the 2K version, producing more detail while staying closer to the low-resolution original. V9 carries over many V8.2 features, including image prompts, Remix, and native --hd support. The new --tile x and --tile y parameters create patterns that repeat in only one direction. The --tile parameter still repeats them in both. Midjourney says existing personalizations, moodboards, and sref codes should remain fully compatible. The company plans more updates in the new year. Ad Midjourney is also rolling out a redesigned web interface with a live preview that shows images as you type in the prompt bar. You can now create and organize images in the same view, and the new folders can be shared and used in collaborative workspaces. You can switch back to V8.2 or the old web interface at any time. Already a subscriber? Sign in",
-   "use_link": "",
-   "held": true
-  },
-  {
    "id": "891a234f842e927b",
    "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
    "link": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029",
