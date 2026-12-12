@@ -703,6 +703,24 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-12T02:45:51+00:00",
+   "id": "342acb7055b166cc",
+   "title": "Keeping Your Site Safe as AI Speeds Up Cyberattacks",
+   "kind": "news",
+   "link": "https://wordpress.com/blog/2026/12/12/ai-website-security",
+   "ents": [
+    "ai",
+    "cyberattacks",
+    "keeping",
+    "safe",
+    "speeds",
+    "up"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
