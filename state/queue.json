@@ -2,24 +2,6 @@
  "v": 1,
  "items": [
   {
-   "id": "4ade9ed101f118e5",
-   "title": "What’s new for developers? (December 2026)",
-   "link": "https://developer.wordpress.org/news/2026/12/whats-new-for-developers-december-2026",
-   "site": "",
-   "desc": "WordPress 7.2 \"Vince\" is here. This month's roundup starts with the Source of Truth and Field Guide, then covers the changes most likely to affect your plugins and themes, from rebuilding bundled packages to Interactivity API removals and new REST, media, and Abilities API behavior.",
-   "source": "دولوپر وردپرس",
-   "lang": "en",
-   "tier": 1,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.7,
-   "published": "2026-12-11T21:50:03+00:00",
-   "added": "2026-12-11T22:30:39+00:00",
-   "full": "WordPress 7.2 shipped this week. As usual, it’s a big one for developers. A lot of this release touches things that developers build upon: the editor sidebar, the Media Library upload path, the Interactivity API, the REST API, and the Abilities API. Most of it is good news, but a few things could quietly break if you didn’t know about them. One bit of housekeeping on versions: WordPress 7.2 bundles Gutenberg 23.7 through 24.3. That means everything from Gutenberg 24.4 and 24.5, which shipped in the past month, is headed for 7.3 or later. As always, you can test the latest by running WordPress trunk along with the newest Gutenberg release, or by spinning up a Playground instance with no setup at all. WordPress 7.2 “Vince” landed on December 8, 2026 after six release candidates. It’s named for pianist and composer Vince Guaraldi, the man behind the A Charlie Brown Christmas soundtrack, which feels just right for a December release. More than 800 people from 71 countries contributed, and 204 of them were contributing to Core for the first time. For users, the big features are Ipsum (the new default theme), emoji reactions in Notes, random content URLs, refreshed admin icons, and text shadow and text gradients in Global Styles. For developers, the list is longer: Entity Fields and Entity Actions APIs, a bigger Abilities API, Interactivity and HTML API improvements, state-aware block styling APIs, responsive controls for custom blocks, and PHP 8.6 support. If you want to see everything in one place, start with the WordPress 7.2 Source of Truth . It walks through roughly 35 changes, and each one links to its pull requests, changesets, or developer notes. You can filter by audience, and I’d bookmark the Developer Goodies section. If you mostly work with blocks or AI integrations, jump straight to the Block API or Abilities API sections. When it’s time to test your own code, the WordPress 7.2 Field Guide is your checklist. It links every developer note for the release, covering 440+ tickets and 21 new hooks. The CSS module class name collision fix affects any plugin that bundles its own copy of an @wordpress/* package or compiles CSS modules with @wordpress/build . The cause: @wordpress/build generated class names from the file path and class name, not the CSS itself. So two bundled copies of a package at different versions could produce the same class names, and their styles bled into each other. Update to these versions, rebuild, and ship a release: If you load @wordpress/components through the wp-components script instead of bundling it, 7.2 already ships the fixed version. That’s the recommended approach anyway. WordPress 7.2 removes three behaviors that have been deprecated for a while. The Interactivity API changes for 7.2 cover all three. Unique IDs need three hyphens. The two-hyphen form is no longer valid: <!-- Before --> <div data-wp-watch--log=\"callbacks.log\"></div> <!-- After --> <div data-wp-watch---log=\"callbacks.log\"></div> For data-wp-watch , data-wp-init , and data-wp-run , a two-hyphen ID means the directive is skipped. For data-wp-on , data-wp-on-window , and data-wp-on-document , the suffix becomes part of the event name, so your ",
-   "use_link": "https://developer.wordpress.org/news/2026/10/whats-new-for-developers-october-2026/",
-   "held": true
-  },
-  {
    "id": "5500ca9b28f65598",
    "title": "Midjourney is back with a major V9 update to its AI image generator",
    "link": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator",
