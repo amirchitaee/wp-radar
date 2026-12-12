@@ -161,25 +161,6 @@
    "reject_hits": 2
   },
   {
-   "id": "6a0d0cf051f5cba9",
-   "title": "::highlight()",
-   "link": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight",
-   "site": "",
-   "desc": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page. ::highlight() originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
-   "source": "سی‌اس‌اس تریکس",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.1,
-   "published": "2026-12-10T15:11:28+00:00",
-   "added": "2026-12-10T15:15:45+00:00",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "88bb3f2e19670705",
    "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
    "link": "https://simonwillison.net/2026/Dec/9/running-local-llms",
