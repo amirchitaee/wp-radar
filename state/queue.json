@@ -381,7 +381,10 @@
    "kind": "tools",
    "age_hours": 49.3,
    "published": "2026-12-09T22:58:54+00:00",
-   "added": "2026-12-12T00:15:30+00:00"
+   "added": "2026-12-12T00:15:30+00:00",
+   "full": "A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination with a single command: uvx --with datasette-llama-server-mac \\ --with datasette-apps --with datasette-agent \\ datasette --root --internal internal.db Running that command on a Mac should bring up a Datasette server that runs the bundled llama-server binary and provides a UI for installing and running local models. This is a beat by Simon Willison, posted on 9th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+   "use_link": "https://github.com/ggml-org/llama.cpp",
+   "reject_hits": 1
   },
   {
    "id": "24dfa296ca639314",
