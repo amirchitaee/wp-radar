@@ -161,20 +161,6 @@
    "types": []
   },
   {
-   "t": "2026-12-08T05:45:29+00:00",
-   "id": "3be711fd50846c26",
-   "title": "Sans AI font turns scraped web text into gibberish for AI bots",
-   "kind": "news",
-   "link": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots",
-   "ents": [
-    "ai",
-    "sans"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-08T10:31:15+00:00",
    "id": "561558ab262bbbe8",
    "title": "Polylang 3.9.3",
@@ -719,6 +705,23 @@
     "up"
    ],
    "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-12T09:01:13+00:00",
+   "id": "034d249c0836a239",
+   "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+   "kind": "news",
+   "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode",
+   "ents": [
+    "astra",
+    "gpt-6.3",
+    "openai"
+   ],
+   "vers": [
+    "6.3"
+   ],
    "cves": [],
    "types": []
   }
