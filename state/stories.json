@@ -161,23 +161,6 @@
    "types": []
   },
   {
-   "t": "2026-12-08T10:31:15+00:00",
-   "id": "561558ab262bbbe8",
-   "title": "Polylang 3.9.3",
-   "kind": "news",
-   "link": "https://wordpress.org/plugins/polylang/",
-   "ents": [
-    "polylang"
-   ],
-   "vers": [
-    "3.9.3"
-   ],
-   "cves": [],
-   "types": [
-    "xss"
-   ]
-  },
-  {
    "t": "2026-12-08T11:30:49+00:00",
    "id": "56bb3f4fcae88a8b",
    "title": "How to Give Your AI-Built Website a Real Business Backend With Wix Headless",
