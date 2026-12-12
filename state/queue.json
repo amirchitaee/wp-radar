@@ -279,24 +279,6 @@
    "skip_permanent": true
   },
   {
-   "id": "034d249c0836a239",
-   "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
-   "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode",
-   "site": "",
-   "desc": "OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly without relying on transcripts, and a new persistent mode lets it work on its own for more than a day. According to Artificial Analysis, Astra has an edge on cost per task but still narrowly trails Anthropic's Claude Fable 5.2 overall. The article OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 3.3,
-   "published": "2026-12-11T20:45:53+00:00",
-   "added": "2026-12-12T00:01:11+00:00",
-   "full": "Easy Perspectives Terms Own question Key Points OpenAI has released GPT-6.3 Astra less than a month after its predecessor. Its biggest upgrade is how well it processes sound and images. A new persistent mode in Codex and the Responses API lets GPT-6.3 Astra work independently on complex tasks for hours, sometimes for more than a day. That extra time substantially improved its results in internal tests of math and kernel development for AI hardware. GPT-6.3 Astra ranks second in the Artificial Analysis Intelligence Index with 64 points, behind Claude Fable 5.2 at 65, but costs roughly a quarter as much per task. OpenAI's new model processes audio and video directly, can work independently for more than a day, and costs less per task. OpenAI has released GPT-6.3 Astra , the direct successor to GPT-6.2 Astra , which launched less than a month ago. The company says the model outperforms GPT-6.2 Astra on coding, visual design, and demanding professional tasks and can take projects from start to finish. In one demo, it built a freight-tracking website, animated an underwater scene, and turned that scene into a playable game. The update also targets speed and cost per task. OpenAI says GPT-6.3 Astra runs 25 percent faster than its predecessor in standard and fast API modes. ChatGPT Plus, Pro, and Business subscribers also get triple the usage allowance they had with GPT-6.2 Astra. The announcement doesn't say whether subscribers can actually use more tokens or whether the new allowance factors in Astra 6.3's greater efficiency. One of the biggest technical changes is how the model handles audio and video. OpenAI says its previous models relied on tools to transcribe speech or pull still frames from videos. GPT-6.3 Astra processes sound directly as tokens, much as it does text and images. That should let it catch shifts in a speaker's tone and background sounds that transcripts miss. OpenAI says the model can also spot subtle movements that don't show up in individual frames and match sounds to the action on screen. To keep analysis fast and cheap, GPT-6.3 Astra encodes multiple video frames together, using fewer tokens than processing each frame separately. When that isn't enough, it can revisit a few seconds of an hourlong video at a higher frame rate or listen to a brief exchange again. In one example, OpenAI shows an AI-generated tennis rally filmed from a single camera behind the server. Astra estimated the ball's 3D path from the players' movements and the audio, including racket hits, ball bounces, squeaking shoes, players' grunts, crowd noise, and commentary. It traced that path onto the original video and generated two new views: one showing how high the ball cleared the net and an overhead view showing where it bounced. OpenAI also says the model is better at creating and editing videos and animations, including making movement look more natural. Its product teams use the model from early concept messages through prototyping and narrated demos, while its marketing teams use it to turn storyboards into videos. OpenAI names several partners in the creative space, including Adobe, Magnific, Higgsfield, Fin, and LiveKit. For demanding projects,",
-   "use_link": "https://openai.com/index/updating-our-preparedness-framework/",
-   "held": true
-  },
-  {
    "id": "88bb3f2e19670705",
    "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
    "link": "https://simonwillison.net/2026/Dec/9/running-local-llms",
