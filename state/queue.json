@@ -125,24 +125,6 @@
    "skip_permanent": true
   },
   {
-   "id": "b276a875d4d0c0e5",
-   "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
-   "link": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy",
-   "site": "",
-   "desc": "Getty Images has lost its UK copyright appeal against Stability AI. The appeals court ruled unanimously that the model weights contain no copies of the training material—and without a copy, there’s no infringing copy. Still, the ruling is far from the last word on AI and copyright. The article UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 13.0,
-   "published": "2026-12-10T19:01:31+00:00",
-   "added": "2026-12-11T08:00:55+00:00",
-   "channel_skip": true,
-   "skip_why": "خارج از مخاطب",
-   "skip_until": "2026-12-12T22:15:34+00:00"
-  },
-  {
    "id": "88bb3f2e19670705",
    "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
    "link": "https://simonwillison.net/2026/Dec/9/running-local-llms",
