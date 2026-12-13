@@ -142,24 +142,6 @@
    "skip_permanent": true
   },
   {
-   "id": "b7e864da934bfd7d",
-   "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
-   "link": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load",
-   "site": "",
-   "desc": "OpenAI's first detailed consumption figures show a wide gap: a typical ChatGPT or Codex request uses 0.33 watt-hours of electricity, but the most demanding 10 percent push the average to 2.9 watt-hours. The figures exclude API traffic and pretraining, and OpenAI still hasn't published company-wide totals. The article OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.2,
-   "published": "2026-12-11T16:19:10+00:00",
-   "added": "2026-12-11T16:30:52+00:00",
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "945658d8b671c301",
    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
    "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
