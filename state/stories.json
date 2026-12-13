@@ -543,6 +543,21 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-13T15:30:57+00:00",
+   "id": "c2a75195b58c6bc3",
+   "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+   "kind": "news",
+   "link": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch",
+   "ents": [
+    "ai",
+    "nanolize",
+    "nvidia"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
