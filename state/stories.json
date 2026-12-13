@@ -196,22 +196,6 @@
    "types": []
   },
   {
-   "t": "2026-12-09T10:45:26+00:00",
-   "id": "3a7af17ff15d7e4e",
-   "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
-   "kind": "news",
-   "link": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model",
-   "ents": [
-    "banana",
-    "google",
-    "nano",
-    "photoshop"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-09T11:46:37+00:00",
    "id": "71564fd012686ac9",
    "title": "Smush 4.4.1",
