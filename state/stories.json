@@ -196,21 +196,6 @@
    "types": []
   },
   {
-   "t": "2026-12-09T09:30:46+00:00",
-   "id": "60129267c4731e5a",
-   "title": "Build a WooCommerce store with the Elementor MCP",
-   "kind": "news",
-   "link": "https://elementor.com/blog/woocommerce-builder-mcp-and-more",
-   "ents": [
-    "elementor",
-    "mcp",
-    "woocommerce"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-09T10:45:26+00:00",
    "id": "3a7af17ff15d7e4e",
    "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
