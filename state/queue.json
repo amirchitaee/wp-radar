@@ -82,7 +82,7 @@
    "added": "2026-12-12T11:45:32+00:00",
    "channel_skip": true,
    "skip_why": "خارج از مخاطب",
-   "skip_until": "2026-12-13T12:01:06+00:00"
+   "skip_until": "2026-12-14T00:30:50+00:00"
   },
   {
    "id": "f94172acd1ba216d",
@@ -181,24 +181,6 @@
    "skip_permanent": true
   },
   {
-   "id": "716e5c513e038ca6",
-   "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
-   "link": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold",
-   "site": "",
-   "desc": "Anthropic says observed progress from its internal Model 7 confirms that AI research has crossed the company’s warning threshold. With models already building production-ready improvements on their own and defenses still falling short against well-equipped attackers, Anthropic is delaying pretraining for its next flagship model. The article Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.5,
-   "published": "2026-12-11T12:29:30+00:00",
-   "added": "2026-12-11T13:00:58+00:00",
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "945658d8b671c301",
    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
    "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
@@ -269,7 +251,7 @@
    "added": "2026-12-13T11:45:45+00:00",
    "full": "Easy Perspectives Terms Own question OpenAI has published another batch of math results, including a proposed proof of the extended Riemann hypothesis. The paper, one of 12 new manuscripts OpenAI released yesterday, runs about 150 pages. But as math professor Abhishek Saha points out, it relies heavily on two other AI-generated papers, one more than 200 pages long and the other more than 100. \"By contrast, this OpenAI proof reads like a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics,\" Saha wrote on X. Unlike Levent Alpöge's proof with Claude , Saha says, OpenAI's approach goes beyond the recognizably human foundations of number theory. In his view, it appears to draw on an entirely new, alien mathematical theory that OpenAI's models developed while working on other papers about computational complexity. It's hard to tell how much Alpöge's work influenced the approach, he adds. As Saha put it, \"Yes, it is very, very weird.\" MIT mathematician Andrew Sutherland used Claude Code to independently check OpenAI's machine-readable Lean proofs. He reports that the proof of the extended Riemann hypothesis passed every test he ran. Several versions of the abc conjecture , including the classical form and a variant with explicit bounds, also passed every check. Only one other statement failed a comparison test because of a difference in a supporting lemma. Those tests check only the statements as written in Lean. Whether they match exactly what OpenAI claims in the manuscripts is a separate question, Sutherland notes in his verification log. OpenAI's release follows a flood of AI proof claims that mathematicians can barely keep up with. In early December, Anthropic mathematician Levent Alpöge claimed that he and a colleague, relying heavily on Claude, had solved a series of major problems in number theory , including an extended version of the Riemann hypothesis. Unlike OpenAI, Alpöge has yet to provide proofs to back up those claims. Instead, he released 41 uncompiled Lean files, each ending in sorry , a placeholder for a missing proof. Even after Alpöge's Riemann proof was formally verified in November, the Clay Mathematics Institute made clear that formal correctness alone wasn't enough: it called for a thorough human understanding of the proof and an unhurried review . Alpöge's unpolished code, published without a conventional manuscript, and OpenAI's earlier release of more than 700 hard-to-follow AI manuscripts had already drawn criticism from experts who said both disregarded scientific standards. A problem isn't considered solved, they argued, until people can follow the proof. With OpenAI's 12 new papers, mathematicians are falling further behind , still only beginning to make sense of the earlier results. Already a subscriber? Sign in",
    "use_link": "https://github.com/openai/math/blob/main/history.md#december-12-2026",
-   "reject_hits": 1
+   "reject_hits": 2
   }
  ]
 }

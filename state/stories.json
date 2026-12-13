@@ -210,21 +210,6 @@
    "types": []
   },
   {
-   "t": "2026-12-09T12:00:48+00:00",
-   "id": "71564fd012686ac9",
-   "title": "Smush 4.4.1",
-   "kind": "news",
-   "link": "https://wordpress.org/plugins/wp-smushit/",
-   "ents": [
-    "smush"
-   ],
-   "vers": [
-    "4.4.1"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-09T14:31:41+00:00",
    "id": "bf305cc907ebbcc3",
    "title": "WordPress now optimizes images upon upload. Image Optimizer does your entire library in one click.",
