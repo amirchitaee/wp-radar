@@ -106,24 +106,6 @@
    "skip_permanent": true
   },
   {
-   "id": "891a234f842e927b",
-   "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
-   "link": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029",
-   "site": "",
-   "desc": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. Without targeted measures to slow things down, they found, AI models could far surpass human experts as early as the end of 2028. Even freezing computing power would do little to stop AI development once it starts feeding on itself. The article Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029 appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.8,
-   "published": "2026-12-11T19:28:21+00:00",
-   "added": "2026-12-11T20:15:37+00:00",
-   "full": "Easy Perspectives Terms Own question Key Points A six-author study published on Anthropic's website explores 219 scenarios to see whether the world is approaching the point where AI can recursively improve itself. AI capabilities advance faster over the next two years in every simulation. In most, AI reaches a level potentially beyond the best human experts by late 2028 or early 2029. Anthropic distances itself from the findings before the first paragraph. The authors say the numbers are uncertain and their model could be wrong in many ways. In a study published on Anthropic's website, nearly every scenario points to a dramatic acceleration in AI capabilities by 2028 or 2029. But Anthropic distances itself from the findings before the first paragraph. All 219 scenarios point in the same direction: AI systems improve faster over the next two years than they did in 2026. In most, they reach a level the six authors describe as potentially beyond the best human experts by late 2028 or early 2029. Still, a disclaimer above the first paragraph says the views are the authors' alone and do \"not necessarily represent the views of Anthropic or The Anthropic Institute.\" The paper itself is full of methodological caveats. So, why would an AI company give such consequential scenarios so much attention when, by its own account, the uncertainty is enormous? After all, these developments could change the course of human history. Perhaps that's the reason: even if the odds of such a turning point are slim, it's worth raising the possibility as early as possible. Then again, the paper could help Anthropic make its case for slowing AI progress , a position that may also have financial motivations. It also casts the company as capable and responsible. All of that can be true at once: the warning can be sincere and still serve Anthropic's interests. The paper asks whether the world is approaching recursive self-improvement, the point at which AI models can develop more capable successors on their own. The authors measure progress using the Anthropic Epoch Capabilities Index (AECI), an in-house version of a performance index from the nonprofit research institute Epoch AI. The historical data tracks Anthropic's Claude models from 2024 through the end of 2026, starting with Opus 3 and extending to current internal systems. The authors say all 219 simulated paths fit that data. They fall into three groups: Across all 219 scenarios, most cross the 300-point threshold by the end of 2028. That's a gain of more than 110 points from today's level, twice the average pace of the past two years. None shows a lasting slowdown. The authors offer two comparisons to put that score in perspective. First, a model scoring 300 points would be at least as far ahead of today's leading models as they are ahead of GPT-2, the 2019 model that could barely string sentences together. Second, on software tasks, every five-point gain has roughly doubled the length of the task a model can complete with a 50 percent success rate. At 300 points, models would jump from tasks requiring about a week of human work today to ones requiring more than 100,000 years. The authors acknowledge that this fig",
-   "use_link": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
-   "reject_hits": 1
-  },
-  {
    "id": "945658d8b671c301",
    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
    "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
@@ -230,6 +212,24 @@
    "added": "2026-12-13T14:45:36+00:00",
    "full": "Easy Perspectives Terms Own question OpenAI's GPT-6.3 Astra can operate a ScanPro 3000 robotic microfilm scanner on its own. Historian Mark Humphries tested the model on microfilm reels that were difficult to scan. In about 20 minutes, he says, Astra learned to control the scanner directly through its software using Computer Use. It could wind the film forward and backward and adjust the focus, zoom, brightness, and contrast. The model wrote its own script to optimize how it controlled the scanner, then created a reusable \"skill\" so it could skip the learning process on future runs, Humphries writes . The system took about 3.7 seconds per page, making it considerably faster than a human. It scanned a typical reel in under two hours. Humphries says the results were error-free: every image was properly focused and adjusted, and Astra gave the files meaningful names and organized them into folders that reflected the contents of the reel. At the end of a reel, Astra followed exactly the right procedure: it asked Humphries to pull back the film carrier so the film could be rewound safely. The cost is low under OpenAI's subsidized subscription. According to Humphries' Codex logs, scanning one reel used about 5 million tokens, the equivalent of roughly 50 cents. At that rate, the $100 monthly plan could cover about 200 reels, or 200,000 images, per month. Between 2014 and 2017, Humphries had students at the Laurier Centre for the Study of Canada manually scan 10 million pages of Canadian pension records from World War I. He'd rather have students analyze the documents than do the repetitive work of scanning them. Humphries sees the test as a first step toward using AI agents for hands-on work in archives. That shift, he says, could make many digitization projects financially feasible for the first time. But he stresses that human historians will still play the most important role in interpreting the past. OpenAI rival Anthropic and the HHMI Janelia Research Campus recently unveiled a research preview of the Model Hardware Standard (MHS). The standard works across models and uses common drivers, natural-language device descriptions, and interfaces such as MCP to let AI agents control microscopes, liquid handlers, and robotic arms in parallel . MHS requires programmable device interfaces. Humphries, by contrast, used the \"universal interface\" of Computer Use to operate his scanner: he simply let the system control the computer. That approach is working increasingly well and applies to a much wider range of situations than conventional interfaces, which may need to be set up and configured first. But it also raises new privacy and cybersecurity concerns. Already a subscriber? Sign in",
    "use_link": ""
+  },
+  {
+   "id": "3e65dc8e5205f8ea",
+   "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+   "link": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds",
+   "site": "",
+   "desc": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they'll forget how to think for themselves, Anthropic survey finds appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.5,
+   "published": "2026-12-13T19:15:52+00:00",
+   "added": "2026-12-13T19:45:35+00:00",
+   "full": "Many AI users are already finding that they rely too heavily on the technology in their daily lives. In an Anthropic survey of 490,074 Claude users in 180 countries, 215,038 participants raised the issue of AI dependence without being asked about it directly. Of that group, 62 percent said they'd already seen signs of overreliance: 30 percent saw it only in themselves, 22 percent only in others, and 10 percent in both. The remaining 38 percent worry it could happen. According to Anthropic, what many respondents fear most is losing the ability to think for themselves. Some also worry about their relationships with other people. One respondent in Japan put it this way: \"I've stopped thinking. At first I'd take the extra step of thinking it through a bit myself and laying out the key points before handing it to the AI, but lately I don't even think that much, I just ask. It feels like a grade-schooler going, 'Let's ask Mom.'\" Others said they turn to AI without a second thought, even for simple everyday tasks or personal messages. What makes the finding troubling is that AI companies have financial incentives to deepen that dependence, particularly when it comes to economic reliance on AI. Anthropic has published many more findings from the survey . Ad Ad Already a subscriber? Sign in",
+   "use_link": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+   "reject_hits": 1
   }
  ]
 }
