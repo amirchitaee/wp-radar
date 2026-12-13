@@ -276,6 +276,46 @@
    "full": "11th December 2026 - Link Blog Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) . The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data. This is a link post by Simon Willison, posted on 11th December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/simonw/datasette-graphql",
    "reject_hits": 2
+  },
+  {
+   "id": "ff8140241b0c7f14",
+   "title": "WP Statistics 14.17.3",
+   "link": "https://wordpress.org/plugins/wp-statistics/",
+   "desc": "نسخهٔ 14.17.3 از WP Statistics منتشر شد. تغییرات این نسخه: Security: General security hardening. | Fix: The Consent Plugin Integration setting is no longer locked after Borlabs Cookie is removed ( #1300 ). | Fix: More texts are translatable, and translated weekly email tips no longer break ( #1295 , #1303 ). | Fix: The Traffic Overview widget no longer stays on loading when another plugin loads Chart.js ( #1305 ).",
+   "source": "آپدیت افزونه",
+   "lang": "en",
+   "tier": 1,
+   "group": "wp",
+   "kind": "news",
+   "age_hours": 0.0,
+   "published": "2026-12-13T07:30:52+00:00",
+   "added": "2026-12-13T07:30:52+00:00",
+   "plugin": {
+    "name": "WP Statistics",
+    "version": "14.17.3",
+    "prev": "14.17.2",
+    "installs": 500000,
+    "updated": "2026-12-13"
+   },
+   "plugin_update": {
+    "name": "WP Statistics",
+    "slug": "wp-statistics",
+    "version": "14.17.3",
+    "prev": "14.17.2",
+    "date": "14.17.3 – 2026-12-13",
+    "changes": [
+     "Security: General security hardening.",
+     "Fix: The Consent Plugin Integration setting is no longer locked after Borlabs Cookie is removed ( #1300 ).",
+     "Fix: More texts are translatable, and translated weekly email tips no longer break ( #1295 , #1303 ).",
+     "Fix: The Traffic Overview widget no longer stays on loading when another plugin loads Chart.js ( #1305 )."
+    ],
+    "vuln": false,
+    "hardening": true,
+    "announce": ""
+   },
+   "full": "Discover privacy-friendly analytics with WP Statistics , the top choice for WordPress users seeking an alternative to Google Analytics. No external accounts, unlimited visitor tracking and full data ownership. Everything is stored in your own WordPress database. Checkout Demo | View Screenshots WP Statistics is privacy-friendly by default. Whether you need consent depends on your country and your settings. WP Statistics uses cookie-less tracking . You can find more information in “ What we collect “. Get the most out of your website analytics by using WP Statistics Premium Add-ons Upgrade your analytics toolkit with our range of premium add-ons, including Data Plus , Advanced Reporting , Real-Time Stats , Mini Chart , Marketing , and more . Making informed decisions is easier with these powerful tools. Special Offer: Save up to 60% on all premium features when you purchase WP Statistics Premium . Having trouble with a bug? Please create an issue on GitHub. Kindly note that GitHub is exclusively for bug reports; other inquiries will be closed. For security vulnerabilities, please report them through the Patchstack Vulnerability Disclosure Program . The Patchstack team will validate, triage, and handle any security issues. Overview: Visitors, views, top pages and sources on one screen. Visitor Journey: Every page a visitor saw, the campaign that brought them, and what they clicked. Traffic Sources: Search, social, AI assistants and paid ads, with matching totals. Visitor Card: Location, device and campaign for any visitor. IP hidden when hashed. Content Analytics: Views, visitors and bounce rate for every post, page and category. Privacy Audit: Check every privacy setting in one place and fix issues in one click. Editor panel: A post’s views and visitors, right in the block editor. Author leaderboard: See which writers bring the most readers. Geographic: Visitors by country on a map, plus regions and cities. Devices: Browsers, systems, device types and models, with share bars. Real-Time Stats: Watch visitors arrive live and see what they read right now. Campaigns: See which campaign brought each visit. Search Console: Google clicks, impressions and search terms next to your stats. Goals: Set a goal, like a sign-up, and see your conversion rate. Link Tracker: See which outgoing links people click most. Download Tracker: Count downloads of every file and see who downloaded what. Email report: A daily, weekly or monthly email report. PDF with Advanced Reporting. Mini Chart: A small views chart next to each post in your list. Dashboard widgets: Your key numbers on the WordPress dashboard. Tracking alert: An email if visits stop being recorded. Checked once a day. Category Analytics: Find the categories and tags that bring the most readers. Page Insights: Top pages, entry and exit pages, and 404 pages. Visitor Insights: Visitors over time, bounce rate, logged-in users and who is online. Settings: Choose what to track, who sees reports and how long data stays. Optimization: Clean old data and keep your database small. Show all 25 screenshots Installation Upload wp-statistics to the /wp-content/plugins/ directory. Activate the plugin through the ‘Plug",
+   "use_link": "",
+   "held": true
   }
  ]
 }
