@@ -196,20 +196,6 @@
    "types": []
   },
   {
-   "t": "2026-12-09T05:45:27+00:00",
-   "id": "85cf07db3615298b",
-   "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
-   "kind": "news",
-   "link": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory",
-   "ents": [
-    "anthropic",
-    "claude"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-09T08:30:57+00:00",
    "id": "3a7af17ff15d7e4e",
    "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
