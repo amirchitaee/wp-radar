@@ -196,20 +196,6 @@
    "types": []
   },
   {
-   "t": "2026-12-09T00:01:17+00:00",
-   "id": "85cf07db3615298b",
-   "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
-   "kind": "news",
-   "link": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory",
-   "ents": [
-    "anthropic",
-    "claude"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-09T04:30:37+00:00",
    "id": "ceb0715bccf84915",
    "title": "What’s New in WordPress 7.2? (Features & Screenshots)",
@@ -223,6 +209,20 @@
    "vers": [
     "7.2"
    ],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-09T05:45:27+00:00",
+   "id": "85cf07db3615298b",
+   "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+   "kind": "news",
+   "link": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory",
+   "ents": [
+    "anthropic",
+    "claude"
+   ],
+   "vers": [],
    "cves": [],
    "types": []
   },
