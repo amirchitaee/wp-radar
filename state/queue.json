@@ -230,6 +230,42 @@
    "full": "Many AI users are already finding that they rely too heavily on the technology in their daily lives. In an Anthropic survey of 490,074 Claude users in 180 countries, 215,038 participants raised the issue of AI dependence without being asked about it directly. Of that group, 62 percent said they'd already seen signs of overreliance: 30 percent saw it only in themselves, 22 percent only in others, and 10 percent in both. The remaining 38 percent worry it could happen. According to Anthropic, what many respondents fear most is losing the ability to think for themselves. Some also worry about their relationships with other people. One respondent in Japan put it this way: \"I've stopped thinking. At first I'd take the extra step of thinking it through a bit myself and laying out the key points before handing it to the AI, but lately I don't even think that much, I just ask. It feels like a grade-schooler going, 'Let's ask Mom.'\" Others said they turn to AI without a second thought, even for simple everyday tasks or personal messages. What makes the finding troubling is that AI companies have financial incentives to deepen that dependence, particularly when it comes to economic reliance on AI. Anthropic has published many more findings from the survey . Ad Ad Already a subscriber? Sign in",
    "use_link": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
    "reject_hits": 2
+  },
+  {
+   "id": "52654f6ca5bd6508",
+   "title": "Website Inspiration: premotio",
+   "link": "https://onepagelove.com/premotio",
+   "site": "https://premotio.com",
+   "desc": "Premotio converts static designs into looping videos by applying preset animations without requiring manual video editing. The site uses a mouse-reactive hero, scroll-driven storytelling that walks through the editor, and microinteractions throughout. You can even scroll right into the editor and try it out! Full Review",
+   "source": "وان‌پیج‌لاو",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "showcase",
+   "age_hours": 9.6,
+   "published": "2026-12-13T11:39:02+00:00",
+   "added": "2026-12-13T21:15:31+00:00",
+   "full": "Premotio converts static designs into looping videos by applying preset animations without requiring manual video editing. The site uses a mouse-reactive hero, scroll-driven storytelling that walks through the editor, and microinteractions throughout. You can even scroll right into the editor and try it out! Visit Website Tech GSAP , HTML , Nuxt , Three.js , Vue.js Typefaces Inter Category App , Landing Page , Startup Style 3D , Bold , Scroll Effects , Typographic Color Dark , White Features Feature Carousel Footer Header Navigation Hero Banner How It Works Looping Product Demo Pricing Table AI Agents Animations Designer Graphic Designer Long Scrolling Page Load Animation Scrolling Gallery Ukraine Web App Published 13 Dec 2026 Report an issue Sections on this page Header Navigation Hero Banner Feature Carousel How It Works Looping Product Demo Pricing Table Footer Similar websites Solea App Landing Page Music Related Sunstill App Landing Page Fonting App Landing Page Clips App Landing Page Music Related Badgey App Digital Product Landing Page mappy App Landing Page View all websites → Website categories Portfolio Landing Page Digital Product Launching Soon App Service Our favorite websites, every two weeks Join thousands of designers reading the Love Letter. Unsubscribe anytime",
+   "use_link": "",
+   "held": true
+  },
+  {
+   "id": "b72d6aa86d52b5b1",
+   "title": "Brand and Web Design Studio for AI Startups | Variant-01",
+   "link": "https://land-book.com/websites/103936-brand-and-web-design-studio-for-ai-startups-variant-01",
+   "site": "",
+   "desc": "",
+   "source": "لندبوک",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "showcase",
+   "age_hours": 107.8,
+   "published": "2026-12-09T09:27:00+00:00",
+   "added": "2026-12-13T21:15:28+00:00",
+   "full": "Variant-01 is a senior-led brand and website studio for funded AI and B2B startups that se… Put Framer’s Agent to work with AI workflows",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
