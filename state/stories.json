@@ -196,21 +196,6 @@
    "types": []
   },
   {
-   "t": "2026-12-10T19:15:30+00:00",
-   "id": "ef1124ccedda94bb",
-   "title": "WooCommerce 11.3.2",
-   "kind": "news",
-   "link": "https://wordpress.org/plugins/woocommerce/",
-   "ents": [
-    "woocommerce"
-   ],
-   "vers": [
-    "11.3.2"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-10T21:15:50+00:00",
    "id": "ccb3fae71644c53b",
    "title": "LiteSpeed Cache 7.9.5",

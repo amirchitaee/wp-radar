@@ -17,7 +17,10 @@
    "added": "2026-12-13T19:45:35+00:00",
    "full": "Many AI users are already finding that they rely too heavily on the technology in their daily lives. In an Anthropic survey of 490,074 Claude users in 180 countries, 215,038 participants raised the issue of AI dependence without being asked about it directly. Of that group, 62 percent said they'd already seen signs of overreliance: 30 percent saw it only in themselves, 22 percent only in others, and 10 percent in both. The remaining 38 percent worry it could happen. According to Anthropic, what many respondents fear most is losing the ability to think for themselves. Some also worry about their relationships with other people. One respondent in Japan put it this way: \"I've stopped thinking. At first I'd take the extra step of thinking it through a bit myself and laying out the key points before handing it to the AI, but lately I don't even think that much, I just ask. It feels like a grade-schooler going, 'Let's ask Mom.'\" Others said they turn to AI without a second thought, even for simple everyday tasks or personal messages. What makes the finding troubling is that AI companies have financial incentives to deepen that dependence, particularly when it comes to economic reliance on AI. Anthropic has published many more findings from the survey . Ad Ad Already a subscriber? Sign in",
    "use_link": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "78c63887b0d646b7",
@@ -53,7 +56,10 @@
    "added": "2026-12-13T14:00:54+00:00",
    "full": "Easy Perspectives Terms Own question Key Points AI is improving at hard-to-measure skills like judgment and strategic thinking about as fast as it is at math and programming, according to Benjamin Todd's analysis. Benchmarks and data from the research organization METR show the length of tasks models can handle doubles every few months, even with messy, vague instructions. How easily a task can be evaluated depends largely on compute and feedback. With more efficient learning algorithms, future AI systems could gradually take on complex, weeks-long tasks on their own. Critics often argue that AI improves mainly on tasks with clear measures of success, while lacking the judgment, creativity, and strategic instincts much of the real world demands. Todd calls that distinction misleading. AI may still be weaker at harder-to-evaluate skills than at math and programming, he argues, but it's improving quickly there, too. In his analysis of verifiable tasks , Todd draws on benchmarks and real-world examples through the end of 2026. His central argument: hard-to-evaluate tasks aren't an insurmountable barrier for AI. They mainly need more sophisticated feedback, more data, and more compute. Take Redwood Research's LMCA benchmark, which tests philosophical reasoning. Extrapolating from the trend so far, Todd estimates AI models could reach human-expert level in early 2028. Extremely difficult tests like Anthropic's TASTE benchmark haven't shown clear gains yet, but Todd suggests they may be too coarse to pick up differences at current performance levels, much as every model from GPT-1 to GPT-4 once scored near zero on hard math tests. Todd cites a range of 2026 examples to show how fast AI is advancing into domains once thought exclusively human. Newer models like GPT-6.2 handle increasingly complex legal work on the Harvey LAB benchmark. At hedge funds, models do weeks of financial analysis in hours, and AI helps write substantial portions of one in five published books. Models also dominate strategic deception games like Blood on the Clocktower, solve the Navier-Stokes problem with a proof over 100 pages long, and coordinate days-long cyberattacks . If AI improved only on easy-to-check tasks, progress would drop off sharply on messier ones. Todd's reading of the METR data suggests that, for the most part, it doesn't. Still, those measurements have limits. METR tracks how long a task models can successfully complete in fields like software engineering. Since 2024, that maximum task length has doubled every three to five months. More recently, it has doubled even faster for Anthropic's internal models . Models scored worse overall on messy tasks with vague instructions, according to Todd's analysis, but improved at roughly the same rate as on tasks with clear instructions. He finds a similar pattern in benchmarks built from real Upwork freelance jobs and in research data from OpenAI and Google DeepMind. Based on several benchmarks, Todd groups observed and estimated task-length gains into three categories. For easily verified tasks like math problems, he estimates, progress could be especially fast, with task lengths doubling every one to two months. F",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 1,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "697858ac0b67e3aa",
@@ -107,7 +113,10 @@
    "added": "2026-12-14T00:15:29+00:00",
    "full": "12th December 2026 - Link Blog Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) . This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full documentation on Datasette's approach to authentication and permissions. This is a link post by Simon Willison, posted on 12th December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/simonw/datasette-auth-github",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "40c794d129c76d7c",
@@ -125,7 +134,10 @@
    "added": "2026-12-14T00:15:29+00:00",
    "full": "A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT Protocol though is that there's no setup required . If you want to do OAuth with a provider like GitHub or Google you have to go configure your integration in their labyrinthine dashboards first. With AT Protocol you can just install the Datasette plugin and you're done. This is a beat by Simon Willison, posted on 12th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-auth-atproto",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "8582da8610c6bbb2",
@@ -143,7 +155,10 @@
    "added": "2026-12-14T00:15:29+00:00",
    "full": "11th December 2026 - Link Blog Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) . The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data. This is a link post by Simon Willison, posted on 11th December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/simonw/datasette-graphql",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "b72d6aa86d52b5b1",
@@ -161,7 +176,10 @@
    "added": "2026-12-14T00:30:40+00:00",
    "full": "Variant-01 is a senior-led brand and website studio for funded AI and B2B startups that se… Put Framer’s Agent to work with AI workflows",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "0d358044f65aaaab",
@@ -179,7 +197,10 @@
    "added": "2026-12-14T11:01:01+00:00",
    "full": "China's leaders are putting political control first, unsettling the country's AI companies by making it clear that they're not free to grow unchecked. The Wall Street Journal reports that party investigators are questioning executives at leading AI companies in Shanghai after the city's party chief, Chen Jining, was removed as part of a corruption investigation. Chen had favored an open approach built on foreign venture capital, research exchanges with the West, and a fast track to IPOs. That put him at odds with Beijing's centrally directed push for self-reliance. According to people familiar with the matter, President Xi Jinping feared Shanghai's AI industry was growing too fast for the party to keep up. The investigation comes as the US tightens export controls on AI chips and Chinese companies have to develop their own technology. In Shanghai, the uncertainty is weighing on model developers such as Minimax and Stepfun, as well as chip designers MetaX and Biren Technology. Observers now fear a regulatory crackdown like the one that targeted internet companies starting in 2020. Meta was already in the process of acquiring Manus AI when the Chinese government blocked the deal, forcing Meta to unwind it . Former US government official Julian Gewirtz says Xi wants to make China an AI superpower without letting AI companies become independent centers of power. Ad Ad Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "7e0df5495148b6a7",
@@ -215,7 +236,10 @@
    "added": "2026-12-14T11:45:36+00:00",
    "full": "An agency owner replied to one of my posts about the state of WordPress . They’d moved their clients off WordPress and onto a CMS they built themselves with AI, and they now sell it as a managed service with hosting and support included. It’s the kind of move I’d been describing: a small team building its own stack because AI has made that affordable for a company its size. I’ve built WordPress plugins for over a decade, so my questions were about year two rather than launch day. In my experience the first version of any software product is the cheap part. The cost arrives in year two and three, in bug fixes, security patches, support questions and feature requests. AI has made the first version much cheaper, and it hasn’t told us much yet about the rest. The thread that followed brought in agency owners, a CMS vendor, a developer who’s run an AI-built stack for two years, and people who’d watched one go wrong. This article turns that conversation into a checklist. If you’re a business owner being pitched a custom AI-built CMS, use it before you sign. If you’re an agency building one, use it to check whether your answers would hold up. Agencies have always used custom code to keep clients close. A bespoke plugin was the classic version. The difference now is how much of the site the custom part covers. A client stuck with an odd custom plugin still had a WordPress site. Another developer could open that plugin, read it, and take it over or replace it. With a proprietary CMS, the content, the hosting and the admin all sit with one agency, so leaving usually means a rebuild. That doesn’t make an AI-built CMS a bad choice. One developer in the thread has run one for over two years and says it’s working. It does mean the questions you’d skip when hiring a WordPress agency become the important ones. If you’re still weighing the build decision itself, our comparison of AI website builders versus hiring a WordPress developer covers that. This piece assumes you’ve been offered the custom stack and need to know what you’re buying. There are two ways to run a CMS for many clients. The second model is easier to sell, because every request gets a yes. It’s also where the trouble starts. When the agency fixes a bug or updates a dependency, that change has to land in every copy separately. After two years of client-specific edits, those patches stop applying cleanly. AI makes per-client variants cheap to generate, and each one is a future security fix someone has to apply by hand. That developer runs exactly this per-client model on a static AI-built stack and says it’s fine after two years. Static output does cut the attack surface a lot. The patching question still applies the day a dependency needs updating across every repo. A vendor of a commercial CMS took the opposite line: a single codebase for everyone, with client needs handled in extensions and templates and kept out of the core. That’s the same discipline that keeps a plugin business alive. With thousands of sites on one codebase, a feature request either becomes a setting, becomes a hook, or doesn’t ship. WordPress has thousands of people looking at the same core code, plus security firms whos",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "71feb4c5a9b7c0a5",
@@ -302,7 +326,10 @@
    "added": "2026-12-14T15:30:43+00:00",
    "full": "NVIDIA L4 GPUs. 5-second cold starts. Scale to zero when idle. This is something that came up in the CSS-Tricks member community the other day when discussing Mat Marquis’ epic random() article , which is the most thorough read about the function as a whole that I’ve seen. There’s one part in Mat’s piece that got us talking that I think is worth highlighting. I thought I’d take a stab at it. Well, the best I can. Cache is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. The spec is still very much in draft mode as I write this, so things may perhaps change. And things quickly get messy, so I find it’s often helpful to sum things up right at the git-go: At its simplest, caching random() values is less about the values we get when refreshing a page than it is about how those values are shared between elements and between calls. I’m finding it helpful to think about it in terms of rolling dice 🎲. Basic randomness CSS random() rolls a die and returns whatever it lands on. Say we’re working with .card elements that have a random width and height: .card { /* Random 🎲 height between 100px → 600px */ height: random(element-scoped property-index-scoped, 100px, 600px); /* Random 🎲 width between 100px → 600px */ width: random(element-scoped property-index-scoped, 100px, 600px); } It gets more basic than that because the auto keyword abstracts the element-scoped and property-index-scoped keywords. We’ll get into keywords later. .card { /* Random 🎲 height between 100px → 600px */ height: random(auto, 100px, 600px); /* Random 🎲 width between 100px → 600px */ width: random(auto, 100px, 600px); } …which becomes even more basic because auto is the default: .card { /* Random 🎲 height between 100px → 600px */ height: random(100px, 600px); /* Random 🎲 width between 100px → 600px */ width: random(100px, 600px); } It’s like we’re getting two rolls: one random value for the .card ‘s height and another random value for the .card ‘s width . And those two values are random (uncached/unshared) for every other .card element on the page. Different rectangles all around. And no, this has nothing to do with stylesheet caching. random() will roll the dice on every page load. Random values per element The element-scoped keyword all by its lonesome replaces auto (which is shorthand for the element-scoped property-index-scoped properties). That drops the property/index part, so every call on the same element now shares one roll, and each card gets its own roll. Or maybe a better way of saying it is that each .card gets its own roll and spits out a differently sized square. /* One 🎲 roll per card */ .card { height: random(element-scoped, 100px, 600px); width: random(element-scoped, 100px, 600px); } Wait, what?! Squares?! Those aren’t rectangles! The .card s are indeed different sizes, but they’re perfectly square, too. There’s no hidden name here. The browser builds a cache name from four slots: With element-scoped alone, the first two slots are null , so width and height produce the same cache name on a given card. That means one roll per car",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "3d4ba55778102d8d",
@@ -320,7 +347,27 @@
    "added": "2026-12-14T16:45:39+00:00",
    "full": "By Renzo Bojanovich • Dec 8, 2026",
    "use_link": "https://wordpress.org/support/plugin/woocommerce/",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
+  },
+  {
+   "id": "2986c5693b3c18e3",
+   "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+   "link": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant",
+   "site": "",
+   "desc": "Google is turning Gemini into an everyday assistant that can act on its own. The new Gemini agent brings questions, plans, and background tasks into one ongoing conversation, connects to Google apps, and checks in each morning without being asked. The agent is launching in four countries first, while Gemini 4 Live is rolling out worldwide in more than 70 languages. The article Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.6,
+   "published": "2026-12-14T18:52:49+00:00",
+   "added": "2026-12-14T19:30:49+00:00",
+   "full": "Easy Perspectives Terms Own question Key Points With its new Gemini agent, Google is turning its AI into an everyday assistant that can act on its own. The agent keeps questions, plans, and background tasks in one ongoing conversation and puts together a personalized briefing each morning. It also reaches out on its own. The rollout has begun in the US, Canada, Australia, and South Korea on Android, iOS, macOS, Windows, and the web. More countries are expected to follow early next year. Google is turning Gemini into an everyday AI assistant that can act on its own. Google has started rolling out the new Gemini agent in the US, Canada, Australia, and South Korea on Android, iOS, macOS, Windows, and the web. More countries are expected to follow early next year. The new Live features, meanwhile, are already rolling out worldwide on Android and iOS in more than 70 languages and dialects. The new agent lives in the \"Agent\" tab in the Gemini app's left-hand menu. Users can also open it from the home screen. Instead of splitting quick questions, ongoing plans, and background tasks into separate sessions, Gemini keeps them in a single conversation, by text or voice. The assistant remembers where the user left off. Google says users can, for example, ask when a museum is open, hand off the ticket purchase, and move straight to the next topic. Ad The agent also takes the initiative, much like other proactive agents such as OpenAI's Dots, Meta Muse , and Claude Duet . Each morning, it puts together a personalized briefing with priorities, scheduling conflicts, and important items from the user's inbox and calendar. Google says the agent stays quiet during the day unless something needs urgent attention: a bill is coming due, two appointments overlap, an urgent email arrives, or the user forgot to book a rental car for an upcoming trip. Users can tell the agent in plain language how they'd like it to communicate. Ad Google's Personal Intelligence connects data from the Google apps users choose, giving Gemini access to Gmail, Calendar, Drive, Photos, and saved login credentials. That obviously comes with a ton of privacy caveats, though most people probably won't lose sleep over it. Google says background web tasks run in hardware-isolated virtual machines built on Google Cloud's Agent Compute Engine , keeping those tasks separate from the rest of the infrastructure. Users can check the progress of ongoing tasks in the \"Activity\" section at any time and take over. Google says critical steps, such as sending a message or completing a purchase, require explicit confirmation by voice or with a tap. Ad Separate chats are still available for complex tasks, drafts, coding, and notebooks. In the long term, Google plans to bring chat and task features together in those chats so users won't have to switch modes. Users outside the four launch countries still have to wait for the Agent tab, but the worldwide Gemini Live upgrade is rolling out to them now. Powered by the new Gemini 4 Live model, the voice and video mode pairs live conversations with tasks it can carry out on its own in the background. Ad From the Live icon in the Gemini app, users can point their ca",
+   "use_link": ""
   }
  ]
 }
