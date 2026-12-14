@@ -225,7 +225,7 @@
    "added": "2026-12-14T00:15:29+00:00",
    "full": "11th December 2026 - Link Blog Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) . The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data. This is a link post by Simon Willison, posted on 11th December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/simonw/datasette-graphql",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "b72d6aa86d52b5b1",
