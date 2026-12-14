@@ -92,23 +92,6 @@
    "reject_hits": 2
   },
   {
-   "id": "098fb6f7736bce2d",
-   "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
-   "link": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts",
-   "site": "",
-   "desc": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tasks. The article OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.3,
-   "published": "2026-12-12T18:41:18+00:00",
-   "added": "2026-12-12T19:00:51+00:00",
-   "full": "Easy Perspectives Terms Own question Key Points OpenAI's documentation details Persistent Mode, introduced in Codex with GPT-6.3 Astra. It is designed to let Codex work independently on multistep tasks over extended periods without repeated prompts. The feature is off by default. Users can turn it on in the ChatGPT desktop app's settings and select it via an infinity icon, or activate it with /persistent or /goal . The mode targets multiphase projects such as app migrations, 3D visual work, or longer tasks that involve feedback along the way. OpenAI warns that some tasks can use significantly more tokens. OpenAI explains how Codex's Persistent Mode is designed to handle multistep tasks without waiting for a new prompt at every step. Persistent Mode, introduced with the new Astra 6.3 model , is designed to let Codex work toward a goal on its own for extended periods. If it spots room for improvement, it keeps iterating instead of waiting for more input. The downside, OpenAI says, is that some tasks can use significantly more tokens, so users may hit their usage limits sooner. The feature is off by default. To enable it, turn it on under Settings > General in the ChatGPT desktop app. That adds an infinity icon (∞) to the model picker. In a chat, choose GPT-6.3 Astra, click the infinity icon next to the reasoning slider, and describe the result you want. The picker then shows \"Persistent,\" and reasoning effort stays fixed while the mode is active. The mode is built for multiphase tasks that users don't want to kick off one step at a time. OpenAI points to converting a React Native app into two native apps: Kotlin for Android and Swift for iOS. Codex can use the existing app as a reference and migrate it feature by feature, the company says. The previous /goal workflow relied on reminders between turns. In Persistent Mode, OpenAI says, Codex can act on feedback about one feature and resume the rest of the migration in the same run. On supported models, /persistent and /goal both activate Persistent Mode, so there's no separate goal to manage. The usual permissions and approvals still apply. When Persistent Mode isn't available, /goal starts Goal Mode in the ChatGPT desktop app, the Codex command-line interface (CLI), or the IDE extension. The goal itself serves as both the opening prompt and the criterion for when the work is done. If the desired outcome isn't clear yet, the documentation recommends starting with /plan . ChatGPT asks questions, clarifies constraints, and drafts a goal with measurable success criteria. Users can then start the task with /goal . Persistent Mode can also keep a task open while Codex waits for input. Users specify what to check, how to respond to changes, and when to stop. Between checks, Codex pauses in the \"Resting\" state, which OpenAI says uses no model tokens. Token use resumes only when Codex checks for changes or acts on them. For example, while users review a page in ChatGPT Space , Codex can check for new comments, make edits, reply in the threads, and wait for the next round of feedback without another prompt. OpenAI says Persistent Mode also helps with visual work. For a 3D scene, users can describe what th",
-   "use_link": ""
-  },
-  {
    "id": "945658d8b671c301",
    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
    "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
