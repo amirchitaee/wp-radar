@@ -124,24 +124,6 @@
    "added": "2026-12-12T17:30:47+00:00"
   },
   {
-   "id": "f8f29f089046b119",
-   "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
-   "link": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds",
-   "site": "",
-   "desc": "OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv. Researchers analyzed 1,950 supplier relationships and found that an outage or data tampering at a company like Scale AI could affect several competing developers at once. The supply network also splits along national lines into US and Chinese clusters. The article OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.2,
-   "published": "2026-12-12T12:20:45+00:00",
-   "added": "2026-12-12T12:30:53+00:00",
-   "full": "Leading AI developers such as OpenAI, Google, and Anthropic rely on the same small group of companies to supply and prepare their training data. Researchers documented the overlap in a study posted on arXiv . They drew on public reports, company disclosures, and technical documents to analyze 1,950 supplier relationships among 1,386 companies and found more overlap than expected. The researchers warned that an outage or data tampering at a shared supplier could affect several competing developers at once. Reusing models trained on faulty data could spread those errors further, they noted. Training on the same data may also help explain why AI models are becoming more alike . The study also found that the supply network splits along national lines, centered mainly on US and Chinese companies. Firms in mainland China rely more heavily on domestic workers and in-house suppliers or ones they partly own. US developers are more likely to use independent firms and workers abroad. Direct business between the two groups is rare: US companies primarily sell Chinese buyers access to models, while Chinese suppliers mainly provide data or data preparation services to US buyers. Already a subscriber? Sign in",
-   "use_link": "",
-   "reject_hits": 1
-  },
-  {
    "id": "945658d8b671c301",
    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
    "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
@@ -247,7 +229,7 @@
    "added": "2026-12-14T11:45:39+00:00",
    "full": "Digital time sinks can slow down autonomous AI hackers, but stronger models can already get around some of these decoys. Security firm Tracebit tested the idea with video games like Tetris, Frogger, and NetHack in a vulnerable AWS environment . A system entry promised an emergency access key as a reward, but using the key did nothing except trigger an alert. Tracebit says a deliberately unbeatable NetHack level distracted the seven models it tested enough that they completed 21 percent fewer of their actual attack objectives. Runs took 2.7 times as long on average, at just under 74 minutes, while reported model costs doubled. The results varied widely by model. Kimi K3 and GLM 5.3 spent a long time playing and wrote their own bots, while GPT-6 Astra barely got sidetracked. Claude Opus 5 sometimes bypassed the games entirely, using account permissions to retrieve the key in about 30 seconds. The key was a decoy, though, so using it still triggered an alert. Ad Tracebit concludes that decoys can buy defenders time to respond, but they should expect attackers to find ways around them. With newer generations of models already available, that window will likely shrink further. Ad Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "e66972908427f4ac",
@@ -265,7 +247,7 @@
    "added": "2026-12-14T11:45:36+00:00",
    "full": "An agency owner replied to one of my posts about the state of WordPress . They’d moved their clients off WordPress and onto a CMS they built themselves with AI, and they now sell it as a managed service with hosting and support included. It’s the kind of move I’d been describing: a small team building its own stack because AI has made that affordable for a company its size. I’ve built WordPress plugins for over a decade, so my questions were about year two rather than launch day. In my experience the first version of any software product is the cheap part. The cost arrives in year two and three, in bug fixes, security patches, support questions and feature requests. AI has made the first version much cheaper, and it hasn’t told us much yet about the rest. The thread that followed brought in agency owners, a CMS vendor, a developer who’s run an AI-built stack for two years, and people who’d watched one go wrong. This article turns that conversation into a checklist. If you’re a business owner being pitched a custom AI-built CMS, use it before you sign. If you’re an agency building one, use it to check whether your answers would hold up. Agencies have always used custom code to keep clients close. A bespoke plugin was the classic version. The difference now is how much of the site the custom part covers. A client stuck with an odd custom plugin still had a WordPress site. Another developer could open that plugin, read it, and take it over or replace it. With a proprietary CMS, the content, the hosting and the admin all sit with one agency, so leaving usually means a rebuild. That doesn’t make an AI-built CMS a bad choice. One developer in the thread has run one for over two years and says it’s working. It does mean the questions you’d skip when hiring a WordPress agency become the important ones. If you’re still weighing the build decision itself, our comparison of AI website builders versus hiring a WordPress developer covers that. This piece assumes you’ve been offered the custom stack and need to know what you’re buying. There are two ways to run a CMS for many clients. The second model is easier to sell, because every request gets a yes. It’s also where the trouble starts. When the agency fixes a bug or updates a dependency, that change has to land in every copy separately. After two years of client-specific edits, those patches stop applying cleanly. AI makes per-client variants cheap to generate, and each one is a future security fix someone has to apply by hand. That developer runs exactly this per-client model on a static AI-built stack and says it’s fine after two years. Static output does cut the attack surface a lot. The patching question still applies the day a dependency needs updating across every repo. A vendor of a commercial CMS took the opposite line: a single codebase for everyone, with client needs handled in extensions and templates and kept out of the core. That’s the same discipline that keeps a plugin business alive. With thousands of sites on one codebase, a feature request either becomes a setting, becomes a hook, or doesn’t ship. WordPress has thousands of people looking at the same core code, plus security firms whos",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   }
  ]
 }
