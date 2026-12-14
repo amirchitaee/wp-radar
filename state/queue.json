@@ -338,6 +338,24 @@
    "full": "By Renzo Bojanovich • Dec 8, 2026",
    "use_link": "https://wordpress.org/support/plugin/woocommerce/",
    "reject_hits": 2
+  },
+  {
+   "id": "c33d7a2b67908721",
+   "title": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
+   "link": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures",
+   "site": "",
+   "desc": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures. Users can choose from five levels of precision for tasks ranging from design sketches to 3D printing. The system also breaks complex objects into individually editable parts and produces simulation models for robot testing. The article ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.1,
+   "published": "2026-12-14T18:11:14+00:00",
+   "added": "2026-12-14T18:15:46+00:00",
+   "full": "ByteDance says Seed3D 3.0 generates 3D objects with up to 4K geometry and 8K textures for production workflows such as industrial design and physics simulations. Users can choose from five levels of detail, from an initial design to a model for 3D printing, and use one to six reference images to control an object's shape, colors, and patterns. The model also generates materials that respond realistically to light. In internal tests with 120 professionals, ByteDance found that Seed3D 3.0 outperformed the other models it tested on both geometry and textures. According to ByteDance, Seed3D 3.0 breaks complex objects into parts, each with a watertight surface. You can edit each part separately and fit it precisely back into place. That lets the system use AI agents to add mass, friction, and joints and produce simulation models ready for robot testing. ByteDance says Seed3D 3.0 still struggles with faces, very small text, and models with low polygon counts. The company is working on a feature for generating simple models. You can try Seed3D 3.0 on ByteDance's Jimeng platform . ByteDance didn't list official prices or mention an API of its own. According to ai.lennonsoft.com, an API on ByteDance's cloud platform Volcengine is planned . Third-party providers such as Scenario already list Seed3D 3.0 for API access . Ad Ad Already a subscriber? Sign in",
+   "use_link": "",
+   "held": true
   }
  ]
 }
