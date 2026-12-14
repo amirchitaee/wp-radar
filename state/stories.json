@@ -59,20 +59,6 @@
    "cves": []
   },
   {
-   "t": "2026-11-29T04:30:37+00:00",
-   "id": "71c7aad5f1d4cec4",
-   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-   "kind": "tools",
-   "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-   "ents": [
-    "ai",
-    "code-driven"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-02T11:01:24+00:00",
    "id": "cb426ee089081404",
    "title": "Website Inspiration: Once Again",
@@ -221,20 +207,6 @@
    "vers": [
     "1.0"
    ],
-   "cves": [],
-   "types": []
-  },
-  {
-   "t": "2026-12-10T04:30:37+00:00",
-   "id": "a1ac1d500978ff83",
-   "title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
-   "kind": "news",
-   "link": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use",
-   "ents": [
-    "chatgpt",
-    "openai"
-   ],
-   "vers": [],
    "cves": [],
    "types": []
   },
