@@ -238,6 +238,24 @@
    "age_hours": 48.4,
    "published": "2026-12-11T23:52:35+00:00",
    "added": "2026-12-14T00:15:29+00:00"
+  },
+  {
+   "id": "b72d6aa86d52b5b1",
+   "title": "Brand and Web Design Studio for AI Startups | Variant-01",
+   "link": "https://land-book.com/websites/103936-brand-and-web-design-studio-for-ai-startups-variant-01",
+   "site": "",
+   "desc": "",
+   "source": "لندبوک",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "showcase",
+   "age_hours": 111.1,
+   "published": "2026-12-09T09:27:00+00:00",
+   "added": "2026-12-14T00:30:40+00:00",
+   "full": "Variant-01 is a senior-led brand and website studio for funded AI and B2B startups that se… Put Framer’s Agent to work with AI workflows",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
