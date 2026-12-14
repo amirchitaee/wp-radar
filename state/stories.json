@@ -196,23 +196,6 @@
    "types": []
   },
   {
-   "t": "2026-12-10T10:00:48+00:00",
-   "id": "5b83abb991dd2aad",
-   "title": "WP Mail SMTP 4.11.0",
-   "kind": "news",
-   "link": "https://wordpress.org/plugins/wp-mail-smtp/",
-   "ents": [
-    "mail",
-    "smtp",
-    "wp"
-   ],
-   "vers": [
-    "4.11.0"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-10T11:01:12+00:00",
    "id": "bf83ce6cbdcc5e0e",
    "title": "PHP 8.6 benchmarks: The state of PHP performance across 13 CMSs and frameworks",
