@@ -368,6 +368,42 @@
    "added": "2026-12-14T19:30:49+00:00",
    "full": "Easy Perspectives Terms Own question Key Points With its new Gemini agent, Google is turning its AI into an everyday assistant that can act on its own. The agent keeps questions, plans, and background tasks in one ongoing conversation and puts together a personalized briefing each morning. It also reaches out on its own. The rollout has begun in the US, Canada, Australia, and South Korea on Android, iOS, macOS, Windows, and the web. More countries are expected to follow early next year. Google is turning Gemini into an everyday AI assistant that can act on its own. Google has started rolling out the new Gemini agent in the US, Canada, Australia, and South Korea on Android, iOS, macOS, Windows, and the web. More countries are expected to follow early next year. The new Live features, meanwhile, are already rolling out worldwide on Android and iOS in more than 70 languages and dialects. The new agent lives in the \"Agent\" tab in the Gemini app's left-hand menu. Users can also open it from the home screen. Instead of splitting quick questions, ongoing plans, and background tasks into separate sessions, Gemini keeps them in a single conversation, by text or voice. The assistant remembers where the user left off. Google says users can, for example, ask when a museum is open, hand off the ticket purchase, and move straight to the next topic. Ad The agent also takes the initiative, much like other proactive agents such as OpenAI's Dots, Meta Muse , and Claude Duet . Each morning, it puts together a personalized briefing with priorities, scheduling conflicts, and important items from the user's inbox and calendar. Google says the agent stays quiet during the day unless something needs urgent attention: a bill is coming due, two appointments overlap, an urgent email arrives, or the user forgot to book a rental car for an upcoming trip. Users can tell the agent in plain language how they'd like it to communicate. Ad Google's Personal Intelligence connects data from the Google apps users choose, giving Gemini access to Gmail, Calendar, Drive, Photos, and saved login credentials. That obviously comes with a ton of privacy caveats, though most people probably won't lose sleep over it. Google says background web tasks run in hardware-isolated virtual machines built on Google Cloud's Agent Compute Engine , keeping those tasks separate from the rest of the infrastructure. Users can check the progress of ongoing tasks in the \"Activity\" section at any time and take over. Google says critical steps, such as sending a message or completing a purchase, require explicit confirmation by voice or with a tap. Ad Separate chats are still available for complex tasks, drafts, coding, and notebooks. In the long term, Google plans to bring chat and task features together in those chats so users won't have to switch modes. Users outside the four launch countries still have to wait for the Agent tab, but the worldwide Gemini Live upgrade is rolling out to them now. Powered by the new Gemini 4 Live model, the voice and video mode pairs live conversations with tasks it can carry out on its own in the background. Ad From the Live icon in the Gemini app, users can point their ca",
    "use_link": ""
+  },
+  {
+   "id": "55f5ac2e8afc6f1f",
+   "title": "ACF 6.8.13.1",
+   "link": "https://wordpress.org/plugins/advanced-custom-fields/",
+   "desc": "نسخهٔ 6.8.13.1 از ACF منتشر شد. تغییرات این نسخه: Fix – HTML in WYSIWYG and other field values is no longer corrupted by wp_kses() on WordPress 7.2 and later",
+   "source": "آپدیت افزونه",
+   "lang": "en",
+   "tier": 1,
+   "group": "wp",
+   "kind": "news",
+   "age_hours": 0.0,
+   "published": "2026-12-14T20:15:36+00:00",
+   "added": "2026-12-14T20:15:36+00:00",
+   "plugin": {
+    "name": "ACF",
+    "version": "6.8.13.1",
+    "prev": "6.8.13",
+    "installs": 2000000,
+    "updated": "2026-12-14"
+   },
+   "plugin_update": {
+    "name": "ACF",
+    "slug": "advanced-custom-fields",
+    "version": "6.8.13.1",
+    "prev": "6.8.13",
+    "date": "6.8.13.1",
+    "changes": [
+     "Fix – HTML in WYSIWYG and other field values is no longer corrupted by wp_kses() on WordPress 7.2 and later"
+    ],
+    "vuln": false,
+    "hardening": false,
+    "announce": ""
+   },
+   "full": "Advanced Custom Fields (ACF®) turns WordPress sites into a fully-fledged content management system by giving you all the tools to do more with your data. Use the ACF plugin to take full control of your WordPress edit screens, custom field data, and more. Add fields on demand. The ACF field builder allows you to quickly and easily add fields to WP edit screens with only the click of a few buttons! Whether it’s something simple like adding an “author” field to a book review post, or something more complex like the structured data needs of an ecommerce site or marketplace, ACF makes adding fields to your content model easy. Add them anywhere. Fields can be added all over WordPress including posts, pages, users, taxonomy terms, media, comments and even custom options pages! It couldn’t be simpler to bring structure to the WordPress content creation experience. Show them everywhere. Load and display your custom field values in any theme template file with our hassle-free, developer friendly functions! Whether you need to display a single value or generate content based on a more complex query, the out-of-the-box functions of ACF make templating a dream for developers of all levels of experience. Any Content, Fast. Turning WordPress into a true content management system is not just about custom fields. Creating new custom post types and taxonomies is an essential part of building custom WordPress sites. Registering post types and taxonomies is now possible right in the ACF UI, speeding up the content modeling workflow without the need to touch code or use another plugin. Simply beautiful and intentionally accessible. For content creators and those tasked with data entry, the field user experience is as intuitive as they could desire while fitting neatly into the native WordPress experience. Accessibility standards are regularly reviewed and applied, ensuring ACF is able to empower as close to anyone as possible. Documentation and developer guides. Over 10 plus years of vibrant community contribution alongside an ongoing commitment to clear documentation means that you’ll be able to find the guidance you need to build what you want. The Advanced Custom Fields plugin is also available in a professional version which includes more fields, more functionality, and more flexibility. The ACF PRO plugin features: Registering Custom Post Types From your WordPress dashboard Support Forums. Our ACF Community Forums provide a great resource for searching and finding previously answered and asked support questions. You may create a new thread on these forums, however, it is not guaranteed that you will receive an answer from our support team. This is more of an area for ACF developers to talk to one another, post ideas, plugins and provide basic help. View the Support Forum Our plugin’s non-minified JS and CSS files are available on GitHub . ACF includes an optional email signup to receive plugin updates and news. No data is collected unless you choose to subscribe. Your email is stored in accordance with WP Engine’s Privacy Policy .",
+   "use_link": "https://wordpress.org/support/forums/"
   }
  ]
 }
