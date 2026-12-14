@@ -245,6 +245,24 @@
    "full": "Variant-01 is a senior-led brand and website studio for funded AI and B2B startups that se… Put Framer’s Agent to work with AI workflows",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "0d358044f65aaaab",
+   "title": "What happened when Shanghai's AI industry grew too fast for the party to keep up",
+   "link": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up",
+   "site": "",
+   "desc": "China's leaders are putting political control first, unsettling the country's AI companies by making it clear that they're not free to grow unchecked. The article What happened when Shanghai's AI industry grew too fast for the party to keep up appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.6,
+   "published": "2026-12-14T10:25:27+00:00",
+   "added": "2026-12-14T11:01:01+00:00",
+   "full": "China's leaders are putting political control first, unsettling the country's AI companies by making it clear that they're not free to grow unchecked. The Wall Street Journal reports that party investigators are questioning executives at leading AI companies in Shanghai after the city's party chief, Chen Jining, was removed as part of a corruption investigation. Chen had favored an open approach built on foreign venture capital, research exchanges with the West, and a fast track to IPOs. That put him at odds with Beijing's centrally directed push for self-reliance. According to people familiar with the matter, President Xi Jinping feared Shanghai's AI industry was growing too fast for the party to keep up. The investigation comes as the US tightens export controls on AI chips and Chinese companies have to develop their own technology. In Shanghai, the uncertainty is weighing on model developers such as Minimax and Stepfun, as well as chip designers MetaX and Biren Technology. Observers now fear a regulatory crackdown like the one that targeted internet companies starting in 2020. Meta was already in the process of acquiring Manus AI when the Chinese government blocked the deal, forcing Meta to unwind it . Former US government official Julian Gewirtz says Xi wants to make China an AI superpower without letting AI companies become independent centers of power. Ad Ad Already a subscriber? Sign in",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
