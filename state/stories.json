@@ -459,6 +459,22 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-14T15:31:57+00:00",
+   "id": "159d93023845c5b6",
+   "title": "Rank Math 1.0.285",
+   "kind": "news",
+   "link": "https://wordpress.org/plugins/seo-by-rank-math/",
+   "ents": [
+    "math",
+    "rank"
+   ],
+   "vers": [
+    "1.0.285"
+   ],
+   "cves": [],
+   "types": []
   }
  ]
 }

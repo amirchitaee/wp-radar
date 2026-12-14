@@ -299,6 +299,81 @@
    "age_hours": 0.3,
    "published": "2026-12-14T14:25:40+00:00",
    "added": "2026-12-14T14:45:51+00:00"
+  },
+  {
+   "id": "159d93023845c5b6",
+   "title": "Rank Math 1.0.285",
+   "link": "https://wordpress.org/plugins/seo-by-rank-math/",
+   "desc": "نسخهٔ 1.0.285 از Rank Math منتشر شد. تغییرات این نسخه: Added [HUGE!] AI Visibility now includes one free analysis, so any connected Rank Math account can view the AI Visibility score of their brand, how AI tools describe it, and which competitors they mention alongside it. | Fixed Schema Generator issue where adding or editing a Schema in the block editor did not activate the post Save button. | Fixed Content AI History tab that continued to display old entries after clearing the history, until the page was refreshed.",
+   "source": "آپدیت افزونه",
+   "lang": "en",
+   "tier": 1,
+   "group": "wp",
+   "kind": "news",
+   "age_hours": 0.0,
+   "published": "2026-12-14T15:30:49+00:00",
+   "added": "2026-12-14T15:30:49+00:00",
+   "plugin": {
+    "name": "Rank Math",
+    "version": "1.0.285",
+    "prev": "1.0.284",
+    "installs": 4000000,
+    "updated": "2026-12-14"
+   },
+   "plugin_update": {
+    "name": "Rank Math",
+    "slug": "seo-by-rank-math",
+    "version": "1.0.285",
+    "prev": "1.0.284",
+    "date": "1.0.285 [Dec 14, 2026]",
+    "changes": [
+     "Added [HUGE!] AI Visibility now includes one free analysis, so any connected Rank Math account can view the AI Visibility score of their brand, how AI tools describe it, and which competitors they mention alongside it.",
+     "Fixed Schema Generator issue where adding or editing a Schema in the block editor did not activate the post Save button.",
+     "Fixed Content AI History tab that continued to display old entries after clearing the history, until the page was refreshed."
+    ],
+    "vuln": false,
+    "hardening": false,
+    "announce": ""
+   },
+   "full": "Rank Math SEO helps you stay ahead of competitors with AI-powered SEO tools built for today’s search engines and AI assistants. The plugin brings powerful AI SEO tools right into WordPress . It helps you optimize content, include Schema Markup, add smart internal links, target the right keywords, run SEO checks, and more. Over 4 million WordPress websites trust Rank Math to grow their organic traffic faster. If you know you could be doing more for your website’s SEO but don’t have the time, Rank Math SEO is exactly what you need . Features | Why Choose Rank Math? | Compare | Screenshots | Benefits ➜ AI Visibility score to monitor your brand’s visibility ➜ 1-time free analysis included ➜ Track how ChatGPT and Gemini mention your brand ➜ Monitor your brand’s sentiment across AI responses ➜ See how you compare against your competitors in AI Search ➜ Access complete transcripts of AI responses ➜ Check your brand’s AI Visibility across different countries Learn more about AI Visibility ➜ ➜ View every internal and external link on your site from one dashboard ➜ Update hundreds of links at once instead of editing pages one by one ➜ Get smart link suggestions as you write, right inside the editor ➜ Monitor broken links, redirects, and overall link health ➜ Automatically link keyword variations to the right pages ➜ Get related post suggestions that keep readers on your site longer ➜ Find pages nobody links to and reconnect them to the rest of your site ➜ Export your link data for reports or audits Learn more about AI Link Genius ➜ Get Started with Content AI for FREE and enjoy: ➜ 40+ AI Tools Built for SEO ➜ Use AI SEO to write high-quality content ➜ Fix SEO Issues in One Click ➜ Generate AI Image Alt Text Instantly ➜ Get Instant SEO Help with RankBot ➜ Full Control via Role Manager Learn more about Content AI ➜ See the features only Rank Math offers, and find out why it’s the right SEO plugin for you . ✔ Intuitive Setup Wizard that configures Rank Math automatically for your site ✔ 16+ Schema types to add rich results in a few clicks ✔ Optimize post for unlimited focus keywords (5 by default, unlimited with this filter ) ✔ Content AI to help you write SEO-friendly content ✔ Google Search Console integration ✔ Google Analytics Integration ✔ LSI keyword suggestions to attract more traffic ✔ XML Sitemap with custom post type support ✔ Detailed content analysis with actionable SEO recommendations ✔ 30+ SEO tests with 1-click ✔ Module based system, enable only what you need ✔ SEO optimized breadcrumbs with theme support ✔ Smart Redirection manager to create redirects at scale ✔ Built-in 404 monitor to catch and fix broken links ✔ Internal link suggestions ✔ Role Manager to control what each team member can access ✔ Automatic ALT Text and Title tags for every image ✔ WordPress Multisite support ✔ Fastest SEO plugin with barely any impact on site speed ✔ WooCommerce SEO with automatic Schema and meta tags ✔ Elementor SEO with native integration ✔ Divi SEO with native integration ✔ Local SEO tools to help nearby customers find your business ✔ Google AMP SEO with SEO data added automatically to AMP pages ✔ bbPress & BuddyPress SEO support with Q&A Schema ✔ 1-",
+   "use_link": "https://github.com/rankmath/content-analyzer",
+   "held": true
+  },
+  {
+   "id": "533f6efcb1ee6a54",
+   "title": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
+   "link": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues",
+   "site": "",
+   "desc": "After AI-powered attacks on widely used encryption came to light, OpenAI and Anthropic are blocking cryptography-related features in their models under pressure from the NSA. Cryptographer Paul Grubbs warns that the filters also affect legitimate research and give government agencies a dangerous knowledge advantage. For him, this marks the start of a new \"crypto war.\" The article Blocking AI from cryptography research could backfire on cybersecurity, expert argues appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.2,
+   "published": "2026-12-14T15:19:57+00:00",
+   "added": "2026-12-14T15:30:48+00:00",
+   "full": "Easy Perspectives Terms Own question Key Points After AI models found flaws in widely used encryption, providers such as OpenAI and Anthropic are blocking cryptography research features under pressure from US authorities. Cryptographer Paul Grubbs criticizes the filters because attack and defense are hard to separate in cryptography, meaning the blocks also hamper the development of secure systems. In the long run, Grubbs fears a government knowledge advantage and wants independent researchers to have access to models without red tape, along with safety rules developed together with the research community. Under pressure from US authorities, AI companies are blocking features used in cryptography research after AI models uncovered serious flaws in widely used encryption systems. Cryptographer Paul Grubbs warns that, over time, these rules could sideline independent researchers and give government agencies an information advantage. After rumors surfaced of possible cryptography breakthroughs at major AI labs, the NSA called for an immediate switch to post-quantum cryptography on December 2, citing unpublished AI findings. A report in The New York Times identified elliptic curves as a possible area of concern, but the NSA itself released no technical details. Shortly afterward, OpenAI and Anthropic confirmed the vulnerabilities but kept their methods under wraps and introduced new safety filters. The NSA reportedly pressed the AI labs to limit their research to small teams working with the agency and to impose government requirements such as security clearances. In line with that push, Anthropic has tightened its terms of use : users may no longer use its Claude language model to develop new or improved ways to break widely used encryption or to solve the underlying mathematical problems. The restriction applies even to vetted security researchers in Anthropic's Cyber Verification Program. Anthropic itself warned that the new safeguards could also affect legitimate research in number theory or complexity theory and, in some cases, could extend to work on designing secure communications protocols. Cryptographer Paul Grubbs shares those concerns. In an essay , he criticizes the restrictions and warns of their consequences for research. Grubbs says leading models are already refusing to help his colleagues with routine academic work, something he sees as a threat to cybersecurity. Right now, he argues, engineers need powerful language models to protect systems against the newly discovered vulnerabilities and develop secure replacements. In cryptography research, he argues, it's also hard to separate breaking encryption (cryptanalysis) from designing secure systems. Security proofs in modern cryptography often rely on modeling possible attacks or showing how an attack on a particular construction could be reduced to an underlying mathematical problem. Grubbs argues that filters like these could hamper or block research into side-channel or padding oracle attacks, for example, because AI models can't reliably distinguish a security proof from an actual attack. In the long run, Grubbs sees a threat to the very existence of academic cryptography in th",
+   "use_link": "",
+   "reject_hits": 1
+  },
+  {
+   "id": "a5e740003f18a7ce",
+   "title": "Clarifying random() Cache",
+   "link": "https://css-tricks.com/css-random-cache",
+   "site": "",
+   "desc": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. Clarifying random() Cache originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+   "source": "سی‌اس‌اس تریکس",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "news",
+   "age_hours": 0.7,
+   "published": "2026-12-14T14:48:55+00:00",
+   "added": "2026-12-14T15:30:43+00:00",
+   "full": "NVIDIA L4 GPUs. 5-second cold starts. Scale to zero when idle. This is something that came up in the CSS-Tricks member community the other day when discussing Mat Marquis’ epic random() article , which is the most thorough read about the function as a whole that I’ve seen. There’s one part in Mat’s piece that got us talking that I think is worth highlighting. I thought I’d take a stab at it. Well, the best I can. Cache is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. The spec is still very much in draft mode as I write this, so things may perhaps change. And things quickly get messy, so I find it’s often helpful to sum things up right at the git-go: At its simplest, caching random() values is less about the values we get when refreshing a page than it is about how those values are shared between elements and between calls. I’m finding it helpful to think about it in terms of rolling dice 🎲. Basic randomness CSS random() rolls a die and returns whatever it lands on. Say we’re working with .card elements that have a random width and height: .card { /* Random 🎲 height between 100px → 600px */ height: random(element-scoped property-index-scoped, 100px, 600px); /* Random 🎲 width between 100px → 600px */ width: random(element-scoped property-index-scoped, 100px, 600px); } It gets more basic than that because the auto keyword abstracts the element-scoped and property-index-scoped keywords. We’ll get into keywords later. .card { /* Random 🎲 height between 100px → 600px */ height: random(auto, 100px, 600px); /* Random 🎲 width between 100px → 600px */ width: random(auto, 100px, 600px); } …which becomes even more basic because auto is the default: .card { /* Random 🎲 height between 100px → 600px */ height: random(100px, 600px); /* Random 🎲 width between 100px → 600px */ width: random(100px, 600px); } It’s like we’re getting two rolls: one random value for the .card ‘s height and another random value for the .card ‘s width . And those two values are random (uncached/unshared) for every other .card element on the page. Different rectangles all around. And no, this has nothing to do with stylesheet caching. random() will roll the dice on every page load. Random values per element The element-scoped keyword all by its lonesome replaces auto (which is shorthand for the element-scoped property-index-scoped properties). That drops the property/index part, so every call on the same element now shares one roll, and each card gets its own roll. Or maybe a better way of saying it is that each .card gets its own roll and spits out a differently sized square. /* One 🎲 roll per card */ .card { height: random(element-scoped, 100px, 600px); width: random(element-scoped, 100px, 600px); } Wait, what?! Squares?! Those aren’t rectangles! The .card s are indeed different sizes, but they’re perfectly square, too. There’s no hidden name here. The browser builds a cache name from four slots: With element-scoped alone, the first two slots are null , so width and height produce the same cache name on a given card. That means one roll per car",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
