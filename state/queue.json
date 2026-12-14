@@ -266,6 +266,39 @@
    "full": "Follow the show in your app Apple Podcasts (WP Minute+ Podcast) Spotify (WP Minute+ Podcast) YouTube (WP Minute+ Podcast) Overcast (WP Minute+ Podcast) RSS (WP Minute+ Podcast) Your clients are asking if their site runs PHP. Your host is racing to patch vulnerabilities faster than anyone can read about them. So what is the hosting industry actually doing about it? On this episode of The WP Minute, Eric Karkovack sits down with HostPapa CMO Corey Hammond to talk about the security scramble behind the latest PHP and Node vulnerabilities. They cover how HostPapa’s “incident command” uses AI to triage threats, why the chatbots are finally getting useful, how the Windows hosting days shaped what people expect from WordPress, and what’s coming next for managed WordPress. Don’t let the next patch catch you off guard. Note: HostPapa is a Foundation Plus Sponsor of The WP Minute. New articles and episodes, plus the week’s WordPress news. A five-minute read. Free.",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "f07c8424be37b803",
+   "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
+   "link": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt",
+   "site": "",
+   "desc": "South Korea is launching a free, government-backed AI service as an alternative to foreign offerings like ChatGPT. The article South Korea launches free, government-backed AI service to rival ChatGPT appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.2,
+   "published": "2026-12-14T14:31:53+00:00",
+   "added": "2026-12-14T14:45:51+00:00",
+   "full": "South Korea is launching a free, government-backed AI service as an alternative to foreign offerings like ChatGPT. The science ministry unveiled \"AI for All\" alongside SK Telecom, KT, and Kakao, according to Reuters . The service runs exclusively on homegrown models and launches Tuesday through apps and websites, with some access by phone, by text message, through messaging apps, and on TVs. Science Minister Bae Kyung-hoon said the assistants are meant to help people at every stage of life with tasks such as making reservations, handling bookings, or applying for public benefits. South Korea is one of the largest markets for paid AI services: 24.7 million people used the ChatGPT app in September, nearly half the population, according to WiseApp Retail. Bae said the service performs nearly 90 percent as well as paid foreign services but didn't say how he measured it. In its latest ratings, Artificial Analysis gave the models behind the service just 8 to 11 points on its Intelligence Index, compared with 65 for Anthropic's leading model. Still, what makes the nationwide rollout unique is that it relies entirely on homegrown models. The government plans to spend about $189 million in 2027, mostly on computing resources such as GPUs. A public test running from December 15 to 30 aims to gather feedback on accuracy, bias, and safety. Ad Ad Already a subscriber? Sign in",
+   "use_link": "",
+   "reject_hits": 1
+  },
+  {
+   "id": "ad74b6e81720c652",
+   "title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
+   "link": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory",
+   "site": "",
+   "desc": "Meta briefly bought up the world's supply of scanners for a secret AI book project. It was particularly interested in STEM textbooks. The article How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.3,
+   "published": "2026-12-14T14:25:40+00:00",
+   "added": "2026-12-14T14:45:51+00:00"
   }
  ]
 }
