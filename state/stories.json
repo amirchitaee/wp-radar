@@ -497,6 +497,22 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-14T09:01:28+00:00",
+   "id": "370f9629dc6e7ba8",
+   "title": "Yoast SEO 29.1",
+   "kind": "news",
+   "link": "https://wordpress.org/plugins/wordpress-seo/",
+   "ents": [
+    "seo",
+    "yoast"
+   ],
+   "vers": [
+    "29.1"
+   ],
+   "cves": [],
+   "types": []
   }
  ]
 }
