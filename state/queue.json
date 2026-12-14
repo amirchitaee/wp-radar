@@ -142,21 +142,6 @@
    "reject_hits": 1
   },
   {
-   "id": "fca20814fc56037d",
-   "title": "Real-world business test shows leading AI agents still cannot turn a profit",
-   "link": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money",
-   "site": "",
-   "desc": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a customer, Claude made the most sales, and Gemini misrepresented an account holder's identity. The article Real-world business test shows leading AI agents still cannot turn a profit appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.5,
-   "published": "2026-12-12T11:58:53+00:00",
-   "added": "2026-12-12T12:30:53+00:00"
-  },
-  {
    "id": "945658d8b671c301",
    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
    "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
