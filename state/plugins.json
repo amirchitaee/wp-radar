@@ -88,7 +88,7 @@
   "kadence-blocks": {
    "version": "3.9.3",
    "at": "2026-12-08T20:15:36+00:00",
-   "tries": 1
+   "tries": 2
   },
   "zarinpal-woocommerce-payment-gateway": {
    "version": "5.1.2",
