@@ -109,21 +109,6 @@
    "use_link": ""
   },
   {
-   "id": "8080ec5b87650cd0",
-   "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
-   "link": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models",
-   "site": "",
-   "desc": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe. The article Britain's AI safety watchdog laid out its first playbook for frontier models appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.2,
-   "published": "2026-12-12T17:18:55+00:00",
-   "added": "2026-12-12T17:30:47+00:00"
-  },
-  {
    "id": "945658d8b671c301",
    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
    "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
@@ -283,7 +268,7 @@
    "added": "2026-12-14T14:45:51+00:00",
    "full": "South Korea is launching a free, government-backed AI service as an alternative to foreign offerings like ChatGPT. The science ministry unveiled \"AI for All\" alongside SK Telecom, KT, and Kakao, according to Reuters . The service runs exclusively on homegrown models and launches Tuesday through apps and websites, with some access by phone, by text message, through messaging apps, and on TVs. Science Minister Bae Kyung-hoon said the assistants are meant to help people at every stage of life with tasks such as making reservations, handling bookings, or applying for public benefits. South Korea is one of the largest markets for paid AI services: 24.7 million people used the ChatGPT app in September, nearly half the population, according to WiseApp Retail. Bae said the service performs nearly 90 percent as well as paid foreign services but didn't say how he measured it. In its latest ratings, Artificial Analysis gave the models behind the service just 8 to 11 points on its Intelligence Index, compared with 65 for Anthropic's leading model. Still, what makes the nationwide rollout unique is that it relies entirely on homegrown models. The government plans to spend about $189 million in 2027, mostly on computing resources such as GPUs. A public test running from December 15 to 30 aims to gather feedback on accuracy, bias, and safety. Ad Ad Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "ad74b6e81720c652",
@@ -352,7 +337,7 @@
    "added": "2026-12-14T16:45:39+00:00",
    "full": "By Renzo Bojanovich • Dec 8, 2026",
    "use_link": "https://wordpress.org/support/plugin/woocommerce/",
-   "reject_hits": 1
+   "reject_hits": 2
   }
  ]
 }
