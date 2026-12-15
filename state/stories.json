@@ -212,19 +212,6 @@
    "types": []
   },
   {
-   "t": "2026-12-11T22:30:54+00:00",
-   "id": "4ade9ed101f118e5",
-   "title": "What’s new for developers? (December 2026)",
-   "kind": "news",
-   "link": "https://developer.wordpress.org/news/2026/12/whats-new-for-developers-december-2026",
-   "ents": [
-    "december"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-12T02:45:51+00:00",
    "id": "342acb7055b166cc",
    "title": "Keeping Your Site Safe as AI Speeds Up Cyberattacks",
@@ -237,6 +224,19 @@
     "safe",
     "speeds",
     "up"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-12T04:30:40+00:00",
+   "id": "4ade9ed101f118e5",
+   "title": "What’s new for developers? (December 2026)",
+   "kind": "news",
+   "link": "https://developer.wordpress.org/news/2026/12/whats-new-for-developers-december-2026",
+   "ents": [
+    "december"
    ],
    "vers": [],
    "cves": [],
