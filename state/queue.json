@@ -408,6 +408,22 @@
    "full": "12th December 2026 - Link Blog Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) . This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full documentation on Datasette's approach to authentication and permissions. This is a link post by Simon Willison, posted on 12th December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/simonw/datasette-auth-github",
    "reject_hits": 1
+  },
+  {
+   "id": "b6c6f09e6d9a0442",
+   "title": "WordPress 7.2 Is Here: Features Worth Trying First",
+   "link": "https://wordpress.com/blog/2026/12/15/wordpress-7-2-vince",
+   "site": "",
+   "desc": "Try the new theme in two different lights, give your photos more room on a phone, and see where a little trick from 2007 takes you.",
+   "source": "وردپرس دات کام",
+   "lang": "en",
+   "tier": 2,
+   "group": "",
+   "kind": "news",
+   "age_hours": 1.2,
+   "published": "2026-12-15T02:31:01+00:00",
+   "added": "2026-12-15T03:45:32+00:00",
+   "held": true
   }
  ]
 }
