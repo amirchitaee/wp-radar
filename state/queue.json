@@ -251,24 +251,6 @@
    "reject_hits": 2
   },
   {
-   "id": "82a31c464c3d1590",
-   "title": "How decades of human management research could guide the design of AI agent teams",
-   "link": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams",
-   "site": "",
-   "desc": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on their own. But it also cost nearly three times as much to run as a four-agent team. The article How decades of human management research could guide the design of AI agent teams appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.3,
-   "published": "2026-12-13T10:41:16+00:00",
-   "added": "2026-12-13T11:00:56+00:00",
-   "full": "How decades of human management research could guide the design of AI agent teams Nano Banana Pro prompted by THE DECODER When AI agents work together, they run into problems much like those human organizations face. Experiments suggest insights from management research could help make these systems more capable and reliable. Researchers at Stanford University and Northeastern University want to apply decades of management research to AI agents. They've published their early findings in a research report from the Agent Sciences Research Initiative (ASRI). Already a subscriber? Sign in Back to the homepage",
-   "use_link": "",
-   "reject_hits": 2
-  },
-  {
    "id": "9225170b8e4b3397",
    "title": "Quoting Sarah Drasner",
    "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
