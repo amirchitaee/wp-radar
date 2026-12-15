@@ -194,24 +194,6 @@
    "skip_permanent": true
   },
   {
-   "id": "78c63887b0d646b7",
-   "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
-   "link": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes",
-   "site": "",
-   "desc": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in archives. The article GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.2,
-   "published": "2026-12-13T14:35:39+00:00",
-   "added": "2026-12-13T14:45:36+00:00",
-   "full": "Easy Perspectives Terms Own question OpenAI's GPT-6.3 Astra can operate a ScanPro 3000 robotic microfilm scanner on its own. Historian Mark Humphries tested the model on microfilm reels that were difficult to scan. In about 20 minutes, he says, Astra learned to control the scanner directly through its software using Computer Use. It could wind the film forward and backward and adjust the focus, zoom, brightness, and contrast. The model wrote its own script to optimize how it controlled the scanner, then created a reusable \"skill\" so it could skip the learning process on future runs, Humphries writes . The system took about 3.7 seconds per page, making it considerably faster than a human. It scanned a typical reel in under two hours. Humphries says the results were error-free: every image was properly focused and adjusted, and Astra gave the files meaningful names and organized them into folders that reflected the contents of the reel. At the end of a reel, Astra followed exactly the right procedure: it asked Humphries to pull back the film carrier so the film could be rewound safely. The cost is low under OpenAI's subsidized subscription. According to Humphries' Codex logs, scanning one reel used about 5 million tokens, the equivalent of roughly 50 cents. At that rate, the $100 monthly plan could cover about 200 reels, or 200,000 images, per month. Between 2014 and 2017, Humphries had students at the Laurier Centre for the Study of Canada manually scan 10 million pages of Canadian pension records from World War I. He'd rather have students analyze the documents than do the repetitive work of scanning them. Humphries sees the test as a first step toward using AI agents for hands-on work in archives. That shift, he says, could make many digitization projects financially feasible for the first time. But he stresses that human historians will still play the most important role in interpreting the past. OpenAI rival Anthropic and the HHMI Janelia Research Campus recently unveiled a research preview of the Model Hardware Standard (MHS). The standard works across models and uses common drivers, natural-language device descriptions, and interfaces such as MCP to let AI agents control microscopes, liquid handlers, and robotic arms in parallel . MHS requires programmable device interfaces. Humphries, by contrast, used the \"universal interface\" of Computer Use to operate his scanner: he simply let the system control the computer. That approach is working increasingly well and applies to a much wider range of situations than conventional interfaces, which may need to be set up and configured first. But it also raises new privacy and cybersecurity concerns. Already a subscriber? Sign in",
-   "use_link": "",
-   "reject_hits": 2
-  },
-  {
    "id": "9225170b8e4b3397",
    "title": "Quoting Sarah Drasner",
    "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
@@ -408,6 +390,22 @@
    "full": "About The Author Vaishali Vatsayan is a Community Contributor at TestMu AI with 5+ years of experience in copywriting, content strategy, and UX writing for SaaS and AI products. … More about Vaishali ↬ Weekly tips on front-end & UX . Trusted by 182,000+ folks. This article has been kindly supported by our dear friends at TestMu AI , who help teams automate, scale, and ship quality software faster, end to end. Thank you! Building a mobile application is only one part of the development process. The real challenge is finding and fixing bugs before they affect users. Debugging plays an important role in verifying that an application behaves correctly across different devices, operating systems, and network conditions. Before exploring the debugging process on real devices, let’s first understand what mobile application debugging is and why it is a crucial part of mobile application development. Mobile Application Debugging is the process of testing, inspecting, and fixing issues in a mobile and web app while it runs on an actual smartphone, tablet, or wearable. It is a critical part of the mobile development lifecycle, ensuring the app is stable, performs well, and delivers a uniform user experience across diverse devices, OS versions, and real-world conditions. Here are some of the key reasons to debug mobile applications on real devices: Debugging on a real device is not the same as debugging on a simulator or an emulator. The way an app behaves on actual hardware depends on the chip, memory, network signal, and even the battery state of that specific phone. Simply put, if your goal is to catch issues before users do, real device testing gives results that an emulator cannot match. The following is a step-by-step process of how teams approach this process. In this way, debugging reflects how users actually experience the application on real devices, not just how it behaves in a simulated environment. The right tool depends on the type of bug you are investigating, whether it is a crash, a network issue, or a UI mismatch. Here are three tools commonly used for debugging. TestMu AI is an AI-native quality engineering platform that lets developers and testers debug mobile applications across 10,000+ real devices and 3,000+ browser and operating system combinations. It provides cloud-based access to real Android and iOS devices, allowing teams to reproduce, inspect, and troubleshoot issues without maintaining a physical device lab. The platform includes built-in browser developer tools for mobile debugging, making it easier to inspect page elements, monitor network requests, analyze console logs, and identify rendering or JavaScript issues in real time. To quickly reproduce a reported bug, Kane CLI lets you describe the failing flow in plain English and run it from the terminal. Each step comes back as passed or failed with a short remark, so you can pinpoint where the flow breaks before opening the developer tools to find out why. TestMu AI offers an all-in-one solution for your debugging and testing needs, giving you the ease and flexibility to perfect your mobile application. Here are some of the key features of TestMu AI: Airbrake is a cloud-b",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "36c8416f42f87dca",
+   "title": "frame-sizing",
+   "link": "https://css-tricks.com/almanac/properties/f/frame-sizing",
+   "site": "",
+   "desc": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document. frame-sizing originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+   "source": "سی‌اس‌اس تریکس",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "news",
+   "age_hours": 0.2,
+   "published": "2026-12-15T14:50:05+00:00",
+   "added": "2026-12-15T15:00:54+00:00",
+   "reject_hits": 1
   }
  ]
 }
