@@ -300,6 +300,66 @@
    "age_hours": 14.6,
    "published": "2026-12-14T16:07:19+00:00",
    "added": "2026-12-15T06:45:35+00:00"
+  },
+  {
+   "id": "b3e3ff4ffd3deadb",
+   "title": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
+   "link": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras",
+   "site": "",
+   "desc": "AI startups like Squint can turn footage of experienced factory workers into interactive training guides in minutes, solving a problem manufacturers struggled with for years. At ventilation equipment maker Nailor Industries, AI-guided changes to the production process alone raised daily output from 35 to 60 units. Meanwhile, Tesla and Figure are already collecting this kind of data specifically to train humanoid robots. The article Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.1,
+   "published": "2026-12-15T11:55:06+00:00",
+   "added": "2026-12-15T12:00:59+00:00"
+  },
+  {
+   "id": "d9f2167cd0eb43d0",
+   "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
+   "link": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks",
+   "site": "",
+   "desc": "A strong AI model that delegates subtasks to a cheaper one beats two automatic model routers on agent tasks, according to Perplexity. The article Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.3,
+   "published": "2026-12-15T11:45:18+00:00",
+   "added": "2026-12-15T12:00:59+00:00"
+  },
+  {
+   "id": "a7d9bfa1d0c275db",
+   "title": "This developer got a real college diploma while an AI agent handled his coursework and exams",
+   "link": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams",
+   "site": "",
+   "desc": "Riley Walz enrolled an AI agent at Newlane University, an accredited school, and got a diploma after 22 courses and video exams without doing any studying himself. The agent turned in deliberately mediocre writing and fed him answers in real time during oral exams. Off-the-shelf cheating tools and agents like Muse now make it far easier for others to do the same. The article This developer got a real college diploma while an AI agent handled his coursework and exams appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.4,
+   "published": "2026-12-15T11:37:14+00:00",
+   "added": "2026-12-15T12:00:59+00:00"
+  },
+  {
+   "id": "fa099eaa4c829f48",
+   "title": "7 Best 2FA Plugins for WordPress in 2026 (And What We Actually Use)",
+   "link": "https://wpmayor.com/best-2fa-plugins-wordpress",
+   "site": "",
+   "desc": "Passkeys have arrived, SMS codes are a liability, and most 2FA plugin roundups are ranking the wrong things. Here are the WordPress 2FA plugins we would actually install in 2026, based on what we run on our own sites. The post \" 7 Best 2FA Plugins for WordPress in 2026 (And What We Actually Use) \" first appeared on WP Mayor .",
+   "source": "دبلیوپی‌مایر",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "news",
+   "age_hours": 2.0,
+   "published": "2026-12-15T10:00:00+00:00",
+   "added": "2026-12-15T12:00:56+00:00"
   }
  ]
 }
