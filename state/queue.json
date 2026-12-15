@@ -2,44 +2,6 @@
  "v": 1,
  "items": [
   {
-   "id": "55f5ac2e8afc6f1f",
-   "title": "ACF 6.8.13.1",
-   "link": "https://wordpress.org/plugins/advanced-custom-fields/",
-   "desc": "نسخهٔ 6.8.13.1 از ACF منتشر شد. تغییرات این نسخه: Fix – HTML in WYSIWYG and other field values is no longer corrupted by wp_kses() on WordPress 7.2 and later",
-   "source": "آپدیت افزونه",
-   "lang": "en",
-   "tier": 1,
-   "group": "wp",
-   "kind": "news",
-   "age_hours": 0.0,
-   "published": "2026-12-14T20:15:36+00:00",
-   "added": "2026-12-14T20:15:36+00:00",
-   "plugin": {
-    "name": "ACF",
-    "version": "6.8.13.1",
-    "prev": "6.8.13",
-    "installs": 2000000,
-    "updated": "2026-12-14"
-   },
-   "plugin_update": {
-    "name": "ACF",
-    "slug": "advanced-custom-fields",
-    "version": "6.8.13.1",
-    "prev": "6.8.13",
-    "date": "6.8.13.1",
-    "changes": [
-     "Fix – HTML in WYSIWYG and other field values is no longer corrupted by wp_kses() on WordPress 7.2 and later"
-    ],
-    "vuln": false,
-    "hardening": false,
-    "announce": ""
-   },
-   "full": "Advanced Custom Fields (ACF®) turns WordPress sites into a fully-fledged content management system by giving you all the tools to do more with your data. Use the ACF plugin to take full control of your WordPress edit screens, custom field data, and more. Add fields on demand. The ACF field builder allows you to quickly and easily add fields to WP edit screens with only the click of a few buttons! Whether it’s something simple like adding an “author” field to a book review post, or something more complex like the structured data needs of an ecommerce site or marketplace, ACF makes adding fields to your content model easy. Add them anywhere. Fields can be added all over WordPress including posts, pages, users, taxonomy terms, media, comments and even custom options pages! It couldn’t be simpler to bring structure to the WordPress content creation experience. Show them everywhere. Load and display your custom field values in any theme template file with our hassle-free, developer friendly functions! Whether you need to display a single value or generate content based on a more complex query, the out-of-the-box functions of ACF make templating a dream for developers of all levels of experience. Any Content, Fast. Turning WordPress into a true content management system is not just about custom fields. Creating new custom post types and taxonomies is an essential part of building custom WordPress sites. Registering post types and taxonomies is now possible right in the ACF UI, speeding up the content modeling workflow without the need to touch code or use another plugin. Simply beautiful and intentionally accessible. For content creators and those tasked with data entry, the field user experience is as intuitive as they could desire while fitting neatly into the native WordPress experience. Accessibility standards are regularly reviewed and applied, ensuring ACF is able to empower as close to anyone as possible. Documentation and developer guides. Over 10 plus years of vibrant community contribution alongside an ongoing commitment to clear documentation means that you’ll be able to find the guidance you need to build what you want. The Advanced Custom Fields plugin is also available in a professional version which includes more fields, more functionality, and more flexibility. The ACF PRO plugin features: Registering Custom Post Types From your WordPress dashboard Support Forums. Our ACF Community Forums provide a great resource for searching and finding previously answered and asked support questions. You may create a new thread on these forums, however, it is not guaranteed that you will receive an answer from our support team. This is more of an area for ACF developers to talk to one another, post ideas, plugins and provide basic help. View the Support Forum Our plugin’s non-minified JS and CSS files are available on GitHub . ACF includes an optional email signup to receive plugin updates and news. No data is collected unless you choose to subscribe. Your email is stored in accordance with WP Engine’s Privacy Policy .",
-   "use_link": "https://wordpress.org/support/forums/",
-   "posted": true,
-   "msg_id": 321
-  },
-  {
    "id": "2986c5693b3c18e3",
    "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
    "link": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant",
