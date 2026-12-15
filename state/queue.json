@@ -354,6 +354,54 @@
    "age_hours": 4.2,
    "published": "2026-12-14T19:48:19+00:00",
    "added": "2026-12-15T00:01:07+00:00"
+  },
+  {
+   "id": "9225170b8e4b3397",
+   "title": "Quoting Sarah Drasner",
+   "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
+   "site": "",
+   "desc": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. — Sarah Drasner , Recalculating How We Use WebAssembly Tags: sandboxing , webassembly",
+   "source": "سایمون ویلیسون",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 1.2,
+   "published": "2026-12-14T23:01:10+00:00",
+   "added": "2026-12-15T00:15:30+00:00",
+   "full": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. — Sarah Drasner , Recalculating How We Use WebAssembly This is a quotation collected by Simon Willison, posted on 14th December 2026 .",
+   "use_link": "",
+   "reject_hits": 1
+  },
+  {
+   "id": "dcc27e5ec751b187",
+   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+   "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+   "site": "",
+   "desc": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax. Tags: youtube , shot-scraper , coding-agents",
+   "source": "سایمون ویلیسون",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 24.5,
+   "published": "2026-12-13T23:45:15+00:00",
+   "added": "2026-12-15T00:15:30+00:00"
+  },
+  {
+   "id": "945658d8b671c301",
+   "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+   "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+   "site": "",
+   "desc": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full documentation on Datasette's approach to authentication and permissions. Tags: youtube , datasette , bluesk",
+   "source": "سایمون ویلیسون",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 48.3,
+   "published": "2026-12-12T23:54:53+00:00",
+   "added": "2026-12-15T00:15:30+00:00"
   }
  ]
 }
