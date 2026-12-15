@@ -491,6 +491,21 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-15T00:01:18+00:00",
+   "id": "51ca8739f8bad0b3",
+   "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+   "kind": "news",
+   "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video",
+   "ents": [
+    "chatgpt",
+    "openai",
+    "skydive"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
