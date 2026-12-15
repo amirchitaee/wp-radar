@@ -286,24 +286,6 @@
    "reject_hits": 2
   },
   {
-   "id": "7c95c58bcfac6737",
-   "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
-   "link": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat",
-   "site": "",
-   "desc": "OpenAI has scrapped its separate \"Work\" mode, bringing more sophisticated agent features directly into regular ChatGPT conversations. For complex tasks, ChatGPT automatically switches to a higher reasoning level or suggests doing so. ChatGPT and Codex will now share a token allowance. Text-only chats in \"Instant\" mode remain unlimited, but higher reasoning levels draw on the shared allowance. The article OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 4.2,
-   "published": "2026-12-14T19:48:19+00:00",
-   "added": "2026-12-15T00:01:07+00:00",
-   "full": "Easy Perspectives Terms Own question Key Points OpenAI has scraped the separate \"Chat\" and \"Work\" tabs in ChatGPT, making all agent features available in regular ChatGPT conversations. Conversations will now start in \"Instant\" mode by default. For more complex tasks, ChatGPT will either switch to a higher reasoning level automatically or suggest doing so. ChatGPT and Codex are also moving to a shared token limit on Plus, Pro, and Business plans. The change is rolling out worldwide to Plus, Pro, and Business plans. Enterprise customers are expected to follow in the coming weeks. Codex remains separate in the desktop app. OpenAI has brought Work's previously separate agent features into the regular ChatGPT interface. The separate \"Chat\" and \"Work\" tabs are gone. The change follows widespread criticism after ChatGPT Work launched over the summer . It simply wasn't clear which mode to use for which task. Under the hood, \"regular\" ChatGPT is likely geared more toward conversation, while Work likely kicks off a more involved multi-agent process. Claude works much the same way. Anthropic merged its Work section (\"Cowork\") with chat back in late September. Both modes still run in the background, but Anthropic now uses a router to direct requests to them. OpenAI is taking a similar approach with ChatGPT. The idea is to let users go from asking a quick question to building a website, creating slides, or carrying out tasks on the web, all in the same conversation. For example, given a direct request like \"Cancel my streaming subscription,\" ChatGPT can ramp up its reasoning level and open its built-in browser on its own. Ask \"How do I cancel my streaming subscription?\" instead, and ChatGPT first explains the steps and offers to handle the cancellation. It only switches to a higher level if you agree. The chat shows which model and reasoning level are active. OpenAI says the system should get better over time at recognizing which requests benefit from more reasoning. To prevent automatic switches, turn off \"Automatic Higher Intelligence\" under Settings → General. ChatGPT will still suggest actions, but it won't start them on its own. The change is rolling out worldwide to Plus, Pro, and Business plans. Enterprise customers are expected to follow in the coming weeks. Codex remains a separate environment in the desktop app. Even with the \"new\" Work mode in ChatGPT, editing an original file on your computer still requires the desktop app on that computer, along with a shared folder, permission to save changes, and the appropriate workspace settings. If you upload a file, ChatGPT only gets a copy to read. With the change, ChatGPT and Codex share a usage allowance on Plus, Pro, and Business plans. More capable models and more complex tasks use more of that allowance, according to OpenAI's ChatGPT Help Center . Text-only chats in \"Instant\" mode remain unlimited, even when you search the web, ask questions about uploaded files, or use Python. But as soon as ChatGPT switches to a higher reasoning level, uses a more advanced model, activates voice mode, or generates images, it draws on the shared allowance. For example, asking for a logo idea as text in Instant mo",
-   "use_link": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt",
-   "held": true
-  },
-  {
    "id": "9225170b8e4b3397",
    "title": "Quoting Sarah Drasner",
    "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
