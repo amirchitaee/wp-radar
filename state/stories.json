@@ -475,6 +475,20 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-15T20:30:55+00:00",
+   "id": "bc413d8ed23d5aa5",
+   "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
+   "kind": "news",
+   "link": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os",
+   "ents": [
+    "claude",
+    "os"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
