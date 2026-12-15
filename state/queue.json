@@ -286,24 +286,6 @@
    "reject_hits": 2
   },
   {
-   "id": "51ca8739f8bad0b3",
-   "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-   "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video",
-   "site": "",
-   "desc": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 3.9,
-   "published": "2026-12-14T20:08:32+00:00",
-   "added": "2026-12-15T00:01:07+00:00",
-   "full": "Easy Perspectives Terms Own question Voice control has long been a staple of science fiction, but on actual computers it has mostly been rudimentary. With Skydive, OpenAI wants to narrow that gap. OpenAI has introduced Skydive, an interface designed to let ChatGPT control a computer in real time using voice or text instructions. It recognizes what's on the screen, moves the pointer, clicks, types, and switches between apps. Users can watch each step, take over, or redirect it. OpenAI says Skydive is more than 10 times as fast as ChatGPT's previous computer use feature. It credits improvements in speed, accuracy, and safety alignment across its GPT-6 model family. Skydive is available now in the ChatGPT desktop app for macOS , though users need to update the app. At launch, all Business Premium users worldwide have access, as do all Pro subscribers outside the European Economic Area, Switzerland, and the UK. OpenAI says support for Windows and for Pro users in those European regions should follow soon. To speed things up, OpenAI says it rebuilt computer use from the ground up . Previously, the model had to request a screenshot, analyze it, act, then take another screenshot to check the result. Skydive instead streams live video of the entire desktop, so the model sees the screen even as it acts. Spoken instructions stream into the model at the same time, in small units called audio tokens. OpenAI says it designed both the computing infrastructure and the software that connects it to the user's computer specifically for real-time operation. OpenAI measured reaction time from the moment the model recognizes new information on the screen to the moment it clicks. By that measure, it says Skydive is 17 times as fast in standard mode as GPT-6.1 Terra was with ChatGPT's previous computer use feature. In \"Fastest\" mode, it's 26 times as fast, with no loss in accuracy. For complete workflows, the gain is smaller but still substantial. On OSWorld 2.1 , a benchmark for real-world tasks in desktop software, OpenAI says Skydive took about two minutes per task, down from 11, more than five times as fast. For humans, the company cites a reported average of 1.6 hours. OpenAI says Skydive often starts the first step while users are still describing what they want. But it isn't always faster: like a person, it has to wait for slow websites or apps to respond. Some apps also limit how quickly anyone can interact with them. Skydive's speed also prompted OpenAI to redesign its safety checks. The checks evaluate planned actions in real time and are designed to stop them before they happen if they detect a risk. The Skydive appendix to the GPT-6.1 Terra safety report has the details. Users can start Skydive from the ChatGPT app, the macOS Dock, or a keyboard shortcut, then switch freely between voice and text. To end a session at any time, click the stop button, press Escape twice, or use the same shortcut. Skydive can overlay drawings, highlights, and text responses directly on open apps. In OpenAI's Photoshop example, it circles the relevant buttons as it explains layer masks. On-screen text is meant to give users faster feedback than a spoken exchange. Users can ",
-   "use_link": "https://help.openai.com/articles/20001745",
-   "held": true
-  },
-  {
    "id": "7c95c58bcfac6737",
    "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
    "link": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat",
