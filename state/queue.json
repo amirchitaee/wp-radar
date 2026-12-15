@@ -389,7 +389,7 @@
    "added": "2026-12-15T00:15:30+00:00",
    "full": "13th December 2026 - Link Blog shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) . Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax. This is a link post by Simon Willison, posted on 13th December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "945658d8b671c301",
