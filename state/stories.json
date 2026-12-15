@@ -476,6 +476,21 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-15T08:46:07+00:00",
+   "id": "7c95c58bcfac6737",
+   "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
+   "kind": "news",
+   "link": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat",
+   "ents": [
+    "chatgpt",
+    "openai",
+    "work"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
