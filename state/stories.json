@@ -196,22 +196,6 @@
    "types": []
   },
   {
-   "t": "2026-12-11T00:15:47+00:00",
-   "id": "91a47f99934d7218",
-   "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
-   "kind": "news",
-   "link": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors",
-   "ents": [
-    "gemini",
-    "google",
-    "live",
-    "transcribe"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-11T01:02:07+00:00",
    "id": "e93512d8b729da98",
    "title": "WordPress Agent Credits: What’s Included in Your Plan",
@@ -241,6 +225,22 @@
    "vers": [
     "7.9.5"
    ],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-11T05:45:30+00:00",
+   "id": "91a47f99934d7218",
+   "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+   "kind": "news",
+   "link": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors",
+   "ents": [
+    "gemini",
+    "google",
+    "live",
+    "transcribe"
+   ],
+   "vers": [],
    "cves": [],
    "types": []
   },
