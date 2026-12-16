@@ -478,6 +478,39 @@
    "added": "2026-12-16T12:00:54+00:00",
    "full": "Edge Drop is a free, open-source (Apache 2.0) Windows clipboard manager that stores copied items on a shelf for easy pasting and file dragging. Its playful interface resembles a tactile desktop workspace, combining paper textures, handwritten sticky notes, inflated folder icons and softly raised controls with warm, realistic shadows. Visit Website Tech GSAP , React , Tailwind CSS Typefaces Caveat , Cherry Bomb One , Geist Category App , Landing Page Style Glassmorphism , Scroll Effects , Skeuomorphism Color Beige Features Call-To-Action Footer Call-To-Action Hero FAQ Accordion Header Navigation How It Works Recent Blogs Copy To Clipboard Desktop Long Scrolling Open Source Productivity Utility Windows Published 16 Dec 2026 Report an issue Sections on this page Header Navigation Call-To-Action Hero How It Works Recent Blogs FAQ Accordion Call-To-Action Footer Similar websites premotio App Landing Page Startup Solea App Landing Page Music Related Sunstill App Landing Page Fonting App Landing Page Clips App Landing Page Music Related Badgey App Digital Product Landing Page View all websites → Website categories Portfolio Landing Page Digital Product Launching Soon App Service Our favorite websites, every two weeks Join thousands of designers reading the Love Letter. Unsubscribe anytime",
    "use_link": ""
+  },
+  {
+   "id": "65bcd918dd67aa6b",
+   "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
+   "link": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them",
+   "site": "",
+   "desc": "Using a benchmark called MemCtrl, researchers found that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases. In one test, ChatGPT filled out forms using 16 of the 24 details it had been asked to forget. The problem has less to do with the models themselves than with how chatbots store and retrieve memories across chats. The article ChatGPT and Claude often keep using personal details after agreeing to forget them appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.5,
+   "published": "2026-12-16T11:42:54+00:00",
+   "added": "2026-12-16T12:15:34+00:00"
+  },
+  {
+   "id": "fbb7e5a568ea0e08",
+   "title": "SoftDoes Brings Its Kansas City Engineering Team to WordPress, WooCommerce, and Headless Builds",
+   "link": "https://wpmayor.com/softdoes-wordpress-development",
+   "site": "",
+   "desc": "When a WordPress site turns into an application with stores, paywalls, and integrations, it needs an engineering team behind it. SoftDoes brings its Kansas City team to custom WordPress, WooCommerce, and headless builds, with fixed-price first phases and maintenance from $500 a month. The post \" SoftDoes Brings Its Kansas City Engineering Team to WordPress, WooCommerce, and Headless Builds \" first appeared on WP Mayor .",
+   "source": "دبلیوپی‌مایر",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "news",
+   "age_hours": 2.3,
+   "published": "2026-12-16T10:00:00+00:00",
+   "added": "2026-12-16T12:15:32+00:00",
+   "full": "When a WordPress site turns into an application with stores, paywalls, and integrations, it needs an engineering team behind it. SoftDoes brings its Kansas City team to custom WordPress, WooCommerce, and headless builds, with fixed-price first phases and maintenance from $500 a month. Paid: This article was produced as part of our paid services. The opinions and analysis are our own. See our editorial standards (opens in a new tab) . If your company’s WordPress site has grown into something closer to an application, with a WooCommerce store tied to an ERP, premium content behind a paywall, or a front end that now runs on React, you’ve probably felt the gap between a theme tweak and a real engineering project. Somebody has to own the custom plugin, the payment flow that has to meet PCI DSS, and the integration that breaks when a vendor changes its API, and that’s a different job from keeping plugins up to date. SoftDoes is a custom software company in the Kansas City metro that takes on that kind of WordPress work alongside its wider software, AI, and cloud projects. Below is a breakdown of what the company offers in its WordPress, WooCommerce, and headless services, a WordPress project it has built, how it prices its work, and the kind of team it’s set up to serve. SoftDoes is a US-led software development company headquartered in Mission, Kansas, that builds custom software, AI features, and cloud systems for companies across the U.S. It has an 80+ person product and engineering team and more than 90 active client partnerships, and clients own their source code, intellectual property, and data. The company describes itself as a team of senior engineers rather than a body shop. If your procurement team needs paperwork before a project starts, SoftDoes provides certificates of insurance and NDAs on request, and it builds software that meets HIPAA, PCI DSS, SOC 2, and FERPA requirements depending on the industry. Client reviews on its Clutch profile bode well for their quality too. SoftDoes offers custom WordPress development through its PHP development practice , which builds custom themes and plugins and extends or maintains existing WordPress installations. The same team works on Drupal and Magento, and it pairs the WordPress ecosystem with Laravel, Symfony, and MySQL or MariaDB when a project needs a framework-based backend. That mix is useful when WordPress is only one part of the system. SoftDoes lists custom PHP applications, PHP framework development, and PHP modernization as separate services, and its web application team covers discovery, UX and UI design, frontend and backend engineering, APIs, quality assurance, and long-term maintenance. SoftDoes built a custom WordPress platform for Deepwater Insight, a financial research firm covering the offshore drilling industry, that works as both a free editorial site and a premium research store. The firm’s founder, Tommy Lee, is a former buy-side analyst who had already built a following on Twitter and Substack, so the site had to carry that audience over to the firm’s own platform. As shown in the case study , the build includes a permanent archive for ongoing research, a paywall for one-",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
