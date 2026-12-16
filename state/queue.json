@@ -261,21 +261,6 @@
    "reject_hits": 2
   },
   {
-   "id": "ad74b6e81720c652",
-   "title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
-   "link": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory",
-   "site": "",
-   "desc": "Meta briefly bought up the world's supply of scanners for a secret AI book project. It was particularly interested in STEM textbooks. The article How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.3,
-   "published": "2026-12-14T14:25:40+00:00",
-   "added": "2026-12-14T14:45:51+00:00"
-  },
-  {
    "id": "b68be167f1889800",
    "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
    "link": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report",
@@ -460,7 +445,8 @@
    "added": "2026-12-16T12:00:54+00:00",
    "full": "Edge Drop is a free, open-source (Apache 2.0) Windows clipboard manager that stores copied items on a shelf for easy pasting and file dragging. Its playful interface resembles a tactile desktop workspace, combining paper textures, handwritten sticky notes, inflated folder icons and softly raised controls with warm, realistic shadows. Visit Website Tech GSAP , React , Tailwind CSS Typefaces Caveat , Cherry Bomb One , Geist Category App , Landing Page Style Glassmorphism , Scroll Effects , Skeuomorphism Color Beige Features Call-To-Action Footer Call-To-Action Hero FAQ Accordion Header Navigation How It Works Recent Blogs Copy To Clipboard Desktop Long Scrolling Open Source Productivity Utility Windows Published 16 Dec 2026 Report an issue Sections on this page Header Navigation Call-To-Action Hero How It Works Recent Blogs FAQ Accordion Call-To-Action Footer Similar websites premotio App Landing Page Startup Solea App Landing Page Music Related Sunstill App Landing Page Fonting App Landing Page Clips App Landing Page Music Related Badgey App Digital Product Landing Page View all websites → Website categories Portfolio Landing Page Digital Product Launching Soon App Service Our favorite websites, every two weeks Join thousands of designers reading the Love Letter. Unsubscribe anytime",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 1,
+   "held": true
   },
   {
    "id": "65bcd918dd67aa6b",
