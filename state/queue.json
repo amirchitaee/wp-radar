@@ -474,7 +474,10 @@
    "kind": "news",
    "age_hours": 0.5,
    "published": "2026-12-16T11:42:54+00:00",
-   "added": "2026-12-16T12:15:34+00:00"
+   "added": "2026-12-16T12:15:34+00:00",
+   "full": "ChatGPT and Claude often keep using personal details after agreeing to forget them Nano Banana 3 prompted by THE DECODER Telling an AI assistant \"forget that\" often doesn't work. A new test shows that details users thought were gone can resurface in later chats. When asked to forget personal details, ChatGPT agrees but sometimes uses them again anyway. In June, researchers had the chatbot, running GPT-5.5 Instant , review visa documents and translate a lease, among other tasks. They then asked it to forget information about the user's parents, the address, and the contact details. ChatGPT agreed each time. But when asked to fill out forms in a new chat, it used the information it had agreed to forget in 16 of the 24 affected fields. Already a subscriber? Sign in Back to the homepage",
+   "use_link": "",
+   "reject_hits": 1
   },
   {
    "id": "fbb7e5a568ea0e08",
@@ -492,7 +495,25 @@
    "added": "2026-12-16T12:15:32+00:00",
    "full": "When a WordPress site turns into an application with stores, paywalls, and integrations, it needs an engineering team behind it. SoftDoes brings its Kansas City team to custom WordPress, WooCommerce, and headless builds, with fixed-price first phases and maintenance from $500 a month. Paid: This article was produced as part of our paid services. The opinions and analysis are our own. See our editorial standards (opens in a new tab) . If your company’s WordPress site has grown into something closer to an application, with a WooCommerce store tied to an ERP, premium content behind a paywall, or a front end that now runs on React, you’ve probably felt the gap between a theme tweak and a real engineering project. Somebody has to own the custom plugin, the payment flow that has to meet PCI DSS, and the integration that breaks when a vendor changes its API, and that’s a different job from keeping plugins up to date. SoftDoes is a custom software company in the Kansas City metro that takes on that kind of WordPress work alongside its wider software, AI, and cloud projects. Below is a breakdown of what the company offers in its WordPress, WooCommerce, and headless services, a WordPress project it has built, how it prices its work, and the kind of team it’s set up to serve. SoftDoes is a US-led software development company headquartered in Mission, Kansas, that builds custom software, AI features, and cloud systems for companies across the U.S. It has an 80+ person product and engineering team and more than 90 active client partnerships, and clients own their source code, intellectual property, and data. The company describes itself as a team of senior engineers rather than a body shop. If your procurement team needs paperwork before a project starts, SoftDoes provides certificates of insurance and NDAs on request, and it builds software that meets HIPAA, PCI DSS, SOC 2, and FERPA requirements depending on the industry. Client reviews on its Clutch profile bode well for their quality too. SoftDoes offers custom WordPress development through its PHP development practice , which builds custom themes and plugins and extends or maintains existing WordPress installations. The same team works on Drupal and Magento, and it pairs the WordPress ecosystem with Laravel, Symfony, and MySQL or MariaDB when a project needs a framework-based backend. That mix is useful when WordPress is only one part of the system. SoftDoes lists custom PHP applications, PHP framework development, and PHP modernization as separate services, and its web application team covers discovery, UX and UI design, frontend and backend engineering, APIs, quality assurance, and long-term maintenance. SoftDoes built a custom WordPress platform for Deepwater Insight, a financial research firm covering the offshore drilling industry, that works as both a free editorial site and a premium research store. The firm’s founder, Tommy Lee, is a former buy-side analyst who had already built a following on Twitter and Substack, so the site had to carry that audience over to the firm’s own platform. As shown in the case study , the build includes a permanent archive for ongoing research, a paywall for one-",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
+  },
+  {
+   "id": "01107333833b93ca",
+   "title": "#246 – Jake Goldman on Navigating WordPress Market Share Shifts, and the Future of Content Management",
+   "link": "https://wptavern.com/podcast/246-jake-goldman-on-navigating-wordpress-market-share-shifts-and-the-future-of-content-management",
+   "site": "",
+   "desc": "On the podcast today we have Jake Goldman and the conversation focused on WordPress’s recent market share data, exploring whether AI-driven site-building tools have outpaced WordPress for basic brochure sites. We talked about the continued relevance of WordPress for complex content management, governance, and workflow needs, especially in enterprise settings. The discussion also explored shifting focus away from competing as a simple page builder towards doubling down on collaborative content management features.",
+   "source": "تاورن",
+   "lang": "en",
+   "tier": 2,
+   "group": "",
+   "kind": "news",
+   "age_hours": 0.3,
+   "published": "2026-12-16T13:00:00+00:00",
+   "added": "2026-12-16T13:15:31+00:00",
+   "channel_skip": true,
+   "skip_why": "پادکست یا وبینار",
+   "skip_until": "2026-12-17T01:15:36+00:00"
   }
  ]
 }
