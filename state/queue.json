@@ -333,27 +333,6 @@
    "skip_permanent": true
   },
   {
-   "id": "e66972908427f4ac",
-   "title": "Before You Swap WordPress for an Agency’s AI-Built CMS, Ask These Questions",
-   "link": "https://wpmayor.com/ai-built-cms-questions",
-   "site": "",
-   "desc": "An agency offering to move you off WordPress onto a CMS it built with AI? Ask these questions on code, security, exit plans, backups and pricing before you sign. The post \" Before You Swap WordPress for an Agency’s AI-Built CMS, Ask These Questions \" first appeared on WP Mayor .",
-   "source": "دبلیوپی‌مایر",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 1.8,
-   "published": "2026-12-14T10:00:00+00:00",
-   "added": "2026-12-14T11:45:36+00:00",
-   "full": "An agency owner replied to one of my posts about the state of WordPress . They’d moved their clients off WordPress and onto a CMS they built themselves with AI, and they now sell it as a managed service with hosting and support included. It’s the kind of move I’d been describing: a small team building its own stack because AI has made that affordable for a company its size. I’ve built WordPress plugins for over a decade, so my questions were about year two rather than launch day. In my experience the first version of any software product is the cheap part. The cost arrives in year two and three, in bug fixes, security patches, support questions and feature requests. AI has made the first version much cheaper, and it hasn’t told us much yet about the rest. The thread that followed brought in agency owners, a CMS vendor, a developer who’s run an AI-built stack for two years, and people who’d watched one go wrong. This article turns that conversation into a checklist. If you’re a business owner being pitched a custom AI-built CMS, use it before you sign. If you’re an agency building one, use it to check whether your answers would hold up. Agencies have always used custom code to keep clients close. A bespoke plugin was the classic version. The difference now is how much of the site the custom part covers. A client stuck with an odd custom plugin still had a WordPress site. Another developer could open that plugin, read it, and take it over or replace it. With a proprietary CMS, the content, the hosting and the admin all sit with one agency, so leaving usually means a rebuild. That doesn’t make an AI-built CMS a bad choice. One developer in the thread has run one for over two years and says it’s working. It does mean the questions you’d skip when hiring a WordPress agency become the important ones. If you’re still weighing the build decision itself, our comparison of AI website builders versus hiring a WordPress developer covers that. This piece assumes you’ve been offered the custom stack and need to know what you’re buying. There are two ways to run a CMS for many clients. The second model is easier to sell, because every request gets a yes. It’s also where the trouble starts. When the agency fixes a bug or updates a dependency, that change has to land in every copy separately. After two years of client-specific edits, those patches stop applying cleanly. AI makes per-client variants cheap to generate, and each one is a future security fix someone has to apply by hand. That developer runs exactly this per-client model on a static AI-built stack and says it’s fine after two years. Static output does cut the attack surface a lot. The patching question still applies the day a dependency needs updating across every repo. A vendor of a commercial CMS took the opposite line: a single codebase for everyone, with client needs handled in extensions and templates and kept out of the core. That’s the same discipline that keeps a plugin business alive. With thousands of sites on one codebase, a feature request either becomes a setting, becomes a hook, or doesn’t ship. WordPress has thousands of people looking at the same core code, plus security firms whos",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "b68be167f1889800",
    "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
    "link": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report",
@@ -387,7 +366,7 @@
    "added": "2026-12-16T00:01:13+00:00",
    "full": "Easy Perspectives Terms Own question Companies are using more AI, but the gaps between AI labs, leading companies, and the middle of the pack are widening sharply. Typical companies more than doubled their AI use in 2026, according to an OpenAI analysis. Even so, the top 10 percent widened their lead: in November 2026, they generated 8.1 times as many output tokens per active user as companies in the middle of the pack, up from 4.9 times as many in May. AI agents like ChatGPT Work, Codex, and Dots are driving much of that growth because they use far more tokens. Their share of all enterprise AI output rose from 38 percent to 76 percent in six months, OpenAI says. Even leading companies still make limited use of existing features, according to OpenAI. More than 75 percent of OpenAI employees regularly use browser or computer tools, compared with just 15 percent of users at leading companies. In 2027, OpenAI expects a shift toward agentic companies, where employees set the direction and always-on agents handle ongoing tasks on their own. Business customers can use Enterprise Signals to compare their metrics with those of leading companies. OpenAI naturally has an interest in framing the data as a widening gap between leaders and laggards, though slower adoption may also reflect companies' difficulty translating AI into clear business results and caution about spending when ROI is hard to measure . Already a subscriber? Sign in",
    "use_link": "https://openai.com/signals/enterprise-data/",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "169888abbaf4f615",
