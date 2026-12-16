@@ -410,6 +410,21 @@
    "full": "Share this version 🃏 Jokes Jokes Jokes 🤫 Personal Personal Personal 🤓 Technical Technical Technical Choose your destiny in the cards below Scroll to continue Scroll to continue Four months later: I was finally able to hobble upstairs to spend a night at home with my family Dawn of a new era: scroll timelines are now baseline ! It dawns on you that the meaning of this article is up to you. Can you think of a better way to spend four months on a drug trip and still be welcomed home by your wife? Unless the aliens are on an outdated version of Firefox ! Mozilla says only a pretentious idiot would call this \"scrollytelling\" . I might update my author bio accordingly. May 2026, a car ran me over. It broke my legs and my world. You prepare to experience an alien form of storytelling Scroll timelines feel like alien technology. In a famous speech , Philip K. Dick described the fabric of reality as a matrix which a benevolent being known as the \"Divine Programmer\" incrementally improves by changing variables, much like you can change this page's CSS variables with the sliders at the top. 🃏 In the context of this Philip K. Dick digression, I'm allowed to jokingly call myself a DickHead , but you can't call me one in the comments. Life isn't fair that way. Dick illustrates the idea with the metaphor of an art patron whose servants change replace alter refresh the painting above his fireplace every day. When they run out of new paintings, they alter repaint retouch rework the one already there, leaving it both familiar recognizable well-known known and different changed altered transformed . This paragraph behaves the same way: refresh the page, and some parts will shift transform alter rearrange as you scroll down, while the underlying idea remains familiar. When changes make reality worse, Philip K. Dick attributes this to changes in variables made by the adversary, whom he calls the \"Dark Counterplayer.\" If you're wondering how the words know which direction to fly during the shattering effect, even when they wrap across lines, the answer is view timelines . They give CSS information about an element's position in the viewport, including how that position changes as you scroll or as text wraps on different screen sizes. This is similar to how Temani Afif extracts grid information using CSS . He told me on the CSS-Tricks Discord that scroll-driven animations feel like a \"cheat code\" for doing impossible things in CSS. Powerful as they are, these effects are easy to overdo and can even induce nausea , as this article illustrates . I am still trying to strike the right balance between enhancing the experience and using scroll-driven animation too much, because it's so addictive that it should come with a warning label. 🃏 A scroll timeline gives us laser-like control over the timing of any animation, unlike my timing with these jokes. I wanted to open with a shattering animation, because in my culture, shattering is considered good luck, a tradition explained in this video . The idea is that destruction marks a point of no return, acknowledges the fragility of what we hold most precious, and reminds us to treat it with care. I was reminded of the fragili",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "8173df42b08e210b",
+   "title": "AI isn't killing US jobs yet, Anthropic says",
+   "link": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says",
+   "site": "",
+   "desc": "Four years after large language models broke through, a new economic analysis from Anthropic paints a mixed picture. Productivity is growing faster in industries with high exposure to AI, while unemployment and wages show little change. But beneath the surface, job roles, hiring patterns, and how students pick their majors are shifting. The article AI isn't killing US jobs yet, Anthropic says appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.2,
+   "published": "2026-12-16T17:18:58+00:00",
+   "added": "2026-12-16T17:30:44+00:00"
   }
  ]
 }
