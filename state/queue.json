@@ -87,7 +87,8 @@
    "added": "2026-12-15T12:45:39+00:00",
    "full": "Anthropic's Claude app can now turn a text prompt into a custom home screen widget for iPhone, iPad, or Android. Each widget can tap into one connected app or a set of approved websites, and it can call on Claude itself. Anthropic's examples include a meeting prep widget with a join button, a launch countdown with a list of open tasks, and a retro-style pickleball scoreboard. New content typically arrives every 15 to 60 minutes, even with the app closed. Go seven days without opening the app, and updates from Claude and the connected app stop until you do. Each widget gets 30 Claude requests per day on each device. Building widgets and making those requests both eat into the plan's usage limits. Android widgets also support scrollable lists, direct text input, and styling that matches the wallpaper. Most health and finance connectors are off the table. The beta requires iOS 26.4 or Android 12 and up, plus an active Pro, Max, or Ultra subscription. Switch to a plan without widgets, and existing ones will only display a notice. Google announced a similar Android feature called \"Create My Widget\" in May. Claude has been able to generate interactive charts and visualizations right in the chat since March. Already a subscriber? Sign in",
    "use_link": "",
-   "held": true
+   "posted": true,
+   "msg_id": 326
   },
   {
    "id": "66781cce4e0274b1",
