@@ -446,6 +446,19 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-16T16:15:59+00:00",
+   "id": "c431160b015c0d84",
+   "title": "Deepseek's newest model beat rivals on hacking performance and price",
+   "kind": "news",
+   "link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price",
+   "ents": [
+    "deepseek"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }

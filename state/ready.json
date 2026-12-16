@@ -1,3 +1,18 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "c431160b015c0d84",
+   "at": "2026-12-16T16:15:59+00:00",
+   "kind": "news",
+   "label": "خبر",
+   "text": "<b>📰 خبر: مدل جدید ⁦Deepseek⁩ در تست هک از رقبا جلو زد و ارزان‌ترین هم بود</b>\n\nمدل جدید ⁦Deepseek⁩ با نام ⁦V4.1 Flash⁩ ۱۲۱۴ در بنچمارک ⁦Blackbox Arena⁩ رتبه اول را گرفته و ۳۷ تست هک از ۱۰۰ تست را حل کرده. برای کسی که سایت دارد، یعنی ابزارهای حمله دارند ارزان‌تر و قوی‌تر می‌شوند.\n\n<blockquote expandable>هزینه حل هر تست ۱.۰۸ دلار بوده که از همه رقیب‌ها کمتر است.\nاین مدل ⁦open weights⁩ است و روی سخت‌افزار ضعیف‌تر هم اجرا می‌شود.\nدر تست‌های کنترل دسترسی و احراز هویت بهترین نتیجه را گرفته.\nهیچ درخواستی را به خاطر مسائل امنیتی رد نکرده.</blockquote>\n\nاطلاعات بیشتر دربارهٔ این موضوع را از <a href=\"https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price\">منبع</a> بخوانید.\n\n<i>۲۴ آذر ۱۴۰۵ · ۲۲:۱۷</i>\n\n#خبر #هوش_مصنوعی",
+   "score": 58.1,
+   "title": "مدل جدید Deepseek در تست هک از رقبا جلو زد و ارزان‌ترین هم بود",
+   "summary": "مدل جدید Deepseek با نام V4.1 Flash 1214 در بنچمارک Blackbox Arena رتبه اول را گرفته و ۳۷ تست هک از ۱۰۰ تست را حل کرده. برای کسی که سایت دارد، یعنی ابزارهای حمله دارند ارزان‌تر و قوی‌تر می‌شوند.",
+   "link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price",
+   "source": "دیکودر",
+   "group": "ai",
+   "photo": ""
+  }
+ ]
 }

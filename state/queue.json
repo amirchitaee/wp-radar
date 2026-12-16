@@ -168,21 +168,6 @@
    "reject_hits": 2
   },
   {
-   "id": "2f4a40380fef5974",
-   "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
-   "link": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control",
-   "site": "",
-   "desc": "Deepseek is updating V4.1-Flash with parallel tool calls that it says should help agents complete tasks much faster. Despite a big jump in benchmark scores, the model still trails the leading proprietary models by a substantial margin, and the gap may even be widening a little. But Deepseek's prices remain well below those of its Western competitors in some cases. The article DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 14.6,
-   "published": "2026-12-14T16:07:19+00:00",
-   "added": "2026-12-15T06:45:35+00:00"
-  },
-  {
    "id": "b68be167f1889800",
    "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
    "link": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report",
@@ -234,7 +219,8 @@
    "added": "2026-12-16T00:01:13+00:00",
    "full": "Deepseek's new model is a good hacker. The new open-weights model, Deepseek V4.1 Flash 1214 , ranks first among the 20 configurations Blackbox Arena tested . The model solved 37 of 100 tasks in a neutral test environment, including 28 on its first try. At $1.08 per solution, Flash-1214 also had the lowest cost. It didn't refuse any requests on safety grounds. Its strongest results were in access control and in authentication and session management. Those results put Flash-1214 ahead of models like K3.1 Pro, GLM 5.4, and MiniMax M4 on most cybersecurity tests. It's also significantly faster and cheaper to run, and it runs on less powerful hardware than those models. The big question: Who benefits more, attackers or defenders? Probably attackers. They can put a model like this to work immediately, while defenders first have to find and fix known vulnerabilities, a process that takes much longer. Ad Ad Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 1,
+   "held": true
   },
   {
    "id": "8d413df07c824948",
@@ -424,7 +410,7 @@
    "added": "2026-12-16T15:30:43+00:00",
    "full": "The new WordPress Ski Club collection is available at WordPress Mercantile. Enjoy free shipping on orders over $50 USD through Sunday, December 20, 2026 , wherever we ship. It’s been a year of building, publishing, contributing, and connecting. From WordCamps around the world to the countless projects brought to life on the open web, there’s plenty for the WordPress community to celebrate. And after a year like that, we think a little après is in order. Meet the WordPress Ski Club, the latest collection from WordPress Mercantile. Inspired by vintage ski posters, retro alpine fashion, and the timeless charm of après-ski culture, the collection brings a playful new look to the familiar WordPress logo. Think cozy crewnecks, classic burgundy and cream accessories, colorful illustrated skiers, and a few unexpected details (Après Press, anyone?). Snow outside? Summer in full swing? Never been on a pair of skis? No problem. The WordPress Ski Club is more about the spirit than the sport. To celebrate the season, enjoy free shipping on orders over $50 USD through Sunday, December 20, 2026 , to all available shipping destinations. No promo code, and definitely no lift ticket required. Treat yourself or surprise someone who’s been part of your WordPress journey this year. New designs and products arrive throughout the year. Subscribe at WordPress Mercantile to be among the first to hear about new collections and special offers.",
    "use_link": "https://mercantile.wordpress.org/collection/wordpress-ski-club/",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "16ac8d8e24f6d400",
@@ -442,7 +428,7 @@
    "added": "2026-12-16T15:30:46+00:00",
    "full": "Share this version 🃏 Jokes Jokes Jokes 🤫 Personal Personal Personal 🤓 Technical Technical Technical Choose your destiny in the cards below Scroll to continue Scroll to continue Four months later: I was finally able to hobble upstairs to spend a night at home with my family Dawn of a new era: scroll timelines are now baseline ! It dawns on you that the meaning of this article is up to you. Can you think of a better way to spend four months on a drug trip and still be welcomed home by your wife? Unless the aliens are on an outdated version of Firefox ! Mozilla says only a pretentious idiot would call this \"scrollytelling\" . I might update my author bio accordingly. May 2026, a car ran me over. It broke my legs and my world. You prepare to experience an alien form of storytelling Scroll timelines feel like alien technology. In a famous speech , Philip K. Dick described the fabric of reality as a matrix which a benevolent being known as the \"Divine Programmer\" incrementally improves by changing variables, much like you can change this page's CSS variables with the sliders at the top. 🃏 In the context of this Philip K. Dick digression, I'm allowed to jokingly call myself a DickHead , but you can't call me one in the comments. Life isn't fair that way. Dick illustrates the idea with the metaphor of an art patron whose servants change replace alter refresh the painting above his fireplace every day. When they run out of new paintings, they alter repaint retouch rework the one already there, leaving it both familiar recognizable well-known known and different changed altered transformed . This paragraph behaves the same way: refresh the page, and some parts will shift transform alter rearrange as you scroll down, while the underlying idea remains familiar. When changes make reality worse, Philip K. Dick attributes this to changes in variables made by the adversary, whom he calls the \"Dark Counterplayer.\" If you're wondering how the words know which direction to fly during the shattering effect, even when they wrap across lines, the answer is view timelines . They give CSS information about an element's position in the viewport, including how that position changes as you scroll or as text wraps on different screen sizes. This is similar to how Temani Afif extracts grid information using CSS . He told me on the CSS-Tricks Discord that scroll-driven animations feel like a \"cheat code\" for doing impossible things in CSS. Powerful as they are, these effects are easy to overdo and can even induce nausea , as this article illustrates . I am still trying to strike the right balance between enhancing the experience and using scroll-driven animation too much, because it's so addictive that it should come with a warning label. 🃏 A scroll timeline gives us laser-like control over the timing of any animation, unlike my timing with these jokes. I wanted to open with a shattering animation, because in my culture, shattering is considered good luck, a tradition explained in this video . The idea is that destruction marks a point of no return, acknowledges the fragility of what we hold most precious, and reminds us to treat it with care. I was reminded of the fragili",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   }
  ]
 }
