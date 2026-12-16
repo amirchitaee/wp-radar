@@ -212,21 +212,6 @@
    "types": []
   },
   {
-   "t": "2026-12-12T05:45:27+00:00",
-   "id": "5500ca9b28f65598",
-   "title": "Midjourney is back with a major V9 update to its AI image generator",
-   "kind": "news",
-   "link": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator",
-   "ents": [
-    "ai",
-    "midjourney",
-    "v9"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-12T09:01:13+00:00",
    "id": "034d249c0836a239",
    "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
