@@ -426,6 +426,23 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-16T10:46:02+00:00",
+   "id": "169888abbaf4f615",
+   "title": "Google opens background Computer Use to free Gemini Mac users",
+   "kind": "news",
+   "link": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users",
+   "ents": [
+    "computer",
+    "gemini",
+    "google",
+    "mac",
+    "use"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
