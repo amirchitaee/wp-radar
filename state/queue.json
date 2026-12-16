@@ -348,24 +348,6 @@
    "reject_hits": 2
   },
   {
-   "id": "169888abbaf4f615",
-   "title": "Google opens background Computer Use to free Gemini Mac users",
-   "link": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users",
-   "site": "",
-   "desc": "Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse free. The update also adds Apple Mail integration, file creation, and a Windows mini-chat you can open with Alt+G, all a day after OpenAI's Skydive. The article Google opens background Computer Use to free Gemini Mac users appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 4.7,
-   "published": "2026-12-15T19:20:13+00:00",
-   "added": "2026-12-16T00:01:13+00:00",
-   "full": "Google has announced four free updates for its Gemini apps on Mac and Windows. On the Mac, Computer Use is now available to free accounts, too, Google says. Users can have the AI handle tasks in the background, such as filling out web forms, comparing shipping quotes, or editing photos. That leaves the screen and mouse pointer free. The announcement comes a day after Skydive, OpenAI's major new computer use feature . Gemini also connects directly to Apple Mail, Notes, Reminders, Calendar, and Messages. Google says the Mac app can turn notes, CSV files, or folders into documents, presentations, and web apps that run alongside the chat. On Windows, Google has introduced a mini-chat that opens with Alt+G, along with options to share open windows and access local folders in a secure sandbox. The mini-chat, window sharing, and file creation in the Mac chat are rolling out worldwide. Folder access isn't available in the European Economic Area, Switzerland, the UK, or Nigeria. Computer Use is launching in English in the US, India, Japan, and Korea. The Apple integrations are launching in English in the US. Ad Ad Already a subscriber? Sign in",
-   "use_link": "",
-   "held": true
-  },
-  {
    "id": "c431160b015c0d84",
    "title": "Deepseek's newest model beat rivals on hacking performance and price",
    "link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price",
