@@ -204,25 +204,6 @@
    "reject_hits": 2
   },
   {
-   "id": "c431160b015c0d84",
-   "title": "Deepseek's newest model beat rivals on hacking performance and price",
-   "link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price",
-   "site": "",
-   "desc": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in the ranking. It didn't refuse a single request on safety grounds. The article Deepseek's newest model beat rivals on hacking performance and price appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 5.2,
-   "published": "2026-12-15T18:47:30+00:00",
-   "added": "2026-12-16T00:01:13+00:00",
-   "full": "Deepseek's new model is a good hacker. The new open-weights model, Deepseek V4.1 Flash 1214 , ranks first among the 20 configurations Blackbox Arena tested . The model solved 37 of 100 tasks in a neutral test environment, including 28 on its first try. At $1.08 per solution, Flash-1214 also had the lowest cost. It didn't refuse any requests on safety grounds. Its strongest results were in access control and in authentication and session management. Those results put Flash-1214 ahead of models like K3.1 Pro, GLM 5.4, and MiniMax M4 on most cybersecurity tests. It's also significantly faster and cheaper to run, and it runs on less powerful hardware than those models. The big question: Who benefits more, attackers or defenders? Probably attackers. They can put a model like this to work immediately, while defenders first have to find and fix known vulnerabilities, a process that takes much longer. Ad Ad Already a subscriber? Sign in",
-   "use_link": "",
-   "reject_hits": 1,
-   "held": true
-  },
-  {
    "id": "8d413df07c824948",
    "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
    "link": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass",
