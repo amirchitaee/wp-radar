@@ -147,7 +147,7 @@
    "added": "2026-12-15T12:00:56+00:00",
    "channel_skip": true,
    "skip_why": "فهرست پیوند",
-   "skip_until": "2026-12-16T13:31:03+00:00"
+   "skip_until": "2026-12-17T02:01:02+00:00"
   },
   {
    "id": "8ed5142a8144d913",
@@ -291,7 +291,7 @@
    "added": "2026-12-16T00:01:13+00:00",
    "channel_skip": true,
    "skip_why": "خارج از مخاطب",
-   "skip_until": "2026-12-16T13:31:03+00:00"
+   "skip_until": "2026-12-17T02:01:02+00:00"
   },
   {
    "id": "4d96fd5f89c7b855",
@@ -478,7 +478,7 @@
    "added": "2026-12-16T12:15:34+00:00",
    "full": "ChatGPT and Claude often keep using personal details after agreeing to forget them Nano Banana 3 prompted by THE DECODER Telling an AI assistant \"forget that\" often doesn't work. A new test shows that details users thought were gone can resurface in later chats. When asked to forget personal details, ChatGPT agrees but sometimes uses them again anyway. In June, researchers had the chatbot, running GPT-5.5 Instant , review visa documents and translate a lease, among other tasks. They then asked it to forget information about the user's parents, the address, and the contact details. ChatGPT agreed each time. But when asked to fill out forms in a new chat, it used the information it had agreed to forget in 16 of the 24 affected fields. Already a subscriber? Sign in Back to the homepage",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "fbb7e5a568ea0e08",
