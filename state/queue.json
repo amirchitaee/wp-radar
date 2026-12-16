@@ -460,6 +460,55 @@
    "age_hours": 10.8,
    "published": "2026-12-15T13:13:57+00:00",
    "added": "2026-12-16T00:01:13+00:00"
+  },
+  {
+   "id": "1e933dd5a3b736cc",
+   "title": "datasette-secrets 0.3a1",
+   "link": "https://simonwillison.net/2026/Dec/15/datasette-secrets",
+   "site": "",
+   "desc": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
+   "source": "سایمون ویلیسون",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 2.1,
+   "published": "2026-12-15T22:27:05+00:00",
+   "added": "2026-12-16T00:30:38+00:00",
+   "full": "This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. This is a beat by Simon Willison, posted on 15th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+   "use_link": "https://github.com/datasette/datasette-secrets/releases/tag/0.3a1",
+   "reject_hits": 1
+  },
+  {
+   "id": "9225170b8e4b3397",
+   "title": "Quoting Sarah Drasner",
+   "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
+   "site": "",
+   "desc": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. — Sarah Drasner , Recalculating How We Use WebAssembly Tags: sandboxing , webassembly",
+   "source": "سایمون ویلیسون",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 25.5,
+   "published": "2026-12-14T23:01:10+00:00",
+   "added": "2026-12-16T00:30:38+00:00"
+  },
+  {
+   "id": "783f092c96795f11",
+   "title": "HeatmapSEO",
+   "link": "https://www.producthunt.com/products/heatmapseo",
+   "site": "",
+   "desc": "Open source Google Maps rank heatmaps for local SEO Discussion | Link",
+   "source": "پروداکت هانت",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 27.2,
+   "published": "2026-12-14T13:18:14-08:00",
+   "added": "2026-12-16T00:30:38+00:00",
+   "reject_hits": 1
   }
  ]
 }
