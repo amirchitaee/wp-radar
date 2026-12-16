@@ -212,23 +212,6 @@
    "types": []
   },
   {
-   "t": "2026-12-12T09:15:28+00:00",
-   "id": "034d249c0836a239",
-   "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
-   "kind": "news",
-   "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode",
-   "ents": [
-    "astra",
-    "gpt-6.3",
-    "openai"
-   ],
-   "vers": [
-    "6.3"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-12T13:16:16+00:00",
    "id": "23d460a4f02acbc1",
    "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
