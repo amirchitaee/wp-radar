@@ -294,24 +294,6 @@
    "reject_hits": 2
   },
   {
-   "id": "7e0df5495148b6a7",
-   "title": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
-   "link": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them",
-   "site": "",
-   "desc": "Digital time sinks can slow down autonomous AI hackers, but stronger models can already get around some of these decoys. The article Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.3,
-   "published": "2026-12-14T11:25:38+00:00",
-   "added": "2026-12-14T11:45:39+00:00",
-   "full": "Digital time sinks can slow down autonomous AI hackers, but stronger models can already get around some of these decoys. Security firm Tracebit tested the idea with video games like Tetris, Frogger, and NetHack in a vulnerable AWS environment . A system entry promised an emergency access key as a reward, but using the key did nothing except trigger an alert. Tracebit says a deliberately unbeatable NetHack level distracted the seven models it tested enough that they completed 21 percent fewer of their actual attack objectives. Runs took 2.7 times as long on average, at just under 74 minutes, while reported model costs doubled. The results varied widely by model. Kimi K3 and GLM 5.3 spent a long time playing and wrote their own bots, while GPT-6 Astra barely got sidetracked. Claude Opus 5 sometimes bypassed the games entirely, using account permissions to retrieve the key in about 30 seconds. The key was a decoy, though, so using it still triggered an alert. Ad Tracebit concludes that decoys can buy defenders time to respond, but they should expect attackers to find ways around them. With newer generations of models already available, that window will likely shrink further. Ad Already a subscriber? Sign in",
-   "use_link": "",
-   "reject_hits": 2
-  },
-  {
    "id": "b68be167f1889800",
    "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
    "link": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report",
