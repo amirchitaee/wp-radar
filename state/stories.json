@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "t": "2026-11-15T20:30:54+00:00",
+   "t": "2026-11-16T04:30:42+00:00",
    "id": "1b73ae181d705263",
    "title": "Website Inspiration: Wowww studio",
    "kind": "showcase",
@@ -12,7 +12,8 @@
     "wowww"
    ],
    "vers": [],
-   "cves": []
+   "cves": [],
+   "types": []
   },
   {
    "t": "2026-11-22T21:30:52+00:00",
