@@ -212,19 +212,6 @@
    "types": []
   },
   {
-   "t": "2026-12-12T13:30:41+00:00",
-   "id": "23d460a4f02acbc1",
-   "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
-   "kind": "news",
-   "link": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models",
-   "ents": [
-    "molmo"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-13T07:32:38+00:00",
    "id": "ff8140241b0c7f14",
    "title": "WP Statistics 14.17.3",
