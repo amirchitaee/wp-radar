@@ -222,27 +222,6 @@
    "skip_permanent": true
   },
   {
-   "id": "a5e740003f18a7ce",
-   "title": "Clarifying random() Cache",
-   "link": "https://css-tricks.com/css-random-cache",
-   "site": "",
-   "desc": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. Clarifying random() Cache originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
-   "source": "سی‌اس‌اس تریکس",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.7,
-   "published": "2026-12-14T14:48:55+00:00",
-   "added": "2026-12-14T15:30:43+00:00",
-   "full": "NVIDIA L4 GPUs. 5-second cold starts. Scale to zero when idle. This is something that came up in the CSS-Tricks member community the other day when discussing Mat Marquis’ epic random() article , which is the most thorough read about the function as a whole that I’ve seen. There’s one part in Mat’s piece that got us talking that I think is worth highlighting. I thought I’d take a stab at it. Well, the best I can. Cache is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. The spec is still very much in draft mode as I write this, so things may perhaps change. And things quickly get messy, so I find it’s often helpful to sum things up right at the git-go: At its simplest, caching random() values is less about the values we get when refreshing a page than it is about how those values are shared between elements and between calls. I’m finding it helpful to think about it in terms of rolling dice 🎲. Basic randomness CSS random() rolls a die and returns whatever it lands on. Say we’re working with .card elements that have a random width and height: .card { /* Random 🎲 height between 100px → 600px */ height: random(element-scoped property-index-scoped, 100px, 600px); /* Random 🎲 width between 100px → 600px */ width: random(element-scoped property-index-scoped, 100px, 600px); } It gets more basic than that because the auto keyword abstracts the element-scoped and property-index-scoped keywords. We’ll get into keywords later. .card { /* Random 🎲 height between 100px → 600px */ height: random(auto, 100px, 600px); /* Random 🎲 width between 100px → 600px */ width: random(auto, 100px, 600px); } …which becomes even more basic because auto is the default: .card { /* Random 🎲 height between 100px → 600px */ height: random(100px, 600px); /* Random 🎲 width between 100px → 600px */ width: random(100px, 600px); } It’s like we’re getting two rolls: one random value for the .card ‘s height and another random value for the .card ‘s width . And those two values are random (uncached/unshared) for every other .card element on the page. Different rectangles all around. And no, this has nothing to do with stylesheet caching. random() will roll the dice on every page load. Random values per element The element-scoped keyword all by its lonesome replaces auto (which is shorthand for the element-scoped property-index-scoped properties). That drops the property/index part, so every call on the same element now shares one roll, and each card gets its own roll. Or maybe a better way of saying it is that each .card gets its own roll and spits out a differently sized square. /* One 🎲 roll per card */ .card { height: random(element-scoped, 100px, 600px); width: random(element-scoped, 100px, 600px); } Wait, what?! Squares?! Those aren’t rectangles! The .card s are indeed different sizes, but they’re perfectly square, too. There’s no hidden name here. The browser builds a cache name from four slots: With element-scoped alone, the first two slots are null , so width and height produce the same cache name on a given card. That means one roll per car",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "b68be167f1889800",
    "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
    "link": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report",
