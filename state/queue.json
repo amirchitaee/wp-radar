@@ -311,24 +311,6 @@
    "added": "2026-12-17T12:45:38+00:00"
   },
   {
-   "id": "390d26e4aa683057",
-   "title": "Why faster AI development makes reliable WordPress infrastructure more important",
-   "link": "https://kinsta.com/blog/wordpress-hosting-ai-development",
-   "site": "",
-   "desc": "Earlier this year, we sat down with four WordPress agency founders to discuss the decisions shaping their businesses, including how they’re incorporating AI into their work. ...",
-   "source": "کینستا",
-   "lang": "en",
-   "tier": 2,
-   "group": "",
-   "kind": "news",
-   "age_hours": 1.3,
-   "published": "2026-12-17T13:45:22+00:00",
-   "added": "2026-12-17T15:00:51+00:00",
-   "full": "Earlier this year, we sat down with four WordPress agency founders to discuss the decisions shaping their businesses, including how they’re incorporating AI into their work. One interesting observation was that AI helped these agencies accomplish more, but they weren’t necessarily completing projects faster. For agencies, that could mean taking on more ambitious projects or serving more clients with their existing teams. For enterprises, previously postponed website improvements may now fit within the development budget. Every new website or integration also introduces something your team must test and maintain . If your developers spend the time they save with AI configuring servers or troubleshooting hosting issues, your business gets less out of that investment. Here’s what to look for in a hosting platform, from the environments your developers work in to the infrastructure and support available once their changes reach production. In a recent experiment, we used Claude Code to modernize an older WooCommerce website without rebuilding the store. The store appeared to work normally, but we found outdated dependencies, approximately 2.9 MB of autoloaded database options, and a PHP fatal error in the theme’s Elementor integration. Before asking Claude to make any changes, we connected to a Kinsta staging environment over SSH , backed up the site, and recorded its existing behavior. After deactivating the Starter Templates plugin, we repeated 10 uncached test requests. New error-log entries dropped from 10 to zero, while the storefront’s response statuses and Elementor content output remained unchanged in our tests. For this experiment, we could investigate and test these changes without touching the live store. In MyKinsta, developers with the appropriate permissions can create their own staging environments without waiting for someone to configure a server. Our standard hosting plans include a standard staging environment for each WordPress site. Teams that need additional environments or resources closer to those of production can purchase Premium Staging Environments . An agency might use AI to build client websites faster, but much of the work involved in setting up and managing those websites may still be manual. Even a task like clearing a site’s cache becomes time-consuming when repeated across hundreds of websites. Straight Out Digital (Sod) , an Australian digital agency managing more than 400 WordPress websites, built internal tools using the Kinsta API to automate site provisioning and run bulk operations across client websites. The agency reports saving hours of work each week. If your agency has an internal onboarding system, for example, you could use the API to create a WordPress site and its staging environment once a client project is approved. Your developers can then start work without repeating those steps in MyKinsta. Suppose your developers use AI to build a warehouse integration for a WooCommerce store. Public product pages can still benefit from caching, but checkout requests and inventory synchronization may require PHP processing, database queries, and calls to external services. On our hosting infrastructure , each",
-   "use_link": "",
-   "held": true
-  },
-  {
    "id": "e92f8f9a327909ff",
    "title": "The Accessibility Debt Of Vibe Coding",
    "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding",
