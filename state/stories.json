@@ -198,22 +198,6 @@
    "types": []
   },
   {
-   "t": "2026-12-13T07:45:28+00:00",
-   "id": "ff8140241b0c7f14",
-   "title": "WP Statistics 14.17.3",
-   "kind": "news",
-   "link": "https://wordpress.org/plugins/wp-statistics/",
-   "ents": [
-    "statistics",
-    "wp"
-   ],
-   "vers": [
-    "14.17.3"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-13T15:30:57+00:00",
    "id": "c2a75195b58c6bc3",
    "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
