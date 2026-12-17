@@ -391,6 +391,54 @@
    "age_hours": 14.4,
    "published": "2026-12-16T16:19:42+00:00",
    "added": "2026-12-17T06:45:37+00:00"
+  },
+  {
+   "id": "205bca750f3d56ba",
+   "title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
+   "link": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement",
+   "site": "",
+   "desc": "Google is paying $1 billion in an FTC settlement, the largest penalty ever for violating children's online privacy rules in the US. The company will now let schools and parents choose an AI-free version of Google Search. The FTC also alleges that Google activated the Gemini chatbot for accounts belonging to children under 13 without parental consent. The article Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.7,
+   "published": "2026-12-17T10:49:51+00:00",
+   "added": "2026-12-17T11:30:49+00:00"
+  },
+  {
+   "id": "c72a22ae8aa7f90c",
+   "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+   "link": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china",
+   "site": "",
+   "desc": "Internal US documents show that a smuggling network diverted at least $1.2 billion worth of AI chips to China through Taiwan, including Nvidia's Blackwell Ultra processors, which were subject to a strict export ban. According to the reports, the US Commerce Department under Howard Lutnick went more than 13 months without adding a single company to its sanctions list. Lutnick has called the allegations \"Fake News\" and is due to testify before the Senate on Thursday. The article Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China appeared first on",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 1.1,
+   "published": "2026-12-17T10:27:01+00:00",
+   "added": "2026-12-17T11:30:49+00:00"
+  },
+  {
+   "id": "e96c0fd6de2a0895",
+   "title": "1,892 Popular WordPress Plugins Haven’t Been Updated in a Year",
+   "link": "https://wpmayor.com/check-stale-wordpress-plugins",
+   "site": "",
+   "desc": "Nearly 1,900 WordPress plugins with 1,000 or more installs haven't been updated in a year. Here's where the risk sits, how to check every plugin on your site in minutes, and what to replace first. The post \" 1,892 Popular WordPress Plugins Haven’t Been Updated in a Year \" first appeared on WP Mayor .",
+   "source": "دبلیوپی‌مایر",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "news",
+   "age_hours": 1.5,
+   "published": "2026-12-17T10:00:00+00:00",
+   "added": "2026-12-17T11:30:47+00:00",
+   "full": "A login-security plugin running on 200,000 WordPress sites hasn’t shipped an update since April 2023. It’s Limit Login Attempts , the original one, first added to the directory in 2009. Its WordPress.org listing shows a last update of April 4, 2023, and “Tested up to” 6.2.16, while WordPress itself is on 7.1. The page carries the directory’s standard warning: the plugin hasn’t been tested with the latest 3 major releases of WordPress and “may no longer be maintained or supported.” There’s a twist. The listing now shows Automattic as the plugin’s author, while the contributor list still names the original developer. I haven’t been able to confirm whether Automattic has taken over the plugin or what it plans to do with it, so treat that as an open question rather than a rescue. Until a new release ships, the code on those 200,000 sites is the same code that was there in 2023. Limit Login Attempts is one example of a much wider pattern. When I pulled the full WordPress.org plugin directory, it turned up 1,892 plugins with 1,000 or more installs that hadn’t shipped an update in a year, sitting on at least 14.8 million installations between them. This article walks through what that data shows, where the risk actually concentrates, and how you can check every plugin on your own site in a few minutes. On September 22, 2026, I pulled all 73,193 plugins from the WordPress.org API and sorted them by active install count and last update date. Here’s the share in each install band that hadn’t been updated for at least a year: The bottom row is the least worrying. Plugins under 1,000 installs include a long tail of experiments, one-off client builds and abandoned ideas, and few production sites depend on them. The top row is in decent shape too. The big names have companies, revenue and support teams behind them, and 95.5% of them shipped something in the past year. The risk sits in the middle. A plugin with a few thousand installs is big enough to be running on a lot of small business sites, and usually too small to pay for anyone’s time. These are the specialist plugins people install to do one job: an FAQ accordion, a notice bar, a PDF invoice, a file manager. Once the original developer moves on, the plugin keeps running on all those sites with nobody looking after it, and nobody remembers it’s there. I learned this the hard way. A review-box plugin I relied on was pulled from WordPress.org for an unpatched security issue. Its free version hadn’t been updated in four years, and I hadn’t noticed. On its own, no. Some small plugins are simply finished. A plugin that adds a shortcode or tweaks one admin screen can run happily for years without changes. The real issue is what happens next. An unmaintained plugin is one where nobody is going to ship the fix when a vulnerability does turn up. You’ll find out from a security scanner, a closure notice on WordPress.org, or a hacked site, and by then you’re replacing it on someone else’s schedule. Checking the last-updated date gets you ahead of that. It shows you the plugins nobody’s looking after before a disclosure forces your hand, while you still get to pick the replacement calmly. And some categories des",
+   "use_link": "",
+   "held": true
   }
  ]
 }

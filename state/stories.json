@@ -512,6 +512,23 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-17T11:31:20+00:00",
+   "id": "e96c0fd6de2a0895",
+   "title": "1,892 Popular WordPress Plugins Haven’t Been Updated in a Year",
+   "kind": "news",
+   "link": "https://wpmayor.com/check-stale-wordpress-plugins",
+   "ents": [
+    "been",
+    "haven",
+    "plugins",
+    "popular",
+    "wordpress"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
