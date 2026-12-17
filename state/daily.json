@@ -1,5 +1,7 @@
 {
  "date": "2026-12-18",
- "count": 0,
- "kinds": {}
+ "count": 2,
+ "kinds": {
+  "security": 2
+ }
 }

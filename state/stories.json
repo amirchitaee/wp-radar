@@ -635,6 +635,42 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-17T21:01:34+00:00",
+   "id": "6fa607c9bc4139c8",
+   "title": "Node.js 26.15.1 Security Release: Critical Vulnerability Patched",
+   "kind": "security",
+   "link": "https://patchstack.com/articles/node-js-26-15-1-security-release-critical-vulnerability-patched",
+   "ents": [
+    "node.js"
+   ],
+   "vers": [
+    "26.15.1"
+   ],
+   "cves": [],
+   "types": [
+    "rce"
+   ]
+  },
+  {
+   "t": "2026-12-17T21:01:37+00:00",
+   "id": "04b2dd0079d01d19",
+   "title": "PHP 8.6.1 Security Release: 15 Vulnerabilities, Default WordPress Sites Not Exposed",
+   "kind": "security",
+   "link": "https://patchstack.com/articles/php-8-6-1-security-release-15-vulnerabilities-default-wordpress-sites-not-exposed",
+   "ents": [
+    "default",
+    "exposed",
+    "not",
+    "php",
+    "wordpress"
+   ],
+   "vers": [
+    "8.6.1"
+   ],
+   "cves": [],
+   "types": []
   }
  ]
 }
