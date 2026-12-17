@@ -530,6 +530,32 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-17T14:01:23+00:00",
+   "id": "db182e7dfb7ba5fe",
+   "title": "Exploitation Attempts Observed Against Meta Box AIO Privilege Escalation (CVE-2026-13355)",
+   "kind": "security",
+   "link": "https://patchstack.com/articles/exploitation-attempts-observed-against-meta-box-aio-privilege-escalation-cve-2026-13355",
+   "ents": [
+    "against",
+    "aio",
+    "attempts",
+    "box",
+    "cve-2026-13355",
+    "escalation",
+    "exploitation",
+    "meta",
+    "observed",
+    "privilege"
+   ],
+   "vers": [],
+   "cves": [
+    "CVE-2026-13355"
+   ],
+   "types": [
+    "authbypass"
+   ]
   }
  ]
 }
