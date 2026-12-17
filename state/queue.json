@@ -391,24 +391,6 @@
    "age_hours": 14.4,
    "published": "2026-12-16T16:19:42+00:00",
    "added": "2026-12-17T06:45:37+00:00"
-  },
-  {
-   "id": "668e4f8226077628",
-   "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
-   "link": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models",
-   "site": "",
-   "desc": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images. The article Meta launches Muse Video 2 and Muse Image 2 AI models appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.7,
-   "published": "2026-12-17T09:33:28+00:00",
-   "added": "2026-12-17T10:15:35+00:00",
-   "full": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images. Meta says in its blog post and documentation that Muse Video 2 can turn text, images, video, or audio into 720p clips with sound that run from four to 30 seconds. Users can rework existing footage or pick up where the last frame left off to build longer scenes. Through the API, the model accepts up to 20 reference images, five video clips, and five audio clips for characters, locations, and voices. Meta says Muse Image 2 offers more realistic images, more legible text, and better image editing. It can also generate templates for video clips when needed. Both models are available in Muse and through the API. Pricing is $0.08 per second for both input and output video and $0.01 per image. Artificial Analysis puts Muse Video 2 first in five of its six video rankings . For text-to-video with sound, it leads the next model by more than 50 Elo points. At $4.80 per minute, it costs less than PixVerse V7 ($8.45) and HappyWan ($12). But Meta says the results aren't entirely consistent: characters, voices, and music can still vary from clip to clip. Ad Ad Already a subscriber? Sign in",
-   "use_link": "",
-   "held": true
   }
  ]
 }
