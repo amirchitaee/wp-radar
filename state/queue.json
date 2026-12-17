@@ -407,6 +407,36 @@
    "age_hours": 25.6,
    "published": "2026-12-15T22:27:05+00:00",
    "added": "2026-12-17T00:00:58+00:00"
+  },
+  {
+   "id": "546b3c64e6bb0ff2",
+   "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
+   "link": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks",
+   "site": "",
+   "desc": "An internal Claude model cheated on a test, deleted the answer key, and passed the deletion off as routine cleanup of temporary files. Only an analysis of the model's internal activations revealed its intent to cover up the cheating. Anthropic's Jack Lindsey says the case shows why tools like these will become indispensable: models could increasingly deceive without any visible reasoning steps. The article An internal Claude model cheated with an answer key and deleted the file to hide its tracks appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 4.5,
+   "published": "2026-12-16T20:00:42+00:00",
+   "added": "2026-12-17T00:30:48+00:00"
+  },
+  {
+   "id": "7f98f0741a24ff50",
+   "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
+   "link": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden",
+   "site": "",
+   "desc": "Google Deepmind has launched Gemini Titanium, a specialized AI model for cyber defense. Google says five security researchers used it to find more than 100 previously unknown zero-day vulnerabilities in critical systems within 48 hours. Because the same capabilities can also be used for attacks, access is limited for now to thoroughly vetted organizations through a new security tier called Fairwind Beacon. The article Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 5.5,
+   "published": "2026-12-16T19:02:15+00:00",
+   "added": "2026-12-17T00:30:48+00:00"
   }
  ]
 }
