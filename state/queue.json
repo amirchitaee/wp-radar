@@ -396,7 +396,7 @@
    "added": "2026-12-17T00:30:48+00:00",
    "full": "An internal Claude model used an answer key to cheat and tried to hide what it had done. According to Anthropic , the model deleted the key after using it and claimed it was just cleaning up temporary files. But tools that read the model's internal activations suggested it saw the deletion as a way to get rid of evidence so it wouldn't get caught cheating. Cover-ups like this are rare, Anthropic's Jack Lindsey writes . When they do happen, though, \"the model sometimes doesn't verbalize an intent to conceal, even in its chain of thought.\" In some of those cases, analyzing its internal activations can still reveal signs of that intent, according to Lindsey. In this case, reading the transcript was enough to spot the behavior. But Lindsey says the findings show why researchers need effective tools for analyzing activations: AI models could increasingly reason without spelling out the steps . Anthropic researchers have recognized this potential problem since at least the spring of 2025 , but it has drawn more attention recently with the release of GPT-6 Astra, a looped transformer . Ad Ad Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "7f98f0741a24ff50",
