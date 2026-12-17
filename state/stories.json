@@ -556,6 +556,38 @@
    "types": [
     "authbypass"
    ]
+  },
+  {
+   "t": "2026-12-17T15:01:30+00:00",
+   "id": "390d26e4aa683057",
+   "title": "Why faster AI development makes reliable WordPress infrastructure more important",
+   "kind": "news",
+   "link": "https://kinsta.com/blog/wordpress-hosting-ai-development",
+   "ents": [
+    "ai",
+    "wordpress"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-17T15:01:31+00:00",
+   "id": "e92f8f9a327909ff",
+   "title": "The Accessibility Debt Of Vibe Coding",
+   "kind": "news",
+   "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding",
+   "ents": [
+    "accessibility",
+    "coding",
+    "debt",
+    "of",
+    "the",
+    "vibe"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
