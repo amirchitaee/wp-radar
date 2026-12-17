@@ -128,24 +128,6 @@
    "skip_until": "2026-12-17T20:45:49+00:00"
   },
   {
-   "id": "4d96fd5f89c7b855",
-   "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
-   "link": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says",
-   "site": "",
-   "desc": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share of all enterprise AI output rose from 38 percent to 76 percent in six months. OpenAI says even leading companies have barely tapped the features available to them. The article Companies are using more AI, but the leaders are pulling further ahead, OpenAI says appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 4.6,
-   "published": "2026-12-15T19:27:47+00:00",
-   "added": "2026-12-16T00:01:13+00:00",
-   "full": "Easy Perspectives Terms Own question Companies are using more AI, but the gaps between AI labs, leading companies, and the middle of the pack are widening sharply. Typical companies more than doubled their AI use in 2026, according to an OpenAI analysis. Even so, the top 10 percent widened their lead: in November 2026, they generated 8.1 times as many output tokens per active user as companies in the middle of the pack, up from 4.9 times as many in May. AI agents like ChatGPT Work, Codex, and Dots are driving much of that growth because they use far more tokens. Their share of all enterprise AI output rose from 38 percent to 76 percent in six months, OpenAI says. Even leading companies still make limited use of existing features, according to OpenAI. More than 75 percent of OpenAI employees regularly use browser or computer tools, compared with just 15 percent of users at leading companies. In 2027, OpenAI expects a shift toward agentic companies, where employees set the direction and always-on agents handle ongoing tasks on their own. Business customers can use Enterprise Signals to compare their metrics with those of leading companies. OpenAI naturally has an interest in framing the data as a widening gap between leaders and laggards, though slower adoption may also reflect companies' difficulty translating AI into clear business results and caution about spending when ROI is hard to measure . Already a subscriber? Sign in",
-   "use_link": "https://openai.com/signals/enterprise-data/",
-   "reject_hits": 2
-  },
-  {
    "id": "4ff0dc14799fdb3f",
    "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
    "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
