@@ -573,6 +573,68 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-17T20:31:07+00:00",
+   "id": "343799a91f2ed378",
+   "title": "WooCommerce 11.4.1",
+   "kind": "news",
+   "link": "https://wordpress.org/plugins/woocommerce/",
+   "ents": [
+    "woocommerce"
+   ],
+   "vers": [
+    "11.4.1"
+   ],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-17T20:31:08+00:00",
+   "id": "2b8f64b7633735ba",
+   "title": "WordPress Browser Extension Now Available for Firefox",
+   "kind": "news",
+   "link": "https://wordpress.org/news/2026/12/wp-browser-extension-firefox",
+   "ents": [
+    "browser",
+    "extension",
+    "firefox",
+    "wordpress"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-17T20:31:40+00:00",
+   "id": "127de58b10e6d2cc",
+   "title": "2026 Year in Review: recapping the year and a look at the next version",
+   "kind": "news",
+   "link": "https://elementor.com/blog/2026-year-in-review",
+   "ents": [],
+   "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-17T20:31:42+00:00",
+   "id": "cf03ea63450ddb76",
+   "title": "WordPress Plans Suggestion Mode to Help Authors Review Proposed Edits",
+   "kind": "news",
+   "link": "https://wp-content.co/wordpress-plans-suggestion-mode-to-help-authors-review-proposed-edits",
+   "ents": [
+    "authors",
+    "edits",
+    "help",
+    "mode",
+    "plans",
+    "proposed",
+    "suggestion",
+    "wordpress"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
