@@ -231,36 +231,6 @@
    "reject_hits": 2
   },
   {
-   "id": "66781cce4e0274b1",
-   "title": "Nvidia halts shipments of four US-compliant AI chips to China",
-   "link": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china",
-   "site": "",
-   "desc": "Nvidia has halted shipments of several AI chips to China even though the chips comply with US export rules. The article Nvidia halts shipments of four US-compliant AI chips to China appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.6,
-   "published": "2026-12-15T12:10:55+00:00",
-   "added": "2026-12-15T12:45:39+00:00"
-  },
-  {
-   "id": "b3e3ff4ffd3deadb",
-   "title": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
-   "link": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras",
-   "site": "",
-   "desc": "AI startups like Squint can turn footage of experienced factory workers into interactive training guides in minutes, solving a problem manufacturers struggled with for years. At ventilation equipment maker Nailor Industries, AI-guided changes to the production process alone raised daily output from 35 to 60 units. Meanwhile, Tesla and Figure are already collecting this kind of data specifically to train humanoid robots. The article Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.1,
-   "published": "2026-12-15T11:55:06+00:00",
-   "added": "2026-12-15T12:00:59+00:00"
-  },
-  {
    "id": "4ff0dc14799fdb3f",
    "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
    "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
