@@ -309,25 +309,6 @@
    "age_hours": 0.7,
    "published": "2026-12-17T12:03:01+00:00",
    "added": "2026-12-17T12:45:38+00:00"
-  },
-  {
-   "id": "e92f8f9a327909ff",
-   "title": "The Accessibility Debt Of Vibe Coding",
-   "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding",
-   "site": "",
-   "desc": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
-   "source": "اسمشینگ",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 7.0,
-   "published": "2026-12-17T08:00:00+00:00",
-   "added": "2026-12-17T15:00:51+00:00",
-   "full": "About The Author Eleanor Hecks is a web designer as well as a design/development writer of 8+ years. She currently serves as editor-in-chief of Designerly Magazine , and her work … More about Eleanor ↬ Weekly tips on front-end & UX . Trusted by 182,000+ folks. Smart Interface Design Patterns, 45 lessons + UX training Advertise on Smashing Magazine Celebrating 10 million developers Smart Interface Design Patterns, 45 lessons + UX training Meet AI 2027 Conference, December 1, 2026. As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow. Vibe coding is a modern term in the programming industry describing a new workflow in which coders use artificial intelligence (AI) to build websites and applications. AI creates most of the foundation with generative prompts and algorithms, and experts adjust the outputs based on colloquial “vibes” rather than rigorous auditing and editing. Delivery times may be faster, but accessibility debt accumulates because large language models miss what makes a user interface usable for people with disabilities. Teams that overlook vibe coding with accessibility in mind create functional barriers for assistive technology users and, in turn, increase legal risks . Recent research found that 95.9% of homepages had automatically detected Web Content Accessibility Guidelines (WCAG 2) failures. Some of the most notable errors include low-contrast text, missing alt text, empty buttons, and more. AI-generated code outputs are visually functional. However, researchers analyzed 153 million lines of altered code and found a rising trend of churn. More code is being changed within weeks of authorship. These habits correlate with the general rise of AI tools, as indicated by phenomena such as the increase in vibe-coded apps on digital storefronts — 1.3 million new applications were introduced in early 2026 alone. Teams are getting code out faster, but they are also making more revisions because they spend less time considering any accessibility trees and perfecting them. AI models naturally reproduce biases of their training data , which have historically treated accessibility as an afterthought. These public code repositories and common tutorial patterns do not consistently prioritize accessibility. For the one in four adults with a disability , such as deafness, multiple sclerosis, or affected cognitive function, this lack of intentional markup creates immediate roadblocks to using the web. Without clear requirements in the prompt or review process, generated components may repeat those patterns instead of producing code that aligns with WCAG standards. Code that does not function is a concern, but so are the financial repercussions for noncompliance with accessibility guidelines, including: Review these examples. The first is a typical AI-generated output, and the latter is semantic. <div class=\"custom-btn\" onclick=\"submitOrder()\"> <span class=\"icon\">🛒</span> Checkout </div> <button type=\"button\" class=\"custom-btn\" onclick=\"submitOrder()\"> <",
-   "use_link": "",
-   "posted": true,
-   "msg_id": 339
   }
  ]
 }
