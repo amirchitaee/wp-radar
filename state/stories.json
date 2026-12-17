@@ -510,6 +510,22 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-17T01:16:06+00:00",
+   "id": "fb8ebba3d4078d90",
+   "title": "Sign In to WordPress.com with Claude",
+   "kind": "news",
+   "link": "https://wordpress.com/blog/2026/12/16/sign-in-with-claude",
+   "ents": [
+    "claude",
+    "in",
+    "sign",
+    "wordpress.com"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
