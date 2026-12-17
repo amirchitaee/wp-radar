@@ -2,22 +2,6 @@
  "v": 1,
  "items": [
   {
-   "id": "46d4f93417424739",
-   "title": "WordPress Studio 2.7: Edit Your Live Site",
-   "link": "https://wordpress.com/blog/2026/12/16/wordpress-studio-2-7",
-   "site": "",
-   "desc": "WordPress Studio 2.7 lets the agent work directly on your live WordPress site. Here's what's new, and what you may have missed this fall.",
-   "source": "وردپرس دات کام",
-   "lang": "en",
-   "tier": 2,
-   "group": "",
-   "kind": "news",
-   "age_hours": 1.2,
-   "published": "2026-12-16T22:31:07+00:00",
-   "added": "2026-12-16T23:45:30+00:00",
-   "held": true
-  },
-  {
    "id": "8173df42b08e210b",
    "title": "AI isn't killing US jobs yet, Anthropic says",
    "link": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says",
