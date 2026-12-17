@@ -110,24 +110,6 @@
    "reject_hits": 2
   },
   {
-   "id": "b68be167f1889800",
-   "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
-   "link": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report",
-   "site": "",
-   "desc": "Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead. METR says the redacted passages cover its most important findings about how much progress Anthropic has actually made. The article Anthropic rejects UK Parliament's second request for unredacted AI safety report appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 4.1,
-   "published": "2026-12-15T19:56:35+00:00",
-   "added": "2026-12-16T00:01:13+00:00",
-   "channel_skip": true,
-   "skip_why": "خارج از مخاطب",
-   "skip_until": "2026-12-17T20:45:49+00:00"
-  },
-  {
    "id": "4ff0dc14799fdb3f",
    "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
    "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
