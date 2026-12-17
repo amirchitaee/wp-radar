@@ -427,22 +427,6 @@
    "age_hours": 5.5,
    "published": "2026-12-16T19:02:15+00:00",
    "added": "2026-12-17T00:30:48+00:00"
-  },
-  {
-   "id": "fb8ebba3d4078d90",
-   "title": "Sign In to WordPress.com with Claude",
-   "link": "https://wordpress.com/blog/2026/12/16/sign-in-with-claude",
-   "site": "",
-   "desc": "One less password to remember. You can now use your Claude account to create a WordPress.com account or log in to an existing one.",
-   "source": "وردپرس دات کام",
-   "lang": "en",
-   "tier": 2,
-   "group": "",
-   "kind": "news",
-   "age_hours": 1.8,
-   "published": "2026-12-16T23:26:46+00:00",
-   "added": "2026-12-17T01:15:30+00:00",
-   "held": true
   }
  ]
 }
