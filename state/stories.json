@@ -495,6 +495,23 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-17T10:16:07+00:00",
+   "id": "668e4f8226077628",
+   "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
+   "kind": "news",
+   "link": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models",
+   "ents": [
+    "ai",
+    "image",
+    "meta",
+    "muse",
+    "video"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }

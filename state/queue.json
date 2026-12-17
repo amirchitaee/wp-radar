@@ -291,42 +291,6 @@
    "added": "2026-12-15T12:00:59+00:00"
   },
   {
-   "id": "fa099eaa4c829f48",
-   "title": "7 Best 2FA Plugins for WordPress in 2026 (And What We Actually Use)",
-   "link": "https://wpmayor.com/best-2fa-plugins-wordpress",
-   "site": "",
-   "desc": "Passkeys have arrived, SMS codes are a liability, and most 2FA plugin roundups are ranking the wrong things. Here are the WordPress 2FA plugins we would actually install in 2026, based on what we run on our own sites. The post \" 7 Best 2FA Plugins for WordPress in 2026 (And What We Actually Use) \" first appeared on WP Mayor .",
-   "source": "دبلیوپی‌مایر",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 2.0,
-   "published": "2026-12-15T10:00:00+00:00",
-   "added": "2026-12-15T12:00:56+00:00",
-   "channel_skip": true,
-   "skip_why": "فهرست پیوند",
-   "skip_until": "2026-12-17T20:45:49+00:00"
-  },
-  {
-   "id": "8ed5142a8144d913",
-   "title": "Debugging Mobile Applications On Real Devices",
-   "link": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices",
-   "site": "",
-   "desc": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.",
-   "source": "اسمشینگ",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 2.8,
-   "published": "2026-12-15T10:00:00+00:00",
-   "added": "2026-12-15T12:45:33+00:00",
-   "full": "About The Author Vaishali Vatsayan is a Community Contributor at TestMu AI with 5+ years of experience in copywriting, content strategy, and UX writing for SaaS and AI products. … More about Vaishali ↬ Weekly tips on front-end & UX . Trusted by 182,000+ folks. This article has been kindly supported by our dear friends at TestMu AI , who help teams automate, scale, and ship quality software faster, end to end. Thank you! Building a mobile application is only one part of the development process. The real challenge is finding and fixing bugs before they affect users. Debugging plays an important role in verifying that an application behaves correctly across different devices, operating systems, and network conditions. Before exploring the debugging process on real devices, let’s first understand what mobile application debugging is and why it is a crucial part of mobile application development. Mobile Application Debugging is the process of testing, inspecting, and fixing issues in a mobile and web app while it runs on an actual smartphone, tablet, or wearable. It is a critical part of the mobile development lifecycle, ensuring the app is stable, performs well, and delivers a uniform user experience across diverse devices, OS versions, and real-world conditions. Here are some of the key reasons to debug mobile applications on real devices: Debugging on a real device is not the same as debugging on a simulator or an emulator. The way an app behaves on actual hardware depends on the chip, memory, network signal, and even the battery state of that specific phone. Simply put, if your goal is to catch issues before users do, real device testing gives results that an emulator cannot match. The following is a step-by-step process of how teams approach this process. In this way, debugging reflects how users actually experience the application on real devices, not just how it behaves in a simulated environment. The right tool depends on the type of bug you are investigating, whether it is a crash, a network issue, or a UI mismatch. Here are three tools commonly used for debugging. TestMu AI is an AI-native quality engineering platform that lets developers and testers debug mobile applications across 10,000+ real devices and 3,000+ browser and operating system combinations. It provides cloud-based access to real Android and iOS devices, allowing teams to reproduce, inspect, and troubleshoot issues without maintaining a physical device lab. The platform includes built-in browser developer tools for mobile debugging, making it easier to inspect page elements, monitor network requests, analyze console logs, and identify rendering or JavaScript issues in real time. To quickly reproduce a reported bug, Kane CLI lets you describe the failing flow in plain English and run it from the terminal. Each step comes back as passed or failed with a short remark, so you can pinpoint where the flow breaks before opening the developer tools to find out why. TestMu AI offers an all-in-one solution for your debugging and testing needs, giving you the ease and flexibility to perfect your mobile application. Here are some of the key features of TestMu AI: Airbrake is a cloud-b",
-   "use_link": "",
-   "reject_hits": 2
-  },
-  {
    "id": "4ff0dc14799fdb3f",
    "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
    "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
@@ -427,6 +391,24 @@
    "age_hours": 14.4,
    "published": "2026-12-16T16:19:42+00:00",
    "added": "2026-12-17T06:45:37+00:00"
+  },
+  {
+   "id": "668e4f8226077628",
+   "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
+   "link": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models",
+   "site": "",
+   "desc": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images. The article Meta launches Muse Video 2 and Muse Image 2 AI models appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.7,
+   "published": "2026-12-17T09:33:28+00:00",
+   "added": "2026-12-17T10:15:35+00:00",
+   "full": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images. Meta says in its blog post and documentation that Muse Video 2 can turn text, images, video, or audio into 720p clips with sound that run from four to 30 seconds. Users can rework existing footage or pick up where the last frame left off to build longer scenes. Through the API, the model accepts up to 20 reference images, five video clips, and five audio clips for characters, locations, and voices. Meta says Muse Image 2 offers more realistic images, more legible text, and better image editing. It can also generate templates for video clips when needed. Both models are available in Muse and through the API. Pricing is $0.08 per second for both input and output video and $0.01 per image. Artificial Analysis puts Muse Video 2 first in five of its six video rankings . For text-to-video with sound, it leads the next model by more than 50 Elo points. At $4.80 per minute, it costs less than PixVerse V7 ($8.45) and HappyWan ($12). But Meta says the results aren't entirely consistent: characters, voices, and music can still vary from clip to clip. Ad Ad Already a subscriber? Sign in",
+   "use_link": "",
+   "held": true
   }
  ]
 }
