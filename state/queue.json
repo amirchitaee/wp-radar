@@ -291,6 +291,74 @@
    "age_hours": 0.7,
    "published": "2026-12-17T12:03:01+00:00",
    "added": "2026-12-17T12:45:38+00:00"
+  },
+  {
+   "id": "343799a91f2ed378",
+   "title": "WooCommerce 11.4.1",
+   "link": "https://wordpress.org/plugins/woocommerce/",
+   "desc": "نسخهٔ 11.4.1 از WooCommerce منتشر شد. تغییرات این نسخه: Fix – Fix the order edit screen crashing or showing “Array” for item details that some extensions add, which could overwrite them on update. #72374",
+   "source": "آپدیت افزونه",
+   "lang": "en",
+   "tier": 1,
+   "group": "wp",
+   "kind": "news",
+   "age_hours": 0.0,
+   "published": "2026-12-17T17:31:30+00:00",
+   "added": "2026-12-17T17:31:30+00:00",
+   "plugin": {
+    "name": "WooCommerce",
+    "version": "11.4.1",
+    "prev": "11.3.2",
+    "installs": 7000000,
+    "updated": "2026-12-17"
+   },
+   "plugin_update": {
+    "name": "WooCommerce",
+    "slug": "woocommerce",
+    "version": "11.4.1",
+    "prev": "11.3.2",
+    "date": "11.4.1 2026-12-17",
+    "changes": [
+     "Fix – Fix the order edit screen crashing or showing “Array” for item details that some extensions add, which could overwrite them on update. #72374"
+    ],
+    "vuln": false,
+    "hardening": false,
+    "announce": ""
+   }
+  },
+  {
+   "id": "2b8f64b7633735ba",
+   "title": "WordPress Browser Extension Now Available for Firefox",
+   "link": "https://wordpress.org/news/2026/12/wp-browser-extension-firefox",
+   "site": "",
+   "desc": "The official WordPress Browser Extension is now available for Firefox on desktop through Firefox Add-ons. It joins the versions released in August for Google Chrome and Chromium-based browsers in the Chrome Web Store and for Safari on macOS in the Mac App Store. The Firefox version is built from the same open source code and […]",
+   "source": "وردپرس",
+   "lang": "en",
+   "tier": 1,
+   "group": "",
+   "kind": "news",
+   "age_hours": 0.3,
+   "published": "2026-12-17T17:11:19+00:00",
+   "added": "2026-12-17T17:30:40+00:00",
+   "full": "The official WordPress Browser Extension is now available for Firefox on desktop through Firefox Add-ons . It joins the versions released in August for Google Chrome and Chromium-based browsers in the Chrome Web Store and for Safari on macOS in the Mac App Store . The Firefox version is built from the same open source code and includes the same features. The extension lets signed-in users hide the admin bar while keeping its most commonly used shortcuts in the browser toolbar. As you browse, the toolbar icon shows whether a site runs WordPress and whether you are signed in. On a site you manage, the extension opens the editor for the post, page, or template in view, and it keeps a list of the sites you have signed in to. Its developer tools include outlines that show block boundaries, a mobile-sized preview window, a cache-busting reload, and a way to clear a site’s data while you stay signed in. Version 1.1, released earlier this month, added a Random Post action on sites that support the WordPress 7.2 random redirect. Two days after the August announcement, community contributor lhero-org opened a pull request on GitHub with the approach the Firefox version now uses. Another contributor, Merlin-1D, reported a scrolling problem in the Firefox popup, and this release includes the fix. The extension has no servers of its own and includes no analytics or tracking. Firefox’s install prompt lists the data an extension can transmit, which for this one covers its requests for avatar and site icon images. The privacy policy describes the requests it makes. The Firefox version requires Firefox 140 or later. Install the extension from Firefox Add-ons , and follow its development in the GitHub repository , where bug reports and pull requests are welcome.",
+   "use_link": "https://github.com/WordPress/browser-extension/"
+  },
+  {
+   "id": "127de58b10e6d2cc",
+   "title": "2026 Year in Review: recapping the year and a look at the next version",
+   "link": "https://elementor.com/blog/2026-year-in-review",
+   "site": "",
+   "desc": "Watch Elementor's 2026 Year in Review: a sneak peek at Elementor 4.5 and the new workflows with Elementor AI and the Elementor MCP.",
+   "source": "المنتور",
+   "lang": "en",
+   "tier": 2,
+   "group": "",
+   "kind": "news",
+   "age_hours": 0.7,
+   "published": "2026-12-17T16:48:31+00:00",
+   "added": "2026-12-17T17:30:41+00:00",
+   "full": "Loading... Elementor 4.5 is coming in January, and our 2026 Year in Review gave a very first look at what it brings: simplified WordPress navigation, a new Atomic Editor experience, Atomic Widgets you can create yourself, Advanced Animations with the Elementor MCP, and more. Roi and Ronnie also looked back at a year when AI became part of how creators build every day, and at how Elementor grew with it. Watch the full session, or read the highlights. This was the year AI moved to an everyday tool for many creators. Some used it for first drafts, others for almost everything, and clients came to expect more, faster. Our focus was to help you move at that pace while staying in control of the craft and the decisions that make professional websites great. It started with version 4.0 and a clear goal: a professional foundation that’s faster, cleaner and ready for the way the web is going to be built. A modern editor used across 25 million sites needed a structure AI could build on, and one you could trust at scale. Atomic is that structure. On top of that foundation, AI workflows came more into the editor. You can generate full design systems and pages from a reference, a brief or a prompt, complete with variables and classes so everything stays on brand. You can even create custom Elementor widgets from scratch, or extend existing ones with new controls. Work that used to take hours or days can now move much faster. In September we released the Elementor MCP. Many creators already had a favorite AI tool, like Claude, Cursor or Codex. The MCP lets that tool connect straight to your Elementor site, understand how it’s built, and work inside it. Describe a page, a section or a change, and it builds it with real Elementor elements, the same ones you’d use yourself, so everything stays fully editable. The community took it in creative directions. Week after week, creators shared more complex MCP-built pages, and our showoff contest brought in interactive, dynamic sites built in hours or days. With version 4.4, released in November 2026, the MCP works with WooCommerce widgets too, so your AI tool can build online stores, including products and catalogs, product pages and checkout. You review, refine in the editor, and publish when it’s right. Next, we’re working on one unified MCP connection for all your Elementor sites: connect once, and work across all of them. AI takes on the repetitive parts, like the first draft or the fifth version of the same section, so you have more time for what only you can do: the decisions, the design judgment and the relationship with your client. It also opens up new services you can offer, from interactive elements to more complex pages and custom interfaces. And there’s no single right route: Version 4.5 brings together a lot of what we worked on this year: a clearer place to build, more ways to create with AI, and new tools for the way the web is being used. Here’s what’s on the way. Following feedback from the community, 4.5 brings a simpler, more familiar WordPress navigation. Elementor’s menu moves into the main WordPress sidebar instead of separate menus, so everything follows a structure you already know, with les",
+   "use_link": ""
   }
  ]
 }
