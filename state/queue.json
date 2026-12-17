@@ -409,7 +409,10 @@
    "kind": "tools",
    "age_hours": 25.6,
    "published": "2026-12-15T22:27:05+00:00",
-   "added": "2026-12-17T00:00:58+00:00"
+   "added": "2026-12-17T00:00:58+00:00",
+   "full": "This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. This is a beat by Simon Willison, posted on 15th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+   "use_link": "https://github.com/datasette/datasette-secrets/releases/tag/0.3a1",
+   "reject_hits": 1
   },
   {
    "id": "546b3c64e6bb0ff2",
