@@ -213,24 +213,6 @@
    "reject_hits": 2
   },
   {
-   "id": "0556fd2a623e0cc9",
-   "title": "Your Agency Website Should Repel Customers (And That’s a Good Thing)",
-   "link": "https://thewpminute.com/your-agency-website-should-repel-customers-and-thats-a-good-thing",
-   "site": "",
-   "desc": "What if getting fewer leads was actually the best thing you could do for your agency? Kurt von Ahnen and Toby Cryns are challenging some traditional marketing advice in this episode of Agency Action. From building a website that turns away the wrong customers to rethinking contact forms, portfolios, and social media, they dig into […]",
-   "source": "دبلیوپی مینت",
-   "lang": "en",
-   "tier": 2,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.0,
-   "published": "2026-12-15T12:45:00+00:00",
-   "added": "2026-12-15T12:45:36+00:00",
-   "full": "Follow the show in your app Apple Podcasts (Agency Action) YouTube (Agency Action) Overcast (Agency Action) RSS (Agency Action) What if getting fewer leads was actually the best thing you could do for your agency? Kurt von Ahnen and Toby Cryns are challenging some traditional marketing advice in this episode of Agency Action. From building a website that turns away the wrong customers to rethinking contact forms, portfolios, and social media, they dig into what it really takes to attract better clients. They discuss why bad leads are an expensive business problem, how your messaging can set expectations before a prospect ever contacts you, and why consistent marketing beats the perfect marketing strategy. Plus, they get into the dangers of showing too much work in your portfolio, why your personality might be your biggest competitive advantage, and how to turn everyday customer questions into content that builds authority. If you’re an agency owner looking to attract better clients, protect your time, and build a more profitable business, this one’s worth a listen. New articles and episodes, plus the week’s WordPress news. A five-minute read. Free.",
-   "use_link": "",
-   "reject_hits": 2
-  },
-  {
    "id": "4ff0dc14799fdb3f",
    "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
    "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
@@ -361,6 +343,66 @@
    "age_hours": 1.1,
    "published": "2026-12-17T10:27:01+00:00",
    "added": "2026-12-17T11:30:49+00:00"
+  },
+  {
+   "id": "298b037132023162",
+   "title": "WPForms 2.0.6",
+   "link": "https://wordpress.org/plugins/wpforms-lite/",
+   "desc": "نسخهٔ 2.0.6 از WPForms منتشر شد. تغییرات این نسخه: Added: A notification email that fails to send is now recorded in WPForms > Tools > Logs with the mailer error. | Changed: The hidden CAPTCHA field on forms now has a label for screen readers and is skipped when tabbing through the form. | Fixed: The Form Builder could get stuck on the loading screen when the WPForms AI chat scripts were blocked or failed to load. | Fixed: Some mail servers rejected notification and Email Summary emails with lines longer than 998 characters. | Fixed: The Google Pay button in the PayPal Commerce field could be displayed with square corners instead of the selected button shape. | Fixed: An interrupted PayPal Commerce connection attempt blocked every later connection attempt in the same mode. | Fixed: A JavaScript error appeared in the browser console each time an OptinMonster campaign loaded on a page without the Google reCAPTCHA script. | Fixed: The Border Style of a form theme was not applied to Icon Choices and Image Choices in Checkboxes and Multiple Choice fields. | Fixed: A form with Google reCAPTCHA v3 reloaded the page with an error when the Google reCAPTCHA script was blocked or failed to load.",
+   "source": "آپدیت افزونه",
+   "lang": "en",
+   "tier": 1,
+   "group": "wp",
+   "kind": "news",
+   "age_hours": 0.0,
+   "published": "2026-12-17T12:45:40+00:00",
+   "added": "2026-12-17T12:45:40+00:00",
+   "plugin": {
+    "name": "WPForms",
+    "version": "2.0.6",
+    "prev": "2.0.5.3",
+    "installs": 5000000,
+    "updated": "2026-12-17"
+   },
+   "plugin_update": {
+    "name": "WPForms",
+    "slug": "wpforms-lite",
+    "version": "2.0.6",
+    "prev": "2.0.5.3",
+    "date": "2.0.6",
+    "changes": [
+     "Added: A notification email that fails to send is now recorded in WPForms > Tools > Logs with the mailer error.",
+     "Changed: The hidden CAPTCHA field on forms now has a label for screen readers and is skipped when tabbing through the form.",
+     "Fixed: The Form Builder could get stuck on the loading screen when the WPForms AI chat scripts were blocked or failed to load.",
+     "Fixed: Some mail servers rejected notification and Email Summary emails with lines longer than 998 characters.",
+     "Fixed: The Google Pay button in the PayPal Commerce field could be displayed with square corners instead of the selected button shape.",
+     "Fixed: An interrupted PayPal Commerce connection attempt blocked every later connection attempt in the same mode.",
+     "Fixed: A JavaScript error appeared in the browser console each time an OptinMonster campaign loaded on a page without the Google reCAPTCHA script.",
+     "Fixed: The Border Style of a form theme was not applied to Icon Choices and Image Choices in Checkboxes and Multiple Choice fields.",
+     "Fixed: A form with Google reCAPTCHA v3 reloaded the page with an error when the Google reCAPTCHA script was blocked or failed to load."
+    ],
+    "vuln": false,
+    "hardening": false,
+    "announce": ""
+   },
+   "full": "WPForms is an AI drag & drop WordPress form builder that’s EASY and POWERFUL. Create contact forms, feedback forms, subscription forms, payment forms (including Stripe, Square & PayPal), and other types of forms for your site in minutes with just a few clicks! At WPForms, user experience is our #1 priority. Our pre-built form templates and workflows make WPForms the most beginner-friendly contact form plugin on the market. You don’t have to hire a developer. Create a form in less than 5 minutes with our drag & drop form builder, using a template or just asking AI to get a head start. WPForms Pro This plugin is the Lite version of WPForms Pro, which comes with email subscription forms, multi-page contact forms, file uploads, conditional logic, and extra payment integrations. Click here to purchase the best premium WordPress contact form plugin now! Create custom contact forms in minutes with our easy-to-use drag and drop online form builder or just ask AI to build it for you. But don’t just take our word for it. See what WordPress experts are saying: WPForms is by far the easiest form plugin to use . My clients love WPForms and it’s one of the few plugins they can use without any training. As a developer I appreciate how fast, modern, clean and extensible it is. Bill Erickson – Expert WordPress Consultant WPForms comes with 2100+ pre-built form templates . Whether you’re looking to create a simple contact form, marketing form, request a quote form, donation form, payment order form, registration form, survey form, quiz form, Stripe payment form, or a subscription form, we have a form template already prepared and ready to use. WPForms contact forms are 100% responsive and mobile-friendly. We optimized every query on the frontend and the backend to ensure that it’s one of the fastest WordPress contact form plugins. You can embed your contact form on any page with an optimized title and description, so WPForms is one of the most SEO friendly contact form plugins too. With star ratings, file uploads, repeater fields, survey fields, and multi-page contact forms, you can easily build the right custom form for your site’s needs. Plus, integrate your contact forms with an email marketing service in just a few steps and collect payments with Stripe, PayPal, and Square for bookings and orders without the need for a dedicated eCommerce plugin. See what one business owner has to say about their WPForms contact form: As a business owner, time is my most valuable asset. WPForms allows me to create smart contact forms with just a few clicks. With their pre-built form templates and the drag & drop builder, I can create a new form that works in less than 2 minutes without writing a single line of code. Well worth the investment. David Henzel – Co-founder of MaxCDN Create custom survey forms like Survey Monkey. Our WordPress survey plugin addon comes with smart survey fields including Likert scale, star ratings, and NPS. Embed your surveys and polls anywhere in WordPress. Use our survey reporting tools to customize graphs, export them for presentations, and display aggregate results. You can also share poll results instantly when collecting votes. Aside from b",
+   "use_link": "",
+   "held": true
+  },
+  {
+   "id": "ece37cb9f4897cdd",
+   "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
+   "link": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time",
+   "site": "",
+   "desc": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active attack. On an NGINX vulnerability, the AI succeeded in every test run where a conventional script failed. That means vulnerabilities previously considered hard to exploit could become more reliable targets. The article OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.7,
+   "published": "2026-12-17T12:03:01+00:00",
+   "added": "2026-12-17T12:45:38+00:00"
   }
  ]
 }

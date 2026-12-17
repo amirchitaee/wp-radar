@@ -155,20 +155,6 @@
    "types": []
   },
   {
-   "t": "2026-12-09T11:46:45+00:00",
-   "id": "5b4dab42340a3b4b",
-   "title": "Node.js December 2026 Security Release: 17 Vulnerabilities Fixed",
-   "kind": "security",
-   "link": "https://patchstack.com/articles/nodejs-december-2026-security-release",
-   "ents": [
-    "december",
-    "node.js"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-10T00:45:35+00:00",
    "id": "1a7155e62889a2db",
    "title": "datasette 1.0a48",
@@ -527,6 +513,21 @@
     "wordpress"
    ],
    "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-17T12:45:59+00:00",
+   "id": "298b037132023162",
+   "title": "WPForms 2.0.6",
+   "kind": "news",
+   "link": "https://wordpress.org/plugins/wpforms-lite/",
+   "ents": [
+    "wpforms"
+   ],
+   "vers": [
+    "2.0.6"
+   ],
    "cves": [],
    "types": []
   }
