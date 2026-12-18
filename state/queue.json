@@ -375,6 +375,54 @@
    "age_hours": 5.6,
    "published": "2026-12-17T18:39:41+00:00",
    "added": "2026-12-18T00:15:42+00:00"
+  },
+  {
+   "id": "006edd3580860493",
+   "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+   "link": "https://simonwillison.net/2026/Dec/17/datasette-paper",
+   "site": "",
+   "desc": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the document. Paste in the URL to a filtered table and that table will be embedded in the document, or use slash commands to add custom SQL queries. The ",
+   "source": "سایمون ویلیسون",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 3.3,
+   "published": "2026-12-17T21:14:21+00:00",
+   "added": "2026-12-18T00:30:50+00:00",
+   "full": "17th December 2026 - Link Blog Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) . Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the document. Paste in the URL to a filtered table and that table will be embedded in the document, or use slash commands to add custom SQL queries. The video ends by showing a custom embed plugin that adds a custom Leaflet-powered view of a row stored in the earthquakes table: This is a link post by Simon Willison, posted on 17th December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+   "use_link": "https://github.com/datasette/datasette-paper",
+   "reject_hits": 1
+  },
+  {
+   "id": "ac968c903ccd3145",
+   "title": "datasette-enrichments-re2 0.2a0",
+   "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2",
+   "site": "",
+   "desc": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin running in Datasette Lite . Tags: regular-expressions , enrichments , pyodide , datasette , datasette-lite",
+   "source": "سایمون ویلیسون",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 23.5,
+   "published": "2026-12-17T01:02:01+00:00",
+   "added": "2026-12-18T00:30:50+00:00"
+  },
+  {
+   "id": "4355db63ce5c03c4",
+   "title": "datasette-enrichments 0.7a0",
+   "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
+   "site": "",
+   "desc": "Release: datasette-enrichments 0.7a0 Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This new release of the base plugin upgrades enrichments for Datasette's new design, in particular by moving the enrichments interface into a modal dialog similar to how insert/update and alter table work in Datasette core. Enrichments also now integrate with Datasette Agent . You can ask your agent to help modify a table and, if there's an appropriate enrichment, it will pre-populat",
+   "source": "سایمون ویلیسون",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 25.9,
+   "published": "2026-12-16T22:37:40+00:00",
+   "added": "2026-12-18T00:30:50+00:00"
   }
  ]
 }
