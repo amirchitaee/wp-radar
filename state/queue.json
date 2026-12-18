@@ -428,7 +428,7 @@
    "added": "2026-12-18T00:30:50+00:00",
    "full": "16th December 2026 - Link Blog Datasette Enrichments (Datasette Advent Day 16) . Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. This is a link post by Simon Willison, posted on 16th December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "9a725f6aa7edcf54",
