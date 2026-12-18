@@ -70,7 +70,8 @@
    "full": "OpenAI has described a new technique called \"Dynamic Weird Machine Programming\" that lets AI models adapt an exploit to the state of a target system while an attack is underway. The contents of a busy server's memory change constantly. In OpenAI's tests, a hardcoded exploit script stopped every time it encountered unexpected bytes in memory to avoid crashing the system. As researcher Dave Aitel explains in an OpenAI blog post , GPT-6 Cyber instead reads live memory, checks what it finds against the source code, and switches to a different memory object when it hits an obstacle. OpenAI tested the technique on an NGINX vulnerability (CVE-2026-123007) that Ikotas Labs discovered using Codex. The model succeeded in every trial OpenAI observed under the same conditions that caused the conventional script to fail. For security teams, that means attackers could exploit some vulnerabilities more reliably than previously thought, even ones once considered too difficult to exploit. OpenAI recommends that teams reassess vulnerabilities using AI with guidance from human experts. OpenAI offers its Daybreak cybersecurity program for that purpose. Anthropic runs Glasswing , and Google has Fairwind, which gives vetted customers access to tools such as its recently released cybersecurity model, Gemini Titanium . Ad Ad Already a subscriber? Sign in",
    "use_link": "https://openai.com/index/dynamic-weird-machine-programming/",
    "reject_hits": 1,
-   "held": true
+   "posted": true,
+   "msg_id": 346
   },
   {
    "id": "205bca750f3d56ba",
