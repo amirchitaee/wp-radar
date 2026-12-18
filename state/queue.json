@@ -54,26 +54,6 @@
    "reject_hits": 2
   },
   {
-   "id": "ece37cb9f4897cdd",
-   "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
-   "link": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time",
-   "site": "",
-   "desc": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active attack. On an NGINX vulnerability, the AI succeeded in every test run where a conventional script failed. That means vulnerabilities previously considered hard to exploit could become more reliable targets. The article OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.7,
-   "published": "2026-12-17T12:03:01+00:00",
-   "added": "2026-12-17T12:45:38+00:00",
-   "full": "OpenAI has described a new technique called \"Dynamic Weird Machine Programming\" that lets AI models adapt an exploit to the state of a target system while an attack is underway. The contents of a busy server's memory change constantly. In OpenAI's tests, a hardcoded exploit script stopped every time it encountered unexpected bytes in memory to avoid crashing the system. As researcher Dave Aitel explains in an OpenAI blog post , GPT-6 Cyber instead reads live memory, checks what it finds against the source code, and switches to a different memory object when it hits an obstacle. OpenAI tested the technique on an NGINX vulnerability (CVE-2026-123007) that Ikotas Labs discovered using Codex. The model succeeded in every trial OpenAI observed under the same conditions that caused the conventional script to fail. For security teams, that means attackers could exploit some vulnerabilities more reliably than previously thought, even ones once considered too difficult to exploit. OpenAI recommends that teams reassess vulnerabilities using AI with guidance from human experts. OpenAI offers its Daybreak cybersecurity program for that purpose. Anthropic runs Glasswing , and Google has Fairwind, which gives vetted customers access to tools such as its recently released cybersecurity model, Gemini Titanium . Ad Ad Already a subscriber? Sign in",
-   "use_link": "https://openai.com/index/dynamic-weird-machine-programming/",
-   "reject_hits": 1,
-   "posted": true,
-   "msg_id": 346
-  },
-  {
    "id": "205bca750f3d56ba",
    "title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
    "link": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement",
