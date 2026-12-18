@@ -15,7 +15,7 @@
    "age_hours": 1.3,
    "published": "2026-12-17T22:12:53+00:00",
    "added": "2026-12-17T23:30:43+00:00",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "cf03ea63450ddb76",
@@ -330,6 +330,51 @@
    "full": "When a WordPress site turns into an application with stores, paywalls, and integrations, it needs an engineering team behind it. SoftDoes brings its Kansas City team to custom WordPress, WooCommerce, and headless builds, with fixed-price first phases and maintenance from $500 a month. Paid: This article was produced as part of our paid services. The opinions and analysis are our own. See our editorial standards (opens in a new tab) . If your company’s WordPress site has grown into something closer to an application, with a WooCommerce store tied to an ERP, premium content behind a paywall, or a front end that now runs on React, you’ve probably felt the gap between a theme tweak and a real engineering project. Somebody has to own the custom plugin, the payment flow that has to meet PCI DSS, and the integration that breaks when a vendor changes its API, and that’s a different job from keeping plugins up to date. SoftDoes is a custom software company in the Kansas City metro that takes on that kind of WordPress work alongside its wider software, AI, and cloud projects. Below is a breakdown of what the company offers in its WordPress, WooCommerce, and headless services, a WordPress project it has built, how it prices its work, and the kind of team it’s set up to serve. SoftDoes is a US-led software development company headquartered in Mission, Kansas, that builds custom software, AI features, and cloud systems for companies across the U.S. It has an 80+ person product and engineering team and more than 90 active client partnerships, and clients own their source code, intellectual property, and data. The company describes itself as a team of senior engineers rather than a body shop. If your procurement team needs paperwork before a project starts, SoftDoes provides certificates of insurance and NDAs on request, and it builds software that meets HIPAA, PCI DSS, SOC 2, and FERPA requirements depending on the industry. Client reviews on its Clutch profile bode well for their quality too. SoftDoes offers custom WordPress development through its PHP development practice , which builds custom themes and plugins and extends or maintains existing WordPress installations. The same team works on Drupal and Magento, and it pairs the WordPress ecosystem with Laravel, Symfony, and MySQL or MariaDB when a project needs a framework-based backend. That mix is useful when WordPress is only one part of the system. SoftDoes lists custom PHP applications, PHP framework development, and PHP modernization as separate services, and its web application team covers discovery, UX and UI design, frontend and backend engineering, APIs, quality assurance, and long-term maintenance. SoftDoes built a custom WordPress platform for Deepwater Insight, a financial research firm covering the offshore drilling industry, that works as both a free editorial site and a premium research store. The firm’s founder, Tommy Lee, is a former buy-side analyst who had already built a following on Twitter and Substack, so the site had to carry that audience over to the firm’s own platform. As shown in the case study , the build includes a permanent archive for ongoing research, a paywall for one-",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "4226f7c112046f23",
+   "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+   "link": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app",
+   "site": "",
+   "desc": "Anthropic has added \"Quick Write\" to Claude's desktop app. Mac, Windows, and Linux users can dictate directly into almost any app with a keyboard shortcut, and the AI automatically cleans up what they say. The update also adds support for dictation in 60 languages, live translation on smartphones, and a voice mode that creates presentations or documents while you keep talking. The article Claude's new Quick Write feature lets you dictate into almost any desktop app appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 4.2,
+   "published": "2026-12-17T20:02:05+00:00",
+   "added": "2026-12-18T00:15:42+00:00"
+  },
+  {
+   "id": "c9ed5adece991ecf",
+   "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
+   "link": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government",
+   "site": "",
+   "desc": "US insurer Allstate attributes weeks of IT disruptions to suspected AI-powered cyberattacks that hit customer service and new business. Meanwhile, a wave of intrusions exploiting a Microsoft IIS vulnerability has affected around 80 US agencies, including NASA and the Justice Department. Forensic findings on who was behind the attacks and whether they accessed any data are still pending. The article Suspected AI-powered cyberattacks continue to hit the private sector and US government appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 4.8,
+   "published": "2026-12-17T19:25:53+00:00",
+   "added": "2026-12-18T00:15:42+00:00"
+  },
+  {
+   "id": "f6dcb713a7b3d3ba",
+   "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
+   "link": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses",
+   "site": "",
+   "desc": "Anthropic has published hundreds of hypotheses in biology generated by AI agents as part of its \"Claude Conjectures\" program and is offering researchers $120,000 to test them. To come up with the ideas, the agents comb through scientific papers and raw data while analyzing DNA segments up to 64,000 letters long. Anthropic is challenging AI critics on a key question here: Can LLMs initiate, guide, and possibly even carry out large parts of meaningful research? The article Anthropic publishes hundreds of AI-generated biology hypotheses appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 5.6,
+   "published": "2026-12-17T18:39:41+00:00",
+   "added": "2026-12-18T00:15:42+00:00"
   }
  ]
 }
