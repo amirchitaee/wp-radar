@@ -72,25 +72,6 @@
    "held": true
   },
   {
-   "id": "127de58b10e6d2cc",
-   "title": "2026 Year in Review: recapping the year and a look at the next version",
-   "link": "https://elementor.com/blog/2026-year-in-review",
-   "site": "",
-   "desc": "Watch Elementor's 2026 Year in Review: a sneak peek at Elementor 4.5 and the new workflows with Elementor AI and the Elementor MCP.",
-   "source": "المنتور",
-   "lang": "en",
-   "tier": 2,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.7,
-   "published": "2026-12-17T16:48:31+00:00",
-   "added": "2026-12-17T17:30:41+00:00",
-   "full": "Loading... Elementor 4.5 is coming in January, and our 2026 Year in Review gave a very first look at what it brings: simplified WordPress navigation, a new Atomic Editor experience, Atomic Widgets you can create yourself, Advanced Animations with the Elementor MCP, and more. Roi and Ronnie also looked back at a year when AI became part of how creators build every day, and at how Elementor grew with it. Watch the full session, or read the highlights. This was the year AI moved to an everyday tool for many creators. Some used it for first drafts, others for almost everything, and clients came to expect more, faster. Our focus was to help you move at that pace while staying in control of the craft and the decisions that make professional websites great. It started with version 4.0 and a clear goal: a professional foundation that’s faster, cleaner and ready for the way the web is going to be built. A modern editor used across 25 million sites needed a structure AI could build on, and one you could trust at scale. Atomic is that structure. On top of that foundation, AI workflows came more into the editor. You can generate full design systems and pages from a reference, a brief or a prompt, complete with variables and classes so everything stays on brand. You can even create custom Elementor widgets from scratch, or extend existing ones with new controls. Work that used to take hours or days can now move much faster. In September we released the Elementor MCP. Many creators already had a favorite AI tool, like Claude, Cursor or Codex. The MCP lets that tool connect straight to your Elementor site, understand how it’s built, and work inside it. Describe a page, a section or a change, and it builds it with real Elementor elements, the same ones you’d use yourself, so everything stays fully editable. The community took it in creative directions. Week after week, creators shared more complex MCP-built pages, and our showoff contest brought in interactive, dynamic sites built in hours or days. With version 4.4, released in November 2026, the MCP works with WooCommerce widgets too, so your AI tool can build online stores, including products and catalogs, product pages and checkout. You review, refine in the editor, and publish when it’s right. Next, we’re working on one unified MCP connection for all your Elementor sites: connect once, and work across all of them. AI takes on the repetitive parts, like the first draft or the fifth version of the same section, so you have more time for what only you can do: the decisions, the design judgment and the relationship with your client. It also opens up new services you can offer, from interactive elements to more complex pages and custom interfaces. And there’s no single right route: Version 4.5 brings together a lot of what we worked on this year: a clearer place to build, more ways to create with AI, and new tools for the way the web is being used. Here’s what’s on the way. Following feedback from the community, 4.5 brings a simpler, more familiar WordPress navigation. Elementor’s menu moves into the main WordPress sidebar instead of separate menus, so everything follows a structure you already know, with les",
-   "use_link": "",
-   "posted": true,
-   "msg_id": 343
-  },
-  {
    "id": "ece37cb9f4897cdd",
    "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
    "link": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time",
