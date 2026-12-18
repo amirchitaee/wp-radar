@@ -168,24 +168,6 @@
    "reject_hits": 2
   },
   {
-   "id": "01107333833b93ca",
-   "title": "#246 – Jake Goldman on Navigating WordPress Market Share Shifts, and the Future of Content Management",
-   "link": "https://wptavern.com/podcast/246-jake-goldman-on-navigating-wordpress-market-share-shifts-and-the-future-of-content-management",
-   "site": "",
-   "desc": "On the podcast today we have Jake Goldman and the conversation focused on WordPress’s recent market share data, exploring whether AI-driven site-building tools have outpaced WordPress for basic brochure sites. We talked about the continued relevance of WordPress for complex content management, governance, and workflow needs, especially in enterprise settings. The discussion also explored shifting focus away from competing as a simple page builder towards doubling down on collaborative content management features.",
-   "source": "تاورن",
-   "lang": "en",
-   "tier": 2,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.3,
-   "published": "2026-12-16T13:00:00+00:00",
-   "added": "2026-12-16T13:15:31+00:00",
-   "channel_skip": true,
-   "skip_why": "پادکست یا وبینار",
-   "skip_until": "2026-12-18T21:15:42+00:00"
-  },
-  {
    "id": "c9ed5adece991ecf",
    "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
    "link": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government",
