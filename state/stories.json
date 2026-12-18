@@ -185,22 +185,6 @@
    "types": []
   },
   {
-   "t": "2026-12-14T09:15:31+00:00",
-   "id": "370f9629dc6e7ba8",
-   "title": "Yoast SEO 29.1",
-   "kind": "news",
-   "link": "https://wordpress.org/plugins/wordpress-seo/",
-   "ents": [
-    "seo",
-    "yoast"
-   ],
-   "vers": [
-    "29.1"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-14T15:31:57+00:00",
    "id": "159d93023845c5b6",
    "title": "Rank Math 1.0.285",
@@ -685,6 +669,21 @@
    "link": "https://woocommerce.com/posts/woocommerce-php-version",
    "ents": [
     "php"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-18T09:16:00+00:00",
+   "id": "4226f7c112046f23",
+   "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+   "kind": "news",
+   "link": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app",
+   "ents": [
+    "claude",
+    "quick",
+    "write"
    ],
    "vers": [],
    "cves": [],
