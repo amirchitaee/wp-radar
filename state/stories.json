@@ -712,6 +712,26 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-18T21:01:01+00:00",
+   "id": "3f7cfb7c7d371236",
+   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "kind": "security",
+   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "ents": [
+    "attacks",
+    "backdoor",
+    "capabilities",
+    "clickfix",
+    "deployed",
+    "rust-based",
+    "suomirat",
+    "worming"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
