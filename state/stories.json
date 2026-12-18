@@ -732,6 +732,23 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-18T21:30:59+00:00",
+   "id": "ed6951f4e23ba2de",
+   "title": "What’s new in WooCommerce 11.4: Open your store to AI shoppers",
+   "kind": "news",
+   "link": "https://woocommerce.com/posts/woocommerce-11-4",
+   "ents": [
+    "ai",
+    "open",
+    "woocommerce"
+   ],
+   "vers": [
+    "11.4"
+   ],
+   "cves": [],
+   "types": []
   }
  ]
 }
