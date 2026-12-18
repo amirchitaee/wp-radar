@@ -99,24 +99,6 @@
    "added": "2026-12-17T00:30:48+00:00"
   },
   {
-   "id": "8173df42b08e210b",
-   "title": "AI isn't killing US jobs yet, Anthropic says",
-   "link": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says",
-   "site": "",
-   "desc": "Four years after large language models broke through, a new economic analysis from Anthropic paints a mixed picture. Productivity is growing faster in industries with high exposure to AI, while unemployment and wages show little change. But beneath the surface, job roles, hiring patterns, and how students pick their majors are shifting. The article AI isn't killing US jobs yet, Anthropic says appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.2,
-   "published": "2026-12-16T17:18:58+00:00",
-   "added": "2026-12-16T17:30:44+00:00",
-   "reject_hits": 2,
-   "full": "Easy Perspectives Terms Own question But productivity is growing much faster in US industries with high exposure to AI than in the rest of the economy, Anthropic says. For the analysis, the authors combined public US economic data with their own surveys and anonymized Claude usage data. To isolate AI's influence, they grouped 63 industries and a range of occupations by how often people already use Claude for tasks typical of each. According to the study , workers in industries with high AI exposure, such as data processing, software, and banking, now produce over 20 percent more per hour than they did in late 2022. In less exposed industries, such as trucking and retail, the gain is just 3 percent. Many workers and companies report significant changes in their day-to-day work, but Anthropic says AI is unlikely to be the only reason for the productivity gap. Ad The tech and finance industries were growing faster even before ChatGPT, but the report says the gap has widened noticeably since 2025. In the quarter of industries most exposed to AI, annual productivity growth sped up six percentage points more than it did in the rest of the economy . That advantage held even after the researchers accounted for the effects of interest rates and trade. Anthropic rules out remote work as an explanation because the share of people working from home has held steady or declined since 2021. Ad Still, Anthropic urges caution. Extrapolating directly from the differences between industries would put AI's contribution to annual productivity growth at 4.4 percentage points. That's far more than either workers' time savings or business surveys suggest. Weighing all the data, Anthropic cautiously estimates that AI has contributed 0.3 to 1 percentage point to annual US productivity growth since 2025. So far, neither unemployment nor wages show an AI effect. The US unemployment rate stands at a low 4.0 percent, according to official data . Since the end of the pandemic, the gap between occupations with high and low AI exposure hasn't changed for either unemployment or real wages. Wages have stagnated in both groups since 2025. Only among young college graduates who majored in fields with high AI exposure do some studies point to a weaker job market. Ad Anthropic says that's partly because AI still mostly handles individual tasks rather than whole jobs. Survey respondents, however, increasingly see its impact as substantial. Of the roughly 650 workers surveyed in both April and October 2026, the share of those in highly exposed occupations who credited AI with a large or very large productivity boost rose from 73 to 84 percent. In less exposed occupations, the share rose from 61 to 67 percent. Across all occupations, respondents estimated in October that AI could handle 44 percent of their tasks entirely on its own, up from 36 percent in April. In interviews with 58 enterprise customers , Anthropic found that AI was more likely to replace modular tasks that companies could easily outsource than complex, multifaceted roles. Some companies had already scaled back contracts with offshore service providers in areas such as customer service. The report says AI tools could",
-   "use_link": "https://www.anthropic.com/research/economic-index-december-2026-report"
-  },
-  {
    "id": "c9ed5adece991ecf",
    "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
    "link": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government",
@@ -297,26 +279,6 @@
    "channel_skip": true,
    "skip_why": "خارج از مخاطب",
    "skip_until": "2026-12-19T03:30:55+00:00"
-  },
-  {
-   "id": "6fb0371d1e69379e",
-   "title": "Fluent Community Mobile and Tutor LMS Mobile Put Your WordPress Community and Courses on Your Members’ Phones",
-   "link": "https://wpmayor.com/lazycoders-fluentcommunity-tutor-lms-mobile-apps",
-   "site": "",
-   "desc": "On the web, a FluentCommunity or Tutor LMS site reaches members through emails and browser tabs. Fluent Community Mobile and Tutor LMS Mobile put your site in native iOS and Android apps, with White Label versions that publish under your own name. The post \" Fluent Community Mobile and Tutor LMS Mobile Put Your WordPress Community and Courses on Your Members’ Phones \" first appeared on WP Mayor .",
-   "source": "دبلیوپی‌مایر",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 2.0,
-   "published": "2026-12-18T13:30:00+00:00",
-   "added": "2026-12-18T15:30:50+00:00",
-   "full": "On the web, a FluentCommunity or Tutor LMS site reaches members through emails and browser tabs. Fluent Community Mobile and Tutor LMS Mobile put your site in native iOS and Android apps, with White Label versions that publish under your own name. Paid: This article was produced as part of our paid services. The opinions and analysis are our own. See our editorial standards (opens in a new tab) . If you run a community on FluentCommunity or sell courses with Tutor LMS , think about how your members find their way back when someone replies to their post or a new lesson goes up. Right now that’s an email and a browser tab, and neither one puts your site on the phone they carry around all day. LazyCoders wants to make mobile apps easier to get for people who build on WordPress, and its two apps go straight at that gap. Fluent Community Mobile and Tutor LMS Mobile are native iOS and Android apps that connect to the site you already run. Each one also comes in a White Label version, so you can put your own app in the App Store and Google Play. Fluent Community Mobile is a native iOS and Android app that puts a FluentCommunity site’s feed, spaces, chat, and courses on your members’ phones. According to LazyCoders, members install the free app, scan a QR code from your community (or type in the site address), and sign in with the account they already have. Push notifications take them straight to the right post or chat, and one app can hold several communities, so someone in two FluentCommunity sites doesn’t need two apps. Members can also pick a theme for the app (Default, Bloom, Pearl, or Folio), and group chats send push notifications, with an option to mute them. On your side, you install LazyCoders’ plugin next to FluentCommunity. The product page says the app works with both the free and Pro versions of FluentCommunity, and chat is there on sites running Pro. Fluent Community Mobile White Label publishes the same app under your own name and icon in the App Store and Google Play, and you build it from the WordPress dashboard. Your members download your app, and it opens straight into your community with no QR code step. If your community already has its own app in the App Store and Google Play, you can switch it to Fluent Community Mobile White Label and keep the same store listing, so your members and reviews carry over. You publish it under your own Apple and Google developer accounts, which LazyCoders points out is what Apple expects for an app that shows a business’s own content, and the LazyCoders team helps with the store setup along the way. If you’d like to see the process before you commit, there’s a short video walkthrough of the White Label setup , and the Fluent Community Mobile White Label page lists what you’ll need. Tutor LMS Mobile turns your Tutor LMS site into a mobile learning app, with courses, lessons, quizzes, and progress kept in sync with the site. Your course data stays on your own WordPress site, and LazyCoders says there’s no code involved: you install the Tutor LMS Mobile plugin, and your students download the app and scan your site’s QR code or type in its address. According to the product page, Tutor LMS Mobile wor",
-   "use_link": "https://wordpress.org/plugins/tutor/",
-   "reject_hits": 1,
-   "posted": true,
-   "msg_id": 350
   }
  ]
 }
