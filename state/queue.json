@@ -410,7 +410,7 @@
    "added": "2026-12-18T00:30:50+00:00",
    "full": "Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin running in Datasette Lite . This is a beat by Simon Willison, posted on 17th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "4355db63ce5c03c4",
