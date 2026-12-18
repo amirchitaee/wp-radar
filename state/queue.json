@@ -18,25 +18,6 @@
    "reject_hits": 2
   },
   {
-   "id": "cf03ea63450ddb76",
-   "title": "WordPress Plans Suggestion Mode to Help Authors Review Proposed Edits",
-   "link": "https://wp-content.co/wordpress-plans-suggestion-mode-to-help-authors-review-proposed-edits",
-   "site": "",
-   "desc": "Core contributor Adam Silverstein has proposed introducing Suggestion Mode as an experiment in Gutenberg. The feature would allow reviewers to propose changes to a post without directly modifying its content, leaving authors free to accept or reject each suggestion. Built on the existing Notes feature, it would bring a document-style review workflow to the editor, […]",
-   "source": "دبلیوپی کانتننت",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.4,
-   "published": "2026-12-17T20:04:57+00:00",
-   "added": "2026-12-17T20:30:49+00:00",
-   "full": "Core contributor Adam Silverstein has proposed introducing Suggestion Mode as an experiment in Gutenberg. The feature would allow reviewers to propose changes to a post without directly modifying its content, leaving authors free to accept or reject each suggestion. Built on the existing Notes feature, it would bring a document-style review workflow to the editor, similar to the suggesting mode in Google Docs and tracked changes in Microsoft Word. After a year of development, the feature is now ready for wider testing as a Gutenberg experiment. The proposed experiment introduces two working modes in the Gutenberg editor: Editing and Suggesting. Reviewers can switch between them using keyboard shortcuts, with Suggesting mode allowing them to work on a post normally while recording their changes as proposals rather than applying them directly. The feature covers both text and block-level edits. Text suggestions include adding or deleting content, pasting text and applying inline formatting such as bold, italic and links. At the block level, reviewers can propose inserting, removing or moving blocks, as well as changing attributes such as heading levels and alignment. Each type of change receives its own visual indication in the editor, making it possible to distinguish proposed edits from existing content. Silverstein explains that “Every suggestion becomes a note in the Notes sidebar” with a plain-language description of the change and options to accept or reject it. Accepting a suggestion applies the edit to the relevant block, while rejecting it removes the proposed change. The Undo action can also withdraw a newly created suggestion along with its associated note. These changes remain within the editor and are not visible to website visitors, who continue to see the published content. On the technical side, Suggestion Mode uses the existing Notes infrastructure, including its discussion threads, permissions, sidebar, and REST API. Suggestions are stored as comment metadata under _wp_suggestion. Block-level changes are kept in an overlay instead of being written directly into post content, while text edits use author-attributed markers within block content so they remain associated with the relevant text as it changes. These markers are not displayed on the front end. The implementation also uses a common process for accepting and rejecting suggestions and is designed to work with real-time collaboration. The first experiment will not include features such as displaying the author of each suggestion in the revisions screen or providing a bulk option to accept all proposed changes. Suggestion Mode will be available behind an experiment flag under Gutenberg > Experiments > Collaboration > Suggestion Mode, which is turned off by default. Its new APIs will remain private or plugin-only during testing and will not become public APIs in WordPress core. Interested folks can follow the work through Gutenberg issue #73411 , and a Playground with the experiment enabled by default is also available. A separate call for testing, including step-by-step instructions, will be published once the feature is available in the plugin. Feedback can also be share",
-   "use_link": "https://make.wordpress.org/core/2026/12/10/proposal-a-suggestion-mode-experiment/",
-   "posted": true,
-   "msg_id": 348
-  },
-  {
    "id": "e5d8e69afe6e028c",
    "title": "WordPress Core Contributors Propose Pull Request Limits to Address AI-Driven Review Workload",
    "link": "https://wp-content.co/wordpress-core-contributors-propose-pull-request-limits-to-address-ai-driven-review-workload",
