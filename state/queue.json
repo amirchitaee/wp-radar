@@ -54,24 +54,6 @@
    "reject_hits": 2
   },
   {
-   "id": "2b8f64b7633735ba",
-   "title": "WordPress Browser Extension Now Available for Firefox",
-   "link": "https://wordpress.org/news/2026/12/wp-browser-extension-firefox",
-   "site": "",
-   "desc": "The official WordPress Browser Extension is now available for Firefox on desktop through Firefox Add-ons. It joins the versions released in August for Google Chrome and Chromium-based browsers in the Chrome Web Store and for Safari on macOS in the Mac App Store. The Firefox version is built from the same open source code and […]",
-   "source": "وردپرس",
-   "lang": "en",
-   "tier": 1,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.3,
-   "published": "2026-12-17T17:11:19+00:00",
-   "added": "2026-12-17T17:30:40+00:00",
-   "full": "The official WordPress Browser Extension is now available for Firefox on desktop through Firefox Add-ons . It joins the versions released in August for Google Chrome and Chromium-based browsers in the Chrome Web Store and for Safari on macOS in the Mac App Store . The Firefox version is built from the same open source code and includes the same features. The extension lets signed-in users hide the admin bar while keeping its most commonly used shortcuts in the browser toolbar. As you browse, the toolbar icon shows whether a site runs WordPress and whether you are signed in. On a site you manage, the extension opens the editor for the post, page, or template in view, and it keeps a list of the sites you have signed in to. Its developer tools include outlines that show block boundaries, a mobile-sized preview window, a cache-busting reload, and a way to clear a site’s data while you stay signed in. Version 1.1, released earlier this month, added a Random Post action on sites that support the WordPress 7.2 random redirect. Two days after the August announcement, community contributor lhero-org opened a pull request on GitHub with the approach the Firefox version now uses. Another contributor, Merlin-1D, reported a scrolling problem in the Firefox popup, and this release includes the fix. The extension has no servers of its own and includes no analytics or tracking. Firefox’s install prompt lists the data an extension can transmit, which for this one covers its requests for avatar and site icon images. The privacy policy describes the requests it makes. The Firefox version requires Firefox 140 or later. Install the extension from Firefox Add-ons , and follow its development in the GitHub repository , where bug reports and pull requests are welcome.",
-   "use_link": "https://github.com/WordPress/browser-extension/",
-   "held": true
-  },
-  {
    "id": "ece37cb9f4897cdd",
    "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
    "link": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time",
