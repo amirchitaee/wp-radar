@@ -1,3 +1,18 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "a24d02d5e765e631",
+   "at": "2026-12-18T16:01:10+00:00",
+   "kind": "showcase",
+   "label": "نمایشگاه",
+   "text": "<b>🖼 نمایشگاه: ⁦Lio Studio⁩؛ نمونه‌کار استودیو طراحی با انیمیشن‌های تمام‌صفحه</b>\n\nسایت ⁦Lio Studio⁩ با پس‌زمینه آبی تمام‌صفحه و انیمیشن‌های متحرک، پروژه‌های استودیو را نمایش می‌دهد. برای کسی که دنبال ایده تازه برای صفحه فرود است، یک نمونه الهام‌بخش است.\n\n<blockquote expandable>طراحی با ⁦Next.js⁩، ⁦React⁩ و ⁦Tailwind CSS⁩ ساخته شده.\nبا اسکرول، تصاویر پروژه‌ها به‌صورت متحرک تغییر می‌کنند.\nیک فهرست ثابت از پروژه‌ها در کنار صفحه دیده می‌شود.</blockquote>\n\nدیدن سایت از این آدرس:\n<a href=\"https://lio.studio/\">https://lio.studio/</a>\n\nاطلاعات بیشتر دربارهٔ این موضوع را از <a href=\"https://onepagelove.com/lio-studio\">منبع</a> بخوانید.\n\n<i>۲۷ آذر ۱۴۰۵ · ۱۵:۲۴</i>\n\n#نمایشگاه #طراحی_سایت",
+   "score": 59.8,
+   "title": "Lio Studio؛ نمونه‌کار استودیو طراحی با انیمیشن‌های تمام‌صفحه",
+   "summary": "سایت Lio Studio با پس‌زمینه آبی تمام‌صفحه و انیمیشن‌های متحرک، پروژه‌های استودیو را نمایش می‌دهد. برای کسی که دنبال ایده تازه برای صفحه فرود است، یک نمونه الهام‌بخش است.",
+   "link": "https://onepagelove.com/lio-studio",
+   "source": "وان‌پیج‌لاو",
+   "group": "",
+   "photo": "https://assets.onepagelove.com/cdn-cgi/image/width=1200,height=628,fit=cover,gravity=top,format=jpg,quality=85/wp-content/uploads/2026/12/opl-screenshot-lio-studio-1797346162174-desktop.jpg"
+  }
+ ]
 }
