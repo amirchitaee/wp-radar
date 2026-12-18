@@ -132,24 +132,6 @@
    "added": "2026-12-17T06:45:37+00:00"
   },
   {
-   "id": "1ba39fb3397f6b7e",
-   "title": "The WordPress Ski Club Collection Is Now Available",
-   "link": "https://wordpress.org/news/2026/12/wp-ski-club-collection",
-   "site": "",
-   "desc": "The new WordPress Ski Club collection is available at WordPress Mercantile. Enjoy free shipping on orders over $50 USD through Sunday, December 20, 2026, wherever we ship. It’s been a year of building, publishing, contributing, and connecting. From WordCamps around the world to the countless projects brought to life on the open web, there’s plenty […]",
-   "source": "وردپرس",
-   "lang": "en",
-   "tier": 1,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.2,
-   "published": "2026-12-16T15:17:16+00:00",
-   "added": "2026-12-16T15:30:43+00:00",
-   "full": "The new WordPress Ski Club collection is available at WordPress Mercantile. Enjoy free shipping on orders over $50 USD through Sunday, December 20, 2026 , wherever we ship. It’s been a year of building, publishing, contributing, and connecting. From WordCamps around the world to the countless projects brought to life on the open web, there’s plenty for the WordPress community to celebrate. And after a year like that, we think a little après is in order. Meet the WordPress Ski Club, the latest collection from WordPress Mercantile. Inspired by vintage ski posters, retro alpine fashion, and the timeless charm of après-ski culture, the collection brings a playful new look to the familiar WordPress logo. Think cozy crewnecks, classic burgundy and cream accessories, colorful illustrated skiers, and a few unexpected details (Après Press, anyone?). Snow outside? Summer in full swing? Never been on a pair of skis? No problem. The WordPress Ski Club is more about the spirit than the sport. To celebrate the season, enjoy free shipping on orders over $50 USD through Sunday, December 20, 2026 , to all available shipping destinations. No promo code, and definitely no lift ticket required. Treat yourself or surprise someone who’s been part of your WordPress journey this year. New designs and products arrive throughout the year. Subscribe at WordPress Mercantile to be among the first to hear about new collections and special offers.",
-   "use_link": "https://mercantile.wordpress.org/collection/wordpress-ski-club/",
-   "reject_hits": 2
-  },
-  {
    "id": "c9ed5adece991ecf",
    "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
    "link": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government",
@@ -327,6 +309,42 @@
    "age_hours": 7.6,
    "published": "2026-12-18T07:42:00+00:00",
    "added": "2026-12-18T15:15:35+00:00"
+  },
+  {
+   "id": "44e6186653d1baeb",
+   "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+   "link": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report",
+   "site": "",
+   "desc": "The UK Parliament is stepping up pressure on Anthropic over METR's redacted safety report. Committee chair Liam Byrne wants access to the report in a secure reading room and has called Anthropic's UK chief Pip White back to testify. Anthropic previously refused to hand over the report or let lawmakers review it in confidence. The article UK Parliament isn't letting Anthropic off the hook over that redacted METR report appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.3,
+   "published": "2026-12-18T15:10:36+00:00",
+   "added": "2026-12-18T15:30:53+00:00",
+   "channel_skip": true,
+   "skip_why": "خارج از مخاطب",
+   "skip_until": "2026-12-19T03:30:55+00:00"
+  },
+  {
+   "id": "6fb0371d1e69379e",
+   "title": "Fluent Community Mobile and Tutor LMS Mobile Put Your WordPress Community and Courses on Your Members’ Phones",
+   "link": "https://wpmayor.com/lazycoders-fluentcommunity-tutor-lms-mobile-apps",
+   "site": "",
+   "desc": "On the web, a FluentCommunity or Tutor LMS site reaches members through emails and browser tabs. Fluent Community Mobile and Tutor LMS Mobile put your site in native iOS and Android apps, with White Label versions that publish under your own name. The post \" Fluent Community Mobile and Tutor LMS Mobile Put Your WordPress Community and Courses on Your Members’ Phones \" first appeared on WP Mayor .",
+   "source": "دبلیوپی‌مایر",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "news",
+   "age_hours": 2.0,
+   "published": "2026-12-18T13:30:00+00:00",
+   "added": "2026-12-18T15:30:50+00:00",
+   "full": "On the web, a FluentCommunity or Tutor LMS site reaches members through emails and browser tabs. Fluent Community Mobile and Tutor LMS Mobile put your site in native iOS and Android apps, with White Label versions that publish under your own name. Paid: This article was produced as part of our paid services. The opinions and analysis are our own. See our editorial standards (opens in a new tab) . If you run a community on FluentCommunity or sell courses with Tutor LMS , think about how your members find their way back when someone replies to their post or a new lesson goes up. Right now that’s an email and a browser tab, and neither one puts your site on the phone they carry around all day. LazyCoders wants to make mobile apps easier to get for people who build on WordPress, and its two apps go straight at that gap. Fluent Community Mobile and Tutor LMS Mobile are native iOS and Android apps that connect to the site you already run. Each one also comes in a White Label version, so you can put your own app in the App Store and Google Play. Fluent Community Mobile is a native iOS and Android app that puts a FluentCommunity site’s feed, spaces, chat, and courses on your members’ phones. According to LazyCoders, members install the free app, scan a QR code from your community (or type in the site address), and sign in with the account they already have. Push notifications take them straight to the right post or chat, and one app can hold several communities, so someone in two FluentCommunity sites doesn’t need two apps. Members can also pick a theme for the app (Default, Bloom, Pearl, or Folio), and group chats send push notifications, with an option to mute them. On your side, you install LazyCoders’ plugin next to FluentCommunity. The product page says the app works with both the free and Pro versions of FluentCommunity, and chat is there on sites running Pro. Fluent Community Mobile White Label publishes the same app under your own name and icon in the App Store and Google Play, and you build it from the WordPress dashboard. Your members download your app, and it opens straight into your community with no QR code step. If your community already has its own app in the App Store and Google Play, you can switch it to Fluent Community Mobile White Label and keep the same store listing, so your members and reviews carry over. You publish it under your own Apple and Google developer accounts, which LazyCoders points out is what Apple expects for an app that shows a business’s own content, and the LazyCoders team helps with the store setup along the way. If you’d like to see the process before you commit, there’s a short video walkthrough of the White Label setup , and the Fluent Community Mobile White Label page lists what you’ll need. Tutor LMS Mobile turns your Tutor LMS site into a mobile learning app, with courses, lessons, quizzes, and progress kept in sync with the site. Your course data stays on your own WordPress site, and LazyCoders says there’s no code involved: you install the Tutor LMS Mobile plugin, and your students download the app and scan your site’s QR code or type in its address. According to the product page, Tutor LMS Mobile wor",
+   "use_link": "https://wordpress.org/plugins/tutor/",
+   "reject_hits": 1
   }
  ]
 }
