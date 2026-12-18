@@ -423,6 +423,24 @@
    "age_hours": 25.9,
    "published": "2026-12-16T22:37:40+00:00",
    "added": "2026-12-18T00:30:50+00:00"
+  },
+  {
+   "id": "9a725f6aa7edcf54",
+   "title": "Why your store’s PHP version matters (and how to check it)",
+   "link": "https://woocommerce.com/posts/woocommerce-php-version",
+   "site": "",
+   "desc": "Keep your WooCommerce store running smoothly with the latest PHP versions. Here's how to check and update your ecommerce website.",
+   "source": "ووکامرس",
+   "lang": "en",
+   "tier": 1,
+   "group": "",
+   "kind": "news",
+   "age_hours": 1.2,
+   "published": "2026-12-17T23:49:23+00:00",
+   "added": "2026-12-18T01:00:49+00:00",
+   "full": "By Christina Bevitori • Dec 15, 2026",
+   "use_link": "https://play.google.com/store/apps/details?id=com.woocommerce.android&amp;utm_medium=download",
+   "held": true
   }
  ]
 }

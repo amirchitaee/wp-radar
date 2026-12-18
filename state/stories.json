@@ -689,6 +689,19 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-18T01:01:45+00:00",
+   "id": "9a725f6aa7edcf54",
+   "title": "Why your store’s PHP version matters (and how to check it)",
+   "kind": "news",
+   "link": "https://woocommerce.com/posts/woocommerce-php-version",
+   "ents": [
+    "php"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
