@@ -374,24 +374,6 @@
    "full": "16th December 2026 - Link Blog Datasette Enrichments (Datasette Advent Day 16) . Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. This is a link post by Simon Willison, posted on 16th December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "",
    "reject_hits": 2
-  },
-  {
-   "id": "9a725f6aa7edcf54",
-   "title": "Why your store’s PHP version matters (and how to check it)",
-   "link": "https://woocommerce.com/posts/woocommerce-php-version",
-   "site": "",
-   "desc": "Keep your WooCommerce store running smoothly with the latest PHP versions. Here's how to check and update your ecommerce website.",
-   "source": "ووکامرس",
-   "lang": "en",
-   "tier": 1,
-   "group": "",
-   "kind": "news",
-   "age_hours": 1.2,
-   "published": "2026-12-17T23:49:23+00:00",
-   "added": "2026-12-18T01:00:49+00:00",
-   "full": "By Christina Bevitori • Dec 15, 2026",
-   "use_link": "https://play.google.com/store/apps/details?id=com.woocommerce.android&amp;utm_medium=download",
-   "held": true
   }
  ]
 }
