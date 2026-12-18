@@ -185,21 +185,6 @@
    "types": []
   },
   {
-   "t": "2026-12-14T21:45:44+00:00",
-   "id": "55f5ac2e8afc6f1f",
-   "title": "ACF 6.8.13.1",
-   "kind": "news",
-   "link": "https://wordpress.org/plugins/advanced-custom-fields/",
-   "ents": [
-    "acf"
-   ],
-   "vers": [
-    "6.8.13.1"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-14T22:31:15+00:00",
    "id": "1dec1eb9188da237",
    "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
@@ -245,6 +230,21 @@
    ],
    "vers": [
     "7.2"
+   ],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-15T04:30:39+00:00",
+   "id": "55f5ac2e8afc6f1f",
+   "title": "ACF 6.8.13.1",
+   "kind": "news",
+   "link": "https://wordpress.org/plugins/advanced-custom-fields/",
+   "ents": [
+    "acf"
+   ],
+   "vers": [
+    "6.8.13.1"
    ],
    "cves": [],
    "types": []
