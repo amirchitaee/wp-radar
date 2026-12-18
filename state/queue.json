@@ -237,7 +237,8 @@
    "added": "2026-12-18T00:15:42+00:00",
    "full": "Anthropic has launched \"Quick Write,\" a new dictation feature for Claude's desktop app, in beta. On Mac, Windows, and Linux, users can dictate directly into almost any app or website using a keyboard shortcut. The AI automatically cleans up what they say, according to Anthropic . A second shortcut drafts replies or edits highlighted text. Anthropic says Quick Write only listens while you hold down the key, takes no screenshots, and asks for permission before reading text you haven't selected. The company says Claude doesn't store audio, though it does save requests and cleaned-up dictations as text. Quick Write is available on Free, Pro, Max, and Ultra plans, but not on Team or Enterprise plans. It doesn't work in terminals or password fields. Anthropic says dictation now supports 60 languages across all plans, up from 23, while voice mode now supports 50, up from 15. On iPhone and Android, Pro, Max, and Ultra users can try a beta feature that translates conversations out loud as both speakers share a phone. In voice mode, Claude can also handle tasks like creating presentations, documents, or spreadsheets while Pro, Max, Ultra, and Team users keep talking. Users can also access Claude by voice on the Apple Watch and through CarPlay. Earlier this week, Claude Code got a more extensive conversation mode in beta on the web and desktop. Already a subscriber? Sign in",
    "use_link": "",
-   "held": true
+   "posted": true,
+   "msg_id": 347
   },
   {
    "id": "c9ed5adece991ecf",
