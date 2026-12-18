@@ -688,6 +688,28 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-18T16:17:23+00:00",
+   "id": "6fb0371d1e69379e",
+   "title": "Fluent Community Mobile and Tutor LMS Mobile Put Your WordPress Community and Courses on Your Members’ Phones",
+   "kind": "news",
+   "link": "https://wpmayor.com/lazycoders-fluentcommunity-tutor-lms-mobile-apps",
+   "ents": [
+    "community",
+    "courses",
+    "fluent",
+    "lms",
+    "members",
+    "mobile",
+    "phones",
+    "put",
+    "tutor",
+    "wordpress"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
