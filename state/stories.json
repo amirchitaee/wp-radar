@@ -185,22 +185,6 @@
    "types": []
   },
   {
-   "t": "2026-12-14T18:30:40+00:00",
-   "id": "c33d7a2b67908721",
-   "title": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
-   "kind": "news",
-   "link": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures",
-   "ents": [
-    "bytedance",
-    "seed3d"
-   ],
-   "vers": [
-    "3.0"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-14T21:45:44+00:00",
    "id": "55f5ac2e8afc6f1f",
    "title": "ACF 6.8.13.1",
@@ -706,6 +690,24 @@
     "put",
     "tutor",
     "wordpress"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-18T20:45:55+00:00",
+   "id": "d073ae5fe29f631d",
+   "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+   "kind": "news",
+   "link": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests",
+   "ents": [
+    "ai",
+    "bench",
+    "labs",
+    "personal",
+    "psi",
+    "scale"
    ],
    "vers": [],
    "cves": [],

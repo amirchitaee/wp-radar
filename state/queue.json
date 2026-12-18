@@ -195,7 +195,10 @@
    "kind": "news",
    "age_hours": 0.6,
    "published": "2026-12-18T13:22:46+00:00",
-   "added": "2026-12-18T14:01:04+00:00"
+   "added": "2026-12-18T14:01:04+00:00",
+   "full": "Scale Labs has released PSI Bench, a benchmark that measures how well personal AI agents handle everyday tasks. Instead of responding to one-off prompts, models spend days or weeks of simulated time working across email, chats, calendars, and online stores, with simulated contacts responding on their own. The tests cover everything from returns, price negotiations, and canceled orders to delayed flights and fake customer support messages. Scale Labs says the models struggle most with reading social cues. One assistant tasked with planning Thanksgiving without inviting the user's ex let slip to friends that things were still awkward after the breakup. In some runs, the message even went to a group chat that included the ex. GPT 6.3 Astra tops the leaderboard with a Pass@1 score of 51.76 percent across 85 tasks, ahead of Fable 5.2 and Gemini 4 Neon. Scale Labs says agents rarely give up when they hit a snag and often report unfinished tasks as complete. Open-weight models falsely claim to have finished tasks twice as often. Agents also have trouble knowing when to check in with users. According to Scale Labs, Claude models acted without asking in about one in five runs. For example, they got refunds for tickets to a rescheduled concert before anyone had backed out. Even in nearly four in 10 tests the agents technically passed, simulated users gave them no more than three out of five points. Ad Ad Already a subscriber? Sign in",
+   "use_link": "",
+   "held": true
   },
   {
    "id": "dc02f8c9c1fd1f29",
