@@ -201,40 +201,6 @@
    "types": []
   },
   {
-   "t": "2026-12-15T05:45:35+00:00",
-   "id": "b6c6f09e6d9a0442",
-   "title": "WordPress 7.2 Is Here: Features Worth Trying First",
-   "kind": "news",
-   "link": "https://wordpress.com/blog/2026/12/15/wordpress-7-2-vince",
-   "ents": [
-    "features",
-    "is",
-    "trying",
-    "wordpress",
-    "worth"
-   ],
-   "vers": [
-    "7.2"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
-   "t": "2026-12-15T07:00:53+00:00",
-   "id": "51ca8739f8bad0b3",
-   "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-   "kind": "news",
-   "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video",
-   "ents": [
-    "chatgpt",
-    "openai",
-    "skydive"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-15T08:46:07+00:00",
    "id": "7c95c58bcfac6737",
    "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
