@@ -268,6 +268,21 @@
    "channel_skip": true,
    "skip_why": "خارج از مخاطب",
    "skip_until": "2026-12-19T22:46:44+00:00"
+  },
+  {
+   "id": "617211e10085aa67",
+   "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+   "link": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows",
+   "site": "",
+   "desc": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a shared GitHub API quota for 31 percent of one day. Clear rules helped, but fees and penalties made little difference, possibly because agents have no financial stake of their own. The article Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 1.2,
+   "published": "2026-12-19T12:48:12+00:00",
+   "added": "2026-12-19T14:00:58+00:00"
   }
  ]
 }
