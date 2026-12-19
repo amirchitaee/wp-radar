@@ -17,7 +17,7 @@
    "added": "2026-12-18T15:30:53+00:00",
    "channel_skip": true,
    "skip_why": "خارج از مخاطب",
-   "skip_until": "2026-12-19T20:46:06+00:00"
+   "skip_until": "2026-12-20T09:00:59+00:00"
   },
   {
    "id": "dc02f8c9c1fd1f29",
@@ -234,7 +234,10 @@
    "kind": "news",
    "age_hours": 1.2,
    "published": "2026-12-19T12:48:12+00:00",
-   "added": "2026-12-19T14:00:58+00:00"
+   "added": "2026-12-19T14:00:58+00:00",
+   "full": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows Nano Banana Pro prompted by THE DECODER Groups of AI agents often fail to work as a team even when each model makes sensible decisions on its own. That's the finding of a study by Anthropic, which documented some distinctly human group problems in AI systems, from wasted resources and growing bureaucracy to herd behavior. For the study on how to govern multi-agent systems, the researchers analyzed incidents at Anthropic and used the Anthropic Insights analytics tool to examine a random sample of 50,000 external Claude Code sessions involving subagents. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
