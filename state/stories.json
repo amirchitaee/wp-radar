@@ -201,21 +201,6 @@
    "types": []
   },
   {
-   "t": "2026-12-15T04:30:39+00:00",
-   "id": "55f5ac2e8afc6f1f",
-   "title": "ACF 6.8.13.1",
-   "kind": "news",
-   "link": "https://wordpress.org/plugins/advanced-custom-fields/",
-   "ents": [
-    "acf"
-   ],
-   "vers": [
-    "6.8.13.1"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-15T05:45:35+00:00",
    "id": "b6c6f09e6d9a0442",
    "title": "WordPress 7.2 Is Here: Features Worth Trying First",

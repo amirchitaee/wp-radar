@@ -2,24 +2,6 @@
  "v": 1,
  "items": [
   {
-   "id": "ed6951f4e23ba2de",
-   "title": "What’s new in WooCommerce 11.4: Open your store to AI shoppers",
-   "link": "https://woocommerce.com/posts/woocommerce-11-4",
-   "site": "",
-   "desc": "From agentic commerce updates to new product filtering capabilities, there's much to be excited about in WooCommerce 11.4. Here’s what merchants need to know.",
-   "source": "ووکامرس",
-   "lang": "en",
-   "tier": 1,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.3,
-   "published": "2026-12-18T21:12:31+00:00",
-   "added": "2026-12-18T21:30:44+00:00",
-   "full": "By Brent MacKinnon • Dec 18, 2026",
-   "use_link": "https://wordpress.org/support/plugin/woocommerce/",
-   "held": true
-  },
-  {
    "id": "44e6186653d1baeb",
    "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
    "link": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report",
