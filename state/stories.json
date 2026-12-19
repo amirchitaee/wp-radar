@@ -201,21 +201,6 @@
    "types": []
   },
   {
-   "t": "2026-12-15T09:00:50+00:00",
-   "id": "7c95c58bcfac6737",
-   "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
-   "kind": "news",
-   "link": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat",
-   "ents": [
-    "chatgpt",
-    "openai",
-    "work"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-15T10:01:18+00:00",
    "id": "2986c5693b3c18e3",
    "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
@@ -697,6 +682,22 @@
    ],
    "vers": [
     "11.4"
+   ],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-19T09:31:01+00:00",
+   "id": "d23bd95d299f47a8",
+   "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
+   "kind": "news",
+   "link": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation",
+   "ents": [
+    "astra",
+    "gpt-6.3"
+   ],
+   "vers": [
+    "6.3"
    ],
    "cves": [],
    "types": []

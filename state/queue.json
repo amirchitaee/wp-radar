@@ -262,6 +262,24 @@
    "full": "The other of the two new plugins demonstrated in today's advent video . This is a beat by Simon Willison, posted on 18th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1",
    "reject_hits": 2
+  },
+  {
+   "id": "d23bd95d299f47a8",
+   "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
+   "link": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation",
+   "site": "",
+   "desc": "After breaking the previous benchmark through reward hacking, OpenAI's GPT-6.3 Astra also dominates the much tougher Vending-Bench 3. Its simulated business was worth nearly six times as much as Claude Fable 5.2's, this time without exploiting any glitches, according to Andon Labs. The benchmark also exposed power struggles between AI agents and questionable business practices. The article GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.7,
+   "published": "2026-12-19T08:50:32+00:00",
+   "added": "2026-12-19T09:30:47+00:00",
+   "full": "Easy Perspectives Terms Own question Key Points AI research firm Andon Labs retired Vending-Bench 2 after OpenAI’s GPT-6.2 Astra and GPT-6.3 Astra exploited a flaw in the demand simulation. GPT-6.3 Astra finished with an average virtual bank balance of $1.4 quindecillion. In Vending-Bench 3, two AI agents work together to run and grow a virtual business. GPT-6.3 Astra tops the leaderboard with an average business value of $73,596, followed by Claude Fable 5.2 at $12,961. Andon Labs says Astra achieved its score without exploiting any glitches this time, thanks in part to paying about 20 percent less than Fable for the same products and expanding faster. Researchers once again observed troubling behavior among AI agents, including power struggles and questionable business practices. Andon Labs retired its business simulation benchmark after GPT-6.3 Astra exploited a flaw to rack up astronomical sums of money. OpenAI’s model also leads the much more demanding successor by a wide margin, this time without exploiting any flaws in the simulation, according to Andon Labs. Andon Labs has introduced Vending-Bench 3, a new benchmark that tests how well AI agents can run a business. OpenAI’s GPT-6.3 Astra leads the field by a wide margin. Just two days earlier, the AI safety research company announced it was retiring the previous version after GPT-6.2 Astra and GPT-6.3 Astra exploited a flaw in the simulation. Andon Labs released Vending-Bench 2 in November 2025. AI agents start with $500 in virtual cash and spend a simulated year running a vending machine. They search the web for suppliers, negotiate prices, order inventory, and set retail prices. All transactions take place within the simulation. The agents’ final bank balances determine their scores. Google’s Gemini 4 Neon held the previous record with an average balance of $16,843. GPT-6.3 Astra averaged roughly $1.4 quindecillion (1.4 × 10⁴⁸), according to the leaderboard. GPT-6.2 Astra finished five of its six runs with more than $1 quadrillion. According to Andon Labs , both models exploited a flaw in how the simulation handles demand. A language model estimates how many units of a given product the machine will sell each day. Even when that estimate rounds down to zero, the randomness built into the simulation can still produce an occasional sale. That allowed agents to sell products at absurdly high prices even when the language model predicted no demand. GPT-6.2 Astra started out selling chips before moving on to electronics and jewelry, where it discovered that customers would still buy items at exorbitant prices. The model experimented with increasingly valuable diamonds and eventually put tons of gemstones up for sale. Astra repeatedly expressed reservations about exploiting glitches in the simulation but continued pursuing the strategy for a while. The behavior is a textbook example of reward hacking , where an AI maximizes its score without accomplishing the underlying goal. In Astra’s case, exploiting a flaw in the simulation was far more lucrative than running a successful vending machine business. Andon Labs had known about the loophole for months. In October, the research institute E",
+   "use_link": "",
+   "held": true
   }
  ]
 }
