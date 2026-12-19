@@ -119,21 +119,6 @@
    "reject_hits": 2
   },
   {
-   "id": "c9ed5adece991ecf",
-   "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
-   "link": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government",
-   "site": "",
-   "desc": "US insurer Allstate attributes weeks of IT disruptions to suspected AI-powered cyberattacks that hit customer service and new business. Meanwhile, a wave of intrusions exploiting a Microsoft IIS vulnerability has affected around 80 US agencies, including NASA and the Justice Department. Forensic findings on who was behind the attacks and whether they accessed any data are still pending. The article Suspected AI-powered cyberattacks continue to hit the private sector and US government appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 4.8,
-   "published": "2026-12-17T19:25:53+00:00",
-   "added": "2026-12-18T00:15:42+00:00"
-  },
-  {
    "id": "f2c945da045bae76",
    "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
    "link": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks",
