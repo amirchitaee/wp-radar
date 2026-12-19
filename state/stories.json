@@ -685,6 +685,23 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-19T12:31:05+00:00",
+   "id": "7df8069ab82b9fd1",
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "kind": "news",
+   "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+   "ents": [
+    "ai",
+    "ai-removing",
+    "eff",
+    "google",
+    "search"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
