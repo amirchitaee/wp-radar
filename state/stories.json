@@ -201,21 +201,6 @@
    "types": []
   },
   {
-   "t": "2026-12-15T00:01:18+00:00",
-   "id": "51ca8739f8bad0b3",
-   "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-   "kind": "news",
-   "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video",
-   "ents": [
-    "chatgpt",
-    "openai",
-    "skydive"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-15T03:46:13+00:00",
    "id": "b6c6f09e6d9a0442",
    "title": "WordPress 7.2 Is Here: Features Worth Trying First",
@@ -246,6 +231,21 @@
    "vers": [
     "6.8.13.1"
    ],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-15T07:00:53+00:00",
+   "id": "51ca8739f8bad0b3",
+   "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+   "kind": "news",
+   "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video",
+   "ents": [
+    "chatgpt",
+    "openai",
+    "skydive"
+   ],
+   "vers": [],
    "cves": [],
    "types": []
   },
