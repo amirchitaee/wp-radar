@@ -201,22 +201,6 @@
    "types": []
   },
   {
-   "t": "2026-12-15T10:15:27+00:00",
-   "id": "2986c5693b3c18e3",
-   "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
-   "kind": "news",
-   "link": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant",
-   "ents": [
-    "ai",
-    "gemini",
-    "google",
-    "live"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-15T20:30:55+00:00",
    "id": "bc413d8ed23d5aa5",
    "title": "Claude's new widgets hint at a future where you prompt your own phone OS",

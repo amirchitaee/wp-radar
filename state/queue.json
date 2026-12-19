@@ -247,6 +247,57 @@
    "full": "The other of the two new plugins demonstrated in today's advent video . This is a beat by Simon Willison, posted on 18th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1",
    "reject_hits": 2
+  },
+  {
+   "id": "5d21ce2fab08b703",
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+   "site": "",
+   "desc": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+   "source": "تک‌کرانچ",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 11.1,
+   "published": "2026-12-18T23:43:27+00:00",
+   "added": "2026-12-19T10:46:36+00:00",
+   "full": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse Julie Bort 3:43 PM PST · December 18, 2026 It is an undeniable fact that the AI labs have spent their billions upon billions of dollars in development money to build, among other things, the world’s most dangerous hacker. We are currently in the midst of an AI cybersecurity apocalypse that is running corporate chief information security officers ragged over a rise in AI-powered attacks and has them terrified about what is yet to come. But Andreessen Horowitz’s star AI investor Martin Casado said that, of all the things that bother him about AI (and he has his list ), cybersecurity doesn’t scare him. “Cybersecurity is generally a very real concern,” Casado told TechCrunch in a recent interview. “With AI, to your point, anybody can be the world’s best hacker, but anybody can also be the world’s best defender. And so I would say the following: cybersecurity is a very low risk. Cybersecurity is something we’re very well prepared to handle. We’re very well equipped as an industry.” Casado is in a unique position to know. Not only was he an early investor in some of the most successful AI startups to date, like Cursor, OpenRouter and World Labs, but his background before becoming a VC was in distributed computing systems and cybersecurity for the DoD. His work as a computer scientist includes inventing software-defined computer networking as a new category, and he has earned an ACM Grace Murray Hopper Award and a place in Lawrence Livermore National Laboratory’s Entrepreneurs’ Hall of Fame. (That’s one of his former employers and the national lab that works on cybersecurity.) It’s that history that has given him this “it’s-all-going-to-be-OK” belief, at least as far as hackers are concerned. “I remember the early internet,” he said. “By this time [of development] in the early internet, there had been tens of billions of dollars of economic damage caused — tens of billions — and unlike with AI, the internet basically made every sociopath your next door neighbor, but it didn’t like make every defender your next door neighbor, so it was almost asymmetric.” He pointed to, for example, the Morris Worm in 1988 which took down universities, hospitals, police stations, and even NASA, and Lawrence Livermore National Laboratory. In recent months, the tech industry, as well as general corporate America has seen a spate of companies admitting to being attacked by AI hackers. Casado subscribes to the Y2K theory for these attacks — that many of these attacks are short-term growing pains as AI attackers surface vulnerabilities that AI defense mechanisms can patch or thwart. “This reminds me a lot of of Y2K when we were patching the systems, and because we were patching the systems, you’d have these downtimes,” he said. “I think what you’re seeing is kind of an internet-style moment where we understand that there’s new risks, but we’re also finding a lot of vulnerabilities — the good guys are. And then they’re patching the systems to address those.” Casado does offer one chilling caveat to his assurances. He’s not an expert in other areas of concern, such as the risks of AI-powered bioweapo",
+   "use_link": "",
+   "reject_hits": 1
+  },
+  {
+   "id": "7df8069ab82b9fd1",
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+   "site": "",
+   "desc": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+   "source": "تک‌کرانچ",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 12.4,
+   "published": "2026-12-18T22:19:44+00:00",
+   "added": "2026-12-19T10:46:36+00:00"
+  },
+  {
+   "id": "3b7112032653616a",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+   "site": "",
+   "desc": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+   "source": "تک‌کرانچ",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 14.0,
+   "published": "2026-12-18T20:48:26+00:00",
+   "added": "2026-12-19T10:46:36+00:00",
+   "channel_skip": true,
+   "skip_why": "خارج از مخاطب",
+   "skip_until": "2026-12-19T22:46:44+00:00"
   }
  ]
 }
