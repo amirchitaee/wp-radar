@@ -101,24 +101,6 @@
    "reject_hits": 2
   },
   {
-   "id": "e5d8e69afe6e028c",
-   "title": "WordPress Core Contributors Propose Pull Request Limits to Address AI-Driven Review Workload",
-   "link": "https://wp-content.co/wordpress-core-contributors-propose-pull-request-limits-to-address-ai-driven-review-workload",
-   "site": "",
-   "desc": "The growing volume of code contributions to WordPress projects, partly driven by the use of AI coding tools, has raised concerns about the workload on project maintainers. A proposal to limit the number of open pull requests (PRs) from new contributors to Gutenberg is now being put forward for discussion, with the aim of reducing […]",
-   "source": "دبلیوپی کانتننت",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.5,
-   "published": "2026-12-17T20:02:31+00:00",
-   "added": "2026-12-17T20:30:49+00:00",
-   "full": "The growing volume of code contributions to WordPress projects, partly driven by the use of AI coding tools, has raised concerns about the workload on project maintainers. A proposal to limit the number of open pull requests (PRs) from new contributors to Gutenberg is now being put forward for discussion, with the aim of reducing the review burden while maintaining opportunities for community participation. The discussion around limiting pull requests (PRs) began in early November 2026, when contributor George Mamadashvili proposed introducing a cap on the number of PRs submitted to the Gutenberg project. The proposal received mixed responses from Gutenberg contributors. Mamaduka suggested applying the restriction to contributors without write access, with a possible limit of three to five open PRs. Explaining the reasoning behind the proposal, Mamaduka said the goal was to make “PRs and their reviews more manageable”, adding that focusing on a few PRs at a time could lead to better results for everyone. However, Jonathan Desrosiers questioned whether limiting submissions would address the underlying review bottleneck. He warned that new contributors could be prevented from continuing their work simply because their existing PRs had not been reviewed. “If the problem is ‘there are too many PRs to review’, then we should look at how we can elevate more contributors to the level where they can act on them meaningfully,” they said. Weston Ruter also pointed to the volume of submissions rather than AI itself as the main concern, stating, “It’s not the AI that’s the problem. It’s the volume for review and commit that’s the problem.” On December 9, Riad Benguella introduced a limit of one open PR for contributors without write access. Carlos Bravo defended the change, pointing to the volume of submissions and its impact on reviewers. He noted that 15 PRs had been opened by a single contributor in less than a minute, each addressing a different issue. “The main problem I can see is that reviewers will stop reviewing code soon,” Bravo said, warning that this could lead to an even larger backlog of unresolved tickets. However, contributors questioned whether restricting submissions was the right way to address the issue. Jorbin, who had earlier called the one-PR limit “WAY too low”, argued that contributors could be prevented from continuing their work while waiting for existing PRs to be reviewed. Riad defended the need to address the review backlog, asking contributors to consider the choice between allowing new contributors to open only a few PRs and making them wait for reviews, or allowing them to open more PRs that could remain without a response for months or years. Following the discussion, Jorbin reverted the restriction, stating, “I’ve gone ahead and reverted it. Thanks for encouraging it. I think a proposal should be written and we can then move this idea forward.” One of the main concerns raised is the growing volume of contributions that require review. Data shared in the proposal shows that, between October 1 and December 9, Gutenberg received 743 PRs, while the WordPress development repository (wordpress-develop) received 2,279. Of thes",
-   "use_link": "https://make.wordpress.org/core/2026/12/14/maintaining-a-healthy-contributor-maintainer-relationship/",
-   "reject_hits": 2
-  },
-  {
    "id": "f2c945da045bae76",
    "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
    "link": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks",
