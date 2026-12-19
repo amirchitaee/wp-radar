@@ -85,22 +85,6 @@
    "use_link": ""
   },
   {
-   "id": "73ef3307c79f4ed8",
-   "title": "Students Can Now Get a Professional WordPress.com Plan for Less",
-   "link": "https://wordpress.com/blog/2026/12/17/wordpress-student-plan-self-serve",
-   "site": "",
-   "desc": "Students with an eligible school email can now sign up for the WordPress.com Student Plan themselves—no teacher application needed.",
-   "source": "وردپرس دات کام",
-   "lang": "en",
-   "tier": 2,
-   "group": "",
-   "kind": "news",
-   "age_hours": 1.3,
-   "published": "2026-12-17T22:12:53+00:00",
-   "added": "2026-12-17T23:30:43+00:00",
-   "reject_hits": 2
-  },
-  {
    "id": "f2c945da045bae76",
    "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
    "link": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks",
@@ -116,7 +100,8 @@
    "added": "2026-12-19T00:01:04+00:00",
    "full": "Easy Perspectives Terms Own question Microsoft now plans to switch its critical products and services to stronger encryption by the end of 2027. Microsoft said in a post on its security blog that it had originally planned to make the switch in 2029. The company cited recent findings from leading AI labs as the reason for speeding up its shift to quantum-safe and hybrid cryptography. According to Microsoft, AI can \"find new attacks on the mathematics behind cryptography, raising the risk that it may find a critical weakness in today’s algorithms, also known as classical cryptography.\" Microsoft plans to share a more detailed timeline in late January 2027. The company is also joining the Linux Foundation's Post-Quantum Cryptography Alliance . It wants to work with industry partners on a standard that would let businesses switch encryption algorithms with a configuration update instead of rewriting individual applications. Microsoft's move follows a string of recent discoveries made with AI, along with warnings about the security of classical encryption. Kaiyi Zhang, a mathematician at Tsinghua University, says he used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography , which secures Bitcoin, web traffic, and messaging apps. The approach is still too slow for real-world attacks, but experts warn that AI could help speed it up. In an earlier joint statement, OpenAI and Anthropic confirmed that their unreleased models found vulnerabilities in some of the encryption used on the internet . Neither company named the affected algorithms. Both labs plan to switch their own systems to NIST's post-quantum cryptography standards by mid-2027, ahead of Microsoft. Google has set an even earlier deadline for the web. Starting March 15, 2027, Chrome will stop trusting certain TLS certificates , and visitors to affected websites will see a full-page warning. Site operators have until then to get new certificates from a different certificate authority. Google also recommends that they replace their server keys and adopt hybrid key exchange. In early December, the NSA, CISA, and the Office of the National Cyber Director (ONCD) warned of the risks AI models pose to current encryption systems and urged an immediate shift to quantum-safe encryption. The agencies say the threat isn't imminent, but according to the NSA, adversaries are already harvesting encrypted data so they can decrypt it later. Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 1,
+   "held": true
   },
   {
    "id": "2229bf4ae61bfef8",
