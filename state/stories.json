@@ -201,20 +201,6 @@
    "types": []
   },
   {
-   "t": "2026-12-16T04:30:41+00:00",
-   "id": "bc413d8ed23d5aa5",
-   "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
-   "kind": "news",
-   "link": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os",
-   "ents": [
-    "claude",
-    "os"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-16T10:46:02+00:00",
    "id": "169888abbaf4f615",
    "title": "Google opens background Computer Use to free Gemini Mac users",
