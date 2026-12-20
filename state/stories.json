@@ -62,23 +62,6 @@
    "types": []
   },
   {
-   "t": "2026-12-05T05:45:27+00:00",
-   "id": "51955a69b5a3c9b1",
-   "title": "Google Search Console AI Insights",
-   "kind": "tools",
-   "link": "https://www.producthunt.com/products/google",
-   "ents": [
-    "ai",
-    "console",
-    "google",
-    "insights",
-    "search"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-07T23:45:32+00:00",
    "id": "ebacc5aff535fb1f",
    "title": "A web app for running live transcription through Cohere Transcribe 2",
