@@ -281,27 +281,6 @@
    "reject_hits": 2
   },
   {
-   "id": "2865f0bf5356cdd1",
-   "title": "datasette-import-from-url 0.1a1",
-   "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url",
-   "site": "",
-   "desc": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
-   "source": "سایمون ویلیسون",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "tools",
-   "age_hours": 28.3,
-   "published": "2026-12-18T19:58:31+00:00",
-   "added": "2026-12-20T00:15:31+00:00",
-   "sources_count": 2,
-   "full": "The other of the two new plugins demonstrated in today's advent video . This is a beat by Simon Willison, posted on 18th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
-   "use_link": "https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1",
-   "reject_hits": 1,
-   "posted": true,
-   "msg_id": 356
-  },
-  {
    "id": "db3842156396b615",
    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
