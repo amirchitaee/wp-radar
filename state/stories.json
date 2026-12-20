@@ -716,6 +716,19 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-20T01:01:12+00:00",
+   "id": "2865f0bf5356cdd1",
+   "title": "datasette-import-from-url 0.1a1",
+   "kind": "tools",
+   "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url",
+   "ents": [],
+   "vers": [
+    "0.1"
+   ],
+   "cves": [],
+   "types": []
   }
  ]
 }
