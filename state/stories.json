@@ -200,19 +200,6 @@
    "types": []
   },
   {
-   "t": "2026-12-16T16:30:44+00:00",
-   "id": "c431160b015c0d84",
-   "title": "Deepseek's newest model beat rivals on hacking performance and price",
-   "kind": "news",
-   "link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price",
-   "ents": [
-    "deepseek"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-16T22:15:49+00:00",
    "id": "8d413df07c824948",
    "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
