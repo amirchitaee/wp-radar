@@ -299,6 +299,21 @@
    "use_link": "https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1",
    "reject_hits": 1,
    "held": true
+  },
+  {
+   "id": "db3842156396b615",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+   "site": "",
+   "desc": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+   "source": "تک‌کرانچ",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 7.3,
+   "published": "2026-12-19T20:43:28+00:00",
+   "added": "2026-12-20T04:02:01+00:00"
   }
  ]
 }
