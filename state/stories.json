@@ -681,6 +681,21 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-20T11:46:00+00:00",
+   "id": "492fc99af6ad146a",
+   "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+   "kind": "news",
+   "link": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level",
+   "ents": [
+    "anthropic",
+    "rattle",
+    "rust-inspired"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }

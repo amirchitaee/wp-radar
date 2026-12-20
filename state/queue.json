@@ -166,7 +166,10 @@
    "kind": "news",
    "age_hours": 9.7,
    "published": "2026-12-19T14:17:14+00:00",
-   "added": "2026-12-20T00:01:02+00:00"
+   "added": "2026-12-20T00:01:02+00:00",
+   "full": "Anthropic has released Rattle, a Rust-inspired programming language that lets developers mathematically prove their code is correct, all the way down to the machine code that actually runs. The language is available as a research preview on GitHub . Anthropic says it's meant to show how software can stay safe when AI models write most of the code . What sets Rattle apart from conventional languages is a system called AnTT. Developers, or the AI models working for them, write specifications and proofs alongside their code, and Rattle checks them automatically. Anthropic is also aiming for speed: After small changes, Rattle should recompile in under 100 milliseconds by rebuilding only the affected parts, and debug builds should compile 10 times faster than Rust's. To show what the language can do, Anthropic is shipping two demos: a fast data compression tool and a formal model of a CPU that can boot Linux and, naturally, run Doom. Ad Rattle might not be developed any further. Even so, Anthropic says the project lays useful groundwork. It also includes Agent Skills, specialized guides meant to help increasingly capable AI models formalize complex proofs. Ad Rattle isn't ready for production use, though. Anthropic says it hasn't been through a security audit, has known gaps, and assumes, among other things, that the CPU and the Linux kernel are free of bugs. There's also a catch at the very bottom of the stack: Building Rattle itself still requires an unverified Rust toolchain. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
+   "use_link": "https://github.com/anthropics/rattle",
+   "held": true
   },
   {
    "id": "23b77a2f28c0e019",
