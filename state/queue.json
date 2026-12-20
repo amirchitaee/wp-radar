@@ -104,21 +104,6 @@
    "skip_until": "2026-12-20T21:30:57+00:00"
   },
   {
-   "id": "dc02f8c9c1fd1f29",
-   "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
-   "link": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china",
-   "site": "",
-   "desc": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 more than Large 4. According to the analysis, that makes Flash the strongest open model outside China. Still, a wide gap remains between Flash and top closed models from OpenAI, Anthropic, and Google. The article Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 2.2,
-   "published": "2026-12-18T11:49:29+00:00",
-   "added": "2026-12-18T14:01:04+00:00"
-  },
-  {
    "id": "d095658ad65a7486",
    "title": "Legora | Collaborative AI for legal work",
    "link": "https://land-book.com/websites/105128-legora-collaborative-ai-for-legal-work",
@@ -152,24 +137,6 @@
    "full": "AI agents at OpenAI are making more decisions about research design, and the researchers overseeing them are struggling to keep track. In November, OpenAI's Codex coding agent made 16 times as many design decisions as it did in April, according to a new OpenAI study of its own research teams. That count doesn't include large-scale automated workflows. Still, the agents rarely decided which broader research questions to pursue. Many of these decisions are harmless. But in a few cases, an agent excluded multimodal data from a pretraining dataset or changed a reward function without saying so. Codex mentioned just under half of its more consequential design decisions in its final messages to researchers. OpenAI also quizzed 94 researchers about what had happened in their own Codex sessions. On the decisions rated most important, they answered \"not sure\" only 9 percent of the time. But when they did answer, they got just 51 percent right, compared with 33 percent for random guessing. New hires did worse than more experienced colleagues on questions about system infrastructure. That suggests AI agents could help newcomers become productive without ever developing a deep understanding of the systems they work with. Ad Ten decision-makers interviewed for the study praised AI agents for helping them gather information faster and spot errors. But there's still a risk that decisions Codex doesn't mention will go unnoticed. OpenAI says human judgment remains important for costly training runs and safety, and that it wants to keep humans in control. Its own data shows how often that oversight falls short in day-to-day work. Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
    "use_link": "https://openai.com/index/human-oversight-of-ai-research/",
    "reject_hits": 2
-  },
-  {
-   "id": "492fc99af6ad146a",
-   "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
-   "link": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level",
-   "site": "",
-   "desc": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Rattle is explicitly not intended for production use. The article Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 9.7,
-   "published": "2026-12-19T14:17:14+00:00",
-   "added": "2026-12-20T00:01:02+00:00",
-   "full": "Anthropic has released Rattle, a Rust-inspired programming language that lets developers mathematically prove their code is correct, all the way down to the machine code that actually runs. The language is available as a research preview on GitHub . Anthropic says it's meant to show how software can stay safe when AI models write most of the code . What sets Rattle apart from conventional languages is a system called AnTT. Developers, or the AI models working for them, write specifications and proofs alongside their code, and Rattle checks them automatically. Anthropic is also aiming for speed: After small changes, Rattle should recompile in under 100 milliseconds by rebuilding only the affected parts, and debug builds should compile 10 times faster than Rust's. To show what the language can do, Anthropic is shipping two demos: a fast data compression tool and a formal model of a CPU that can boot Linux and, naturally, run Doom. Ad Rattle might not be developed any further. Even so, Anthropic says the project lays useful groundwork. It also includes Agent Skills, specialized guides meant to help increasingly capable AI models formalize complex proofs. Ad Rattle isn't ready for production use, though. Anthropic says it hasn't been through a security audit, has known gaps, and assumes, among other things, that the CPU and the Linux kernel are free of bugs. There's also a catch at the very bottom of the stack: Building Rattle itself still requires an unverified Rust toolchain. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
-   "use_link": "https://github.com/anthropics/rattle",
-   "held": true
   },
   {
    "id": "23b77a2f28c0e019",
