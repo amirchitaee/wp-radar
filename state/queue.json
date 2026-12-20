@@ -204,6 +204,24 @@
    "added": "2026-12-20T20:31:08+00:00",
    "full": "Allo is a free, open source variable font family supporting 70+ languages with adjustable weights, roundness, and optical sizes. Its oversized multicolored typography, playful animations, working UI examples and extensive customization tools give the page a lively, experimental feel. Visit Website Tech React Typefaces Allo Category Landing Page Style Bold , Fun , Typographic Color Colorful Features Freebie In-Page Demo Interactive Long Scrolling Multi Color Open Source Viewport Sized Typography Published 20 Dec 2026 Report an issue Similar websites Texthyper App Landing Page Lio Studio Landing Page Portfolio Edge Drop App Landing Page Aveen Landing Page Service Sybiosme Digital Product Landing Page Service premotio App Landing Page Startup View all websites → Website categories Portfolio Landing Page Digital Product Launching Soon App Service Our favorite websites, every two weeks Join thousands of designers reading the Love Letter. Unsubscribe anytime",
    "use_link": ""
+  },
+  {
+   "id": "d1d09a2cb41da4c1",
+   "title": "The Web Component (Datasette Advent Day 20)",
+   "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
+   "site": "",
+   "desc": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-past",
+   "source": "سایمون ویلیسون",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 0.7,
+   "published": "2026-12-20T22:50:17+00:00",
+   "added": "2026-12-20T23:30:47+00:00",
+   "full": "20th December 2026 - Link Blog The <datasette-lite> Web Component (Datasette Advent Day 20) . Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data. This is a link post by Simon Willison, posted on 20th December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+   "use_link": "https://www.npmjs.com/package/datasette-lite",
+   "reject_hits": 1
   }
  ]
 }
