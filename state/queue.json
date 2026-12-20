@@ -280,7 +280,7 @@
    "added": "2026-12-20T09:45:33+00:00",
    "full": "One of the two new plugins demonstrated in today's advent video . This is a beat by Simon Willison, posted on 18th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0",
-   "reject_hits": 1
+   "reject_hits": 2
   }
  ]
 }
