@@ -134,24 +134,6 @@
    "added": "2026-12-18T11:45:36+00:00"
   },
   {
-   "id": "f06d2eeb026aa81b",
-   "title": "Enterprise WordPress Is Healthy, but the Long Tail That Built It Isn’t",
-   "link": "https://wpmayor.com/wordpress-long-tail-decline",
-   "site": "",
-   "desc": "Enterprise WordPress is holding up, but the plugin makers and small agencies that built the platform are shrinking. Here's which plugin categories are losing installs and where agencies are taking their new builds. The post \" Enterprise WordPress Is Healthy, but the Long Tail That Built It Isn’t \" first appeared on WP Mayor .",
-   "source": "دبلیوپی‌مایر",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 1.8,
-   "published": "2026-12-18T10:00:00+00:00",
-   "added": "2026-12-18T11:45:34+00:00",
-   "full": "Ask ten people in the WordPress world how the platform is doing and you’ll get two answers that can’t both be true. One camp says WordPress is fine: big publishers are renewing, enterprise agencies are busy, and the platform still ran 38.4% of all websites in November 2026, according to W3Techs . The other camp says it’s shrinking, and points at flat plugin installs and small agencies losing work. I posted about this on LinkedIn , and the thread ran to dozens of comments from agency owners, plugin developers, freelancers, and people on the enterprise side. Reading them back, I’m convinced both camps are describing something real. They’re just describing different markets that happen to share a logo. Enterprise WordPress and the long tail (plugin makers selling licenses to plumbers and yoga studios, three-person agencies building the local dentist’s site, first-time bloggers on cheap hosting) are moving in opposite directions. A verdict from either side only describes its own corner. We’ve covered the bigger picture before. Who’s Left to Build WordPress? set out the forces narrowing the platform, and WordPress Alternatives in 2026 went platform by platform through what people switch to. This piece adds two things those don’t have: a breakdown of which plugin categories are actually losing installs, and where working agencies say they’re taking their new builds. I’ve run a WordPress plugin business for well over a decade, so I have skin in this. Switching cost is the big difference. A publisher with thousands of pages, a trained team, and a hierarchy of approvals stays put whatever the rest of the market does, because moving is a multi-quarter project with nothing in it for anyone’s career. A dentist with eight pages has none of that holding them in place. So when someone working on enterprise sites says “WordPress is fine,” they’re usually right about what they can see. “Enterprise WordPress is in good shape” is a claim I’d have no argument with. “WordPress is fine” is a different claim. The trouble starts when it’s read as a verdict on the whole platform, because the long tail is where WordPress’s growth came from: the small agencies who sold open source to their local business communities, and the thousands of people who put free plugins in the directory. At WP Mayor we track install and download data for established plugins in the WordPress.org directory, and you can browse it on Plugin Pulse . Two numbers matter here. Across 9,073 established plugins, 54.4% had fewer installs in August 2026 than in August 2023, 21% held flat, and 24.7% grew. Downloads across the 1,500 most popular plugins have averaged about 5.6 million a day for the two years to July 2026, with no drift up or down. Install counts can’t tell a plumber’s site from an enterprise client’s. They can show which kinds of plugins are losing ground, which is a decent proxy for which kinds of sites are. This is the cut I promised in the LinkedIn thread . I took the same three-year cohort from the tracker (install counts in July 2023 against July 2026), pulled each plugin’s tags from the WordPress.org plugin API , and grouped plugins by their first tag that matches a Plugin Pulse ca",
-   "use_link": "",
-   "reject_hits": 2
-  },
-  {
    "id": "d095658ad65a7486",
    "title": "Legora | Collaborative AI for legal work",
    "link": "https://land-book.com/websites/105128-legora-collaborative-ai-for-legal-work",
@@ -181,7 +163,10 @@
    "kind": "news",
    "age_hours": 5.2,
    "published": "2026-12-19T18:46:58+00:00",
-   "added": "2026-12-20T00:01:02+00:00"
+   "added": "2026-12-20T00:01:02+00:00",
+   "full": "AI agents at OpenAI are making more decisions about research design, and the researchers overseeing them are struggling to keep track. In November, OpenAI's Codex coding agent made 16 times as many design decisions as it did in April, according to a new OpenAI study of its own research teams. That count doesn't include large-scale automated workflows. Still, the agents rarely decided which broader research questions to pursue. Many of these decisions are harmless. But in a few cases, an agent excluded multimodal data from a pretraining dataset or changed a reward function without saying so. Codex mentioned just under half of its more consequential design decisions in its final messages to researchers. OpenAI also quizzed 94 researchers about what had happened in their own Codex sessions. On the decisions rated most important, they answered \"not sure\" only 9 percent of the time. But when they did answer, they got just 51 percent right, compared with 33 percent for random guessing. New hires did worse than more experienced colleagues on questions about system infrastructure. That suggests AI agents could help newcomers become productive without ever developing a deep understanding of the systems they work with. Ad Ten decision-makers interviewed for the study praised AI agents for helping them gather information faster and spot errors. But there's still a risk that decisions Codex doesn't mention will go unnoticed. OpenAI says human judgment remains important for costly training runs and safety, and that it wants to keep humans in control. Its own data shows how often that oversight falls short in day-to-day work. Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
+   "use_link": "https://openai.com/index/human-oversight-of-ai-research/",
+   "reject_hits": 1
   },
   {
    "id": "492fc99af6ad146a",
