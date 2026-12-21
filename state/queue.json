@@ -17,7 +17,10 @@
    "added": "2026-12-20T23:30:47+00:00",
    "full": "20th December 2026 - Link Blog The <datasette-lite> Web Component (Datasette Advent Day 20) . Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data. This is a link post by Simon Willison, posted on 20th December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://www.npmjs.com/package/datasette-lite",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "09001d9677189f6e",
@@ -34,7 +37,10 @@
    "published": "2026-12-20T13:58:05+00:00",
    "added": "2026-12-20T15:01:19+00:00",
    "full": "OpenAI put its AI models to work writing fast inference code for a chip architecture they'd never seen before. OpenAI says that, working with Etched, its models built a compute kernel for the Kimi K3 language model in 28 hours. To accomplish it, they relied on technical documentation for Etched's hardware that wasn't part of their training data. According to OpenAI, the resulting code reached 97 percent of the estimated performance ceiling for that single operation. Etched is developing a specialized AI chip, an ASIC called Sohu. Unlike Nvidia's GPUs, which can handle a wide range of tasks, Sohu is built to do one thing: run models based on the transformer architecture, which powers language models like GPT and Kimi K3. In other tests, OpenAI says its models also improved the performance of systems that had already been optimized for Etched chips. With Kimi K3, they boosted per-chip input processing throughput by 14.2 percent over 30 hours, compared with a version that experts and AI had optimized together. With Deepseek-V3.1, they sped up output generation by 27 to 116 percent, depending on how many requests were running in parallel. Ad The results illustrate the feedback loop Anthropic has warned about: AI is speeding up work on AI itself. That's partly why Anthropic limits what outside users can get its models to do on those tasks - though whether those restrictions make sense is up for debate. What seems harder to argue with is that AI is already accelerating its own development. Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
-   "use_link": "https://openai.com/index/faster-inference-with-etched"
+   "use_link": "https://openai.com/index/faster-inference-with-etched",
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "2bcbf12bed9dd7a2",
@@ -70,7 +76,10 @@
    "added": "2026-12-20T04:02:01+00:00",
    "full": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.” The criticism comes from Michael Rejent , who recently made his complaints public in a whistleblower disclosure to Congress . The disclosure describes multiple incidents this fall where the SMART recommendations supposedly contradicted the recommendations of local experts, leading to the aforementioned confusion and frustration. Rejent’s lawyers wrote that while he does not dispute the SMART system could be “potentially beneficial,” he alleges it has been “hastily implemented in a manner that is causing greater confusion and additional work for air traffic controllers in the field, which increases risk to the flying public.” Meanwhile, The New York Times reports that FAA Administrator Bryan Bedford has been pushing for a system where AI could assume some air traffic control duties, including the supervision of aircraft at high altitudes. Last month, the FAA imposed a nationwide ground stop , canceling and delaying thousands of flights. Officials blamed routine maintenance and Bedford said there was “zero evidence of anything nefarious and zero evidence of anything AI-related.” Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist Subscribe for the industry’s biggest tech news Every weekday and Sunday, you can get the best of TechCrunch’s coverage. TechCrunch Mobility is your destination for transportation news and insight. Startups are the core of TechCrunch, so get our best coverage delivered weekly. Provides movers and shakers with the info they need to start their day. By submitting your email, you agree to our Terms and Privacy Notice .",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "d095658ad65a7486",
@@ -88,7 +97,10 @@
    "added": "2026-12-18T15:15:35+00:00",
    "full": "Put Framer’s Agent to work with AI workflows",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "f3a3fa97a48c331a",
@@ -106,7 +118,10 @@
    "added": "2026-12-21T00:01:08+00:00",
    "full": "18th December 2026 - Link Blog Search open data portals and import data into Datasette (Datasette Advent Day 18) . Two new plugins for Datasette Advent today: You can try them out directly in Datasette Lite in your browser. This is a link post by Simon Willison, posted on 18th December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-import-from-url",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "e8be404c71f0a63a",
@@ -124,7 +139,10 @@
    "added": "2026-12-21T00:01:08+00:00",
    "full": "One of the two new plugins demonstrated in today's advent video . This is a beat by Simon Willison, posted on 18th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "8619b8e1c2e3b97d",
@@ -204,7 +222,10 @@
    "added": "2026-12-21T02:30:49+00:00",
    "full": "Viewport: 1440x800 DPR: 1.33 Five Years at PORTO ROCHA 2 years ago Caliper Studios 1 year ago Melody Digital 1 year ago Websites Websites Templates Tools Architecture & interior design 124",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "b5bc40303c4ee0f6",
@@ -222,7 +243,10 @@
    "added": "2026-12-21T08:01:50+00:00",
    "full": "In India, astrology apps have overtaken dating apps, with a boost from AI Jagmeet Singh 5:00 PM PST · December 20, 2026 Astrology apps are having a breakout year in India, surpassing dating apps in downloads for the first time as digital fortune-telling becomes another avenue for artificial intelligence to enter consumers’ everyday lives. Between January and November, astrology apps racked up more than 190 million downloads in India, up over 100% year over year, per a report by market intelligence firm Sensor Tower. Dating app downloads, meanwhile, fell 15% to 171 million, with astrology apps pulling ahead for the first time in June, according to additional data Sensor Tower shared with TechCrunch. Astrology has had a presence in India for ages, promising answers to questions about when people might get married, what their careers might look like, or what the future might hold. Over the past several years, companies including Astrotalk and AstroSage have made it possible to get such advice through chats and calls on their apps. Now, much like other consumer apps, astrology apps are increasingly embracing AI to offer more personalized readings and deliver them faster. Half of India’s 10 most downloaded astrology apps this year were launched in 2025 or later, Sensor Tower said. Moreover, two AI-powered apps, Astro99 and Reva , alone accounted for more than 50% of the growth in astrology app downloads in India in Q3. Astro99, which shifted its focus to AI last year, was India’s fourth most popular astrology app by monthly active users in the first 11 months of this year, per Sensor Tower. Reva, an AI astrologer launched this year by Mohalla Tech, the startup behind Indian social network ShareChat, came in ninth. Astrotalk and AstroSage still held the top two spots. The rise of these AI-powered apps does not appear to have come at the expense of established players, at least so far. Sensor Tower vice president of insights and press Seema Shah told TechCrunch that Astrotalk, AstroSage, Astroyogi , and InstaAstro collectively saw their monthly active users grow 10% year over year in the first 11 months of this year. Sensor Tower also found that no more than about 11% of users of either Astro99 or Reva also used any one of the four established apps. “AI-powered astrology apps are contributing to broader audience growth in the category, rather than simply redistributing existing active users,” Shah said. India already dominates the global market for astrology apps by downloads, accounting for 67% of the worldwide total in the first 11 months of this year. The crossover with dating apps also appears to be largely an Indian phenomenon, with Shah telling TechCrunch that the firm had not seen a similar trend in other major markets, including the U.S., U.K., Germany, and Japan. Astrology apps, for at least some Indians, are as much about finding reassurance as they are about predicting the future. Users have reportedly turned to these apps to cope with relationship troubles , uncertainty about their careers, and even loneliness . However, the business of offering advice on such deeply personal matters has also raised questions about user privacy and conte",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "bb3ff95e9434d639",
@@ -240,7 +264,10 @@
    "added": "2026-12-21T08:01:50+00:00",
    "full": "Filmmaker Denis Villeneuve, whose “Dune Part Three” opened this weekend, recently told the Los Angeles Times that “there’s no AI in the film.” “There’s a lot of computer-generated images, but no AI,” Villeneuve said. At the same time, the director (who’s set to make a new James Bond movie for Amazon) insisted that he “doesn’t judge filmmakers who are using AI,” adding that there’s “no good or bad or anything,” as long as the technology is used as “a tool, an extension of human creativity.” “But if it replaces human creativity, then there’s a problem,” Villeneuve continued. “It’s the idea of process … If I’m in front of a computer with a prompt and write something, there’s nothing there. There’s no learning, there’s no knowledge, there’s no experience of life. It’s just a regurgitation of things that have been done before.” “Dune Part Three” is now part of the biggest box office weekend ever — though most of that money went to “Avengers: Doomsday,” which is also supposed to be AI-free . Meanwhile, Villeneuve’s star Timothée Chalamet was just on “Saturday Night Live” making an plea for AI guardrails . Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist Subscribe for the industry’s biggest tech news Every weekday and Sunday, you can get the best of TechCrunch’s coverage. TechCrunch Mobility is your destination for transportation news and insight. Startups are the core of TechCrunch, so get our best coverage delivered weekly. Provides movers and shakers with the info they need to start their day. By submitting your email, you agree to our Terms and Privacy Notice .",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "bb45c40c59adc7ce",
@@ -276,7 +303,10 @@
    "added": "2026-12-21T16:00:51+00:00",
    "full": "Loading... AI tools can now build a whole website from a prompt, so some people are asking why they’d still start with WordPress. I had that conversation last month with someone who builds his sites straight with AI and doesn’t feel he needs WordPress anymore. I explained to him that I keep building with WordPress because of its structure, which was purpose-built for content management: content types, user roles, permissions, and all the other infrastructure I’d otherwise have to rebuild for every site. He said, “So it’s like a framework?” “Yes!” I replied. That was the word I’d been looking for. Framework. This is the eighth post in our Agent Ready series, and that conversation is a good place to pick up from. In my post on the two kinds of agent readiness I wrote about the two kinds of agents a site deals with: the ones that work on your site for you, and the ones that visit for someone else. Both depend on the same thing, which is structure, and structure is what a ready-made framework gives you on day one. A framework is a set of decisions someone already made for you, or in the case of open source projects like WordPress, thousands of people made for you, so you don’t have to reinvent the wheel and can build on top of infrastructure that’s based on best practices. Developers appreciate this in tools like Laravel or Next.js, where they don’t have to write their own login system or database layer from scratch for every project. WordPress does the same job for websites with content. When you start a WordPress site, you already have a way to store different kinds of content (posts, pages, and any custom post types you add), ways to group them with categories, tags, and custom taxonomies, and custom fields for the details that don’t fit in a body of text. You also get user roles that decide who can do what (including agents), revisions that keep earlier versions of a page, and a REST API that makes all of it available as structured data. Since WordPress 6.9 there’s also the Abilities API , which lets plugins describe the actions they offer in a way software can read. None of this is visible to someone browsing your site, and it can be tempting to skip when an AI tool can generate a nice-looking site in minutes. But it starts to show as time goes on and the underlying structure (if there even is one in an AI-built site) doesn’t scale. It also becomes very apparent once agents are part of the picture. Picture two versions of the same online spice shop. One was generated from scratch by an AI tool as a set of static pages. The other is built on WordPress. In a browser they might look identical, with the same photos, the same product descriptions, and the same recipes. But an agent visiting on someone’s behalf experiences two very different sites. On the generated one, everything is text inside HTML. If the agent wants to know where the za’atar comes from or which recipes use sumac, it has to read pages and work out the answer from how they’re laid out, and it can easily get it wrong. Nine Spice Co. is a demo site of a spice shop that I made for a webinar, built end to end by an AI agent through the Elementor MCP, which sits on WordPress’s struct",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   }
  ]
 }
