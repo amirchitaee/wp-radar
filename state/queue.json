@@ -154,7 +154,10 @@
    "kind": "news",
    "age_hours": 9.1,
    "published": "2026-12-20T15:54:23+00:00",
-   "added": "2026-12-21T00:57:31+00:00"
+   "added": "2026-12-21T00:57:31+00:00",
+   "full": "Tech companies are using terms of service to block independent AI tests Nano Banana Pro prompted by THE DECODER Stanford University researchers analyzed 30,003 current terms of service and licensing agreements from AI and software companies, other tech firms, and providers in other industries. Counting archived copies, they looked at 229,368 versions in all. In 1,538 of the current documents, they found clauses that could make independent quality and safety testing harder or restrict publication of the results. The debate over AI testing usually focuses on the technical hurdles of getting into companies' closed systems. The report points to a different obstacle: Even when researchers use software as intended, the terms of service often limit their ability to evaluate it independently. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
+   "use_link": "",
+   "reject_hits": 1
   },
   {
    "id": "a3f8acc598e5fc94",
