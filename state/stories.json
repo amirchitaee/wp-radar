@@ -241,24 +241,6 @@
    ]
   },
   {
-   "t": "2026-12-17T16:30:41+00:00",
-   "id": "e92f8f9a327909ff",
-   "title": "The Accessibility Debt Of Vibe Coding",
-   "kind": "news",
-   "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding",
-   "ents": [
-    "accessibility",
-    "coding",
-    "debt",
-    "of",
-    "the",
-    "vibe"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-17T20:31:07+00:00",
    "id": "343799a91f2ed378",
    "title": "WooCommerce 11.4.1",
