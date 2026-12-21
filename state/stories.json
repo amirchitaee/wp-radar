@@ -215,22 +215,6 @@
    "types": []
   },
   {
-   "t": "2026-12-17T01:16:06+00:00",
-   "id": "fb8ebba3d4078d90",
-   "title": "Sign In to WordPress.com with Claude",
-   "kind": "news",
-   "link": "https://wordpress.com/blog/2026/12/16/sign-in-with-claude",
-   "ents": [
-    "claude",
-    "in",
-    "sign",
-    "wordpress.com"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-17T04:30:42+00:00",
    "id": "46d4f93417424739",
    "title": "WordPress Studio 2.7: Edit Your Live Site",
@@ -245,6 +229,22 @@
    "vers": [
     "2.7"
    ],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-17T05:45:28+00:00",
+   "id": "fb8ebba3d4078d90",
+   "title": "Sign In to WordPress.com with Claude",
+   "kind": "news",
+   "link": "https://wordpress.com/blog/2026/12/16/sign-in-with-claude",
+   "ents": [
+    "claude",
+    "in",
+    "sign",
+    "wordpress.com"
+   ],
+   "vers": [],
    "cves": [],
    "types": []
   },
