@@ -283,6 +283,36 @@
    "full": "Viewport: 1440x800 DPR: 1.33 Five Years at PORTO ROCHA 2 years ago Caliper Studios 1 year ago Melody Digital 1 year ago Websites Websites Templates Tools Architecture & interior design 124",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "b5bc40303c4ee0f6",
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+   "site": "",
+   "desc": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+   "source": "تک‌کرانچ",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 7.0,
+   "published": "2026-12-21T01:00:00+00:00",
+   "added": "2026-12-21T08:01:50+00:00"
+  },
+  {
+   "id": "bb3ff95e9434d639",
+   "title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
+   "site": "",
+   "desc": "\"If it replaces human creativity, then there's a problem.\"",
+   "source": "تک‌کرانچ",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 10.2,
+   "published": "2026-12-20T21:48:42+00:00",
+   "added": "2026-12-21T08:01:50+00:00"
   }
  ]
 }
