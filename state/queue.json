@@ -61,27 +61,6 @@
    "reject_hits": 1
   },
   {
-   "id": "db3842156396b615",
-   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-   "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
-   "site": "",
-   "desc": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-   "source": "تک‌کرانچ",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 7.3,
-   "published": "2026-12-19T20:43:28+00:00",
-   "added": "2026-12-20T04:02:01+00:00",
-   "full": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.” The criticism comes from Michael Rejent , who recently made his complaints public in a whistleblower disclosure to Congress . The disclosure describes multiple incidents this fall where the SMART recommendations supposedly contradicted the recommendations of local experts, leading to the aforementioned confusion and frustration. Rejent’s lawyers wrote that while he does not dispute the SMART system could be “potentially beneficial,” he alleges it has been “hastily implemented in a manner that is causing greater confusion and additional work for air traffic controllers in the field, which increases risk to the flying public.” Meanwhile, The New York Times reports that FAA Administrator Bryan Bedford has been pushing for a system where AI could assume some air traffic control duties, including the supervision of aircraft at high altitudes. Last month, the FAA imposed a nationwide ground stop , canceling and delaying thousands of flights. Officials blamed routine maintenance and Bedford said there was “zero evidence of anything nefarious and zero evidence of anything AI-related.” Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist Subscribe for the industry’s biggest tech news Every weekday and Sunday, you can get the best of TechCrunch’s coverage. TechCrunch Mobility is your destination for transportation news and insight. Startups are the core of TechCrunch, so get our best coverage delivered weekly. Provides movers and shakers with the info they need to start their day. By submitting your email, you agree to our Terms and Privacy Notice .",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "d095658ad65a7486",
    "title": "Legora | Collaborative AI for legal work",
    "link": "https://land-book.com/websites/105128-legora-collaborative-ai-for-legal-work",
@@ -159,7 +138,8 @@
    "published": "2026-12-20T16:03:37+00:00",
    "added": "2026-12-21T00:57:31+00:00",
    "full": "Lenders are demanding tougher terms on new financing for OpenAI. In ongoing talks, lenders are pushing for loans that come due in just three years instead of the usual five, the Financial Times reports, citing people familiar with the matter. Private lenders also want OpenAI to repay its debts in full by the time its leases expire. The demands reflect growing doubts about OpenAI's creditworthiness , according to the report. Without a credit rating from one of the major agencies, OpenAI can't issue corporate bonds and has to rely on more expensive loans. One investor told the Financial Times that OpenAI needs to either grow its revenue much faster or sell computing capacity. \"It has to be one or the other. The current state can't continue,\" the investor said. According to the Financial Times, Broadcom is putting up most of the tens of billions of dollars in financing for OpenAI's custom AI chip, Jalapeño . Meanwhile, The Information reports that OpenAI is expected to burn through $45 billion in 2026 and another $40 billion in 2027. OpenAI also recently approached banks about a larger line of credit ahead of an IPO as well as private investors . Ad AI may be delivering increasingly impressive results , but it's still unclear how companies will refinance their massive investments in data centers. OpenAI faces an added problem: its biggest rival, Anthropic, has stronger numbers and has already built a solid financial cushion by going public early . OpenAI is reportedly aiming to go public in spring 2027 . Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
-   "use_link": ""
+   "use_link": "",
+   "reject_hits": 1
   },
   {
    "id": "12ee28f2ffc3225f",
