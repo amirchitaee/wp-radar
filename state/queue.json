@@ -207,23 +207,6 @@
    "reject_hits": 2
   },
   {
-   "id": "d75d996ccc67bca7",
-   "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
-   "link": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense",
-   "site": "",
-   "desc": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at the cost of compute alone. Meanwhile, freely available Chinese models like Deepseek are becoming increasingly affordable tools for hackers. The article Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 8.3,
-   "published": "2026-12-20T16:38:16+00:00",
-   "added": "2026-12-21T00:57:31+00:00",
-   "full": "Easy Perspectives Terms Own question Microsoft CEO Satya Nadella warns that AI is tipping the balance of power in cybersecurity dangerously in favor of attackers. In a LinkedIn post , Nadella says he sees Jamie Dimon's point. The JPMorgan CEO had compared paying AI labs for cyber defense to \"buying a fire extinguisher from the arsonists.\" AI models are finding security flaws everywhere, Nadella says, and attackers can break systems faster than defenders can fix them. A simple message to an AI agent is now enough to launch attacks that once required the resources of a nation-state. Nadella calls it a \"new physics of cyber.\" Nadella wants leading AI labs to spend more time developing defenses and less time hunting for vulnerabilities. \"Humanity learned to harness fire by getting better at containing it. This time, we have to build the hearths and the fire codes while the fire is already burning.\" Nadella says security teams should get early access to new AI models, and governments should crack down harder on attackers. Moreover, businesses need access to defenses that combine multiple AI models at the cost of compute alone. Otherwise, protecting their systems will get more expensive with every new model. In addition, companies need to isolate their systems more effectively and use AI to patch vulnerabilities faster. \"I see what all this means for our own teams at Microsoft right now who are working tirelessly to isolate environments, find vulnerabilities, deploy patches, working alongside customers on incident response, and building the new platform primitives, model system, and products for cyber defense,\" Nadella writes. For now, time is on the attackers' side. Western AI labs and policymakers can't agree on how fast AI development should move . Meanwhile, open Chinese models keep getting better at hacking, with the new Deepseek model as the latest example. Some can now match the best frontier models from about six months ago, but they're far cheaper to run and freely available. Chip smuggling and a slow response to model distillation mean the West shares some of the responsibility for those gains. Nadella sees the same dilemma: \"The key tension is between the time we have and the time it will take to rearchitect the systems the world relies on. And right now we are losing time in a multiplicative way. Each advance in offensive AI capability brings more attacks, and faster ones.\" Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
-   "use_link": ""
-  },
-  {
    "id": "8619b8e1c2e3b97d",
    "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
    "link": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai",
