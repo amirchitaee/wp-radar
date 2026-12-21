@@ -138,21 +138,6 @@
    "added": "2026-12-20T00:01:02+00:00"
   },
   {
-   "id": "3ca9dd03dba43ae3",
-   "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
-   "link": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs",
-   "site": "",
-   "desc": "Starting with the next Opus model, Anthropic will block requests related to pretraining large language models. It's already limiting those capabilities during training. The goal is to keep public versions of Claude from getting significantly better at AI research than Claude Opus 5.5. Anthropic's own labs face no such restrictions, raising suspicions that there's more at play than safety. The article Anthropic to block Claude users from AI pretraining research while exempting its own labs appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 11.9,
-   "published": "2026-12-19T12:04:45+00:00",
-   "added": "2026-12-20T00:01:02+00:00"
-  },
-  {
    "id": "d095658ad65a7486",
    "title": "Legora | Collaborative AI for legal work",
    "link": "https://land-book.com/websites/105128-legora-collaborative-ai-for-legal-work",
@@ -321,6 +306,45 @@
    "full": "Filmmaker Denis Villeneuve, whose “Dune Part Three” opened this weekend, recently told the Los Angeles Times that “there’s no AI in the film.” “There’s a lot of computer-generated images, but no AI,” Villeneuve said. At the same time, the director (who’s set to make a new James Bond movie for Amazon) insisted that he “doesn’t judge filmmakers who are using AI,” adding that there’s “no good or bad or anything,” as long as the technology is used as “a tool, an extension of human creativity.” “But if it replaces human creativity, then there’s a problem,” Villeneuve continued. “It’s the idea of process … If I’m in front of a computer with a prompt and write something, there’s nothing there. There’s no learning, there’s no knowledge, there’s no experience of life. It’s just a regurgitation of things that have been done before.” “Dune Part Three” is now part of the biggest box office weekend ever — though most of that money went to “Avengers: Doomsday,” which is also supposed to be AI-free . Meanwhile, Villeneuve’s star Timothée Chalamet was just on “Saturday Night Live” making an plea for AI guardrails . Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist Subscribe for the industry’s biggest tech news Every weekday and Sunday, you can get the best of TechCrunch’s coverage. TechCrunch Mobility is your destination for transportation news and insight. Startups are the core of TechCrunch, so get our best coverage delivered weekly. Provides movers and shakers with the info they need to start their day. By submitting your email, you agree to our Terms and Privacy Notice .",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "775b60de257690cd",
+   "title": "Elementor 4.4.4",
+   "link": "https://wordpress.org/plugins/elementor/",
+   "desc": "نسخهٔ 4.4.4 از Elementor منتشر شد. تغییرات این نسخه: Fix: Improved code security enforcement across permissions and data handling | Fix: Atomic Images may generate duplicate or invalid HTML IDs ( #38170 ) | Fix: Optimized Image Loading may not correctly apply lazy loading and image priority on WordPress 6.9 and later | Fix: Theme Builder may not close when clicking the X button or pressing Esc",
+   "source": "آپدیت افزونه",
+   "lang": "en",
+   "tier": 1,
+   "group": "wp",
+   "kind": "news",
+   "age_hours": 0.0,
+   "published": "2026-12-21T12:15:38+00:00",
+   "added": "2026-12-21T12:15:38+00:00",
+   "plugin": {
+    "name": "Elementor",
+    "version": "4.4.4",
+    "prev": "4.4.3",
+    "installs": 10000000,
+    "updated": "2026-12-21"
+   },
+   "plugin_update": {
+    "name": "Elementor",
+    "slug": "elementor",
+    "version": "4.4.4",
+    "prev": "4.4.3",
+    "date": "4.4.4 – 2026-12-21",
+    "changes": [
+     "Fix: Improved code security enforcement across permissions and data handling",
+     "Fix: Atomic Images may generate duplicate or invalid HTML IDs ( #38170 )",
+     "Fix: Optimized Image Loading may not correctly apply lazy loading and image priority on WordPress 6.9 and later",
+     "Fix: Theme Builder may not close when clicking the X button or pressing Esc"
+    ],
+    "vuln": false,
+    "hardening": true,
+    "announce": ""
+   },
+   "full": "Elementor is a visual and AI website builder for WordPress that empowers professional web creators, designers, developers, agencies and businesses to build, optimize and manage agent-ready websites designed to be discovered, understood and interacted with by AI agents. Founded in 2016 by Yoni Luksenberg and Ariel Klikstein, Elementor is an open-source Editor for WordPress installed on more than 25 million websites worldwide. The platform enables users to create professional websites, landing pages and WooCommerce stores through visual drag-and-drop editing and natural-language prompts. AI-generated layouts remain fully editable within the Elementor Editor. Elementor’s product ecosystem includes its free, GPL-licensed core plugin, Elementor Pro for advanced website building, Elementor One for website creation, optimization and management, and Elementor Host for managed WordPress hosting. Its tools cover web design, eCommerce, website performance, web accessibility, cookie consent, transactional email delivery, domain registration and multi-site management. Elementor’s AI capabilities include an AI agent for building and managing WordPress websites, and Elementor MCP (Model Context Protocol), which connects compatible external AI tools such as Claude, Codex and Cursor to Elementor websites. Through its Agent Ready initiative, Elementor is working to make the web more accessible and actionable for AI agents. Elementor provides a free Agent Ready Scanner and built-in WordPress capabilities that support agent discovery, machine-readable content and agent interactions through technologies such as llms.txt, Markdown, structured discovery files and WebMCP. Elementor supports both human-led and AI-driven website creation, while helping website owners prepare their sites for the agentic web. AI agents are a new kind of visitor. Agent Ready helps them find, understand and act on your site, without extra plugins. Elementor Pro adds 100+ professional widgets and tools on top of the free plugin, including: Elementor places a strong emphasis on security, backed by industry certifications such as ISO/IEC 27001, ISO/IEC 27017, ISO/IEC 27018, ISO/IEC 27701, and SOC 2 Type II. These certifications reflect our commitment to robust security measures and recognized industry standards. We encourage ethical security research through our Bug Bounty program . We work with leading bug bounty services so researchers can report vulnerabilities in our service backed by a triage team available 24/7/365. For more information: Trust Center . Elementor offers accessibility tools and enhancements to help you provide a better experience for all users. Including HTML5 semantics, full keyboard navigation menus, ongoing improvements of features and widgets. Elementor supports multiple languages, typographies, and RTL, with editor translations in over 60 languages . It’s compatible with WPML, Polylang, TranslatePress, Weglot, and more. To contribute, add a new language via translate.wordpress.org . See our guide on how to translate and localize the plugin . To improve user experience, Elementor uses the following 3rd party services if the required feature is enabled: Join a global ",
+   "use_link": "https://github.com/elementor/elementor"
   }
  ]
 }
