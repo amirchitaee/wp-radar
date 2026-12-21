@@ -168,7 +168,7 @@
    "added": "2026-12-18T15:15:35+00:00",
    "full": "Put Framer’s Agent to work with AI workflows",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "f3a3fa97a48c331a",
@@ -282,6 +282,24 @@
    "age_hours": 11.7,
    "published": "2026-12-20T13:15:42+00:00",
    "added": "2026-12-21T00:57:31+00:00"
+  },
+  {
+   "id": "4e9add95ff008ea7",
+   "title": "mathi Inc.",
+   "link": "https://minimal.gallery/mathi",
+   "site": "",
+   "desc": "",
+   "source": "مینیمال گالری",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "showcase",
+   "age_hours": 22.6,
+   "published": "2026-12-20T03:57:05+00:00",
+   "added": "2026-12-21T02:30:49+00:00",
+   "full": "Viewport: 1440x800 DPR: 1.33 Five Years at PORTO ROCHA 2 years ago Caliper Studios 1 year ago Melody Digital 1 year ago Websites Websites Templates Tools Architecture & interior design 124",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
