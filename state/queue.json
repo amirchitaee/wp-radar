@@ -108,36 +108,6 @@
    "reject_hits": 2
   },
   {
-   "id": "23b77a2f28c0e019",
-   "title": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
-   "link": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases",
-   "site": "",
-   "desc": "About a dozen US police departments use the AI system Revelen, which photographs bullet casings with a smartphone and finds links to previous cases in minutes. Labs can take months for the same work. The ATF warns, though, that when investigators already get local matches, the evidence often never makes it into NIBIN, the national database with over eight million records. The article US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 11.3,
-   "published": "2026-12-19T12:41:16+00:00",
-   "added": "2026-12-20T00:01:02+00:00"
-  },
-  {
-   "id": "8410e5ce182fe4b3",
-   "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
-   "link": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race",
-   "site": "",
-   "desc": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured to downplay misbehavior in models like GPT-5.6 Sol. Four US state attorneys general are now pushing for independent safety reviews. The article Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 11.5,
-   "published": "2026-12-19T12:31:48+00:00",
-   "added": "2026-12-20T00:01:02+00:00"
-  },
-  {
    "id": "d095658ad65a7486",
    "title": "Legora | Collaborative AI for legal work",
    "link": "https://land-book.com/websites/105128-legora-collaborative-ai-for-legal-work",
