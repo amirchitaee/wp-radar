@@ -215,21 +215,6 @@
    "types": []
   },
   {
-   "t": "2026-12-17T13:00:50+00:00",
-   "id": "298b037132023162",
-   "title": "WPForms 2.0.6",
-   "kind": "news",
-   "link": "https://wordpress.org/plugins/wpforms-lite/",
-   "ents": [
-    "wpforms"
-   ],
-   "vers": [
-    "2.0.6"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-17T14:01:23+00:00",
    "id": "db182e7dfb7ba5fe",
    "title": "Exploitation Attempts Observed Against Meta Box AIO Privilege Escalation (CVE-2026-13355)",
