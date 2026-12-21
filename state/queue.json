@@ -183,7 +183,10 @@
    "kind": "tools",
    "age_hours": 50.5,
    "published": "2026-12-18T21:31:00+00:00",
-   "added": "2026-12-21T00:01:08+00:00"
+   "added": "2026-12-21T00:01:08+00:00",
+   "full": "18th December 2026 - Link Blog Search open data portals and import data into Datasette (Datasette Advent Day 18) . Two new plugins for Datasette Advent today: You can try them out directly in Datasette Lite in your browser. This is a link post by Simon Willison, posted on 18th December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+   "use_link": "https://github.com/datasette/datasette-import-from-url",
+   "reject_hits": 1
   },
   {
    "id": "e8be404c71f0a63a",
