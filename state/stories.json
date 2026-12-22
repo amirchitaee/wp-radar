@@ -598,6 +598,21 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-22T00:01:35+00:00",
+   "id": "8ab2f4f3a2e81263",
+   "title": "SEO MCP by Screpy",
+   "kind": "tools",
+   "link": "https://www.producthunt.com/products/screpy",
+   "ents": [
+    "mcp",
+    "screpy",
+    "seo"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
