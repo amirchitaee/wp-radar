@@ -277,19 +277,6 @@
    "types": []
   },
   {
-   "t": "2026-12-18T01:01:45+00:00",
-   "id": "9a725f6aa7edcf54",
-   "title": "Why your store’s PHP version matters (and how to check it)",
-   "kind": "news",
-   "link": "https://woocommerce.com/posts/woocommerce-php-version",
-   "ents": [
-    "php"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-18T04:30:58+00:00",
    "id": "343799a91f2ed378",
    "title": "WooCommerce 11.4.1",
@@ -311,6 +298,19 @@
    "kind": "news",
    "link": "https://elementor.com/blog/2026-year-in-review",
    "ents": [],
+   "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-18T07:01:01+00:00",
+   "id": "9a725f6aa7edcf54",
+   "title": "Why your store’s PHP version matters (and how to check it)",
+   "kind": "news",
+   "link": "https://woocommerce.com/posts/woocommerce-php-version",
+   "ents": [
+    "php"
+   ],
    "vers": [],
    "cves": [],
    "types": []
