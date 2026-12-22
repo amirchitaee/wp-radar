@@ -299,6 +299,21 @@
    "age_hours": 6.9,
    "published": "2026-12-21T17:38:31+00:00",
    "added": "2026-12-22T00:30:53+00:00"
+  },
+  {
+   "id": "50c18b99e2fdf54e",
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+   "site": "",
+   "desc": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+   "source": "تک‌کرانچ",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 8.8,
+   "published": "2026-12-21T21:55:48+00:00",
+   "added": "2026-12-22T06:46:44+00:00"
   }
  ]
 }
