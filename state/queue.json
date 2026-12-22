@@ -101,42 +101,6 @@
    "skip_permanent": true
   },
   {
-   "id": "8619b8e1c2e3b97d",
-   "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
-   "link": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai",
-   "site": "",
-   "desc": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating from a major agency, OpenAI remains shut out of the bond market. The company is reportedly on track to burn through roughly $85 billion in 2026 and 2027 combined. One investor warns that \"the current state can't continue.\" The article Nervous lenders are reportedly closing the door on five-year loans for OpenAI appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 8.9,
-   "published": "2026-12-20T16:03:37+00:00",
-   "added": "2026-12-21T00:57:31+00:00",
-   "full": "Lenders are demanding tougher terms on new financing for OpenAI. In ongoing talks, lenders are pushing for loans that come due in just three years instead of the usual five, the Financial Times reports, citing people familiar with the matter. Private lenders also want OpenAI to repay its debts in full by the time its leases expire. The demands reflect growing doubts about OpenAI's creditworthiness , according to the report. Without a credit rating from one of the major agencies, OpenAI can't issue corporate bonds and has to rely on more expensive loans. One investor told the Financial Times that OpenAI needs to either grow its revenue much faster or sell computing capacity. \"It has to be one or the other. The current state can't continue,\" the investor said. According to the Financial Times, Broadcom is putting up most of the tens of billions of dollars in financing for OpenAI's custom AI chip, Jalapeño . Meanwhile, The Information reports that OpenAI is expected to burn through $45 billion in 2026 and another $40 billion in 2027. OpenAI also recently approached banks about a larger line of credit ahead of an IPO as well as private investors . Ad AI may be delivering increasingly impressive results , but it's still unclear how companies will refinance their massive investments in data centers. OpenAI faces an added problem: its biggest rival, Anthropic, has stronger numbers and has already built a solid financial cushion by going public early . OpenAI is reportedly aiming to go public in spring 2027 . Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
-   "use_link": "",
-   "reject_hits": 2
-  },
-  {
-   "id": "12ee28f2ffc3225f",
-   "title": "Tech companies are using terms of service to block independent AI tests",
-   "link": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests",
-   "site": "",
-   "desc": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product agreements that restrict testing rose roughly 70 percent between 2019 and 2026, and the restrictions were especially common among software companies with more than $1 billion in annual revenue. They can make it harder for independent researchers to evaluate the safety and quality of AI systems. The article Tech companies are using terms of service to block independent AI tests appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 9.1,
-   "published": "2026-12-20T15:54:23+00:00",
-   "added": "2026-12-21T00:57:31+00:00",
-   "full": "Tech companies are using terms of service to block independent AI tests Nano Banana Pro prompted by THE DECODER Stanford University researchers analyzed 30,003 current terms of service and licensing agreements from AI and software companies, other tech firms, and providers in other industries. Counting archived copies, they looked at 229,368 versions in all. In 1,538 of the current documents, they found clauses that could make independent quality and safety testing harder or restrict publication of the results. The debate over AI testing usually focuses on the technical hurdles of getting into companies' closed systems. The report points to a different obstacle: Even when researchers use software as intended, the terms of service often limit their ability to evaluate it independently. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
-   "use_link": "",
-   "reject_hits": 2
-  },
-  {
    "id": "2bcbf12bed9dd7a2",
    "title": "Website Inspiration: Allo",
    "link": "https://onepagelove.com/allo",
@@ -269,7 +233,10 @@
    "published": "2026-12-22T11:47:55+00:00",
    "added": "2026-12-22T14:01:09+00:00",
    "full": "Easy Perspectives Terms Own question Key Points In its new Claude Opus 5.6 guide, Anthropic recommends giving the model larger tasks with clear criteria for success and letting it decide how to meet them. Opus 5.6 checks its work along the way more often than its predecessor does, so Anthropic recommends adding targeted rules to prompts to limit repeat test runs. Anthropic also advises users to attach sketches and screenshots directly and recommends larger token budgets for developers using the API for visual tasks and coding. Anthropic has published a guide with sample prompts to accompany the launch of Claude Opus 5.6. The model tests its work more often than its predecessor, which can waste time on small tasks. A few prompt tweaks can rein that in. Give Claude Opus 5.6 larger tasks in one go and include a way for the model to check its own work. That's the advice Addy Osmani, who works on Claude Code at Anthropic, offers in the company's new guide. The yardstick could be a test the finished code has to pass or a performance target the model needs to beat. The prompt should leave it up to the model to figure out how to get there. Opus 5.6 runs more checks than Opus 5.5, so some tasks take longer. One suggestion from Anthropic is to add these rules to CLAUDE.md Run the tests for what you changed, once. Run the full suite once at the end. Don't benchmark, compare old and new, or re-run passing tests unless I ask. In Anthropic's tests, a time target like \"Aim for about 60 minutes\" sped up long tasks considerably, though the model quit some of them early. You can also ask Opus 5.6 for a rough time estimate before it starts. Anthropic recommends starting with the default effort setting, \"Medium\". For tasks you can verify quickly, \"Low\" may be enough. You can also tell the model to run slow commands in parallel without skipping any checks. According to Anthropic, putting that instruction in the system prompt made the model about 8 percent faster. Repeating it as a reminder during the task pushed the gain to about 15 percent. When Opus 5.6 works alongside other agents, it sometimes stops as soon as another agent objects, even if the objection is wrong. Anthropic says this line can help: \"Do independent thinking. Don't just blindly trust/obey other bots.\" The company points to one internal case in which a team of agents asked another agent for permission 61,435 times in a single day. The developer documentation includes a more detailed prompt snippet for these situations. It tells Opus 5.6 to evaluate warnings rather than treat them as rules and to ask first only when serious harm is possible. In tests, though, the model got less reliable at following some instructions. That's why developers should also enforce any mandatory approvals in code. You can also ask Opus 5.6 to lay out its plan up front and give brief updates at major steps. Doing so raised output token usage by about 10 percent. Old writing instructions like \"sacrifice grammar\" should go, because they can make responses hard to read. Opus 5.6 already writes more concisely than Opus 5.5, which can be a problem for tasks like legal reviews. Explicitly asking the model to be thorough helps",
-   "use_link": "https://www.anthropic.com/institute/scaling-agents"
+   "use_link": "https://www.anthropic.com/institute/scaling-agents",
+   "channel_skip": true,
+   "skip_why": "آموزش است نه خبر",
+   "skip_until": "2026-12-23T04:16:20+00:00"
   },
   {
    "id": "8feeed9a1fde3a53",
@@ -287,7 +254,7 @@
    "added": "2026-12-22T15:30:52+00:00",
    "full": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026! Chris Coyier took CSS carousels for a spin for this swipeable cards tutorial . Bánh Mì because I’m heading that way, and love Bánh Mì. Carmen Ansio explored text-box in impressive detail . It’s not new, but it is Baseline: Newly Available now, so it’s worth another look, especially since it hasn’t received the love that it deserves. I kinda missed it when I was writing up the last issue, but better late than never, right? I’d just like to point out one thing though: if you’re using the shorthand with the trim-both keyword (e.g., text-box: trim-both cap alphabetic ), you don’t need to include trim-both as it’s the default value (e.g., text-box: cap alphabetic is fine). This explanation of the @starting-style at-rule by Felix Graßl is apparently the one that I needed. Now, I’ve used @starting-style . I use it currently , but I just didn’t get it until now. For transitioning dialogs, I was copying and pasting some CSS code that I had somehow gotten to work via trial and error. Like, why can’t I just declare the initial styles and then the new styles on :hover or :open , or whatever? Well, Felix’s primer on @starting-style makes it all make sense, even to a five-year-old like me. Heydon Pickering went into <datalist> , which I thought was deprecated. Turns out it works in all web browsers, but not consistently, and it can be tough to style. Otherwise, think of it as half <input> and half <select> . I tried <datalist> years ago as an alternative to a <select> containing every Pokémon name. There weren’t 1,025 different species at the time, but there was still a lot, and so <datalist> made it so that users could type the first few letters and then the matching options would show up in the list. <select> got an upgrade after many years. <datalist> next? SVGs are cool because they’re basically images that you can style. However, if you’re using an SVG file as an <img> source or as the URL of background-image , there’s not much that we can do. At least, that was the case until link parameters , which enable us to pass CSS values into external SVGs, as explained by Patrick Brosset : .my-svg-image { link-parameters: param(--color-1: red), param(--color-2: blue); } .my-svg-image { background-image: url(\"sprite.svg\" param(--icon-color: red)); } .my-element { background-image: url(\"icon.svg\" param(--icon-color: red)), url(\"other.svg\"); } More about the Web Install API Patrick, along with Lia Hiscock and Kristin Lee, gave us a bit more information about the Web Install API . This comprises two interfaces for installing progressive web apps: the <install> HTML element and the more advanced navigator.install() JavaScript method. While I’ll miss Cyd Stumpel’s old website design, which I’ve revisited numerous times when in dire need of inspiration, the new one is pretty sweet. Is anybody else embracing the whole “new year, new site” thing this year? Anyway, in her redesign retrospective, Cyd talked about the problems she faced with view transitions an",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   }
  ]
 }
