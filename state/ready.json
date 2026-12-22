@@ -13,20 +13,6 @@
    "source": "پروداکت هانت",
    "group": "",
    "photo": ""
-  },
-  {
-   "id": "8abd6144b6f5f694",
-   "at": "2026-12-22T00:31:06+00:00",
-   "kind": "news",
-   "label": "آپدیت",
-   "text": "<b>🔄 آپدیت: ⁦Claude⁩ — کلود دو مدل تازه با قیمت قبلی منتشر کرد؛ سونت ۵.۶ برای کاربر رایگان فعال شد</b>\n\n‏⁦Anthropic⁩ مدلهای ⁦Opus⁩ ۵.۶ و ⁦Sonnet⁩ ۵.۶ را با همان قیمت قبلی منتشر کرده و ⁦Sonnet⁩ ۵.۶ را به مدل پیشفرض پلن رایگان تبدیل کرده است. برای کسی که با هوش مصنوعی کد میزند یا سایت میسازد، یعنی کیفیت بالاتر با همان هزینه.\n\n<blockquote expandable>طبق تست ⁦Anthropic⁩، ⁦Sonnet⁩ ۵.۶ در یک آزمون ۵۴۰ صفحهای، ۹۴ درصد خطاهای عمدی را پیدا کرده؛ مدل قبلی ۶۵ درصد.\n‏⁦Opus⁩ ۵.۶ در بنچمارک ⁦OSWorld⁩ که کار با کامپیوتر را میسنجد، از ⁦GPT-6.3 Astra⁩ جلو زده.\n‏⁦Anthropic⁩ میگوید ⁦Opus⁩ ۵.۶ در ساخت شبیهسازی و تصویرسازی با کد هم پیشرفت محسوسی داشته.\nمنتشر شده در ۲۱ دسامبر ۲۰۲۶</blockquote>\n\nاطلاعات بیشتر دربارهٔ این موضوع را از <a href=\"https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning\">منبع</a> بخوانید.\n\n<i>۱ دی ۱۴۰۵ · ۰۰:۳۶</i>\n\n#آپدیت #هوش_مصنوعی",
-   "score": 69.1,
-   "title": "کلود دو مدل تازه با قیمت قبلی منتشر کرد؛ سونت ۵.۶ برای کاربر رایگان فعال شد",
-   "summary": "Anthropic مدلهای Opus 5.6 و Sonnet 5.6 را با همان قیمت قبلی منتشر کرده و Sonnet 5.6 را به مدل پیشفرض پلن رایگان تبدیل کرده است. برای کسی که با هوش مصنوعی کد میزند یا سایت میسازد، یعنی کیفیت بالاتر با همان هزینه.",
-   "link": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning",
-   "source": "دیکودر",
-   "group": "ai",
-   "photo": ""
   }
  ]
 }
