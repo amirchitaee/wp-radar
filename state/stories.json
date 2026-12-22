@@ -277,21 +277,6 @@
    "types": []
   },
   {
-   "t": "2026-12-18T10:45:33+00:00",
-   "id": "4226f7c112046f23",
-   "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
-   "kind": "news",
-   "link": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app",
-   "ents": [
-    "claude",
-    "quick",
-    "write"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-18T12:01:03+00:00",
    "id": "cf03ea63450ddb76",
    "title": "WordPress Plans Suggestion Mode to Help Authors Review Proposed Edits",
