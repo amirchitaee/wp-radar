@@ -275,6 +275,42 @@
    "full": "About The Author Victor Yocco, PhD, is a UX Researcher with a focus on AI and the author of Designing Agentic AI Experiences (CRC Press, 2026), Design for the Mind (Manning, … More about Victor ↬ Weekly tips on front-end & UX . Trusted by 182,000+ folks. Smart Interface Design Patterns, 45 lessons + UX training SmashingConf Amsterdam 2027 Celebrating 10 million developers Design Patterns For AI Interfaces, 30 lessons + UX training How To Measure UX and Design Impact, 8h video + UX training AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales. It also explores how data freshness and the risk associated with an action determine what kind of support is needed in each context. Most AI design guidance, including foundational industry resources like the Google People + AI Guidebook (Google PAIR, 2021) and the NIST AI Risk Management Framework (National Institute of Standards and Technology, 2023), establishes the importance of explainability and human oversight . Yet transparency alone does not solve the practitioner’s problem at the point of action. An AI recommendation becomes a UX problem the moment a user has to act on it and stays accountable for what happens next. The recommendation might suggest escalating an incident, approving a refund, merging customer records, or sending a policy response. The system can generate each suggestion in seconds. The person still carries the blame if the evidence is weak, an assumption is wrong, or the action produces an outcome nobody anticipated. Across my enterprise research, the design philosophy has moved from explaining the algorithm to designing for ownership : giving the human the operational grounding to stand behind the decision. In this article, an AI recommendation means any system-generated suggestion, interpretation, draft, classification, or proposed action that asks a person to decide what happens next. The definition is broad. It includes a card with an Accept button, a summary passed between agents, a draft message waiting to be sent, a proposed record update, and an exception routed for approval. In each case, the interface has one job at the point of decision: make the evidence, the important assumptions, the likely impacts, the ways to intervene, and any recorded rationale clear before the person commits. Many AI interfaces risk failure at the moment of accountability . They display information that looks precise or sophisticated without giving the user a meaningful way to investigate, respond, or recover. These anti-patterns mask uncertainty and force users to guess at the exact point when the interface should reduce ambiguity. Figure 1 below compares an interface that lacks meaningful information against one specifically designed to empower the end user. Consider the pattern of confidence without meaning . An interface displays a metric stating that the system is 87% confident. The number might describe model certainty, the historical ",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "95de6859db24159b",
+   "title": "Website Inspiration: Dā Art Lab Identity",
+   "link": "https://onepagelove.com/da-art-lab-identity",
+   "site": "https://logo.daartlab.com",
+   "desc": "Dā Art Lab’s identity page presents its complete brand system through color, typography, motion and sound, with interactive tools for manipulating the logo and creating custom graphics. The design is loud and energetic, using oversized condensed type, layered letterforms, vivid flat colors and playful animation against a black background. Full Review",
+   "source": "وان‌پیج‌لاو",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "showcase",
+   "age_hours": 9.1,
+   "published": "2026-12-22T11:26:18+00:00",
+   "added": "2026-12-22T20:30:47+00:00",
+   "full": "Dā Art Lab’s identity page presents its complete brand system through color, typography, motion and sound, with interactive tools for manipulating the logo and creating custom graphics. The design is loud and energetic, using oversized condensed type, layered letterforms, vivid flat colors and playful animation against a black background. Visit Website Tech Next.js , React Typefaces Geist , Khand Category Experimental , Informational Style Bold , Illustrative , Typographic Color Black , Colorful Features Hero Banner Manifesto Services List Animations Audio Integration Brand Identity Color Switcher Interactive Long Scrolling Multi Color Published 22 Dec 2026 Report an issue Sections on this page Hero Banner Manifesto Services List Similar websites Afterglow Experimental Personal Photography Once Again Experimental Daniel In Experimental Game Portfolio Rinat Seif Experimental Portfolio Ilnaz Khasanshin Experimental Portfolio Résumé JUNGLE Experimental Portfolio View all websites → Website categories Portfolio Landing Page Digital Product Launching Soon App Service Our favorite websites, every two weeks Join thousands of designers reading the Love Letter. Unsubscribe anytime",
+   "use_link": "",
+   "reject_hits": 1
+  },
+  {
+   "id": "9995e86e0c130efe",
+   "title": "Ploy",
+   "link": "https://saaslandingpage.com/ploy",
+   "site": "",
+   "desc": "Ploy is an AI marketing platform for website growth that combines an AI website builder, SEO landing pages, and an agentic CMS with visitor identification, automated outreach, ad creative, and attribution, with MCP support for Claude and Cursor.",
+   "source": "ساز لندینگ‌پیج",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "showcase",
+   "age_hours": 26.7,
+   "published": "2026-12-21T17:48:33+00:00",
+   "added": "2026-12-22T20:30:46+00:00",
+   "full": "Ploy Ploy is an AI marketing platform for website growth that combines an AI website builder, SEO landing pages, and an agentic CMS with visitor identification, automated outreach, ad creative, and attribution, with MCP support for Claude and Cursor.",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
