@@ -277,21 +277,6 @@
    "types": []
   },
   {
-   "t": "2026-12-18T04:30:58+00:00",
-   "id": "343799a91f2ed378",
-   "title": "WooCommerce 11.4.1",
-   "kind": "news",
-   "link": "https://wordpress.org/plugins/woocommerce/",
-   "ents": [
-    "woocommerce"
-   ],
-   "vers": [
-    "11.4.1"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-18T05:45:44+00:00",
    "id": "127de58b10e6d2cc",
    "title": "2026 Year in Review: recapping the year and a look at the next version",
