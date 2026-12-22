@@ -185,7 +185,10 @@
    "kind": "news",
    "age_hours": 6.8,
    "published": "2026-12-21T17:44:41+00:00",
-   "added": "2026-12-22T00:30:53+00:00"
+   "added": "2026-12-22T00:30:53+00:00",
+   "full": "New York Gov. Kathy Hochul has signed two bills into law, one requiring greater transparency about AI training data and the other targeting deepfakes. The laws aim to better protect the public and creators from the risks of AI, according to a December 20 press release . The training data law (A6578B/S6955A) requires developers of generative AI models to publish information online about the data they used for training. Developers don't have to disclose the data itself, just a broad summary of the datasets. The idea is to give consumers and regulators a way to assess whether developers built their systems responsibly. The summaries are also supposed to reveal biases in the models and whether developers used private data. Assemblymember Alex Bores said the disclosures should also help artists and authors determine whether tech companies used their work without permission . But a summary alone does little to help creators prove that a company used a specific work. The second law (S6954B/A6540E) requires providers to embed metadata identifying the origins of content generated or edited with AI . That information is normally hidden in the file. Large online platforms can't strip it out and must display it to users whenever they detect it. Ad Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
+   "use_link": "",
+   "reject_hits": 1
   },
   {
    "id": "e08a47024c59ff3c",
