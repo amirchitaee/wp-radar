@@ -277,46 +277,6 @@
    "types": []
   },
   {
-   "t": "2026-12-18T05:45:44+00:00",
-   "id": "127de58b10e6d2cc",
-   "title": "2026 Year in Review: recapping the year and a look at the next version",
-   "kind": "news",
-   "link": "https://elementor.com/blog/2026-year-in-review",
-   "ents": [],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
-   "t": "2026-12-18T07:01:01+00:00",
-   "id": "9a725f6aa7edcf54",
-   "title": "Why your store’s PHP version matters (and how to check it)",
-   "kind": "news",
-   "link": "https://woocommerce.com/posts/woocommerce-php-version",
-   "ents": [
-    "php"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
-   "t": "2026-12-18T08:15:36+00:00",
-   "id": "2b8f64b7633735ba",
-   "title": "WordPress Browser Extension Now Available for Firefox",
-   "kind": "news",
-   "link": "https://wordpress.org/news/2026/12/wp-browser-extension-firefox",
-   "ents": [
-    "browser",
-    "extension",
-    "firefox",
-    "wordpress"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-18T09:16:00+00:00",
    "id": "4226f7c112046f23",
    "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
