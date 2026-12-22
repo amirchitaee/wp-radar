@@ -313,23 +313,6 @@
    "types": []
   },
   {
-   "t": "2026-12-18T21:30:59+00:00",
-   "id": "ed6951f4e23ba2de",
-   "title": "What’s new in WooCommerce 11.4: Open your store to AI shoppers",
-   "kind": "news",
-   "link": "https://woocommerce.com/posts/woocommerce-11-4",
-   "ents": [
-    "ai",
-    "open",
-    "woocommerce"
-   ],
-   "vers": [
-    "11.4"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-19T05:45:32+00:00",
    "id": "d073ae5fe29f631d",
    "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
@@ -511,6 +494,19 @@
    "ents": [
     "gpt-ada",
     "openai"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-22T21:31:07+00:00",
+   "id": "efad2e9a3302fe11",
+   "title": "When AI recommends your products, will shoppers trust your store?",
+   "kind": "news",
+   "link": "https://kinsta.com/blog/ai-product-recommendations",
+   "ents": [
+    "ai"
    ],
    "vers": [],
    "cves": [],

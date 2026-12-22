@@ -188,7 +188,7 @@
    "added": "2026-12-22T00:30:53+00:00",
    "full": "New York Gov. Kathy Hochul has signed two bills into law, one requiring greater transparency about AI training data and the other targeting deepfakes. The laws aim to better protect the public and creators from the risks of AI, according to a December 20 press release . The training data law (A6578B/S6955A) requires developers of generative AI models to publish information online about the data they used for training. Developers don't have to disclose the data itself, just a broad summary of the datasets. The idea is to give consumers and regulators a way to assess whether developers built their systems responsibly. The summaries are also supposed to reveal biases in the models and whether developers used private data. Assemblymember Alex Bores said the disclosures should also help artists and authors determine whether tech companies used their work without permission . But a summary alone does little to help creators prove that a company used a specific work. The second law (S6954B/A6540E) requires providers to embed metadata identifying the origins of content generated or edited with AI . That information is normally hidden in the file. Large online platforms can't strip it out and must display it to users whenever they detect it. Ad Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "e08a47024c59ff3c",
@@ -314,6 +314,24 @@
    "full": "Ploy Ploy is an AI marketing platform for website growth that combines an AI website builder, SEO landing pages, and an agentic CMS with visitor identification, automated outreach, ad creative, and attribution, with MCP support for Claude and Cursor.",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "efad2e9a3302fe11",
+   "title": "When AI recommends your products, will shoppers trust your store?",
+   "link": "https://kinsta.com/blog/ai-product-recommendations",
+   "site": "",
+   "desc": "A traveler asks the AI assistant to find a carry-on that will fit their airline’s cabin allowance. Their bag is on the list, and they click ...",
+   "source": "کینستا",
+   "lang": "en",
+   "tier": 2,
+   "group": "",
+   "kind": "news",
+   "age_hours": 9.3,
+   "published": "2026-12-22T12:15:19+00:00",
+   "added": "2026-12-22T21:30:48+00:00",
+   "full": "A traveler asks the AI assistant to find a carry-on that will fit their airline’s cabin allowance. Their bag is on the list, and they click through to your store. Before they go ahead and buy, they do need to check one thing. Do the dimensions on your product page include the wheels? They don’t know. They also want to know what the return shipping cost is if the case is, in fact, too big. Neither answer is easy to track down, so they open another tab. That’s how a good recommendation can turn into another visit that gets abandoned. You’ve got someone who’s come in interested in your product, but your site has left them with all sorts of questions as to whether they actually should go and buy it. During Black Friday, they’re going to be comparing all the offers, checking delivery dates, and so forth. There’s absolutely every reason in the world to keep looking. But you can deal with a lot of that pre-sale concern. Start with the pages the customer actually lands on and work right through to the confirmation page. Someone coming from an AI assistant may have already done their bit of filtering. They’ll have explained what they’re looking for, asked the relevant follow-up questions, and eliminated a few options. Your product looks like it’s the one they’re after. In its September 2026 U.S. retail data , Adobe reported that revenue per visit from AI referrals is 83% higher than from non-AI traffic. Check your store’s conversion data to see how those visits actually convert for you. Follow the recommendation yourself. Does the link take you to the product the assistant describes, or does it just drop you into a category with a dozen similar products? A customer who’s just done the comparison work shouldn’t have to do it all over again on your site. Once they’ve got to the right page, what gets in the way? A newsletter popup may be covering the size selector. Close that, and you’re presented with a sale overlay. You may have added both for valid reasons, but together they make it very difficult actually to look at the product. AI referrals can end up with pages you’ve never actually treated as campaign entry points. Those product pages need the same level of attention as a Black Friday landing page. They need to be absolutely clear as to what the offer is and be in a position to help someone who’s never been to your store decide what they’re going to do. Some assistants will also support the purchase directly within their own interface. For shoppers who click through to your site, though, the decision will still be based on what they see there. If your shipping options are still loading during your checkout test, look at the request before Black Friday sees a massive number of people hitting the same screen. Checkout failures cost orders. In Baymard’s research , 17% of respondents cite website errors or crashes as a reason for abandoning a purchase. That gives you a good reason to investigate a stubborn spinner before the promotion starts. Kinsta APM helps your developer see where WordPress is spending time processing a request. A long wait for a shipping service will point them straight at that integration. A slow database query is a different sta",
+   "use_link": "",
+   "held": true
   }
  ]
 }
