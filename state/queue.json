@@ -175,21 +175,6 @@
    "reject_hits": 1
   },
   {
-   "id": "d08b2d9f08695abf",
-   "title": "Maybe your AI setup doesn't need a whole team of agents after all",
-   "link": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all",
-   "site": "",
-   "desc": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested. They also typically cost less, sometimes as little as a third as much, and ran up to three times as fast. The researchers say developers should first see how far they can push a single agent. The article Maybe your AI setup doesn't need a whole team of agents after all appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 11.7,
-   "published": "2026-12-20T13:15:42+00:00",
-   "added": "2026-12-21T00:57:31+00:00"
-  },
-  {
    "id": "2bcbf12bed9dd7a2",
    "title": "Website Inspiration: Allo",
    "link": "https://onepagelove.com/allo",
@@ -256,7 +241,8 @@
    "kind": "news",
    "age_hours": 6.7,
    "published": "2026-12-21T17:47:33+00:00",
-   "added": "2026-12-22T00:30:53+00:00"
+   "added": "2026-12-22T00:30:53+00:00",
+   "reject_hits": 1
   },
   {
    "id": "65784780250b6f00",
