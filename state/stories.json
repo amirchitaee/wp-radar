@@ -277,26 +277,6 @@
    "types": []
   },
   {
-   "t": "2026-12-18T12:01:03+00:00",
-   "id": "cf03ea63450ddb76",
-   "title": "WordPress Plans Suggestion Mode to Help Authors Review Proposed Edits",
-   "kind": "news",
-   "link": "https://wp-content.co/wordpress-plans-suggestion-mode-to-help-authors-review-proposed-edits",
-   "ents": [
-    "authors",
-    "edits",
-    "help",
-    "mode",
-    "plans",
-    "proposed",
-    "suggestion",
-    "wordpress"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-18T16:01:11+00:00",
    "id": "a24d02d5e765e631",
    "title": "Website Inspiration: Lio Studio",

@@ -244,24 +244,6 @@
    "reject_hits": 2
   },
   {
-   "id": "1f03989558a4d52c",
-   "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
-   "link": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years",
-   "site": "",
-   "desc": "OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for heads-up no-limit hold'em. Along the way, the model solved an optimization problem Brown couldn't crack during his six years as a PhD student. Brown thinks AI models are just beginning to make rapid strides in research. The article OpenAI's GPT-Ada solves a research problem that stumped an expert for years appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 5.6,
-   "published": "2026-12-21T18:55:59+00:00",
-   "added": "2026-12-22T00:30:53+00:00",
-   "full": "Easy Perspectives Terms Own question OpenAI's GPT-Ada built a top-tier poker bot on its own over a single weekend. The model, part of OpenAI's new Voyager program , spent 48 hours building the heads-up no-limit Texas hold'em bot without any guidance on how to approach the task, according to Noam Brown . Brown is one of the leading figures in OpenAI's reasoning research and helped drive the breakthrough behind its o-series models . He previously developed Libratus and Pluribus , the first poker AIs to beat human pros, and worked on Meta's Diplomacy AI, CICERO . Ad In Brown's view, the new bot is the strongest yet for this form of poker. As recently as January, GPT-5.2 and Opus 4.5 couldn't even handle simpler parts of the task. Ad What surprised Brown most, though, was the research GPT-Ada did on its own. The model cracked a problem he'd given up on after six years of PhD research. To save computing time, poker bots typically consider only a handful of fixed bet sizes. GPT-Ada automated that choice. It used gradients from the bot's value network, which estimates expected winnings, to optimize which bet sizes to consider. In testing, even a stripped-down CPU version of the new bot beat the poker training software GTO Wizard v3. Brown puts GPT-Ada's research abilities where language models' math skills were at the start of the year. \"I think it’s quite possible, perhaps even likely, that AI research follows a similar trajectory to math,\" Brown says. Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
-   "use_link": "",
-   "held": true
-  },
-  {
    "id": "a7fd19e4be73dc84",
    "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
    "link": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds",
