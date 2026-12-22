@@ -543,6 +543,20 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-22T12:01:17+00:00",
+   "id": "1f03989558a4d52c",
+   "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+   "kind": "news",
+   "link": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years",
+   "ents": [
+    "gpt-ada",
+    "openai"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
