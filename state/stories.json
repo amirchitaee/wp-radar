@@ -293,24 +293,6 @@
    "types": []
   },
   {
-   "t": "2026-12-18T20:45:55+00:00",
-   "id": "d073ae5fe29f631d",
-   "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
-   "kind": "news",
-   "link": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests",
-   "ents": [
-    "ai",
-    "bench",
-    "labs",
-    "personal",
-    "psi",
-    "scale"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-18T21:01:01+00:00",
    "id": "3f7cfb7c7d371236",
    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
@@ -344,6 +326,24 @@
    "vers": [
     "11.4"
    ],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-19T05:45:32+00:00",
+   "id": "d073ae5fe29f631d",
+   "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+   "kind": "news",
+   "link": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests",
+   "ents": [
+    "ai",
+    "bench",
+    "labs",
+    "personal",
+    "psi",
+    "scale"
+   ],
+   "vers": [],
    "cves": [],
    "types": []
   },
