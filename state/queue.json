@@ -300,6 +300,24 @@
    "published": "2026-12-23T00:28:26+00:00",
    "added": "2026-12-23T01:45:38+00:00",
    "reject_hits": 2
+  },
+  {
+   "id": "69d81255c4375a50",
+   "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
+   "link": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses",
+   "site": "",
+   "desc": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the claim through computation alone. His satirical proof raises a question about Anthropic's multimillion-dollar initiative: Can researchers actually disprove the hypotheses? The article How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.2,
+   "published": "2026-12-23T08:35:56+00:00",
+   "added": "2026-12-23T08:46:00+00:00",
+   "full": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses Gemini Nano Banana 3 prompted by THE DECODER Stanford researcher Tuomo Kiiskinen says he used an unspecified Gemini model to verify his own formal interpretation of the first published \"Claude Conjecture\" in Lean 4. He didn't run a single lab experiment. The word \"may,\" he argues, sets the bar for proof so low that, under his definition, computation alone is enough to clear it. Anthropic recently unveiled hundreds of preliminary biology hypotheses as part of its Claude Conjectures program . The company is offering up to $100 million in funding. Selected research projects will initially receive $120,000 in cash and $100,000 in Claude credits. To generate the hypotheses, AI agents combed through scientific papers and raw data, analyzed long stretches of DNA, and compared the 3D shapes of proteins. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
