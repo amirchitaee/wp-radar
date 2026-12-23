@@ -293,6 +293,51 @@
    "full": "Ploy Ploy is an AI marketing platform for website growth that combines an AI website builder, SEO landing pages, and an agentic CMS with visitor identification, automated outreach, ad creative, and attribution, with MCP support for Claude and Cursor.",
    "use_link": "",
    "reject_hits": 1
+  },
+  {
+   "id": "651dad77ade887b8",
+   "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+   "link": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports",
+   "site": "",
+   "desc": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90. The increase has been particularly sharp since April. The article European banks are getting hit with twice as many cyber incidents in 2026, ECB reports appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 5.0,
+   "published": "2026-12-22T19:33:21+00:00",
+   "added": "2026-12-23T00:30:52+00:00"
+  },
+  {
+   "id": "0af6fde59d3d3478",
+   "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+   "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work",
+   "site": "",
+   "desc": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a result. The article Anthropic says AI agents now handle roughly half of its AI research work appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 5.0,
+   "published": "2026-12-22T19:28:55+00:00",
+   "added": "2026-12-23T00:30:52+00:00"
+  },
+  {
+   "id": "5434e0b997cd22d1",
+   "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+   "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help",
+   "site": "",
+   "desc": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies have access through OpenAI's expanded Daybreak security program. The article \"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 5.3,
+   "published": "2026-12-22T19:11:10+00:00",
+   "added": "2026-12-23T00:30:52+00:00"
   }
  ]
 }
