@@ -462,6 +462,20 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-23T17:31:31+00:00",
+   "id": "0af6fde59d3d3478",
+   "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+   "kind": "news",
+   "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work",
+   "ents": [
+    "ai",
+    "anthropic"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }

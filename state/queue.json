@@ -235,7 +235,8 @@
    "added": "2026-12-23T00:30:52+00:00",
    "full": "Anthropic says AI agents now handle roughly half of its AI research work GPT-Image-2 prompted by THE DECODER New internal data from Anthropic shows just how much hands-on research AI agents have already taken over. According to internal documents, the lab expects AI to start improving itself as early as next summer and is delaying its next major training run as a precaution. For years, the idea that AI could accelerate its own development until the process spun out of control was largely theoretical. Now Anthropic has data showing how far along that path it already is. In just a few months, AI agents have taken over much of the hands-on work of developing AI, from programming and analysis to operations. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 1,
+   "held": true
   },
   {
    "id": "5434e0b997cd22d1",
