@@ -317,7 +317,7 @@
    "added": "2026-12-23T08:46:00+00:00",
    "full": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses Gemini Nano Banana 3 prompted by THE DECODER Stanford researcher Tuomo Kiiskinen says he used an unspecified Gemini model to verify his own formal interpretation of the first published \"Claude Conjecture\" in Lean 4. He didn't run a single lab experiment. The word \"may,\" he argues, sets the bar for proof so low that, under his definition, computation alone is enough to clear it. Anthropic recently unveiled hundreds of preliminary biology hypotheses as part of its Claude Conjectures program . The company is offering up to $100 million in funding. Selected research projects will initially receive $120,000 in cash and $100,000 in Claude credits. To generate the hypotheses, AI agents combed through scientific papers and raw data, analyzed long stretches of DNA, and compared the 3D shapes of proteins. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   }
  ]
 }
