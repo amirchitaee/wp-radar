@@ -269,22 +269,6 @@
    "types": []
   },
   {
-   "t": "2026-12-19T09:45:32+00:00",
-   "id": "d23bd95d299f47a8",
-   "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
-   "kind": "news",
-   "link": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation",
-   "ents": [
-    "astra",
-    "gpt-6.3"
-   ],
-   "vers": [
-    "6.3"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-19T12:31:05+00:00",
    "id": "7df8069ab82b9fd1",
    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
@@ -460,6 +444,20 @@
     "gpt-ada",
     "openai",
     "voyager"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-23T10:16:55+00:00",
+   "id": "651dad77ade887b8",
+   "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+   "kind": "news",
+   "link": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports",
+   "ents": [
+    "ecb",
+    "european"
    ],
    "vers": [],
    "cves": [],
