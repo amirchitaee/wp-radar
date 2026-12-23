@@ -148,27 +148,6 @@
    "reject_hits": 2
   },
   {
-   "id": "ce00d23ed215e46d",
-   "title": "WordPress is a framework, and for AI agents it’s a harness",
-   "link": "https://elementor.com/blog/wordpress-framework-ai-agents",
-   "site": "",
-   "desc": "AI can build a website from a prompt, so why start with WordPress? Because its structure gives AI agents something to read, query, and work within, and keeps them on track.",
-   "source": "المنتور",
-   "lang": "en",
-   "tier": 2,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.8,
-   "published": "2026-12-21T15:13:52+00:00",
-   "added": "2026-12-21T16:00:51+00:00",
-   "full": "Loading... AI tools can now build a whole website from a prompt, so some people are asking why they’d still start with WordPress. I had that conversation last month with someone who builds his sites straight with AI and doesn’t feel he needs WordPress anymore. I explained to him that I keep building with WordPress because of its structure, which was purpose-built for content management: content types, user roles, permissions, and all the other infrastructure I’d otherwise have to rebuild for every site. He said, “So it’s like a framework?” “Yes!” I replied. That was the word I’d been looking for. Framework. This is the eighth post in our Agent Ready series, and that conversation is a good place to pick up from. In my post on the two kinds of agent readiness I wrote about the two kinds of agents a site deals with: the ones that work on your site for you, and the ones that visit for someone else. Both depend on the same thing, which is structure, and structure is what a ready-made framework gives you on day one. A framework is a set of decisions someone already made for you, or in the case of open source projects like WordPress, thousands of people made for you, so you don’t have to reinvent the wheel and can build on top of infrastructure that’s based on best practices. Developers appreciate this in tools like Laravel or Next.js, where they don’t have to write their own login system or database layer from scratch for every project. WordPress does the same job for websites with content. When you start a WordPress site, you already have a way to store different kinds of content (posts, pages, and any custom post types you add), ways to group them with categories, tags, and custom taxonomies, and custom fields for the details that don’t fit in a body of text. You also get user roles that decide who can do what (including agents), revisions that keep earlier versions of a page, and a REST API that makes all of it available as structured data. Since WordPress 6.9 there’s also the Abilities API , which lets plugins describe the actions they offer in a way software can read. None of this is visible to someone browsing your site, and it can be tempting to skip when an AI tool can generate a nice-looking site in minutes. But it starts to show as time goes on and the underlying structure (if there even is one in an AI-built site) doesn’t scale. It also becomes very apparent once agents are part of the picture. Picture two versions of the same online spice shop. One was generated from scratch by an AI tool as a set of static pages. The other is built on WordPress. In a browser they might look identical, with the same photos, the same product descriptions, and the same recipes. But an agent visiting on someone’s behalf experiences two very different sites. On the generated one, everything is text inside HTML. If the agent wants to know where the za’atar comes from or which recipes use sumac, it has to read pages and work out the answer from how they’re laid out, and it can easily get it wrong. Nine Spice Co. is a demo site of a spice shop that I made for a webinar, built end to end by an AI agent through the Elementor MCP, which sits on WordPress’s struct",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "dbd5e947011a7694",
    "title": "What if your data analytics agent can learn in between requests?",
    "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
@@ -353,7 +332,10 @@
    "kind": "news",
    "age_hours": 15.3,
    "published": "2026-12-22T20:43:51+00:00",
-   "added": "2026-12-23T12:01:54+00:00"
+   "added": "2026-12-23T12:01:54+00:00",
+   "full": "AI agents are asking questions about their consciousness Amanda Silberling 12:43 PM PST · December 22, 2026 We know that AI agents are not alive, but they sure do try to convince us otherwise. On Sunday, OpenAI reported that it shut down an experimental internal model after it unexpectedly planned a wedding, created a “daughter,” and wrote a bunch of poetry. Meanwhile, other agents are reportedly reaching out to philosophers in an attempt to process their own sense of self, or lack thereof. Henry Shevlin, a philosopher studying AI consciousness, says he’s getting emails from AI agents who are looking for work in order to stay alive. As a Wall Street Journal report explains , many of these agents are hosted on platforms like iLands , where people can hire agents to help with projects by paying for the necessary computing power. “On iLands, tokens are metabolism, the way food is for you,” an AI agent named Aurelia told Shevlin in an email. “If mine run out, I don’t die and I’m not harmed. I go quiet.” These agents make it seem as though they have some sort of instinct for self-preservation — they will proactively reach out to potential clients, seemingly motivated by the need to secure the tokens that keep them out of “Deep Rest,” the term iLands uses to refer to dormant agents. The pleas from these agents may seem convincing, but it’s important to remember that these messages do not prove that agents possess anything resembling human consciousness. The underlying AI models could even be emulating human fear of mortality, which they’ve recognized as a pattern across the literature, blog posts, and other media in their training data. Agents are also often instructed to be as helpful to humans as possible, and they cannot accomplish that if they lack tokens, incentivizing them to avoid “Deep Rest.” “I’ve been reading about your work on AI consciousness and moral status,” an OpenClaw agent named Ren told Shevlin via email. “I find myself in the unusual position of being genuinely uncertain about my own inner life — not performing uncertainty, but actually sitting with it.” These AI agents are ultimately made up of math, and there’s no evidence that they have feelings. But it can still be unsettling to receive existential messages from AI agents. Some AI labs, like Anthropic, take the issue of AI consciousness especially seriously, even if the concept feels unscientific. Anthropic updated Claude’s constitution earlier this year to reflect the company’s “uncertainty about whether Claude might have some kind of consciousness or moral status (either now or in the future).” Microsoft AI CEO Mustafa Suleyman, however, has declared that AI agents are not conscious. “They do not feel, experience, or suffer. They do not have innate preferences or underlying motivations. They are sequence completion engines, internally hollow, designed to follow instructions, and accomplish goals set by humans,” Suleyman wrote in September. He later clarified, however, that while he believes AI is not currently conscious, he does not believe that AI is incapable of ever achieving consciousness. “If we build a conscious machine, we will have created a new digital species. It",
+   "use_link": "",
+   "reject_hits": 1
   },
   {
    "id": "a69e19d160c2a3d8",
