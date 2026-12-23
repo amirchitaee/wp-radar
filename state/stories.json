@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "t": "2026-11-22T21:30:52+00:00",
+   "t": "2026-11-23T04:30:34+00:00",
    "id": "b37093cc9fffb655",
    "title": "Website Inspiration: Damián Panes",
    "kind": "showcase",
@@ -12,7 +12,8 @@
     "website"
    ],
    "vers": [],
-   "cves": []
+   "cves": [],
+   "types": []
   },
   {
    "t": "2026-11-25T04:46:05+00:00",
