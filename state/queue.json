@@ -148,24 +148,6 @@
    "reject_hits": 2
   },
   {
-   "id": "e08a47024c59ff3c",
-   "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
-   "link": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners",
-   "site": "",
-   "desc": "OpenAI's Voyager program gives select partners access to AI models still in development, starting with GPT-Ada. According to OpenAI, the model can optimize AI hardware and software, build 3D environments, and handle real-world tasks like controlling robots. The company is limiting access for now because GPT-Ada could accelerate AI development across the board and poses significant cybersecurity risks. The article OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 6.9,
-   "published": "2026-12-21T17:38:31+00:00",
-   "added": "2026-12-22T00:30:53+00:00",
-   "full": "Easy Perspectives Terms Own question Key Points OpenAI's Voyager program gives select companies and research teams access to AI models still in development. The first model in the program is GPT-Ada. OpenAI says that in some cases, GPT-Ada squeezed more performance out of already highly optimized software than a new generation of hardware could deliver. The company also says the model can help develop games, solve complex physics problems, and control robots. OpenAI says it's limiting the initial rollout because of GPT-Ada's risk profile. Under the company's safety framework, the model reached the highest alert level for cybersecurity and earned high-risk ratings for AI self-improvement and biological and chemical capabilities. OpenAI's Voyager program gives select companies and research teams access to AI models still in development. The first model in Voyager is GPT-Ada. OpenAI is still exploring what the model can do, but the company says GPT-Ada has already significantly improved the performance of highly optimized software in internal tests. In some cases, those gains exceeded what a new generation of hardware could deliver, the company claims. According to OpenAI, GPT-Ada is well suited to game development and could also help solve complex physics problems . According to OpenAI, some partners will work directly with the company to develop custom solutions, and it will use what it learns from these projects to improve its publicly available models. Interested organizations can apply through a contact form . OpenAI says GPT-Ada also optimized Jalapeño, the company's in-house inference chip , and significantly outperformed models like Anthropic's Claude Fable 5.2 on that task. A team of GPT-Ada agents also optimized kernels, the low-level programs that run computations on GPUs. Building on earlier work with GPT-5.6 Sol, the agents increased GPT-6.3 Astra's throughput in Codex by more than 30 percent without significantly increasing latency. According to OpenAI, measurements on the AgentX 1.0 benchmark, validated by SemiAnalysis, suggest the software could cut hardware costs from $100 million to $28 million for the same volume of requests. The exact savings depend on the target output speed. Measured by performance per dollar, GPT-Ada's code running on AMD's MI355X beat the best publicly available implementation for Nvidia's GB300 NVL72, OpenAI says. On the GB300 NVL72 itself, at speeds above 300 tokens per second per user, the code was more efficient than the best publicly available implementation for Nvidia's newer Vera Rubin platform. The company says it's already training new models using kernels for AMD's MI455X and Nvidia's Vera Rubin. In robotics, too, GPT-Ada outperformed OpenAI's earlier models. That held on an internal real-world benchmark covering 50 household and factory tasks and in BEHAVIOR-1K 2026, a simulation that tests robots on 100 everyday tasks. For decades, roboticists have struggled to build systems that excel at specific tasks while remaining versatile enough to handle others. OpenAI says GPT-Ada marks a significant step toward solving that problem. The company argues that smarter, more efficient AI models also make ",
-   "use_link": "https://openai.com/index/voyager/",
-   "held": true
-  },
-  {
    "id": "ce00d23ed215e46d",
    "title": "WordPress is a framework, and for AI agents it’s a harness",
    "link": "https://elementor.com/blog/wordpress-framework-ai-agents",
