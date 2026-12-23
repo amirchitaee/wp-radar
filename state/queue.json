@@ -256,7 +256,7 @@
    "added": "2026-12-23T00:01:08+00:00",
    "full": "20th December 2026 - Link Blog The <datasette-lite> Web Component (Datasette Advent Day 20) . Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data. This is a link post by Simon Willison, posted on 20th December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://www.npmjs.com/package/datasette-lite",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "9995e86e0c130efe",
