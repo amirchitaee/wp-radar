@@ -241,24 +241,6 @@
    "reject_hits": 2
   },
   {
-   "id": "651dad77ade887b8",
-   "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
-   "link": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports",
-   "site": "",
-   "desc": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90. The increase has been particularly sharp since April. The article European banks are getting hit with twice as many cyber incidents in 2026, ECB reports appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 5.0,
-   "published": "2026-12-22T19:33:21+00:00",
-   "added": "2026-12-23T00:30:52+00:00",
-   "full": "European Central Bank supervisor Anneli Tuominen is calling for a dedicated EU agency to tackle systemic cyberattacks. In an interview , Tuominen, a member of the ECB's Supervisory Board, warned that too many agencies could have a say in how the EU responds to a major crisis. European financial regulators and national cybersecurity authorities currently share responsibility, she said. In some cases, intelligence agencies or the military are also involved. The ECB's own oversight is limited to banks. The number of cyber incidents banks reported to the ECB doubled from 45 to 90 in 2026, according to Tuominen. The sharpest increase came in the second half of the year. \"No one needs to worry about their money disappearing. But bank customers should expect more delays and outages,\" she said. Tuominen said the situation had \"gotten significantly worse\" since April. She called Anthropic's Claude Mythos AI model, which debuted that month, a \"game changer\" because it lets attackers move faster and operate on a larger scale. Ad Mythos itself is unlikely to have played a major role in the attacks, though, since Anthropic restricted access to the model. But open-weight models have also made big strides since then . Some EU banks are already using Mythos to defend against attacks, Tuominen said. A new EU agency would need deep technical expertise to deter both attackers motivated by profit and those backed by authoritarian governments, she said. So far, though, she's found little support for the idea. Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
-   "use_link": "",
-   "held": true
-  },
-  {
    "id": "0af6fde59d3d3478",
    "title": "Anthropic says AI agents now handle roughly half of its AI research work",
    "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work",
