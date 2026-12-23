@@ -130,24 +130,6 @@
    "use_link": ""
   },
   {
-   "id": "65784780250b6f00",
-   "title": "New York requires AI developers to disclose what data they train their models on",
-   "link": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on",
-   "site": "",
-   "desc": "New York Gov. Kathy Hochul signed two AI bills into law. One requires developers to publish summaries of their training data, while the other mandates metadata identifying the origins of AI-generated content. It's unclear whether a summary alone will help creators prove that developers used specific works. The article New York requires AI developers to disclose what data they train their models on appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 6.8,
-   "published": "2026-12-21T17:44:41+00:00",
-   "added": "2026-12-22T00:30:53+00:00",
-   "full": "New York Gov. Kathy Hochul has signed two bills into law, one requiring greater transparency about AI training data and the other targeting deepfakes. The laws aim to better protect the public and creators from the risks of AI, according to a December 20 press release . The training data law (A6578B/S6955A) requires developers of generative AI models to publish information online about the data they used for training. Developers don't have to disclose the data itself, just a broad summary of the datasets. The idea is to give consumers and regulators a way to assess whether developers built their systems responsibly. The summaries are also supposed to reveal biases in the models and whether developers used private data. Assemblymember Alex Bores said the disclosures should also help artists and authors determine whether tech companies used their work without permission . But a summary alone does little to help creators prove that a company used a specific work. The second law (S6954B/A6540E) requires providers to embed metadata identifying the origins of content generated or edited with AI . That information is normally hidden in the file. Large online platforms can't strip it out and must display it to users whenever they detect it. Ad Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
-   "use_link": "",
-   "reject_hits": 2
-  },
-  {
    "id": "dbd5e947011a7694",
    "title": "What if your data analytics agent can learn in between requests?",
    "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
@@ -218,25 +200,6 @@
    "full": "Ploy Ploy is an AI marketing platform for website growth that combines an AI website builder, SEO landing pages, and an agentic CMS with visitor identification, automated outreach, ad creative, and attribution, with MCP support for Claude and Cursor.",
    "use_link": "",
    "reject_hits": 2
-  },
-  {
-   "id": "0af6fde59d3d3478",
-   "title": "Anthropic says AI agents now handle roughly half of its AI research work",
-   "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work",
-   "site": "",
-   "desc": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a result. The article Anthropic says AI agents now handle roughly half of its AI research work appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 5.0,
-   "published": "2026-12-22T19:28:55+00:00",
-   "added": "2026-12-23T00:30:52+00:00",
-   "full": "Anthropic says AI agents now handle roughly half of its AI research work GPT-Image-2 prompted by THE DECODER New internal data from Anthropic shows just how much hands-on research AI agents have already taken over. According to internal documents, the lab expects AI to start improving itself as early as next summer and is delaying its next major training run as a precaution. For years, the idea that AI could accelerate its own development until the process spun out of control was largely theoretical. Now Anthropic has data showing how far along that path it already is. In just a few months, AI agents have taken over much of the hands-on work of developing AI, from programming and analysis to operations. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
-   "use_link": "",
-   "reject_hits": 1,
-   "held": true
   },
   {
    "id": "5434e0b997cd22d1",
