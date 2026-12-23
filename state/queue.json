@@ -275,6 +275,24 @@
    "age_hours": 49.2,
    "published": "2026-12-20T22:50:17+00:00",
    "added": "2026-12-23T00:01:08+00:00"
+  },
+  {
+   "id": "9995e86e0c130efe",
+   "title": "Ploy",
+   "link": "https://saaslandingpage.com/ploy",
+   "site": "",
+   "desc": "Ploy is an AI marketing platform for website growth that combines an AI website builder, SEO landing pages, and an agentic CMS with visitor identification, automated outreach, ad creative, and attribution, with MCP support for Claude and Cursor.",
+   "source": "ساز لندینگ‌پیج",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "showcase",
+   "age_hours": 30.5,
+   "published": "2026-12-21T17:48:33+00:00",
+   "added": "2026-12-23T00:15:40+00:00",
+   "full": "Ploy Ploy is an AI marketing platform for website growth that combines an AI website builder, SEO landing pages, and an agentic CMS with visitor identification, automated outreach, ad creative, and attribution, with MCP support for Claude and Cursor.",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
