@@ -343,7 +343,9 @@
    "kind": "news",
    "age_hours": 3.5,
    "published": "2026-12-23T15:45:06+00:00",
-   "added": "2026-12-23T19:15:46+00:00"
+   "added": "2026-12-23T19:15:46+00:00",
+   "full": "Google Creative Lab has released a free set of open-source skills on GitHub for developers building browser-based music apps with AI agents. The GemJam package includes eight skills that developers can combine. Among other things, they teach agents music theory and notation, how to play audio with Web Audio, how to analyze harmony, and how to use MIDI for control and evaluation. GemJam is designed for developers and AI agent environments, not end users. The skills give AI agents structured instructions, reference materials, and helper scripts to help them tackle musical tasks with language models. Developers could use the skills to build their own digital music teacher, for example, one that creates exercises and evaluates how well you play the keyboard in real time. The GitHub project also includes five sample apps built with Next.js. Developers can run them locally using Node.js and npm. Local features and templates work out of the box, but requests to Gemini require an API key with sufficient quota or billing enabled. The team showed off several demos , including a 3D choir you can conduct, a music chat app, a synthesizer playground, and an interactive jazz trio . Ad GemJam isn't an official Google product. Its Apache 2.0 license covers only the code and documentation. That means users are responsible for securing all the necessary rights and permissions for any music they use, generate, or distribute, Google says. Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
+   "use_link": "https://github.com/googlecreativelab/agent-skills"
   }
  ]
 }
