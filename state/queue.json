@@ -238,7 +238,8 @@
    "added": "2026-12-24T00:01:08+00:00",
    "full": "Coding agents can pause their own work to rewrite the software that runs them Nano Banana Pro prompted by THE DECODER Boxbox lets coding agents decide for themselves when to revise their instructions and rework their tools. In tests on real-world software projects, the agents produced faster code at a lower cost. AI agents that spend hours on a single task eventually run into problems their harness wasn't designed to handle, according to a new study by researchers at Microsoft and several universities. The harness is the software surrounding a language model that generates instructions, provides tools, manages context, and executes commands. Boxbox lets agents adapt that software as they work. Its name comes from \"Box, Box,\" the radio call Formula 1 teams use to bring drivers in for a pit stop. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
    "use_link": "",
-   "held": true
+   "posted": true,
+   "msg_id": 372
   },
   {
    "id": "e0c03ceef4cc0b54",
