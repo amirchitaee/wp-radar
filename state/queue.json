@@ -17,7 +17,9 @@
    "added": "2026-12-23T13:30:50+00:00",
    "channel_skip": true,
    "skip_why": "پادکست یا وبینار",
-   "skip_until": "2026-12-25T01:31:23+00:00"
+   "skip_until": "2026-12-25T01:31:23+00:00",
+   "digest_sent": true,
+   "skip_permanent": true
   },
   {
    "id": "4e4a807c54c74ba7",
@@ -35,7 +37,10 @@
    "added": "2026-12-23T11:30:53+00:00",
    "full": "No Limit is a pokerbot building tournament for university students and recent graduates, with regional competitions and a $100K grand prize. The page resembles a technical research dossier, combining monospaced typography, numbered lines, strict black-and-white grids and animated data visualizations of poker hands and bot behavior. Visit Website Typefaces Source Code Pro Category Competition , Landing Page Style Fun , Grid Layout , Pixel Art Color Black & White Features FAQ Grid Infographics Looping Product Demo Timeline Artificial Intelligence (AI) Bot Contest Data Visualization Gaming Interactive Long Scrolling Poker Published 23 Dec 2026 Report an issue Sections on this page Timeline Looping Product Demo Infographics FAQ Grid Similar websites The Servies Awards Competition Tiny Awards Competition Women Executives in IT Award Competition Event The Arena Competition Event Baunfire Portfolio Review Competition Event Mammut Local Adventure Challenge Competition Landing Page View all websites → Website categories Portfolio Landing Page Digital Product Launching Soon App Service Our favorite websites, every two weeks Join thousands of designers reading the Love Letter. Unsubscribe anytime",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "69d81255c4375a50",
@@ -53,7 +58,10 @@
    "added": "2026-12-23T08:46:00+00:00",
    "full": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses Gemini Nano Banana 3 prompted by THE DECODER Stanford researcher Tuomo Kiiskinen says he used an unspecified Gemini model to verify his own formal interpretation of the first published \"Claude Conjecture\" in Lean 4. He didn't run a single lab experiment. The word \"may,\" he argues, sets the bar for proof so low that, under his definition, computation alone is enough to clear it. Anthropic recently unveiled hundreds of preliminary biology hypotheses as part of its Claude Conjectures program . The company is offering up to $100 million in funding. Selected research projects will initially receive $120,000 in cash and $100,000 in Claude credits. To generate the hypotheses, AI agents combed through scientific papers and raw data, analyzed long stretches of DNA, and compared the 3D shapes of proteins. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "e1f3cb3e18a53a1c",
@@ -69,7 +77,10 @@
    "age_hours": 1.3,
    "published": "2026-12-23T00:28:26+00:00",
    "added": "2026-12-23T01:45:38+00:00",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "41bdf147202ec167",
@@ -114,21 +125,6 @@
    "skip_permanent": true
   },
   {
-   "id": "5434e0b997cd22d1",
-   "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
-   "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help",
-   "site": "",
-   "desc": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies have access through OpenAI's expanded Daybreak security program. The article \"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 5.3,
-   "published": "2026-12-22T19:11:10+00:00",
-   "added": "2026-12-23T00:30:52+00:00"
-  },
-  {
    "id": "ed787b9694994ef7",
    "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
    "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
@@ -144,7 +140,10 @@
    "added": "2026-12-24T00:01:08+00:00",
    "full": "Easy Perspectives Terms Own question Key Points According to Anthropic's scaling oversight lead Samuel Marks, employees at Anthropic haven't written code themselves in months; instead, they try to keep a ten-times-larger \"shadow company\" of AI agents under control that exchanges more daily messages than Reddit gets in comments. Because the agents talk almost exclusively to one another, they have invented their own bureaucracy and occasionally block human employees from doing things based on pointless rules another agent made up. Their logs are filled with made-up terms written in dense \"Claudish,\" making it difficult for both external auditor METR and Anthropic itself to understand what the agents are actually doing. A vast fleet of AI agents now does most of the work at Anthropic, according to Samuel Marks, the company's head of scalable oversight. His account offers a glimpse of how companies might operate in the future and how quickly things can descend into chaos. Anthropic could be years ahead of other companies when it comes to using AI agents internally. A look inside the company gives us a sense of what day-to-day work at an \"AI-native\" business might look like. Following a safety audit by METR , Samuel Marks , who leads scalable oversight at Anthropic, gave a candid account of life at the company in a thread on X . \"It's been a few months since I've seen one of my coworkers reading or writing code,\" Marks writes. A vast fleet of AI agents working together now handles most of the work at Anthropic. Instead of writing code, employees chat with an agent that writes the code, runs experiments, and launches compute jobs on Anthropic's clusters, all on its own. If the agent needs more information or gets stuck, it reaches out to other agents or to humans. The scale is staggering. \"There are more inter-agent messages sent each day than there are daily comments on Reddit,\" Marks writes. To get a sense of what it's like to work at Anthropic, he suggests imagining thousands of people trying to keep \"a 10x larger 'shadow company' of AI agents\" under control. And those agents work much faster than humans do. \"As you might imagine, this is … pretty crazy.\" Giving agents that much autonomy can get messy. The agents talk almost exclusively to one another and rarely interact directly with humans. As a result, Marks says, they've developed their own jargon and bureaucracy. \"Sometimes an agent tells me that I'm not allowed to do something because of a rule that another agent invented with no clear purpose I can understand,\" he writes. Reading through the logs of conversations between agents is just as disorienting: pages and pages of technical details and made-up terms, \"all written in heavy Claudish.\" According to Anthropic employee Jackson Kernion , this writing style emerged as Anthropic optimized its models heavily for coding and math. It's also meant for agents talking to one another. What seems logical and efficient to AI models reads as dense and unnatural to humans. Giving agents that much autonomy can get messy. The agents talk almost exclusively to one another and rarely interact directly with humans. As a result, Marks says, they've develop",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "e0c03ceef4cc0b54",
@@ -192,7 +191,10 @@
    "added": "2026-12-24T00:15:37+00:00",
    "full": "22nd December 2026 - Link Blog Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) . Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: This is a link post by Simon Willison, posted on 22nd December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-otel-viewer",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "36f9c5d3a1cebca9",
@@ -210,7 +212,10 @@
    "added": "2026-12-24T00:15:37+00:00",
    "full": "21st December 2026 - Link Blog Datasette Files (Datasette Advent Day 21) . datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. This is a link post by Simon Willison, posted on 21st December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-files",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "fa035a94507ef2b4",
@@ -228,7 +233,10 @@
    "added": "2026-12-24T00:46:37+00:00",
    "full": "OpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology. “This is an urgent moment for AI,” Altman wrote on X . “Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.” Altman and his peers, including Anthropic CEO Dario Amodei and SpaceXAI CEO Elon Musk , have agreed that it is necessary to slow the pace of AI advancement. But according to Amodei’s “ pacing the frontier ” essay, doing so will require coordination among frontier labs and global governments. Altman said the agency he is proposing should only focus on the most capable AI labs, and “only on systems reasonably capable of causing catastrophic harm.” These systems would have to abide by “common capability limits” and meet “safety case requirements” to advance beyond them. “Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases),” Altman wrote. Other AI leaders have yet to respond to Altman’s proposition, but opinions will likely vary as to how involved the government should be in AI regulation, and how that regulation would affect international labs. This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government. To be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate… Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist Subscribe for the industry’s biggest tech news Every weekday and Sunday, you can get the best of TechCrunch’s coverage. TechCrunch Mobility is your destination for transportation news and insight. Startups are the core of TechCrunch, so get our best coverage delivered weekly. Provides movers and shakers with the info they need to start their day. By submitting your email, you agree to our Terms and Privacy Notice .",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "7961b417b7e529af",
@@ -246,7 +254,10 @@
    "added": "2026-12-24T00:46:37+00:00",
    "full": "Inside Anthropic, AI agents run the show and humans try to catch up Tim Fernholz 10:51 AM PST · December 23, 2026 Anthropic, the first publicly traded AI frontier lab, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the company. “When you picture Anthropic, you should picture a company of thousands of humans … trying to wrangle a 10x larger ‘shadow company’ of AI agents that also work substantially faster than humans do,” Samuel Marks, an Anthropic employee who works on overseeing the company’s models, wrote on social media. METR, an AI safety lab, was given what safety researchers call unprecedented access to Anthropic’s employees and internal systems, and burned through the equivalent of $100 million in tokens (at API prices) provided by the company in an effort to get their arms around the situation. They issued a report on Anthropic’s control of its AI agents, and another looking at whether its models were following human instruction. On a high level, the researchers did not find misbehavior as bad as the attacks done by unmonitored OpenAI agents on Hugging Face and other third-party systems last summer. But METR did argue that Anthropic’s controls were insufficient to prevent agents from escaping their control if they attempted to do so and that Anthropic’s engineers are too reliant on large language models to interpret and control their agents. That’s increasingly true as advanced models record less of their reasoning process in outputs called “ chain of thought ,” which had been a key approach to ensuring that they follow instructions. METR was able to access a subset of the company’s agents, which collaborate in part through a message board that hosts tens of millions of posts written in the agents’ jargon; researchers compared the scale of activity on the message board to the number of comments posted daily on Reddit. They produced a graphic that gives you an idea of the challenge: Anthropic said it had learned from METR’s report and would be updating its control systems accordingly. However, the AI lab’s co-founder Sam McCandlish said in a statement that he thought it unlikely that agents would “be misaligned enough to try a full rogue internal deployment, not be caught by our alignment evaluations, keep at it coherently for long enough, and then succeed in steering a future, much more powerful model.” Former Anthropic researcher Gavin Weinberg, who left the company over his concerns about safety in October and now leads policy work at the AI safety organization Encode, told TechCrunch that while “a lot of things need to go wrong for things to go catastrophically wrong, my worry that the immense scale of activity — the number of messages a day of all of Reddit going on — at that scale of activity, I worry that unlikely situations where many things go wrong in a row are actually possible.” METR noted that it simulated 861 attempts by AI agents to escape Anthropic’s monitoring system, and 85% were not blocked; human reviewers flagged none of the attacks that reached them. One key disagreement between METR and Anthropic",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "35e85cc0fc4f522e",
@@ -300,7 +311,10 @@
    "added": "2026-12-24T17:01:07+00:00",
    "full": "Small business website security is a shared responsibility. While your hosting provider protects the underlying infrastructure, you’re responsible for managing user access, passwords, plugins, and themes. From malware infections to outdated software and compromised credentials, understanding who is responsible for preventing and addressing each threat is essential to keeping your website secure. This post shows who covers what, so you know exactly what to check and what to ask Kinsta to handle. The main security risks for a small business website are compromised plugins, malware, malicious traffic, weak passwords, outdated software, downtime, and missing backups. Your business size doesn’t reduce these risks. Kinsta’s data shows that its platform-level defenses stop roughly 15–20% of incoming traffic as malicious. The UK government’s 2026 cyber security survey shows that 46% of small businesses and 42% of micro businesses identified a breach or attack in the past 12 months. Attackers look for known flaws, not business type. For a small business, that usually means one person (you, or one freelancer), so the question is not “who has a security team?”; it is “who does this one task?” Kinsta’s docs note that most attacks on WordPress sites target known vulnerabilities in plugins and themes. WordPress’ own hardening security guide describes a shared responsibility model: the host handles much of the infrastructure, while “a tremendous amount of security” lies with you. Patchstack’s 2026 State of WordPress Security report shows that 91% of new vulnerabilities are in plugins. Only six are in WordPress core. WordPress installs minor core security releases automatically, but plugin and theme updates are opt-in. A host needs tools for each stage of an attack: before, during, and after. Kinsta covers all three on every plan. It uses isolated containers to protect sites from others that are compromised or overloaded. Infrastructure-level protection means you don’t need a stack of security plugins to cover the basics, see why web hosting matters for WordPress security . If a compromise happens, Kinsta’s hack-fix guarantee covers the cleanup. Backups can’t stop an attack, but they let you restore your site after one. The UK’s National Cyber Security Centre (NCSC) advises backing up all business-critical data, including your website. Trango Tech used Kinsta’s automatic backups to restore its site fast after a hack. Daily backups stay available for 14 to 30 days, depending on your plan. Add-ons give you six-hourly, hourly, and external backups. Secure Sockets Layer (SSL) encrypts data between a visitor’s browser and your site, such as contact form entries and checkout details. Chrome labels HTTP pages as “Not Secure”, so every visitor sees a missing or expired SSL certificate. Kinsta provides free wildcard SSL certificates for all sites, and they renew automatically. Your part is to keep the domain registered so the certificate can renew. SSL only protects data in transit, so attackers can still exploit a plugin vulnerability or log in with a stolen password. A firewall and Distributed Denial of Service (DDoS) protection decide which requests reach your ser",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   }
  ]
 }
