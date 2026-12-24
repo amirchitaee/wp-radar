@@ -473,6 +473,21 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-24T11:31:09+00:00",
+   "id": "b16a30d5b28b881b",
+   "title": "How Karin built a playable website in one day with the Elementor MCP",
+   "kind": "news",
+   "link": "https://elementor.com/blog/mcp-showoff-bubble-grrrl",
+   "ents": [
+    "elementor",
+    "karin",
+    "mcp"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
