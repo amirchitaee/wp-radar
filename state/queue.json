@@ -162,27 +162,6 @@
    "reject_hits": 2
   },
   {
-   "id": "5c6eb5b979356888",
-   "title": "Designing AI Recommendations Users Can Own",
-   "link": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own",
-   "site": "",
-   "desc": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales.",
-   "source": "اسمشینگ",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 5.5,
-   "published": "2026-12-22T13:00:00+00:00",
-   "added": "2026-12-22T18:31:06+00:00",
-   "full": "About The Author Victor Yocco, PhD, is a UX Researcher with a focus on AI and the author of Designing Agentic AI Experiences (CRC Press, 2026), Design for the Mind (Manning, … More about Victor ↬ Weekly tips on front-end & UX . Trusted by 182,000+ folks. Smart Interface Design Patterns, 45 lessons + UX training SmashingConf Amsterdam 2027 Celebrating 10 million developers Design Patterns For AI Interfaces, 30 lessons + UX training How To Measure UX and Design Impact, 8h video + UX training AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales. It also explores how data freshness and the risk associated with an action determine what kind of support is needed in each context. Most AI design guidance, including foundational industry resources like the Google People + AI Guidebook (Google PAIR, 2021) and the NIST AI Risk Management Framework (National Institute of Standards and Technology, 2023), establishes the importance of explainability and human oversight . Yet transparency alone does not solve the practitioner’s problem at the point of action. An AI recommendation becomes a UX problem the moment a user has to act on it and stays accountable for what happens next. The recommendation might suggest escalating an incident, approving a refund, merging customer records, or sending a policy response. The system can generate each suggestion in seconds. The person still carries the blame if the evidence is weak, an assumption is wrong, or the action produces an outcome nobody anticipated. Across my enterprise research, the design philosophy has moved from explaining the algorithm to designing for ownership : giving the human the operational grounding to stand behind the decision. In this article, an AI recommendation means any system-generated suggestion, interpretation, draft, classification, or proposed action that asks a person to decide what happens next. The definition is broad. It includes a card with an Accept button, a summary passed between agents, a draft message waiting to be sent, a proposed record update, and an exception routed for approval. In each case, the interface has one job at the point of decision: make the evidence, the important assumptions, the likely impacts, the ways to intervene, and any recorded rationale clear before the person commits. Many AI interfaces risk failure at the moment of accountability . They display information that looks precise or sophisticated without giving the user a meaningful way to investigate, respond, or recover. These anti-patterns mask uncertainty and force users to guess at the exact point when the interface should reduce ambiguity. Figure 1 below compares an interface that lacks meaningful information against one specifically designed to empower the end user. Consider the pattern of confidence without meaning . An interface displays a metric stating that the system is 87% confident. The number might describe model certainty, the historical ",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "ed787b9694994ef7",
    "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
    "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
