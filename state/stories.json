@@ -474,6 +474,19 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-24T21:47:43+00:00",
+   "id": "9995e86e0c130efe",
+   "title": "Ploy",
+   "kind": "showcase",
+   "link": "https://saaslandingpage.com/ploy",
+   "ents": [
+    "ploy"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
