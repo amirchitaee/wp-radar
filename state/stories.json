@@ -64,25 +64,6 @@
    "types": []
   },
   {
-   "t": "2026-12-09T08:15:29+00:00",
-   "id": "1087f03a13c94f0a",
-   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-   "kind": "tools",
-   "link": "https://simonwillison.net/2026/Dec/7/llm",
-   "ents": [
-    "advent",
-    "cli",
-    "datasette",
-    "day",
-    "llm",
-    "openai",
-    "the"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-10T00:45:35+00:00",
    "id": "1a7155e62889a2db",
    "title": "datasette 1.0a48",
@@ -475,6 +456,19 @@
     "creative",
     "google",
     "lab"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-24T08:46:38+00:00",
+   "id": "f579a3efae9ffe34",
+   "title": "Coding agents can pause their own work to rewrite the software that runs them",
+   "kind": "news",
+   "link": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them",
+   "ents": [
+    "coding"
    ],
    "vers": [],
    "cves": [],

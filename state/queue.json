@@ -2,25 +2,6 @@
  "v": 1,
  "items": [
   {
-   "id": "cf062284dc1bcaba",
-   "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-   "link": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio",
-   "site": "",
-   "desc": "Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theory and notation to MIDI control. Developers can use them to build apps like a digital music teacher or an interactive jazz trio. GemJam isn't an official Google product. The article Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 3.5,
-   "published": "2026-12-23T15:45:06+00:00",
-   "added": "2026-12-23T19:15:46+00:00",
-   "full": "Google Creative Lab has released a free set of open-source skills on GitHub for developers building browser-based music apps with AI agents. The GemJam package includes eight skills that developers can combine. Among other things, they teach agents music theory and notation, how to play audio with Web Audio, how to analyze harmony, and how to use MIDI for control and evaluation. GemJam is designed for developers and AI agent environments, not end users. The skills give AI agents structured instructions, reference materials, and helper scripts to help them tackle musical tasks with language models. Developers could use the skills to build their own digital music teacher, for example, one that creates exercises and evaluates how well you play the keyboard in real time. The GitHub project also includes five sample apps built with Next.js. Developers can run them locally using Node.js and npm. Local features and templates work out of the box, but requests to Gemini require an API key with sufficient quota or billing enabled. The team showed off several demos , including a 3D choir you can conduct, a music chat app, a synthesizer playground, and an interactive jazz trio . Ad GemJam isn't an official Google product. Its Apache 2.0 license covers only the code and documentation. That means users are responsible for securing all the necessary rights and permissions for any music they use, generate, or distribute, Google says. Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
-   "use_link": "https://github.com/googlecreativelab/agent-skills",
-   "posted": true,
-   "msg_id": 371
-  },
-  {
    "id": "5e71766858ae2df8",
    "title": "#247 – Jonathan Desrosiers and Dave Winer on Reclaiming the Writer’s Web – WordPress and the Markdown Revolution",
    "link": "https://wptavern.com/podcast/247-jonathan-desrosiers-and-dave-winer-on-reclaiming-the-writers-web-wordpress-and-the-markdown-revolution",
@@ -254,7 +235,10 @@
    "kind": "news",
    "age_hours": 8.9,
    "published": "2026-12-23T15:06:09+00:00",
-   "added": "2026-12-24T00:01:08+00:00"
+   "added": "2026-12-24T00:01:08+00:00",
+   "full": "Coding agents can pause their own work to rewrite the software that runs them Nano Banana Pro prompted by THE DECODER Boxbox lets coding agents decide for themselves when to revise their instructions and rework their tools. In tests on real-world software projects, the agents produced faster code at a lower cost. AI agents that spend hours on a single task eventually run into problems their harness wasn't designed to handle, according to a new study by researchers at Microsoft and several universities. The harness is the software surrounding a language model that generates instructions, provides tools, manages context, and executes commands. Boxbox lets agents adapt that software as they work. Its name comes from \"Box, Box,\" the radio call Formula 1 teams use to bring drivers in for a pit stop. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
+   "use_link": "",
+   "held": true
   },
   {
    "id": "e0c03ceef4cc0b54",
