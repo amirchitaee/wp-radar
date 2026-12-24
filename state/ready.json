@@ -1,3 +1,18 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "cf062284dc1bcaba",
+   "at": "2026-12-24T07:31:00+00:00",
+   "kind": "news",
+   "label": "آپدیت",
+   "text": "<b>🔄 آپدیت: گوگل ⁦GemJam⁩ را ⁦open source⁩ کرد؛ هشت مهارت آماده برای ساخت اپ موسیقی با ایجنت</b>\n\n‏⁦Google Creative Lab⁩ مجموعه‌ای به نام ⁦GemJam⁩ را روی گیت‌هاب منتشر کرده که هشت مهارت آماده برای ایجنت‌های هوش مصنوعی دارد. با این مهارت‌ها می‌شود اپلیکیشن‌هایی مثل معلم موسیقی یا گروه جاز تعاملی ساخت.\n\n<blockquote expandable>مهارت‌ها شامل تئوری موسیقی، نت‌نویسی، پخش صدا با ⁦Web Audio⁩ و کنترل ⁦MIDI⁩ است.\nپنج اپ نمونه هم با ⁦Next.js⁩ در پروژه هست که با ⁦Node.js⁩ اجرا می‌شوند.\nبرای درخواست به ⁦Gemini⁩ کلید ⁦API⁩ لازم است.\n‏⁦GemJam⁩ محصول رسمی گوگل نیست و لایسنس ⁦Apache⁩ ۲.۰ فقط کد و مستندات را پوشش می‌دهد.</blockquote>\n\nاطلاعات بیشتر دربارهٔ این موضوع را از <a href=\"https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio\">منبع</a> بخوانید.\n\n<i>۲ دی ۱۴۰۵ · ۱۹:۱۵</i>\n\n#آپدیت #هوش_مصنوعی",
+   "score": 50.9,
+   "title": "گوگل GemJam را open source کرد؛ هشت مهارت آماده برای ساخت اپ موسیقی با ایجنت",
+   "summary": "Google Creative Lab مجموعه‌ای به نام GemJam را روی گیت‌هاب منتشر کرده که هشت مهارت آماده برای ایجنت‌های هوش مصنوعی دارد. با این مهارت‌ها می‌شود اپلیکیشن‌هایی مثل معلم موسیقی یا گروه جاز تعاملی ساخت.",
+   "link": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio",
+   "source": "دیکودر",
+   "group": "ai",
+   "photo": ""
+  }
+ ]
 }
