@@ -183,28 +183,6 @@
    "skip_permanent": true
   },
   {
-   "id": "dfcd266b5033cdba",
-   "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
-   "link": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide",
-   "site": "",
-   "desc": "Anthropic has published a guide to Claude Opus 5.6, which runs more tests than its predecessor and ends up wasting time on small tasks. Rules in CLAUDE.md and time targets can help keep that behavior in check. For large teams of AI agents, Anthropic's most expensive model, Claude Fable 5.2, remains the top pick. The article How to prompt Claude Opus 5.6 according to Anthropic's new guide appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 2.2,
-   "published": "2026-12-22T11:47:55+00:00",
-   "added": "2026-12-22T14:01:09+00:00",
-   "full": "Easy Perspectives Terms Own question Key Points In its new Claude Opus 5.6 guide, Anthropic recommends giving the model larger tasks with clear criteria for success and letting it decide how to meet them. Opus 5.6 checks its work along the way more often than its predecessor does, so Anthropic recommends adding targeted rules to prompts to limit repeat test runs. Anthropic also advises users to attach sketches and screenshots directly and recommends larger token budgets for developers using the API for visual tasks and coding. Anthropic has published a guide with sample prompts to accompany the launch of Claude Opus 5.6. The model tests its work more often than its predecessor, which can waste time on small tasks. A few prompt tweaks can rein that in. Give Claude Opus 5.6 larger tasks in one go and include a way for the model to check its own work. That's the advice Addy Osmani, who works on Claude Code at Anthropic, offers in the company's new guide. The yardstick could be a test the finished code has to pass or a performance target the model needs to beat. The prompt should leave it up to the model to figure out how to get there. Opus 5.6 runs more checks than Opus 5.5, so some tasks take longer. One suggestion from Anthropic is to add these rules to CLAUDE.md Run the tests for what you changed, once. Run the full suite once at the end. Don't benchmark, compare old and new, or re-run passing tests unless I ask. In Anthropic's tests, a time target like \"Aim for about 60 minutes\" sped up long tasks considerably, though the model quit some of them early. You can also ask Opus 5.6 for a rough time estimate before it starts. Anthropic recommends starting with the default effort setting, \"Medium\". For tasks you can verify quickly, \"Low\" may be enough. You can also tell the model to run slow commands in parallel without skipping any checks. According to Anthropic, putting that instruction in the system prompt made the model about 8 percent faster. Repeating it as a reminder during the task pushed the gain to about 15 percent. When Opus 5.6 works alongside other agents, it sometimes stops as soon as another agent objects, even if the objection is wrong. Anthropic says this line can help: \"Do independent thinking. Don't just blindly trust/obey other bots.\" The company points to one internal case in which a team of agents asked another agent for permission 61,435 times in a single day. The developer documentation includes a more detailed prompt snippet for these situations. It tells Opus 5.6 to evaluate warnings rather than treat them as rules and to ask first only when serious harm is possible. In tests, though, the model got less reliable at following some instructions. That's why developers should also enforce any mandatory approvals in code. You can also ask Opus 5.6 to lay out its plan up front and give brief updates at major steps. Doing so raised output token usage by about 10 percent. Old writing instructions like \"sacrifice grammar\" should go, because they can make responses hard to read. Opus 5.6 already writes more concisely than Opus 5.5, which can be a problem for tasks like legal reviews. Explicitly asking the model to be thorough helps",
-   "use_link": "https://www.anthropic.com/institute/scaling-agents",
-   "channel_skip": true,
-   "skip_why": "آموزش است نه خبر",
-   "skip_until": "2026-12-23T04:16:20+00:00",
-   "digest_sent": true,
-   "skip_permanent": true
-  },
-  {
    "id": "ed787b9694994ef7",
    "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
    "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
