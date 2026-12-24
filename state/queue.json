@@ -361,24 +361,6 @@
    "reject_hits": 2
   },
   {
-   "id": "b16a30d5b28b881b",
-   "title": "How Karin built a playable website in one day with the Elementor MCP",
-   "link": "https://elementor.com/blog/mcp-showoff-bubble-grrrl",
-   "site": "",
-   "desc": "Karin used Claude and the Elementor MCP to turn an empty domain into an interactive site with games, rewards and a fan diary, in one Sunday.",
-   "source": "المنتور",
-   "lang": "en",
-   "tier": 2,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.5,
-   "published": "2026-12-24T11:03:32+00:00",
-   "added": "2026-12-24T11:30:50+00:00",
-   "full": "Loading... Karin Kramara has spent almost 15 years in digital marketing. She started writing agency copy at 15, went freelance in 2020, and now runs RAKETING , a strategy studio, web lab and AI atelier for micro and small businesses in Slovakia. Every client site she builds runs on Elementor. For the Elementor MCP Showoff, she took on a project she’d been putting off for months: a website for BUBBLE GRRRL®, the AI rapper she created in 2025. One Sunday later, an empty domain had become a site with a points system, three working mini-games and a diary fans can write into, granting her 2nd place in the MCP Showoff contest. Here’s how she built it, what the Elementor MCP handled, and what stayed her job. BUBBLE GRRRL® is a fictional AI rapper who raps about karma, red flags and exes, and has a soft spot for bubble tea. For someone who doesn’t exist, she’s doing well: over 4.7 million views and streams across platforms, and over 18,000 followers. Her first single, KARMA, passed 140,000 views in its first five days. She’s also Karin’s living lab. What Karin tests with BUBBLE GRRRL®, she later brings to her clients. The site at bubble-grrrl.sk serves two very different audiences. Fans, mostly young women in Slovakia and Czechia who know her from TikTok and Instagram, come for the music, videos and games. Brands get their own section with reach numbers, collaboration formats, a media kit and an offer to build a custom AI influencer of their own. Karin uses AI every day, but she’d avoided building websites with it. Her concern was what happens after handover. “If a website is just generated code, what does the client do when they want to change one little thing? They look finished, but the moment someone needs to change a headline or a price, they need a developer again.” The Elementor MCP removed that worry. It connects the AI tool you already use to your Elementor site, so the AI builds real, editable Elementor structure. Through the MCP, Claude built the site from Atomic Elements, with the interactive parts in Elementor Pro Custom Code. The result still lives in the editor Karin and her clients already know. “For me, that’s the right combination: ambitious on the outside, manageable on the inside.” BUBBLE GRRRL® was also the perfect stress test. Her domain had shown nothing since May 2025, because a proper site would take serious time. The contest gave Karin a deadline. And if the MCP could handle a pink, chaotic personality with games, it could handle her clients’ sites too. Karin wanted the site to feel like it came straight out of BUBBLE GRRRL®’s notebook: very pink, playful, a bit chaotic, with torn paper, stickers and handwritten notes. Definitely not a standard artist page with a bio and a row of links. The bubbles. Bubbles float across every page. Visitors pop them to collect points, with some worth more than others, one that needs three taps, and combos for quick pops in a row. Points unlock ten digital rewards, and the score sits in the corner so visitors always know how close the next one is. It turns scrolling into a game and gives people a reason to explore every corner. Three mini-games. The Bubble automat is a claw machine with three",
-   "use_link": "https://github.com/elementor/elementor",
-   "held": true
-  },
-  {
    "id": "0190741dba4df72a",
    "title": "1st place winner: How Kacey built a VHS video store portfolio with the Elementor MCP",
    "link": "https://elementor.com/blog/mcp-showoff-zc-productions",
