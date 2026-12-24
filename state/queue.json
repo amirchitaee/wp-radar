@@ -314,7 +314,10 @@
    "kind": "tools",
    "age_hours": 24.3,
    "published": "2026-12-22T23:57:20+00:00",
-   "added": "2026-12-24T00:15:37+00:00"
+   "added": "2026-12-24T00:15:37+00:00",
+   "full": "Spotted by Claude Opus 5.6 while I was integrating this plugin into another project. This is a beat by Simon Willison, posted on 22nd December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+   "use_link": "https://github.com/datasette/datasette-export-database/issues/8",
+   "held": true
   },
   {
    "id": "36f9c5d3a1cebca9",
