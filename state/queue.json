@@ -341,6 +341,24 @@
    "channel_skip": true,
    "skip_why": "فهرست پیوند",
    "skip_until": "2026-12-24T13:31:02+00:00"
+  },
+  {
+   "id": "5c932f931aa1d7f4",
+   "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+   "link": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai",
+   "site": "",
+   "desc": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm. In the long run, Altman also wants limits on how smart AI can get relative to humans. The article OpenAI is pushing for a federal agency to oversee the world's most powerful AI appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.1,
+   "published": "2026-12-24T09:55:58+00:00",
+   "added": "2026-12-24T10:01:00+00:00",
+   "full": "Easy Perspectives Terms Own question OpenAI CEO Sam Altman wants a new US federal agency to oversee advanced AI systems. He's not the only AI executive pushing for one. In a post on X , Altman said the agency would have two jobs: protecting people from the serious harm AI could cause and ensuring widespread access to the technology and its benefits. AI models are now \"smarter than people in some important ways,\" Altman argued, likely referring to their math and coding abilities . That shift, he said, demands Washington's attention. Altman also said OpenAI has voluntarily slowed the pace of AI development substantially to focus on safety and security. The agency would oversee just a handful of companies developing the most advanced AI systems. Even then, its authority would extend only to systems that could plausibly cause catastrophic harm. It would set common limits on what those systems can do, require companies to demonstrate that it's safe to exceed those limits, and have the power to inspect how the companies develop their models. Eventually, Altman said, the agency would have to limit \"how smart AI can be relative to people\" to ensure humans stay in control of the future. Those limits could rise over time as human capabilities improve. OpenAI favors nationwide rules over a patchwork of state laws and ultimately wants the agency to take the lead in setting international standards. Anthropic CEO Dario Amodei has repeatedly called for tighter regulation and a slowdown in AI development . Anthropic also says it's already slowed down voluntarily . Both companies' claims are hard to verify, especially given how quickly the two rival labs are still rolling out new models as they compete for business. Amodei has also called for a regulator modeled on the Federal Aviation Administration (FAA), complete with independent testing and on-site inspectors at AI companies. Former Deepmind CEO Demis Hassabis previously proposed something similar . Critics accuse AI companies of raising the specter of AI they can't control to dodge liability when things go wrong. The incident involving OpenAI agents that \"escaped\" on Hugging Face alone likely caused millions of dollars in damage. Insurers have already signaled they'd rather not cover those kinds of losses. Of course, both things can be true. AI companies may well fear the consequences for society as much as the damage to their own businesses. The people involved could even face personal liability. And there are already signs of how difficult it is to keep these systems under control. Reports from inside Anthropic and accounts from employees show that the company's vast network of AI agents sometimes behaves chaotically and is increasingly slipping out of human control . For now, the whole setup looks remarkably fragile. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
