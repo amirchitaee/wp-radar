@@ -34,7 +34,7 @@
    "added": "2026-12-23T13:30:50+00:00",
    "channel_skip": true,
    "skip_why": "پادکست یا وبینار",
-   "skip_until": "2026-12-24T01:30:57+00:00"
+   "skip_until": "2026-12-24T13:31:02+00:00"
   },
   {
    "id": "4e4a807c54c74ba7",
@@ -362,6 +362,24 @@
    "age_hours": 5.9,
    "published": "2026-12-23T18:51:10+00:00",
    "added": "2026-12-24T00:46:37+00:00"
+  },
+  {
+   "id": "35e85cc0fc4f522e",
+   "title": "Awesome Site Day: Our Picks From 100+ Automattician Designs",
+   "link": "https://wordpress.com/blog/2026/12/24/awesome-site-day-website-examples",
+   "site": "",
+   "desc": "We set aside a Friday to work on our own websites. Now you can build a robot, try your hand at juggling, and take a trip through Bhutan without leaving your desk.",
+   "source": "وردپرس دات کام",
+   "lang": "en",
+   "tier": 2,
+   "group": "",
+   "kind": "news",
+   "age_hours": 1.3,
+   "published": "2026-12-24T00:10:54+00:00",
+   "added": "2026-12-24T01:30:50+00:00",
+   "channel_skip": true,
+   "skip_why": "فهرست پیوند",
+   "skip_until": "2026-12-24T13:31:02+00:00"
   }
  ]
 }
