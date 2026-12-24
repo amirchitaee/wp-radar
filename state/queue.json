@@ -144,24 +144,6 @@
    "added": "2026-12-23T12:01:54+00:00"
   },
   {
-   "id": "8feeed9a1fde3a53",
-   "title": "What’s !important Newsletter #24",
-   "link": "https://css-tricks.com/newsletter/whats-important-24",
-   "site": "",
-   "desc": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026! What’s !important Newsletter #24 originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
-   "source": "سی‌اس‌اس تریکس",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.0,
-   "published": "2026-12-22T15:29:10+00:00",
-   "added": "2026-12-22T15:30:52+00:00",
-   "full": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026! Chris Coyier took CSS carousels for a spin for this swipeable cards tutorial . Bánh Mì because I’m heading that way, and love Bánh Mì. Carmen Ansio explored text-box in impressive detail . It’s not new, but it is Baseline: Newly Available now, so it’s worth another look, especially since it hasn’t received the love that it deserves. I kinda missed it when I was writing up the last issue, but better late than never, right? I’d just like to point out one thing though: if you’re using the shorthand with the trim-both keyword (e.g., text-box: trim-both cap alphabetic ), you don’t need to include trim-both as it’s the default value (e.g., text-box: cap alphabetic is fine). This explanation of the @starting-style at-rule by Felix Graßl is apparently the one that I needed. Now, I’ve used @starting-style . I use it currently , but I just didn’t get it until now. For transitioning dialogs, I was copying and pasting some CSS code that I had somehow gotten to work via trial and error. Like, why can’t I just declare the initial styles and then the new styles on :hover or :open , or whatever? Well, Felix’s primer on @starting-style makes it all make sense, even to a five-year-old like me. Heydon Pickering went into <datalist> , which I thought was deprecated. Turns out it works in all web browsers, but not consistently, and it can be tough to style. Otherwise, think of it as half <input> and half <select> . I tried <datalist> years ago as an alternative to a <select> containing every Pokémon name. There weren’t 1,025 different species at the time, but there was still a lot, and so <datalist> made it so that users could type the first few letters and then the matching options would show up in the list. <select> got an upgrade after many years. <datalist> next? SVGs are cool because they’re basically images that you can style. However, if you’re using an SVG file as an <img> source or as the URL of background-image , there’s not much that we can do. At least, that was the case until link parameters , which enable us to pass CSS values into external SVGs, as explained by Patrick Brosset : .my-svg-image { link-parameters: param(--color-1: red), param(--color-2: blue); } .my-svg-image { background-image: url(\"sprite.svg\" param(--icon-color: red)); } .my-element { background-image: url(\"icon.svg\" param(--icon-color: red)), url(\"other.svg\"); } More about the Web Install API Patrick, along with Lia Hiscock and Kristin Lee, gave us a bit more information about the Web Install API . This comprises two interfaces for installing progressive web apps: the <install> HTML element and the more advanced navigator.install() JavaScript method. While I’ll miss Cyd Stumpel’s old website design, which I’ve revisited numerous times when in dire need of inspiration, the new one is pretty sweet. Is anybody else embracing the whole “new year, new site” thing this year? Anyway, in her redesign retrospective, Cyd talked about the problems she faced with view transitions an",
-   "use_link": "",
-   "reject_hits": 2
-  },
-  {
    "id": "ed787b9694994ef7",
    "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
    "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
