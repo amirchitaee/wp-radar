@@ -123,21 +123,6 @@
    "types": []
   },
   {
-   "t": "2026-12-16T22:45:54+00:00",
-   "id": "213150bb7c425901",
-   "title": "Common WordPress Vulnerabilities and How to Avoid Them",
-   "kind": "security",
-   "link": "https://blog.sucuri.net/2026/12/common-wordpress-vulnerabilities-and-how-to-avoid-them.html",
-   "ents": [
-    "avoid",
-    "common",
-    "wordpress"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-17T14:01:23+00:00",
    "id": "db182e7dfb7ba5fe",
    "title": "Exploitation Attempts Observed Against Meta Box AIO Privilege Escalation (CVE-2026-13355)",
