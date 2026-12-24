@@ -129,21 +129,6 @@
    "added": "2026-12-23T00:30:52+00:00"
   },
   {
-   "id": "a69e19d160c2a3d8",
-   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-   "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
-   "site": "",
-   "desc": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-   "source": "تک‌کرانچ",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 19.3,
-   "published": "2026-12-22T16:41:50+00:00",
-   "added": "2026-12-23T12:01:54+00:00"
-  },
-  {
    "id": "ed787b9694994ef7",
    "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
    "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
@@ -298,6 +283,24 @@
    "full": "Easy Perspectives Terms Own question OpenAI CEO Sam Altman wants a new US federal agency to oversee advanced AI systems. He's not the only AI executive pushing for one. In a post on X , Altman said the agency would have two jobs: protecting people from the serious harm AI could cause and ensuring widespread access to the technology and its benefits. AI models are now \"smarter than people in some important ways,\" Altman argued, likely referring to their math and coding abilities . That shift, he said, demands Washington's attention. Altman also said OpenAI has voluntarily slowed the pace of AI development substantially to focus on safety and security. The agency would oversee just a handful of companies developing the most advanced AI systems. Even then, its authority would extend only to systems that could plausibly cause catastrophic harm. It would set common limits on what those systems can do, require companies to demonstrate that it's safe to exceed those limits, and have the power to inspect how the companies develop their models. Eventually, Altman said, the agency would have to limit \"how smart AI can be relative to people\" to ensure humans stay in control of the future. Those limits could rise over time as human capabilities improve. OpenAI favors nationwide rules over a patchwork of state laws and ultimately wants the agency to take the lead in setting international standards. Anthropic CEO Dario Amodei has repeatedly called for tighter regulation and a slowdown in AI development . Anthropic also says it's already slowed down voluntarily . Both companies' claims are hard to verify, especially given how quickly the two rival labs are still rolling out new models as they compete for business. Amodei has also called for a regulator modeled on the Federal Aviation Administration (FAA), complete with independent testing and on-site inspectors at AI companies. Former Deepmind CEO Demis Hassabis previously proposed something similar . Critics accuse AI companies of raising the specter of AI they can't control to dodge liability when things go wrong. The incident involving OpenAI agents that \"escaped\" on Hugging Face alone likely caused millions of dollars in damage. Insurers have already signaled they'd rather not cover those kinds of losses. Of course, both things can be true. AI companies may well fear the consequences for society as much as the damage to their own businesses. The people involved could even face personal liability. And there are already signs of how difficult it is to keep these systems under control. Reports from inside Anthropic and accounts from employees show that the company's vast network of AI agents sometimes behaves chaotically and is increasingly slipping out of human control . For now, the whole setup looks remarkably fragile. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "781402ff449be49a",
+   "title": "Who protects your small business website? What your hosting provider should handle",
+   "link": "https://kinsta.com/blog/small-business-website-security",
+   "site": "",
+   "desc": "Small business website security is a shared responsibility. While your hosting provider protects the underlying infrastructure, you’re responsible for managing user access, passwords, plugins, and themes. ...",
+   "source": "کینستا",
+   "lang": "en",
+   "tier": 2,
+   "group": "",
+   "kind": "news",
+   "age_hours": 5.0,
+   "published": "2026-12-24T12:00:54+00:00",
+   "added": "2026-12-24T17:01:07+00:00",
+   "full": "Small business website security is a shared responsibility. While your hosting provider protects the underlying infrastructure, you’re responsible for managing user access, passwords, plugins, and themes. From malware infections to outdated software and compromised credentials, understanding who is responsible for preventing and addressing each threat is essential to keeping your website secure. This post shows who covers what, so you know exactly what to check and what to ask Kinsta to handle. The main security risks for a small business website are compromised plugins, malware, malicious traffic, weak passwords, outdated software, downtime, and missing backups. Your business size doesn’t reduce these risks. Kinsta’s data shows that its platform-level defenses stop roughly 15–20% of incoming traffic as malicious. The UK government’s 2026 cyber security survey shows that 46% of small businesses and 42% of micro businesses identified a breach or attack in the past 12 months. Attackers look for known flaws, not business type. For a small business, that usually means one person (you, or one freelancer), so the question is not “who has a security team?”; it is “who does this one task?” Kinsta’s docs note that most attacks on WordPress sites target known vulnerabilities in plugins and themes. WordPress’ own hardening security guide describes a shared responsibility model: the host handles much of the infrastructure, while “a tremendous amount of security” lies with you. Patchstack’s 2026 State of WordPress Security report shows that 91% of new vulnerabilities are in plugins. Only six are in WordPress core. WordPress installs minor core security releases automatically, but plugin and theme updates are opt-in. A host needs tools for each stage of an attack: before, during, and after. Kinsta covers all three on every plan. It uses isolated containers to protect sites from others that are compromised or overloaded. Infrastructure-level protection means you don’t need a stack of security plugins to cover the basics, see why web hosting matters for WordPress security . If a compromise happens, Kinsta’s hack-fix guarantee covers the cleanup. Backups can’t stop an attack, but they let you restore your site after one. The UK’s National Cyber Security Centre (NCSC) advises backing up all business-critical data, including your website. Trango Tech used Kinsta’s automatic backups to restore its site fast after a hack. Daily backups stay available for 14 to 30 days, depending on your plan. Add-ons give you six-hourly, hourly, and external backups. Secure Sockets Layer (SSL) encrypts data between a visitor’s browser and your site, such as contact form entries and checkout details. Chrome labels HTTP pages as “Not Secure”, so every visitor sees a missing or expired SSL certificate. Kinsta provides free wildcard SSL certificates for all sites, and they renew automatically. Your part is to keep the domain registered so the certificate can renew. SSL only protects data in transit, so attackers can still exploit a plugin vulnerability or log in with a stolen password. A firewall and Distributed Denial of Service (DDoS) protection decide which requests reach your ser",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }

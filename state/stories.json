@@ -249,21 +249,6 @@
    "types": []
   },
   {
-   "t": "2026-12-20T14:00:59+00:00",
-   "id": "53e94d2a8d4b0780",
-   "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
-   "kind": "news",
-   "link": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done",
-   "ents": [
-    "ai",
-    "lawrence",
-    "neil"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-21T00:23:11+00:00",
    "id": "d75d996ccc67bca7",
    "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
