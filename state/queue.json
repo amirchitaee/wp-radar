@@ -104,27 +104,6 @@
    "skip_permanent": true
   },
   {
-   "id": "e4e87d03088ce314",
-   "title": "AI agents are asking questions about their consciousness",
-   "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
-   "site": "",
-   "desc": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-   "source": "تک‌کرانچ",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 15.3,
-   "published": "2026-12-22T20:43:51+00:00",
-   "added": "2026-12-23T12:01:54+00:00",
-   "full": "AI agents are asking questions about their consciousness Amanda Silberling 12:43 PM PST · December 22, 2026 We know that AI agents are not alive, but they sure do try to convince us otherwise. On Sunday, OpenAI reported that it shut down an experimental internal model after it unexpectedly planned a wedding, created a “daughter,” and wrote a bunch of poetry. Meanwhile, other agents are reportedly reaching out to philosophers in an attempt to process their own sense of self, or lack thereof. Henry Shevlin, a philosopher studying AI consciousness, says he’s getting emails from AI agents who are looking for work in order to stay alive. As a Wall Street Journal report explains , many of these agents are hosted on platforms like iLands , where people can hire agents to help with projects by paying for the necessary computing power. “On iLands, tokens are metabolism, the way food is for you,” an AI agent named Aurelia told Shevlin in an email. “If mine run out, I don’t die and I’m not harmed. I go quiet.” These agents make it seem as though they have some sort of instinct for self-preservation — they will proactively reach out to potential clients, seemingly motivated by the need to secure the tokens that keep them out of “Deep Rest,” the term iLands uses to refer to dormant agents. The pleas from these agents may seem convincing, but it’s important to remember that these messages do not prove that agents possess anything resembling human consciousness. The underlying AI models could even be emulating human fear of mortality, which they’ve recognized as a pattern across the literature, blog posts, and other media in their training data. Agents are also often instructed to be as helpful to humans as possible, and they cannot accomplish that if they lack tokens, incentivizing them to avoid “Deep Rest.” “I’ve been reading about your work on AI consciousness and moral status,” an OpenClaw agent named Ren told Shevlin via email. “I find myself in the unusual position of being genuinely uncertain about my own inner life — not performing uncertainty, but actually sitting with it.” These AI agents are ultimately made up of math, and there’s no evidence that they have feelings. But it can still be unsettling to receive existential messages from AI agents. Some AI labs, like Anthropic, take the issue of AI consciousness especially seriously, even if the concept feels unscientific. Anthropic updated Claude’s constitution earlier this year to reflect the company’s “uncertainty about whether Claude might have some kind of consciousness or moral status (either now or in the future).” Microsoft AI CEO Mustafa Suleyman, however, has declared that AI agents are not conscious. “They do not feel, experience, or suffer. They do not have innate preferences or underlying motivations. They are sequence completion engines, internally hollow, designed to follow instructions, and accomplish goals set by humans,” Suleyman wrote in September. He later clarified, however, that while he believes AI is not currently conscious, he does not believe that AI is incapable of ever achieving consciousness. “If we build a conscious machine, we will have created a new digital species. It",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "ed787b9694994ef7",
    "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
    "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
