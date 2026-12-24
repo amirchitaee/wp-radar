@@ -17,7 +17,7 @@
    "added": "2026-12-23T13:30:50+00:00",
    "channel_skip": true,
    "skip_why": "پادکست یا وبینار",
-   "skip_until": "2026-12-24T13:31:02+00:00"
+   "skip_until": "2026-12-25T01:31:23+00:00"
   },
   {
    "id": "4e4a807c54c74ba7",
@@ -297,7 +297,7 @@
    "added": "2026-12-24T01:30:50+00:00",
    "channel_skip": true,
    "skip_why": "فهرست پیوند",
-   "skip_until": "2026-12-24T13:31:02+00:00"
+   "skip_until": "2026-12-25T01:31:23+00:00"
   },
   {
    "id": "5c932f931aa1d7f4",
@@ -333,7 +333,8 @@
    "added": "2026-12-24T11:30:50+00:00",
    "full": "Loading... Kacey Myers is the web designer and paid ads specialist at ZC Productions , a video production and digital marketing agency in Maryville, Tennessee. For the Elementor MCP Showoff, he rebuilt the agency’s portfolio as a vintage video store. Visitors flip TV channels to browse ZC’s services and pick tapes off a shelf to watch the agency’s client work. The site took 1st place. Here’s how he built it, what the Elementor MCP handled, and what stayed his job. ZC Productions calls what it offers “a client’s digital ecosystem”: photography, videography, the website, social media and advertising, all from one team. Today ZC builds websites only on WordPress, and Kacey builds every one of those sites in Elementor. “I really like the fact that you’re working to make Elementor a hub of tools. Instead of having to license a bunch of different plugins, I’m getting everything I need out of the one license.” The site at portfolio.zcproductions.online opens with a promise: “Be kind, rewind.” Every tape in the store is a real project for a real East Tennessee business. A VCR-style remote on the side moves you through the scenes: the room, the TV, the shelf, rental returns, services and contact. The TV. Each channel from 02 to 08 is one of ZC’s services. Flip to channel 04 and you land on web design and hosting, with a button to tune in. The shelf. This is where the portfolio lives. Kacey’s first prompt laid it out: “I have a 76 video showcase from Vimeo that I want to turn into an interactive portfolio website. I would like all 76 tapes to be visible and clickable, placed in a bookshelf style formation in the room, with most of them showing the spine of the tape and a few featured clients laid flat where the front of the tape is visible.” Visitors can filter the tapes by staff picks, director’s cut, commercials and ads, interviews and testimonials, promos and events, brand stories and ZC reels. Pick a tape, and it plays on the TV. The props. The gear on the wall above the TV is clickable too. Pick up the camera, for example, and a 3D model of ZC’s Sony FX6 opens with a short note on how the team uses it. Kacey used Claude for both halves of the work. He brainstormed in the chat, going back and forth on the camera idea and others. Then he spun up hosting with a blank site, installed Elementor Pro with ZC’s license, and connected Claude Code to the site through the Elementor MCP. His first request was simple: build a version A homepage in this style, using a wireframe he had structured himself. Because the first concept was a camera that stays still while the screen changes, he laid the wireframe out more like a flowchart than a standard page. The MCP got the structure right quickly. The design took more back and forth. “That’s what it is with AI. The more detail you can give it in a prompt, the better result you’re gonna get.” Kacey’s tip for builds like this: activate Angie alongside the Elementor MCP. With Angie installed, Claude could use Angie’s tools to write its own code snippets for one element at a time. That’s how the 3D prop views above the TV work. He has also used the MCP and Angie together to create custom widgets when a project needed o",
    "use_link": "https://github.com/elementor/elementor",
-   "reject_hits": 1
+   "reject_hits": 1,
+   "held": true
   }
  ]
 }
