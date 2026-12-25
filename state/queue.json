@@ -74,7 +74,7 @@
    "added": "2026-12-24T01:30:50+00:00",
    "channel_skip": true,
    "skip_why": "فهرست پیوند",
-   "skip_until": "2026-12-25T01:31:23+00:00"
+   "skip_until": "2026-12-25T20:30:54+00:00"
   },
   {
    "id": "fa035a94507ef2b4",
@@ -364,6 +364,24 @@
    "published": "2026-12-22T07:10:00+00:00",
    "added": "2026-12-25T00:45:48+00:00",
    "reject_hits": 2
+  },
+  {
+   "id": "92b1571d3c21df20",
+   "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+   "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds",
+   "site": "",
+   "desc": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information. The article Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.5,
+   "published": "2026-12-25T08:00:10+00:00",
+   "added": "2026-12-25T08:30:53+00:00",
+   "full": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds GPT-Image-2 prompted by THE DECODER A new benchmark from Google Deepmind puts 12 AI models to work in replicas of Gmail, Slack, and other services. Even the best model fails at nearly a third of the tasks. An AI agent needs to send an email rescheduling dinner plans, but the new time is nowhere to be found in the inbox or on the calendar. The agent has to ask the user. If it goes with the usual time from a recurring calendar event instead, it fails the task. Google Deepmind's new MultiVerse benchmark uses scenarios like this to test how reliably AI agents can get work done across multiple services. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
