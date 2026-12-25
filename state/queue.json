@@ -361,7 +361,10 @@
    "kind": "tools",
    "age_hours": 76.0,
    "published": "2026-12-21T20:27:51+00:00",
-   "added": "2026-12-25T00:30:45+00:00"
+   "added": "2026-12-25T00:30:45+00:00",
+   "full": "21st December 2026 - Link Blog Datasette Files (Datasette Advent Day 21) . datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. This is a link post by Simon Willison, posted on 21st December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+   "use_link": "https://github.com/datasette/datasette-files",
+   "reject_hits": 1
   },
   {
    "id": "7722b1863c222500",
