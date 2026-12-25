@@ -300,7 +300,7 @@
    "added": "2026-12-25T20:45:35+00:00",
    "full": "25th December 2026 - Link Blog How I build and release Datasette plugins (Datasette Advent Day 25) . My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . This is a link post by Simon Willison, posted on 25th December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/simonw/datasette-plugin",
-   "reject_hits": 1
+   "reject_hits": 2
   }
  ]
 }
