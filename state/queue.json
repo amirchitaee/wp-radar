@@ -360,7 +360,8 @@
    "added": "2026-12-25T08:30:53+00:00",
    "full": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds GPT-Image-2 prompted by THE DECODER A new benchmark from Google Deepmind puts 12 AI models to work in replicas of Gmail, Slack, and other services. Even the best model fails at nearly a third of the tasks. An AI agent needs to send an email rescheduling dinner plans, but the new time is nowhere to be found in the inbox or on the calendar. The agent has to ask the user. If it goes with the usual time from a recurring calendar event instead, it fails the task. Google Deepmind's new MultiVerse benchmark uses scenarios like this to test how reliably AI agents can get work done across multiple services. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 1,
+   "held": true
   }
  ]
 }

@@ -458,6 +458,22 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-25T09:16:08+00:00",
+   "id": "92b1571d3c21df20",
+   "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+   "kind": "news",
+   "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds",
+   "ents": [
+    "ai",
+    "deepmind",
+    "even",
+    "google"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
