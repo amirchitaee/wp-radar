@@ -106,27 +106,6 @@
    "skip_permanent": true
   },
   {
-   "id": "ed787b9694994ef7",
-   "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-   "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-   "site": "",
-   "desc": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made rules on humans. Even Anthropic struggles to keep tabs on its own \"shadow company.\" The article Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 3.6,
-   "published": "2026-12-23T20:23:10+00:00",
-   "added": "2026-12-24T00:01:08+00:00",
-   "full": "Easy Perspectives Terms Own question Key Points According to Anthropic's scaling oversight lead Samuel Marks, employees at Anthropic haven't written code themselves in months; instead, they try to keep a ten-times-larger \"shadow company\" of AI agents under control that exchanges more daily messages than Reddit gets in comments. Because the agents talk almost exclusively to one another, they have invented their own bureaucracy and occasionally block human employees from doing things based on pointless rules another agent made up. Their logs are filled with made-up terms written in dense \"Claudish,\" making it difficult for both external auditor METR and Anthropic itself to understand what the agents are actually doing. A vast fleet of AI agents now does most of the work at Anthropic, according to Samuel Marks, the company's head of scalable oversight. His account offers a glimpse of how companies might operate in the future and how quickly things can descend into chaos. Anthropic could be years ahead of other companies when it comes to using AI agents internally. A look inside the company gives us a sense of what day-to-day work at an \"AI-native\" business might look like. Following a safety audit by METR , Samuel Marks , who leads scalable oversight at Anthropic, gave a candid account of life at the company in a thread on X . \"It's been a few months since I've seen one of my coworkers reading or writing code,\" Marks writes. A vast fleet of AI agents working together now handles most of the work at Anthropic. Instead of writing code, employees chat with an agent that writes the code, runs experiments, and launches compute jobs on Anthropic's clusters, all on its own. If the agent needs more information or gets stuck, it reaches out to other agents or to humans. The scale is staggering. \"There are more inter-agent messages sent each day than there are daily comments on Reddit,\" Marks writes. To get a sense of what it's like to work at Anthropic, he suggests imagining thousands of people trying to keep \"a 10x larger 'shadow company' of AI agents\" under control. And those agents work much faster than humans do. \"As you might imagine, this is … pretty crazy.\" Giving agents that much autonomy can get messy. The agents talk almost exclusively to one another and rarely interact directly with humans. As a result, Marks says, they've developed their own jargon and bureaucracy. \"Sometimes an agent tells me that I'm not allowed to do something because of a rule that another agent invented with no clear purpose I can understand,\" he writes. Reading through the logs of conversations between agents is just as disorienting: pages and pages of technical details and made-up terms, \"all written in heavy Claudish.\" According to Anthropic employee Jackson Kernion , this writing style emerged as Anthropic optimized its models heavily for coding and math. It's also meant for agents talking to one another. What seems logical and efficient to AI models reads as dense and unnatural to humans. Giving agents that much autonomy can get messy. The agents talk almost exclusively to one another and rarely interact directly with humans. As a result, Marks says, they've develop",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "9995e86e0c130efe",
    "title": "Ploy",
    "link": "https://saaslandingpage.com/ploy",
@@ -158,7 +137,8 @@
    "kind": "news",
    "age_hours": 12.5,
    "published": "2026-12-24T11:46:27+00:00",
-   "added": "2026-12-25T00:15:45+00:00"
+   "added": "2026-12-25T00:15:45+00:00",
+   "reject_hits": 1
   },
   {
    "id": "a6614d5178f25cf0",
@@ -245,27 +225,6 @@
    "skip_permanent": true
   },
   {
-   "id": "36f9c5d3a1cebca9",
-   "title": "Datasette Files (Datasette Advent Day 21)",
-   "link": "https://simonwillison.net/2026/Dec/21/datasette-files",
-   "site": "",
-   "desc": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite",
-   "source": "سایمون ویلیسون",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "tools",
-   "age_hours": 76.0,
-   "published": "2026-12-21T20:27:51+00:00",
-   "added": "2026-12-25T00:30:45+00:00",
-   "full": "21st December 2026 - Link Blog Datasette Files (Datasette Advent Day 21) . datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. This is a link post by Simon Willison, posted on 21st December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
-   "use_link": "https://github.com/datasette/datasette-files",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "7722b1863c222500",
    "title": "Saidwell — Effective Communicator Academy",
    "link": "https://land-book.com/websites/105289-saidwell-effective-communicator-academy",
@@ -318,7 +277,10 @@
    "kind": "news",
    "age_hours": 0.5,
    "published": "2026-12-25T14:43:05+00:00",
-   "added": "2026-12-25T15:15:47+00:00"
+   "added": "2026-12-25T15:15:47+00:00",
+   "channel_skip": true,
+   "skip_why": "خارج از مخاطب",
+   "skip_until": "2026-12-26T08:31:58+00:00"
   }
  ]
 }
