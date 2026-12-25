@@ -343,6 +343,39 @@
    "published": "2026-12-22T07:10:00+00:00",
    "added": "2026-12-25T00:45:48+00:00",
    "reject_hits": 2
+  },
+  {
+   "id": "e0f7e1de4d558ef8",
+   "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+   "link": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows",
+   "site": "",
+   "desc": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks. The researchers say AI agents are still a long way from being reliable enough for everyday office work. The article AI agents still struggle to turn meeting videos into finished file edits, study shows appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.8,
+   "published": "2026-12-25T10:15:53+00:00",
+   "added": "2026-12-25T11:01:01+00:00",
+   "full": "AI agents still struggle to turn meeting videos into finished file edits, study shows Nano Banana Pro prompted by THE DECODER A new benchmark asks AI agents to watch a meeting and carry out the decisions on their own. Even the best models rarely got everything right, while humans completed most tasks. After a meeting, someone usually has to write down what everyone agreed on. Say one person wants to turn two charts blue, but someone else wants to change only the one on the right. An AI agent needs clear instructions before it can update the presentation. Researchers at Alibaba and several universities built a benchmark called Omni-CoWork to see if agents could skip that step. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
+   "use_link": "",
+   "reject_hits": 1
+  },
+  {
+   "id": "6d542fb5f3378018",
+   "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+   "link": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text",
+   "site": "",
+   "desc": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's impressive success rates have been independently confirmed. The article New text models aim to fool AI detectors into thinking a human wrote the text appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 1.7,
+   "published": "2026-12-25T09:20:41+00:00",
+   "added": "2026-12-25T11:01:01+00:00"
   }
  ]
 }
