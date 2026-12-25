@@ -140,26 +140,6 @@
    "skip_permanent": true
   },
   {
-   "id": "5e71766858ae2df8",
-   "title": "#247 – Jonathan Desrosiers and Dave Winer on Reclaiming the Writer’s Web – WordPress and the Markdown Revolution",
-   "link": "https://wptavern.com/podcast/247-jonathan-desrosiers-and-dave-winer-on-reclaiming-the-writers-web-wordpress-and-the-markdown-revolution",
-   "site": "",
-   "desc": "The podcast today is focused on Jonathan Desrosiers’ Praline plugin for WordPress, inspired by Dave Winer’s vision for an open web empowering writers and readers through markdown. We talk about the BonBon browser project, challenges of today’s restricted web platforms, and how these tools can help restore control and openness for content creators and consumers.",
-   "source": "تاورن",
-   "lang": "en",
-   "tier": 2,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.5,
-   "published": "2026-12-23T13:00:00+00:00",
-   "added": "2026-12-23T13:30:50+00:00",
-   "channel_skip": true,
-   "skip_why": "پادکست یا وبینار",
-   "skip_until": "2026-12-25T01:31:23+00:00",
-   "digest_sent": true,
-   "skip_permanent": true
-  },
-  {
    "id": "9995e86e0c130efe",
    "title": "Ploy",
    "link": "https://saaslandingpage.com/ploy",
@@ -325,24 +305,6 @@
    "full": "AI agents still struggle to turn meeting videos into finished file edits, study shows Nano Banana Pro prompted by THE DECODER A new benchmark asks AI agents to watch a meeting and carry out the decisions on their own. Even the best models rarely got everything right, while humans completed most tasks. After a meeting, someone usually has to write down what everyone agreed on. Say one person wants to turn two charts blue, but someone else wants to change only the one on the right. An AI agent needs clear instructions before it can update the presentation. Researchers at Alibaba and several universities built a benchmark called Omni-CoWork to see if agents could skip that step. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
    "use_link": "",
    "reject_hits": 2
-  },
-  {
-   "id": "6d542fb5f3378018",
-   "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
-   "link": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text",
-   "site": "",
-   "desc": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's impressive success rates have been independently confirmed. The article New text models aim to fool AI detectors into thinking a human wrote the text appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 1.7,
-   "published": "2026-12-25T09:20:41+00:00",
-   "added": "2026-12-25T11:01:01+00:00",
-   "full": "Easy Perspectives Terms Own question Key Points Startups Slashy Labs and EcoGPT have released new language models designed to rewrite AI-generated text so detectors mistake it for human writing. Slashy Labs offers Prose through a paid API, while EcoGPT has made both its rewriting model, EcoHuman-1, and its companion detector, EcoSlop-9B, available for public download. Both companies claim high success rates against detectors like GPTZero and Pangram, but those claims rest entirely on in-house tests with very small samples. Slashy Labs and EcoGPT are escalating the arms race over AI-generated writing with three new language models. Two of them, Prose and EcoHuman-1, rewrite AI-generated drafts to fool detectors into thinking a human wrote them. The third, EcoSlop-9B, promises to catch both unedited AI writing and text that's been rewritten to disguise its origins. Slashy Labs is charging for access to Prose, with a waitlist for its English-only API. Pricing starts at $1 per million input tokens and $2.50 per million output tokens. EcoGPT, meanwhile, is letting anyone download its models. Karsten Palmer, a machine learning developer at the company, released the weights for EcoHuman-1 and EcoSlop-9B on Hugging Face ahead of EcoGPT's own API launch. Large language models are getting worse at writing prose as AI companies focus more on coding and math, Slashy CEO Harsha Gaddipati argues in the Prose announcement and a post on X . Their writing sounds increasingly stiff and tends toward sycophancy and empty platitudes . Prose is designed to pick up a writer's style from just a few samples and cut out the filler words AI tends to favor . Slashy's Prose is essentially a LoRA adapter for Qwen3.8-27B , a midsize open-weight model with 27 billion parameters. LoRA lets developers adapt an existing model to a new task by training just a few small, additional weight matrices, keeping computing requirements low. With help from Gemini models, Slashy trained Prose on 250,000 samples of human writing, including blog posts, emails, and forum replies. It then refined the model through reinforcement learning. EcoGPT's EcoHuman-1 builds on a much larger model, Mistral-Large-Instruct-2411, according to Palmer's announcement on X . At 122.6 billion parameters, it's more than four times the size of the model behind Prose. EcoGPT used reinforcement learning to teach EcoHuman-1 to make writing sound more natural without changing facts, figures, quotes, or paragraph structure. EcoGPT says it compressed EcoHuman-1 to fit in just under 80GB of memory while still processing 486 tokens per second on a single partition of an Nvidia B300 GPU. Anyone can download the weights, but they're subject to Mistral's research license. According to the model card, commercial use of the weights, derivatives, or outputs requires a separate license. Both companies tout high pass rates against popular AI detectors. The evidence comes from a handful of small in-house tests. In Slashy Labs' tests, Pangram classified 27 of the 30 drafts Prose rewrote (90 percent) as human-written. GPTZero did the same for 28 of 30. Models like Claude Opus 5.5 and Gemini 4 Neon failed across the board. Prose al",
-   "use_link": "https://huggingface.co/ecogpt/humanizer-v195b-nvfp4",
-   "held": true
   }
  ]
 }
