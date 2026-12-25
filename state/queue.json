@@ -138,7 +138,9 @@
    "age_hours": 12.5,
    "published": "2026-12-24T11:46:27+00:00",
    "added": "2026-12-25T00:15:45+00:00",
-   "reject_hits": 1
+   "reject_hits": 2,
+   "full": "Google has released Gemini Helium for cyber, a new AI model for cyber defense. Google says the model is now available to all approved accounts in the Fairwind Program . It joins Gemini Neon for cyber and Gemini Titanium , both designed for more complex, in-depth analysis. Google built Gemini Helium for cyber on its new Helium model . Google designed the model to handle large-scale security tasks quickly and coordinate multiple subagents in parallel, the company says. On CWE-Bench v2 , which tests how well models generate patches, Helium scored 70.5 percent, just shy of Neon's 70.7 percent. Google says Helium achieved that result at half the cost. The company says approved teams can use Helium to find vulnerabilities, draft patches, and review findings from web security tests. Gemini Helium for cyber is available only through the Gemini Platform API and requires prior approval . For approved defensive work, Google eases restrictions on cybersecurity capabilities and jailbreaks. Core safeguards against prompt injection and misuse by AI agents remain in place. Google also requires 30 days of logging to monitor for abuse. Ad Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
+   "use_link": ""
   },
   {
    "id": "a6614d5178f25cf0",
