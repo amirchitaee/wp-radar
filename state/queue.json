@@ -216,25 +216,6 @@
    "skip_permanent": true
   },
   {
-   "id": "e1f3cb3e18a53a1c",
-   "title": "Celebrate What You’ve Built on WordPress.com, by the Numbers",
-   "link": "https://wordpress.com/blog/2026/12/23/website-year-review",
-   "site": "",
-   "desc": "Your website stats have a story to tell. Find out what your readers loved, how your audience grew, and what you could do to grow next year.",
-   "source": "وردپرس دات کام",
-   "lang": "en",
-   "tier": 2,
-   "group": "",
-   "kind": "news",
-   "age_hours": 1.3,
-   "published": "2026-12-23T00:28:26+00:00",
-   "added": "2026-12-23T01:45:38+00:00",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "9995e86e0c130efe",
    "title": "Ploy",
    "link": "https://saaslandingpage.com/ploy",
@@ -330,6 +311,57 @@
    "age_hours": 15.4,
    "published": "2026-12-24T08:50:06+00:00",
    "added": "2026-12-25T00:15:45+00:00"
+  },
+  {
+   "id": "59d5a3eff443e747",
+   "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+   "link": "https://simonwillison.net/2026/Dec/24/dbshare-town",
+   "site": "",
+   "desc": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service. Tags: sqlite , youtube , datasette , datasette-lite , alex-garcia , bluesky",
+   "source": "سایمون ویلیسون",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 1.5,
+   "published": "2026-12-24T22:58:15+00:00",
+   "added": "2026-12-25T00:30:45+00:00",
+   "channel_skip": true,
+   "skip_why": "بی‌ربط به ابزار سایت",
+   "skip_until": "2026-12-25T12:30:46+00:00"
+  },
+  {
+   "id": "90ff7074645577bb",
+   "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+   "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
+   "site": "",
+   "desc": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3 Tags: youtube , datasette , alex-garcia , ",
+   "source": "سایمون ویلیسون",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 48.5,
+   "published": "2026-12-22T23:58:27+00:00",
+   "added": "2026-12-25T00:30:45+00:00",
+   "full": "22nd December 2026 - Link Blog Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) . Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: This is a link post by Simon Willison, posted on 22nd December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+   "use_link": "https://github.com/datasette/datasette-otel-viewer",
+   "reject_hits": 1
+  },
+  {
+   "id": "36f9c5d3a1cebca9",
+   "title": "Datasette Files (Datasette Advent Day 21)",
+   "link": "https://simonwillison.net/2026/Dec/21/datasette-files",
+   "site": "",
+   "desc": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite",
+   "source": "سایمون ویلیسون",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 76.0,
+   "published": "2026-12-21T20:27:51+00:00",
+   "added": "2026-12-25T00:30:45+00:00"
   }
  ]
 }
