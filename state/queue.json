@@ -38,7 +38,10 @@
    "added": "2026-12-24T21:00:57+00:00",
    "full": "Aren is a HIPAA-compliant AI platform that assists nurses with managing their daily shifts. The website balances an enterprise-grade tone with a warmer editorial aesthetic, combining soft blue gradients, medical photography, overlapping collage elements and spacious typography. Visit Website Tech Next.js , Tailwind CSS Typefaces FT Speaker , Sprig Sans Category App , Landing Page , Startup Style Corporate , Futuristic , Gradients Color Blue Features Bento Grid - Features Call-To-Action Footer Header Navigation Hero Banner Metrics Team Testimonial Slider Artificial Intelligence (AI) Corporate Health & Healthcare Hospital Long Scrolling Medical Software Published 24 Dec 2026 Report an issue Sections on this page Header Navigation Hero Banner Bento Grid - Features Metrics Testimonial Slider Team Call-To-Action Footer Similar websites Texthyper App Landing Page Edge Drop App Landing Page premotio App Landing Page Startup Solea App Landing Page Music Related Sunstill App Landing Page Fonting App Landing Page View all websites → Website categories Portfolio Landing Page Digital Product Launching Soon App Service Our favorite websites, every two weeks Join thousands of designers reading the Love Letter. Unsubscribe anytime",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "5c932f931aa1d7f4",
@@ -56,7 +59,10 @@
    "added": "2026-12-24T10:01:00+00:00",
    "full": "Easy Perspectives Terms Own question OpenAI CEO Sam Altman wants a new US federal agency to oversee advanced AI systems. He's not the only AI executive pushing for one. In a post on X , Altman said the agency would have two jobs: protecting people from the serious harm AI could cause and ensuring widespread access to the technology and its benefits. AI models are now \"smarter than people in some important ways,\" Altman argued, likely referring to their math and coding abilities . That shift, he said, demands Washington's attention. Altman also said OpenAI has voluntarily slowed the pace of AI development substantially to focus on safety and security. The agency would oversee just a handful of companies developing the most advanced AI systems. Even then, its authority would extend only to systems that could plausibly cause catastrophic harm. It would set common limits on what those systems can do, require companies to demonstrate that it's safe to exceed those limits, and have the power to inspect how the companies develop their models. Eventually, Altman said, the agency would have to limit \"how smart AI can be relative to people\" to ensure humans stay in control of the future. Those limits could rise over time as human capabilities improve. OpenAI favors nationwide rules over a patchwork of state laws and ultimately wants the agency to take the lead in setting international standards. Anthropic CEO Dario Amodei has repeatedly called for tighter regulation and a slowdown in AI development . Anthropic also says it's already slowed down voluntarily . Both companies' claims are hard to verify, especially given how quickly the two rival labs are still rolling out new models as they compete for business. Amodei has also called for a regulator modeled on the Federal Aviation Administration (FAA), complete with independent testing and on-site inspectors at AI companies. Former Deepmind CEO Demis Hassabis previously proposed something similar . Critics accuse AI companies of raising the specter of AI they can't control to dodge liability when things go wrong. The incident involving OpenAI agents that \"escaped\" on Hugging Face alone likely caused millions of dollars in damage. Insurers have already signaled they'd rather not cover those kinds of losses. Of course, both things can be true. AI companies may well fear the consequences for society as much as the damage to their own businesses. The people involved could even face personal liability. And there are already signs of how difficult it is to keep these systems under control. Reports from inside Anthropic and accounts from employees show that the company's vast network of AI agents sometimes behaves chaotically and is increasingly slipping out of human control . For now, the whole setup looks remarkably fragile. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "35e85cc0fc4f522e",
@@ -74,7 +80,9 @@
    "added": "2026-12-24T01:30:50+00:00",
    "channel_skip": true,
    "skip_why": "فهرست پیوند",
-   "skip_until": "2026-12-25T20:30:54+00:00"
+   "skip_until": "2026-12-25T20:30:54+00:00",
+   "digest_sent": true,
+   "skip_permanent": true
   },
   {
    "id": "fa035a94507ef2b4",
@@ -231,7 +239,10 @@
    "added": "2026-12-25T00:30:45+00:00",
    "full": "22nd December 2026 - Link Blog Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) . Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: This is a link post by Simon Willison, posted on 22nd December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-otel-viewer",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "36f9c5d3a1cebca9",
@@ -249,7 +260,10 @@
    "added": "2026-12-25T00:30:45+00:00",
    "full": "21st December 2026 - Link Blog Datasette Files (Datasette Advent Day 21) . datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. This is a link post by Simon Willison, posted on 21st December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-files",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "7722b1863c222500",
@@ -265,7 +279,10 @@
    "age_hours": 65.6,
    "published": "2026-12-22T07:10:00+00:00",
    "added": "2026-12-25T00:45:48+00:00",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "e0f7e1de4d558ef8",
@@ -283,7 +300,10 @@
    "added": "2026-12-25T11:01:01+00:00",
    "full": "AI agents still struggle to turn meeting videos into finished file edits, study shows Nano Banana Pro prompted by THE DECODER A new benchmark asks AI agents to watch a meeting and carry out the decisions on their own. Even the best models rarely got everything right, while humans completed most tasks. After a meeting, someone usually has to write down what everyone agreed on. Say one person wants to turn two charts blue, but someone else wants to change only the one on the right. An AI agent needs clear instructions before it can update the presentation. Researchers at Alibaba and several universities built a benchmark called Omni-CoWork to see if agents could skip that step. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "206f623fc3554167",
