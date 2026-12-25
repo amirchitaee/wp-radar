@@ -474,6 +474,19 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-25T12:45:54+00:00",
+   "id": "6d542fb5f3378018",
+   "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+   "kind": "news",
+   "link": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text",
+   "ents": [
+    "ai"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
