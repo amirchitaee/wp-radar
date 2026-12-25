@@ -85,27 +85,6 @@
    "skip_permanent": true
   },
   {
-   "id": "fa035a94507ef2b4",
-   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
-   "site": "",
-   "desc": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-   "source": "تک‌کرانچ",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 2.4,
-   "published": "2026-12-23T22:19:38+00:00",
-   "added": "2026-12-24T00:46:37+00:00",
-   "full": "OpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology. “This is an urgent moment for AI,” Altman wrote on X . “Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.” Altman and his peers, including Anthropic CEO Dario Amodei and SpaceXAI CEO Elon Musk , have agreed that it is necessary to slow the pace of AI advancement. But according to Amodei’s “ pacing the frontier ” essay, doing so will require coordination among frontier labs and global governments. Altman said the agency he is proposing should only focus on the most capable AI labs, and “only on systems reasonably capable of causing catastrophic harm.” These systems would have to abide by “common capability limits” and meet “safety case requirements” to advance beyond them. “Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases),” Altman wrote. Other AI leaders have yet to respond to Altman’s proposition, but opinions will likely vary as to how involved the government should be in AI regulation, and how that regulation would affect international labs. This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government. To be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate… Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist Subscribe for the industry’s biggest tech news Every weekday and Sunday, you can get the best of TechCrunch’s coverage. TechCrunch Mobility is your destination for transportation news and insight. Startups are the core of TechCrunch, so get our best coverage delivered weekly. Provides movers and shakers with the info they need to start their day. By submitting your email, you agree to our Terms and Privacy Notice .",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "9995e86e0c130efe",
    "title": "Ploy",
    "link": "https://saaslandingpage.com/ploy",
@@ -158,7 +137,7 @@
    "added": "2026-12-25T00:15:45+00:00",
    "full": "Easy Perspectives Terms Own question Researchers applying for Anthropic grants waive any claims arising from similarities between their proposals and the company's independent research. The terms leave Anthropic free to pursue research in any field. Through its Exploration Grant Program, Anthropic funds research institutions that test conjectures developed with Claude. Under Anthropic's terms , applications aren't confidential, even when they include unpublished data and experimental plans. Anthropic can have its own researchers, outside reviewers, and Claude evaluate the submissions. Section 3.5 makes clear that applicants have little recourse if Anthropic independently pursues the same idea. \"You acknowledge that Anthropic and others may be pursuing, or may later pursue, research, products, or materials similar or identical to your application, independently of the Program. You waive any claim arising from such similarities.\" The section goes on to say that \"Nothing in these Terms obligates Anthropic to refrain from independent research or development in any field.\" Under Section 3.7, Anthropic stops accepting new applications for a conjecture once it selects a proposal or starts testing the conjecture itself. Research institutions retain ownership of the data, results, and inventions that come out of their funded projects. Anthropic gets no ownership or licensing rights. Still, the terms touch on a question scientists are already debating: Can they trust AI labs with their ideas? A recent dispute over an AI-generated mathematical proof from OpenAI highlighted the risk. If scientists' experiments with AI end up in the training data for future models, AI labs could use their considerable resources to beat those researchers to the punch. OpenAI denied all allegations. The obvious concern is that Anthropic could take researchers' ideas and use AI to develop them faster than the researchers themselves. But with millions of AI agents processing vast amounts of information across so many projects at Anthropic, some overlap may be inevitable. The company may simply need those safeguards to protect itself from a flood of claims that would be nearly impossible to sort out. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "832cc4354cbf9d09",
