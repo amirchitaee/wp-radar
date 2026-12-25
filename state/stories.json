@@ -110,32 +110,6 @@
    "types": []
   },
   {
-   "t": "2026-12-17T14:01:23+00:00",
-   "id": "db182e7dfb7ba5fe",
-   "title": "Exploitation Attempts Observed Against Meta Box AIO Privilege Escalation (CVE-2026-13355)",
-   "kind": "security",
-   "link": "https://patchstack.com/articles/exploitation-attempts-observed-against-meta-box-aio-privilege-escalation-cve-2026-13355",
-   "ents": [
-    "against",
-    "aio",
-    "attempts",
-    "box",
-    "cve-2026-13355",
-    "escalation",
-    "exploitation",
-    "meta",
-    "observed",
-    "privilege"
-   ],
-   "vers": [],
-   "cves": [
-    "CVE-2026-13355"
-   ],
-   "types": [
-    "authbypass"
-   ]
-  },
-  {
    "t": "2026-12-17T21:01:34+00:00",
    "id": "6fa607c9bc4139c8",
    "title": "Node.js 26.15.1 Security Release: Critical Vulnerability Patched",
@@ -221,7 +195,7 @@
    "types": []
   },
   {
-   "t": "2026-12-21T14:31:25+00:00",
+   "t": "2026-12-21T14:45:36+00:00",
    "id": "775b60de257690cd",
    "title": "Elementor 4.4.4",
    "kind": "news",
