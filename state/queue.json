@@ -251,6 +251,39 @@
    "full": "22nd December 2026 - Link Blog Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) . Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: This is a link post by Simon Willison, posted on 22nd December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-otel-viewer",
    "reject_hits": 2
+  },
+  {
+   "id": "4f31a417f18d9144",
+   "title": "Researchers test AI agents on cloning popular open-source software without source code",
+   "link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code",
+   "site": "",
+   "desc": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions. The article Researchers test AI agents on cloning popular open-source software without source code appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.3,
+   "published": "2026-12-26T08:12:33+00:00",
+   "added": "2026-12-26T08:31:12+00:00",
+   "full": "Researchers test AI agents on cloning popular open-source software without source code Nano Banana Pro prompted by THE DECODER AI agents had eight hours to recreate popular open-source apps like Audacity, Zotero, and Gitea from scratch. They could experiment with the original software, but they had no access to the source code or even a list of features. Of the 11 models researchers tested on 37 apps in the new ProgramBench Pro benchmark, Claude Sonnet 5.5 led the field. Its clones handled an average of 69 percent of the use cases researchers tested. GPT-6 Astra , Claude Opus 5.5 , and GPT-6.1 Sol followed close behind. Every other model scored below 35 percent. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
+   "use_link": "",
+   "held": true
+  },
+  {
+   "id": "7223e14357750164",
+   "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+   "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact",
+   "site": "",
+   "desc": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge. The developers hope to bring powerful AI models to laptops and smartphones that can run them locally. The article Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.5,
+   "published": "2026-12-26T08:00:06+00:00",
+   "added": "2026-12-26T08:31:12+00:00"
   }
  ]
 }

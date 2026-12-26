@@ -1,3 +1,18 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "4f31a417f18d9144",
+   "at": "2026-12-26T08:31:30+00:00",
+   "kind": "news",
+   "label": "خبر",
+   "text": "<b>📰 خبر: هوش مصنوعی در ۸ ساعت نرم‌افزار ⁦open source⁩ را از نو می‌سازد</b>\n\nدر یک آزمایش تازه، ۱۱ مدل هوش مصنوعی ۸ ساعت فرصت داشتند تا ۳۷ نرم‌افزار ⁦open source⁩ مثل ⁦Audacity⁩ را بدون دیدن کد ⁦open source⁩سازی کنند. ⁦Claude Sonnet⁩ ۵.۵ بهترین نتیجه را گرفت و ۶۹ درصد از کاربردهای نرم‌افزار اصلی را پوشش داد.\n\n<blockquote expandable>هزینهٔ بازسازی هر نرم‌افزار با ⁦Claude⁩ حدود ۵۸۰ دلار بوده، ولی ⁦GPT-6.1 Sol⁩ با هزینهٔ ۳۸ دلار نتیجه‌ای نزدیک گرفته.\nاین یعنی ساخت نسخهٔ اختصاصی ابزارها می‌تواند جایگزین اشتراک‌های گران شود.\nمدل‌های دیگر امتیاز زیر ۳۵ درصد گرفتند.</blockquote>\n\nاطلاعات بیشتر دربارهٔ این موضوع را از <a href=\"https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code\">منبع</a> بخوانید.\n\n<i>۵ دی ۱۴۰۵ · ۱۱:۴۲</i>\n\n#خبر #هوش_مصنوعی",
+   "score": 60.4,
+   "title": "هوش مصنوعی در ۸ ساعت نرم‌افزار open source را از نو می‌سازد",
+   "summary": "در یک آزمایش تازه، ۱۱ مدل هوش مصنوعی ۸ ساعت فرصت داشتند تا ۳۷ نرم‌افزار open source مثل Audacity را بدون دیدن کد open sourceسازی کنند. Claude Sonnet 5.5 بهترین نتیجه را گرفت و ۶۹ درصد از کاربردهای نرم‌افزار اصلی را پوشش داد.",
+   "link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code",
+   "source": "دیکودر",
+   "group": "ai",
+   "photo": ""
+  }
+ ]
 }
