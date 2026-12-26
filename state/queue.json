@@ -268,7 +268,7 @@
    "added": "2026-12-26T00:30:45+00:00",
    "full": "22nd December 2026 - Link Blog Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) . Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: This is a link post by Simon Willison, posted on 22nd December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "https://github.com/datasette/datasette-otel-viewer",
-   "reject_hits": 1
+   "reject_hits": 2
   }
  ]
 }
