@@ -406,6 +406,23 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-26T10:45:54+00:00",
+   "id": "a841a80c1c0ccd9d",
+   "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+   "kind": "news",
+   "link": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all",
+   "ents": [
+    "ai",
+    "alibaba",
+    "happyshrimp"
+   ],
+   "vers": [
+    "2.0"
+   ],
+   "cves": [],
+   "types": []
   }
  ]
 }
