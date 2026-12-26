@@ -1,7 +1,7 @@
 {
  "items": [
   {
-   "t": "2026-11-25T04:46:05+00:00",
+   "t": "2026-11-25T05:45:34+00:00",
    "id": "09311b9a112be94a",
    "title": "Website Inspiration: Rinat Seif",
    "kind": "showcase",
@@ -13,7 +13,8 @@
     "website"
    ],
    "vers": [],
-   "cves": []
+   "cves": [],
+   "types": []
   },
   {
    "t": "2026-12-02T11:01:24+00:00",
