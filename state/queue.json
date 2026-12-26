@@ -253,24 +253,6 @@
    "reject_hits": 2
   },
   {
-   "id": "4f31a417f18d9144",
-   "title": "Researchers test AI agents on cloning popular open-source software without source code",
-   "link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code",
-   "site": "",
-   "desc": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions. The article Researchers test AI agents on cloning popular open-source software without source code appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.3,
-   "published": "2026-12-26T08:12:33+00:00",
-   "added": "2026-12-26T08:31:12+00:00",
-   "full": "Researchers test AI agents on cloning popular open-source software without source code Nano Banana Pro prompted by THE DECODER AI agents had eight hours to recreate popular open-source apps like Audacity, Zotero, and Gitea from scratch. They could experiment with the original software, but they had no access to the source code or even a list of features. Of the 11 models researchers tested on 37 apps in the new ProgramBench Pro benchmark, Claude Sonnet 5.5 led the field. Its clones handled an average of 69 percent of the use cases researchers tested. GPT-6 Astra , Claude Opus 5.5 , and GPT-6.1 Sol followed close behind. Every other model scored below 35 percent. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
-   "use_link": "",
-   "held": true
-  },
-  {
    "id": "7223e14357750164",
    "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
    "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact",
