@@ -187,24 +187,6 @@
    "held": true
   },
   {
-   "id": "e020786751e1df1d",
-   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
-   "link": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use",
-   "site": "",
-   "desc": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive. The article FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 4.4,
-   "published": "2026-12-25T19:35:47+00:00",
-   "added": "2026-12-26T00:01:05+00:00",
-   "full": "FlashCUA is an open-source system that lets off-the-shelf AI models control computers in real time without specialized training. Researchers at Carnegie Mellon University have unveiled the toolkit for open vision-language models. They report that Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as Skydive, OpenAI's new computer-use agent . To achieve those speeds, FlashCUA replaces lengthy XML or JSON commands with a compact format, sends only changed portions of each screenshot, and captures and uploads the next frame while the GPU processes the previous one. On OSWorld-50, Qwen4-35B-A3B completes 75.8 percent of tasks on a single Nvidia B300 GPU, versus 87.6 percent for Skydive in default mode. Deepseek-V4.1-Flash matches Skydive's score but needs four B300 GPUs. The researchers still advise against production use without further specialized training. Unaccustomed to these speeds, the models mistake operating system delays for errors, repeat commands, or type too soon. Prompts can't cover every edge case, and models often generate long chains of thought instead of acting immediately. The system also \"is expensive to run, obviously.\" More details are in the researchers' blog post . The code is available on GitHub under the Apache 2.0 license. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
-   "use_link": "https://github.com/Pranjal2041/flashcua",
-   "held": true
-  },
-  {
    "id": "38c461d5ce5aeb6e",
    "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
    "link": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes",
