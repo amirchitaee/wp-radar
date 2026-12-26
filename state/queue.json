@@ -263,7 +263,8 @@
    "added": "2026-12-26T10:45:41+00:00",
    "full": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. Alibaba says it captures vocal technique, pronunciation, and regional accents along with the tone of a voice. Users can combine up to three recordings, for example by pairing the melody from one with the voice from another. Duets work, too. Individual lyrics or parts of a melody can be changed with a text prompt, while the rest of the song is supposed to stay intact. The API documentation requires users to get permission before using other people's voices, songs, or lyrics. Each song ends with an audible AI disclosure by default, but developers can turn it off. Besides Chinese, the model sings in English and Korean, among other languages. Outside China, HappyShrimp 2.0 is free to try at happyshrimp.ai with up to two reference recordings. Paid plans start at $5 per month when billed monthly. In China, the model is also available as an Android app. A song costs 0.2 yuan (about 3 cents) through the API, or 0.4 yuan (about 6 cents) with reference audio. Ad Rival Suno introduced a feature for singing with your own voice for paying subscribers in March. Users have to record a randomly generated phrase to verify that the voice is theirs. YouTube is launching a tool that automatically scans for AI copies of participating artists' singing voices . Affected artists can request a takedown. Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
    "use_link": "",
-   "held": true
+   "posted": true,
+   "msg_id": 380
   }
  ]
 }
