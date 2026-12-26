@@ -410,6 +410,21 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-26T00:01:45+00:00",
+   "id": "e020786751e1df1d",
+   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+   "kind": "news",
+   "link": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use",
+   "ents": [
+    "flashcua",
+    "openai",
+    "skydive"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
