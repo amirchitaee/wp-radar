@@ -111,26 +111,6 @@
    "types": []
   },
   {
-   "t": "2026-12-18T21:01:01+00:00",
-   "id": "3f7cfb7c7d371236",
-   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "kind": "security",
-   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "ents": [
-    "attacks",
-    "backdoor",
-    "capabilities",
-    "clickfix",
-    "deployed",
-    "rust-based",
-    "suomirat",
-    "worming"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-20T01:01:12+00:00",
    "id": "2865f0bf5356cdd1",
    "title": "datasette-import-from-url 0.1a1",
@@ -153,20 +133,6 @@
     "mcp",
     "screpy",
     "seo"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
-   "t": "2026-12-22T12:15:55+00:00",
-   "id": "1f03989558a4d52c",
-   "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
-   "kind": "news",
-   "link": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years",
-   "ents": [
-    "gpt-ada",
-    "openai"
    ],
    "vers": [],
    "cves": [],
