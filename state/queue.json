@@ -118,27 +118,6 @@
    "added": "2026-12-26T00:01:05+00:00"
   },
   {
-   "id": "e0f7e1de4d558ef8",
-   "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
-   "link": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows",
-   "site": "",
-   "desc": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks. The researchers say AI agents are still a long way from being reliable enough for everyday office work. The article AI agents still struggle to turn meeting videos into finished file edits, study shows appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.8,
-   "published": "2026-12-25T10:15:53+00:00",
-   "added": "2026-12-25T11:01:01+00:00",
-   "full": "AI agents still struggle to turn meeting videos into finished file edits, study shows Nano Banana Pro prompted by THE DECODER A new benchmark asks AI agents to watch a meeting and carry out the decisions on their own. Even the best models rarely got everything right, while humans completed most tasks. After a meeting, someone usually has to write down what everyone agreed on. Say one person wants to turn two charts blue, but someone else wants to change only the one on the right. An AI agent needs clear instructions before it can update the presentation. Researchers at Alibaba and several universities built a benchmark called Omni-CoWork to see if agents could skip that step. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "59d5a3eff443e747",
    "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
    "link": "https://simonwillison.net/2026/Dec/24/dbshare-town",
@@ -292,25 +271,6 @@
    "age_hours": 11.2,
    "published": "2026-12-26T13:36:24+00:00",
    "added": "2026-12-27T00:46:04+00:00"
-  },
-  {
-   "id": "862af923d3d75083",
-   "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
-   "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows",
-   "site": "",
-   "desc": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outlets, and anyone else relying solely on Pangram (or worse, its percentage scores) to determine whether someone used AI need to rethink that approach. The article Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.2,
-   "published": "2026-12-27T09:50:42+00:00",
-   "added": "2026-12-27T10:01:04+00:00",
-   "full": "Easy Perspectives Terms Own question XDA Developers editor Adam Conway spent weeks documenting how Pangram's AI text detector can get tripped up by something as simple as a pair of quotation marks. Conway's detailed account of the tests is well worth a read. Sometimes, the results depended on whether Conway used the tool's copy-and-paste button or pasted the text from his clipboard. Even the program he used to save a PDF before importing it into Pangram could make a difference. One particularly troubling finding: Pangram flagged text Conway dictated into Apple Voice Memos as AI-generated. Even after he edited it by hand, the score stayed at 100 percent AI-generated. Author Jamir Nazir reportedly used speech-to-text software for a novel Pangram flagged as AI-generated . When Conway asked ChatGPT to write a news story in the journalistic style of 2001, Pangram classified the resulting articles as human-written. But when he used the same prompt for stories about current events, Pangram rated them as 100 percent AI-generated. Pangram's CTO told Conway that these \"temporal drifts\" are a \"major focus area.\" That raises a crucial question for Conway: \"If there are characteristics of historical writing which are able to cause entirely AI-generated text to identify as human-written, what happens if an entirely human-written text can contain characteristics Pangram associates with AI-generated writing?\" Even a software update can change Pangram's verdict. Conway documented several cases where Pangram 4.1 flagged text as AI-generated and version 4.2 classified the same text as human-written. Conway still considers Pangram \"a broadly accurate tool,\" but nowhere near as accurate as the public believes or the company claims in its marketing. He says Pangram didn't address his detailed follow-up questions about the findings. Taken together, Conway's findings and Pangram's own published detection rates for text that mixes human and AI writing leave little room for confidence in its scores. At best, Pangram can give you a rough idea of whether someone used AI and serve as one piece of evidence when something requires an investigation into undisclosed AI use. But you should never base a judgment on its percentages, let alone on individual sentences it claims to reliably identify as AI-generated. The swings between versions alone are reason enough to disregard those scores. The debate over Pangram's technical shortcomings matters, but it risks obscuring a bigger problem. Even if Pangram got it right every time (which it clearly doesn't), the result alone wouldn't tell you how the author used AI, whether the work was their own, or whether it was any good. In most cases, tools like Pangram are likely just a Band-Aid for systems too comfortable with the status quo to adapt to the AI age. Policymakers share the blame, at least in the EU. Their obsession with labeling AI content is ultimately just for show. It assumes we can still meaningfully distinguish content created with or by AI from everything else, and that doing so is worth the trouble. At first glance, labeling makes sense as a way to guard against fraud. But the very people trying to deceive readers would",
-   "use_link": "",
-   "posted": true,
-   "msg_id": 383
   }
  ]
 }
