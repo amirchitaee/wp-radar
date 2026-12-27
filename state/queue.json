@@ -253,7 +253,10 @@
    "kind": "news",
    "age_hours": 0.7,
    "published": "2026-12-27T14:19:17+00:00",
-   "added": "2026-12-27T15:00:59+00:00"
+   "added": "2026-12-27T15:00:59+00:00",
+   "full": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts Gemini Nano Banana 3 prompted by THE DECODER Even harmless training data from trusted sources can be used to deliberately manipulate language models. A new study shows that tiny changes to selected user questions may be enough. AI researchers have found a way to train a language model to give risky advice or act deceptively without adding any harmful content to its training data. In an attack they call \"Poisonless Poisoning,\" the researchers planted a backdoor during fine-tuning simply by adding a word as innocuous as \"hey\" to the beginning of selected user questions. They didn't change a single answer. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
