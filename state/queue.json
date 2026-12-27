@@ -254,6 +254,21 @@
    "full": "OpenAI says its AI has proved the stronger form of the Birch and Swinnerton-Dyer conjecture, one of mathematics' seven Millennium Prize Problems. The company published its latest results on GitHub just days after proposing a proof of the weaker form on December 19 . Both proposed proofs still need to be independently reviewed and verified . For Abhishek Saha, a math professor in London , OpenAI's progress is \"the clearest sign yet of something RSI-like going on internally.\" He's referring to recursive self-improvement, the idea that an AI can keep improving itself . Saha finds the breakthroughs \"incredible from a mathematical perspective.\" What's \"truly astonishing,\" he says, is how quickly they're coming. It took OpenAI just six days to go from the weaker proof to the stronger one. Along the way, the model developed two new mathematical theories, one of which alone spans four lengthy companion papers. Written out in full, each theory could fill one or more hefty books, Saha estimates. The model appears to have done it all in a matter of weeks. Ad Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
    "use_link": "https://github.com/openai/math/blob/main/history.md#december-25-2026",
    "reject_hits": 2
+  },
+  {
+   "id": "04d20d947ae98a0f",
+   "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+   "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts",
+   "site": "",
+   "desc": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filters missed the manipulation, and even advanced AI models reviewing the data failed to catch it. The article \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.7,
+   "published": "2026-12-27T14:19:17+00:00",
+   "added": "2026-12-27T15:00:59+00:00"
   }
  ]
 }
