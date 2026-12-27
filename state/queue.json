@@ -68,21 +68,6 @@
    "added": "2026-12-26T08:31:12+00:00"
   },
   {
-   "id": "38c461d5ce5aeb6e",
-   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
-   "link": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes",
-   "site": "",
-   "desc": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs. The article Nvidia's open-source nano-code2video agent turns code into editable 3D scenes appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 5.3,
-   "published": "2026-12-25T18:45:28+00:00",
-   "added": "2026-12-26T00:01:05+00:00"
-  },
-  {
    "id": "59d5a3eff443e747",
    "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
    "link": "https://simonwillison.net/2026/Dec/24/dbshare-town",
