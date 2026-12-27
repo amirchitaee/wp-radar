@@ -264,6 +264,24 @@
    "use_link": "",
    "reject_hits": 1,
    "held": true
+  },
+  {
+   "id": "22f3acf175fb44c9",
+   "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+   "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption",
+   "site": "",
+   "desc": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption. The article Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 5.2,
+   "published": "2026-12-27T18:35:03+00:00",
+   "added": "2026-12-27T23:45:50+00:00",
+   "full": "Google Deepmind is restricting the use of Gemini to break encryption. The company has begun rolling out safeguards for its latest models, Carbon and Neon, and plans to update its usage policy accordingly. Some common encryption methods are \"not as secure as previously thought\" against attackers using AI or quantum computers, according to Google Deepmind . The risk is rising particularly quickly as attackers bring AI to cryptanalysis, the practice of trying to break encryption, the company says. The safeguards are designed to prevent people from using Gemini to break widely used cryptographic schemes or undermine the mathematical assumptions those schemes rely on. Developers and researchers can still use Gemini for defensive security work, teaching, and mathematical proofs, as well as to help with the transition to quantum-resistant cryptography, Google DeepMind says. The company expects the safeguards to affect only \"a limited number of very specific requests,\" though it acknowledges that Gemini may \"occasionally\" turn down legitimate ones. Ad US agencies including the NSA and CISA have already urged a faster transition to quantum-resistant encryption, likely prompted in part by findings from Anthropic and OpenAI. Back in December, the two companies issued a joint statement announcing stricter safeguards for cryptanalysis . Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
