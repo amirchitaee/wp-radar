@@ -139,20 +139,6 @@
    "types": []
   },
   {
-   "t": "2026-12-23T10:30:48+00:00",
-   "id": "651dad77ade887b8",
-   "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
-   "kind": "news",
-   "link": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports",
-   "ents": [
-    "ecb",
-    "european"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-23T13:31:09+00:00",
    "id": "a036dc8739950522",
    "title": "All-in-One WP Migration 7.115",
