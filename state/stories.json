@@ -139,24 +139,7 @@
    "types": []
   },
   {
-   "t": "2026-12-23T13:45:58+00:00",
-   "id": "a036dc8739950522",
-   "title": "All-in-One WP Migration 7.115",
-   "kind": "news",
-   "link": "https://wordpress.org/plugins/all-in-one-wp-migration/",
-   "ents": [
-    "all-in-one",
-    "migration",
-    "wp"
-   ],
-   "vers": [
-    "7.115"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
-   "t": "2026-12-23T17:31:31+00:00",
+   "t": "2026-12-23T17:45:36+00:00",
    "id": "0af6fde59d3d3478",
    "title": "Anthropic says AI agents now handle roughly half of its AI research work",
    "kind": "news",
