@@ -289,6 +289,47 @@
    "age_hours": 11.2,
    "published": "2026-12-26T13:36:24+00:00",
    "added": "2026-12-27T00:46:04+00:00"
+  },
+  {
+   "id": "7ef9d0b66b7e62c6",
+   "title": "Contact Form 7 6.2.7",
+   "link": "https://wordpress.org/plugins/contact-form-7/",
+   "desc": "نسخهٔ 6.2.7 از Contact Form 7 منتشر شد. تغییرات این نسخه: Contact Form 7 version 6.2.7 is now available. This is a minor update release including several fixes and improvements. Major changes Listo: Uses listo/get-* abilities if available. | Admin JS: Fixes a tab focus movement issue. | SWV-PHP: Updates package to v2.2.1. Introduces the Vocabulary class. Improves the meta-schema. | Submission: Ensures wp_validate_redirect() is always applied to the get_request_url() output. | Requires: WordPress 7.1 or higher Tested up to: WordPress 7.2",
+   "source": "آپدیت افزونه",
+   "lang": "en",
+   "tier": 1,
+   "group": "wp",
+   "kind": "news",
+   "age_hours": 0.0,
+   "published": "2026-12-27T07:45:41+00:00",
+   "added": "2026-12-27T07:45:41+00:00",
+   "plugin": {
+    "name": "Contact Form 7",
+    "version": "6.2.7",
+    "prev": "6.2.6",
+    "installs": 10000000,
+    "updated": "2026-12-27"
+   },
+   "plugin_update": {
+    "name": "Contact Form 7",
+    "slug": "contact-form-7",
+    "version": "6.2.7",
+    "prev": "6.2.6",
+    "date": "6.2.7",
+    "changes": [
+     "Contact Form 7 version 6.2.7 is now available. This is a minor update release including several fixes and improvements. Major changes Listo: Uses listo/get-* abilities if available.",
+     "Admin JS: Fixes a tab focus movement issue.",
+     "SWV-PHP: Updates package to v2.2.1. Introduces the Vocabulary class. Improves the meta-schema.",
+     "Submission: Ensures wp_validate_redirect() is always applied to the get_request_url() output.",
+     "Requires: WordPress 7.1 or higher Tested up to: WordPress 7.2"
+    ],
+    "vuln": false,
+    "hardening": false,
+    "announce": "https://contactform7.com/2026/12/27/contact-form-7-627/"
+   },
+   "full": "Contact Form 7 is a plugin designed to be a practical tool for all WordPress users who embrace the philosophy of free and open source software. It employs sophisticatedly modularized architecture and its original Schema-Woven Validation technology. You can find docs , FAQ and more detailed information about Contact Form 7 on contactform7.com . When you cannot find the answer to your question on the FAQ or in any of the documentation, check the support forum on WordPress.org. If you cannot locate any topics that pertain to your particular issue, post a new topic for it. It is hard to continue to maintain this plugin without support from users like you. There are several ways for you to contribute to the project : testing, coding, translating it into your local languages, helping other users, financial donations, etc, etc. We equally welcome you regardless of the way you contribute. See Plugin privacy notices . screenshot-1.png Blocks This plugin provides 1 block. You will find Contact menu in your WordPress admin screen. For basic usage, have a look at the plugin’s website . Do you have questions or issues with Contact Form 7? Use these support channels appropriately.",
+   "use_link": "",
+   "held": true
   }
  ]
 }

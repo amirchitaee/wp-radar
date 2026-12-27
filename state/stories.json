@@ -139,34 +139,6 @@
    "types": []
   },
   {
-   "t": "2026-12-23T04:30:51+00:00",
-   "id": "efad2e9a3302fe11",
-   "title": "When AI recommends your products, will shoppers trust your store?",
-   "kind": "news",
-   "link": "https://kinsta.com/blog/ai-product-recommendations",
-   "ents": [
-    "ai"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
-   "t": "2026-12-23T05:45:35+00:00",
-   "id": "e08a47024c59ff3c",
-   "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
-   "kind": "news",
-   "link": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners",
-   "ents": [
-    "gpt-ada",
-    "openai",
-    "voyager"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-23T10:16:55+00:00",
    "id": "651dad77ade887b8",
    "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
@@ -401,6 +373,22 @@
     "model"
    ],
    "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-27T07:45:47+00:00",
+   "id": "7ef9d0b66b7e62c6",
+   "title": "Contact Form 7 6.2.7",
+   "kind": "news",
+   "link": "https://wordpress.org/plugins/contact-form-7/",
+   "ents": [
+    "contact",
+    "form"
+   ],
+   "vers": [
+    "6.2.7"
+   ],
    "cves": [],
    "types": []
   }
