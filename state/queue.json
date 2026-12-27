@@ -288,7 +288,7 @@
    "added": "2026-12-27T11:31:07+00:00",
    "full": "OpenAI says its AI has proved the stronger form of the Birch and Swinnerton-Dyer conjecture, one of mathematics' seven Millennium Prize Problems. The company published its latest results on GitHub just days after proposing a proof of the weaker form on December 19 . Both proposed proofs still need to be independently reviewed and verified . For Abhishek Saha, a math professor in London , OpenAI's progress is \"the clearest sign yet of something RSI-like going on internally.\" He's referring to recursive self-improvement, the idea that an AI can keep improving itself . Saha finds the breakthroughs \"incredible from a mathematical perspective.\" What's \"truly astonishing,\" he says, is how quickly they're coming. It took OpenAI just six days to go from the weaker proof to the stronger one. Along the way, the model developed two new mathematical theories, one of which alone spans four lengthy companion papers. Written out in full, each theory could fill one or more hefty books, Saha estimates. The model appears to have done it all in a matter of weeks. Ad Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
    "use_link": "https://github.com/openai/math/blob/main/history.md#december-25-2026",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "c0bd46eda748c488",
