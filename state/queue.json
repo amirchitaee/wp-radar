@@ -257,6 +257,24 @@
    "full": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts Gemini Nano Banana 3 prompted by THE DECODER Even harmless training data from trusted sources can be used to deliberately manipulate language models. A new study shows that tiny changes to selected user questions may be enough. AI researchers have found a way to train a language model to give risky advice or act deceptively without adding any harmful content to its training data. In an attack they call \"Poisonless Poisoning,\" the researchers planted a backdoor during fine-tuning simply by adding a word as innocuous as \"hey\" to the beginning of selected user questions. They didn't change a single answer. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
    "use_link": "",
    "reject_hits": 1
+  },
+  {
+   "id": "d46ffed9ec3a9f5b",
+   "title": "Website Inspiration: Andika Dwi Saputra",
+   "link": "https://onepagelove.com/andika-dwi-saputra",
+   "site": "https://andikadevs.space",
+   "desc": "Andika Dwi Saputra showcases his portfolio as full-stack developer with a draggable project carousel, an interactive career timeline, and case studies. A cloud-filled blue backdrop sets the scene, while Tejo the mascot and a flying paper plane give the site its playful character. Full Review",
+   "source": "وان‌پیج‌لاو",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "showcase",
+   "age_hours": 9.8,
+   "published": "2026-12-27T11:28:23+00:00",
+   "added": "2026-12-27T21:15:41+00:00",
+   "full": "Andika Dwi Saputra showcases his portfolio as full-stack developer with a draggable project carousel, an interactive career timeline, and case studies. A cloud-filled blue backdrop sets the scene, while Tejo the mascot and a flying paper plane give the site its playful character. Visit Website Built with Figma Tech Next.js Typefaces Bricolage Grotesque , Caveat , JetBrains Mono , Space Grotesk Category Portfolio Style Fun , Illustrative , Scroll Effects Color Blue , White Features Biography Call-To-Action Footer Call-To-Action Hero Eyebrow Text Footer Portfolio Timeline Animations Clouds Curriculum Vitae (CV) Dark Mode Draggable Long Scrolling Mascot Character Multi Language Sound Effects (SFX) Published 27 Dec 2026 Report an issue Sections on this page Eyebrow Text Call-To-Action Hero Biography Portfolio Timeline Call-To-Action Footer Footer Similar websites Don Landing Page Portfolio Ryodgie Barnatia Portfolio Startup Lio Studio Landing Page Portfolio Ahmet Bugra Avcilar Portfolio Kyrylo Orlov Case Study Personal Portfolio Gaspard Courrier Personal Portfolio View all websites → Website categories Portfolio Landing Page Digital Product Launching Soon App Service Our favorite websites, every two weeks Join thousands of designers reading the Love Letter. Unsubscribe anytime",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
