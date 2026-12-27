@@ -276,26 +276,6 @@
    "reject_hits": 2
   },
   {
-   "id": "62186e649009e25d",
-   "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
-   "link": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work",
-   "site": "",
-   "desc": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered. The article Anthropic's internal \"Model 7\" can solve complex problems without showing its work appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 5.6,
-   "published": "2026-12-26T19:10:36+00:00",
-   "added": "2026-12-27T00:46:04+00:00",
-   "full": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work Nano Banana prompted by THE DECODER Anthropic's internal AI model, \"Model 7,\" produces mathematical proofs, cracks tricky crosswords, and can write attack code in fewer than 320 characters. A safety evaluation by the research organization METR shows why the model's ability to do all this without spelling out its reasoning could make AI harder to monitor. \"Let's think step by step.\" That simple prompt helped language models perform better on a wide range of tasks, researchers found in 2022 . Before answering, the models would write out a series of reasoning steps known as a chain of thought (CoT) . Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
-   "use_link": "",
-   "reject_hits": 1,
-   "posted": true,
-   "msg_id": 381
-  },
-  {
    "id": "6551f04a5d988ac7",
    "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
    "link": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns",
