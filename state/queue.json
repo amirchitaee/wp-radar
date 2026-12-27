@@ -292,7 +292,8 @@
    "full": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work Nano Banana prompted by THE DECODER Anthropic's internal AI model, \"Model 7,\" produces mathematical proofs, cracks tricky crosswords, and can write attack code in fewer than 320 characters. A safety evaluation by the research organization METR shows why the model's ability to do all this without spelling out its reasoning could make AI harder to monitor. \"Let's think step by step.\" That simple prompt helped language models perform better on a wide range of tasks, researchers found in 2022 . Before answering, the models would write out a series of reasoning steps known as a chain of thought (CoT) . Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
    "use_link": "",
    "reject_hits": 1,
-   "held": true
+   "posted": true,
+   "msg_id": 381
   },
   {
    "id": "6551f04a5d988ac7",
