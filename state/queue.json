@@ -303,7 +303,10 @@
    "kind": "news",
    "age_hours": 1.6,
    "published": "2026-12-27T09:54:10+00:00",
-   "added": "2026-12-27T11:31:07+00:00"
+   "added": "2026-12-27T11:31:07+00:00",
+   "full": "Tencent's Hy World 3 turns text or images into editable 3D worlds Tencent Tencent's Hy World 3 uses a coding agent to turn individual objects in AI-generated 3D worlds into models you can move around or swap out. Hy World 3 beat its rivals in a comparison published by Tencent but fell short of the company's own standard for geometry. Tencent wants AI-generated 3D worlds to be more than scenery you can walk through. Its new Hy World 3 model turns text, images, or a panorama into a 3D scene you can explore, rearrange, add to, or connect to other scenes. Tencent sees applications in game development, VR, and virtual environments for AI-powered robots. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
+   "use_link": "",
+   "held": true
   }
  ]
 }
