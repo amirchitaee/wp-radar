@@ -154,7 +154,7 @@
    "added": "2026-12-26T00:30:45+00:00",
    "channel_skip": true,
    "skip_why": "بی‌ربط به ابزار سایت",
-   "skip_until": "2026-12-26T12:30:45+00:00"
+   "skip_until": "2026-12-27T12:15:37+00:00"
   },
   {
    "id": "9995e86e0c130efe",
@@ -222,6 +222,55 @@
    "age_hours": 24.6,
    "published": "2026-12-25T23:25:29+00:00",
    "added": "2026-12-27T00:01:57+00:00"
+  },
+  {
+   "id": "9eeab51075caeb85",
+   "title": "Google Stitch Skills",
+   "link": "https://www.producthunt.com/products/stitch-by-google",
+   "site": "",
+   "desc": "Give AI coding agents the power of Google Stitch Discussion | Link",
+   "source": "پروداکت هانت",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 28.4,
+   "published": "2026-12-25T11:48:52-08:00",
+   "added": "2026-12-27T00:15:37+00:00",
+   "reject_hits": 1
+  },
+  {
+   "id": "ed83923066fc78e7",
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+   "site": "",
+   "desc": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
+   "source": "سایمون ویلیسون",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 36.7,
+   "published": "2026-12-25T11:31:54+00:00",
+   "added": "2026-12-27T00:15:37+00:00",
+   "full": "25th December 2026 - Link Blog How I build and release Datasette plugins (Datasette Advent Day 25) . My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . This is a link post by Simon Willison, posted on 25th December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+   "use_link": "https://github.com/simonw/datasette-plugin",
+   "reject_hits": 1
+  },
+  {
+   "id": "e1d75e375dd75427",
+   "title": "datasette-sparklines 0.1",
+   "link": "https://simonwillison.net/2026/Dec/25/datasette-sparklines",
+   "site": "",
+   "desc": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
+   "source": "سایمون ویلیسون",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 39.3,
+   "published": "2026-12-25T08:57:27+00:00",
+   "added": "2026-12-27T00:15:37+00:00"
   }
  ]
 }
