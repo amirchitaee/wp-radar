@@ -154,19 +154,6 @@
    ]
   },
   {
-   "t": "2026-12-24T09:00:54+00:00",
-   "id": "f579a3efae9ffe34",
-   "title": "Coding agents can pause their own work to rewrite the software that runs them",
-   "kind": "news",
-   "link": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them",
-   "ents": [
-    "coding"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-24T11:31:09+00:00",
    "id": "b16a30d5b28b881b",
    "title": "How Karin built a playable website in one day with the Elementor MCP",
