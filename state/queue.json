@@ -56,24 +56,6 @@
    "reject_hits": 2
   },
   {
-   "id": "91b43cc492d4ece7",
-   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-   "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
-   "site": "",
-   "desc": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-   "source": "تک‌کرانچ",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 2.5,
-   "published": "2026-12-26T21:30:32+00:00",
-   "added": "2026-12-27T00:01:57+00:00",
-   "full": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal . The WSJ says it reviewed data from servers tied to a North Korean operation that the Federal Bureau of Investigation has dubbed “FaceStealer.” It seems the operation goes far beyond Binance employees — the data reportedly includes information stolen from more than 1,400 victims, and the FBI says FaceStealer has resulted in more than $400 million in stolen crypto. The data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and xAI’s Grok. But while AI is involved in “nearly every stage” of the hacks, the perpetrators also rely on classic social engineering. For example, one crypto founder described being tricked into a video meeting, during which his computer was compromised and his face was recorded; he subsequently heard from contacts who believed they’d had video calls with him that also resulted in compromised computers and stolen crypto. Binance told the WSJ that it was aware of the breaches and had addressed them at the time. Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist Subscribe for the industry’s biggest tech news Every weekday and Sunday, you can get the best of TechCrunch’s coverage. TechCrunch Mobility is your destination for transportation news and insight. Startups are the core of TechCrunch, so get our best coverage delivered weekly. Provides movers and shakers with the info they need to start their day. By submitting your email, you agree to our Terms and Privacy Notice .",
-   "use_link": "",
-   "reject_hits": 2
-  },
-  {
    "id": "59d5a3eff443e747",
    "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
    "link": "https://simonwillison.net/2026/Dec/24/dbshare-town",
