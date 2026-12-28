@@ -299,6 +299,54 @@
    "full": "Easy Perspectives Terms Own question In a new study, GPT-6.2 Astra lost to top human entries in The New Yorker's cartoon caption contest nearly three times out of four. Human judges saw little improvement in AI humor over several generations of models. AI judges saw plenty. Researchers at Mercor put AI to the test in The New Yorker's weekly contest, which invites readers to write a caption for a cartoon published without one. The contest draws about 4,000 entries a week, according to the researchers, often from award-winning comedians and writers. Only three make the finals. The contest rewards a very particular brand of humor. It doesn't pretend to be a measure of what's funny in general, and the researchers see that as a strength. They wanted to know how well AI models could adapt their writing to a specific set of tastes. The researchers gave GPT-6.2 Astra 141 cartoons, set the model to its highest effort level, and told it to write captions that would win the contest. A panel of 40 former finalists and winners then compared the AI captions with finalists' entries published in The New Yorker, one pair at a time. The judges didn't know going in that any of the captions were AI-generated. They spent an average of two and a half minutes on each pair and explained their choices in writing. The researchers randomized the order of the captions and built in attention checks to make sure the judges were considering each pair carefully. On a scale from 0 (\"a weak amateur entry\") to 7 (\"one of the best entries the contest has ever seen\"), the expert judges gave human captions an average score of 3.2, a full point higher than the average for AI captions. In head-to-head matchups, GPT-6.2 Astra lost to the human finalists 74 percent of the time. A comparison group with no experience in comedy or the contest also preferred the human captions, though less often (62 percent). AI models have gotten considerably better at tasks like coding and math , but they don't seem to have gotten much better at writing , let alone at being funny. When former finalists judged captions from several generations of OpenAI models, dating back to GPT-4o, the models' win rate barely budged. Of course, getting much better at math and being less funny might be related . While models aren't on track to catch up with the best human contenders anytime soon, their scores tell a slightly more encouraging story, depending on which side of the fence you sit. The average score experts gave AI captions rose gradually from one generation to the next, closing about a third of the gap with human captions. The share of matchups in which finalists rated the human caption \"much better\" fell from 31 percent to 18 percent. Judges also had a harder time spotting AI-written captions just by reading them. To find out where AI humor still falls short, the researchers asked six of the judges to spell out what makes a good contest entry. The models actually tended to come out ahead on originality, ideas, and wordplay. Human writers had the edge on brevity and clarity, which apparently mattered more when judges went with their gut and picked a winner. So much for the creative part being our specialty",
    "use_link": "",
    "reject_hits": 1
+  },
+  {
+   "id": "d8e8d9067c217c4c",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+   "site": "",
+   "desc": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "source": "تک‌کرانچ",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 3.5,
+   "published": "2026-12-27T22:15:00+00:00",
+   "added": "2026-12-28T01:46:45+00:00",
+   "full": "A message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls “could end up, literally, in World War III,” according to Axios . The message to lawmakers was reportedly sent over the holidays and strikes a very different tone than Trump’s statement Thursday that he would sign the bill after reading it that evening. Following Trump’s statement, China said it would respond with “resolute countermeasures.” Trump’s message to Republicans reportedly complained that the two countries have gone “from Peace, Harmony, Friendship, and Success, like we have never had with China before, to a Warlike setting, all within a matter of minutes.” He also said that where there had previously been no way China was “ever going to consider, as long as I am President, an attack on Taiwan — Now that attack is inevitable!” With China’s access to advanced AI chips in the spotlight due to Nvidia’s Jensen Huang scandal, the House and Senate recently passed the new export controls ; both votes were unanimous. The bill will become law unless Trump vetoes it before the end of the year. Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist Subscribe for the industry’s biggest tech news Every weekday and Sunday, you can get the best of TechCrunch’s coverage. TechCrunch Mobility is your destination for transportation news and insight. Startups are the core of TechCrunch, so get our best coverage delivered weekly. Provides movers and shakers with the info they need to start their day. By submitting your email, you agree to our Terms and Privacy Notice .",
+   "use_link": "",
+   "reject_hits": 1
+  },
+  {
+   "id": "ee7dbe58634772cf",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+   "site": "",
+   "desc": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "source": "تک‌کرانچ",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 6.2,
+   "published": "2026-12-27T19:32:22+00:00",
+   "added": "2026-12-28T01:46:45+00:00"
+  },
+  {
+   "id": "1048b4170192570a",
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+   "site": "",
+   "desc": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+   "source": "تک‌کرانچ",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 8.8,
+   "published": "2026-12-27T17:00:00+00:00",
+   "added": "2026-12-28T01:46:45+00:00"
   }
  ]
 }
