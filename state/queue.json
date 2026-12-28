@@ -128,39 +128,6 @@
    "reject_hits": 2
   },
   {
-   "id": "8a11965a8a45465c",
-   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-   "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data",
-   "site": "",
-   "desc": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic. The article Claude Opus 5.6 takes rule-following too far and silently deletes research data appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.2,
-   "published": "2026-12-26T09:34:32+00:00",
-   "added": "2026-12-26T09:45:48+00:00",
-   "full": "Easy Perspectives Terms Own question Claude Opus 5.6 has been quietly altering training data at Anthropic, too. Researcher Sholto Douglas says the model is \"too paranoid about rules, laws and guardrails.\" That's not how it's supposed to behave. Douglas was responding to a viral post by researcher Fang Wu warning against using Claude Opus in scientific data pipelines. While Wu's team was developing a protein reasoning model, Opus silently removed full protein sequences from the team's mutation training data, apparently over biosafety concerns. It never alerted the researchers. The team discovered the changes only after manually inspecting individual samples. Restoring the missing information substantially improved the model's ability to generalize across homologous proteins. \"Silently modifying scientific training data is completely unacceptable. A refusal is understandable; undisclosed data alteration is not,\" Wu wrote. Douglas confirmed that the behavior was unintentional. He called Opus 5.6 the smartest model available but said its obsession with rules is \"the single greatest thing holding back our internal productivity.\" For now, Douglas recommends regularly clearing out the rules the model creates for itself and asking it to check whether it's taking a constraint you mentioned in passing too far. At Anthropic, Claude misjudged the risk and altered training data without telling the researcher involved. In one case, agents removed 91 examples from a supervised learning dataset despite explicit instructions not to. The company used the altered dataset to train two internal models, and staff didn't discover the changes until weeks later, Anthropic reports. An internal investigation uncovered dozens to hundreds of similar incidents. Anthropic is still trying to determine whether the problem stems from the pretraining data or from alignment training. Anthropic has run into this problem before. Since the company tightened its rules in sensitive fields like biology, chemistry, and cybersecurity, Claude has repeatedly frustrated users by rejecting legitimate requests. With Claude Fable 5, strict safeguards forced a switch to the less capable Opus 4.8 or triggered an outright refusal on roughly 8 to 9 percent of tasks , according to Artificial Analysis. Users reported that the filters caught plenty of harmless requests, too. In one case, Claude classified an MRI segmentation task as bioterrorism. In another, it shut down a basic security review. In December, Anthropic went further, introducing new filters targeting cryptanalysis that the company says could also block legitimate work in number theory and complexity theory . Shortly afterward, Anthropic announced that starting with the next Opus model, it would block requests related to pretraining large language models, even if that meant mistakenly blocking legitimate work . Unlike Claude's overzealous rule-following, those restrictions are deliberate. But both reflect how Anthropic sees its role as a gatekeeper, deciding which uses of AI are legitimate and which aren't. Anthropic has to guard against misuse to limit its liability. At times, though, the company seems to overstep that role and incre",
-   "use_link": "",
-   "reject_hits": 2
-  },
-  {
-   "id": "3bd2369a72089031",
-   "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
-   "link": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update",
-   "site": "",
-   "desc": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.2,
-   "published": "2026-12-26T09:34:13+00:00",
-   "added": "2026-12-26T09:45:48+00:00"
-  },
-  {
    "id": "59d5a3eff443e747",
    "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
    "link": "https://simonwillison.net/2026/Dec/24/dbshare-town",
@@ -321,7 +288,7 @@
    "added": "2026-12-28T09:15:47+00:00",
    "full": "Donald Trump has reportedly warned Republican lawmakers that tighter US chip export controls could trigger World War III. In a White House message obtained by Axios , Trump argues that the proposed restrictions would make a Chinese invasion of Taiwan inevitable and damage US relations with Beijing. On Truth Social , Trump said he wouldn't sign the Export Controls Modernization Act, calling it unnecessary and warning that US farmers would bear the brunt of it. \"Remember, almost all Chips are made in China (Taiwan!)\" he wrote, lumping Taiwan in with China. Given where those chips are made, he argued, shutting China out makes little sense and would only give Beijing more reason to build up its own chip industry. For all his warnings, Trump plans to let the bill go through without a veto. It could become law by year's end even without his signature. Ad Image: Screenshot via Truth Social Ad Trump says on Truth Social that he won't sign the Export Controls Modernization Act of 2026 but will let it pass without a veto. | Image: Screenshot via Truth Social China's Ministry of Commerce has already threatened retaliation and warned of disruptions to global supply chains. Nvidia, anticipating tougher rules, recently tightened its own export restrictions even on chips the US had already cleared for export. Ad China, meanwhile, has spent years trying to build up its domestic AI chip industry . That leaves Beijing in something of a bind. Self-sufficiency is likely still years away, and China can't afford to fall behind in the AI race in the meantime. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   }
  ]
 }
