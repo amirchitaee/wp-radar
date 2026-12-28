@@ -17,7 +17,7 @@
    "added": "2026-12-27T23:45:50+00:00",
    "full": "Google Deepmind is restricting the use of Gemini to break encryption. The company has begun rolling out safeguards for its latest models, Carbon and Neon, and plans to update its usage policy accordingly. Some common encryption methods are \"not as secure as previously thought\" against attackers using AI or quantum computers, according to Google Deepmind . The risk is rising particularly quickly as attackers bring AI to cryptanalysis, the practice of trying to break encryption, the company says. The safeguards are designed to prevent people from using Gemini to break widely used cryptographic schemes or undermine the mathematical assumptions those schemes rely on. Developers and researchers can still use Gemini for defensive security work, teaching, and mathematical proofs, as well as to help with the transition to quantum-resistant cryptography, Google DeepMind says. The company expects the safeguards to affect only \"a limited number of very specific requests,\" though it acknowledges that Gemini may \"occasionally\" turn down legitimate ones. Ad US agencies including the NSA and CISA have already urged a faster transition to quantum-resistant encryption, likely prompted in part by findings from Anthropic and OpenAI. Back in December, the two companies issued a joint statement announcing stricter safeguards for cryptanalysis . Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "04d20d947ae98a0f",
@@ -278,6 +278,21 @@
    "age_hours": 63.1,
    "published": "2026-12-25T08:57:27+00:00",
    "added": "2026-12-28T00:01:08+00:00"
+  },
+  {
+   "id": "0f101249020fb28f",
+   "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+   "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont",
+   "site": "",
+   "desc": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferred AI-written captions. The article AI models think GPT-6.2 Astra is hilarious, humans don't appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 9.4,
+   "published": "2026-12-27T15:09:44+00:00",
+   "added": "2026-12-28T00:30:58+00:00"
   }
  ]
 }
