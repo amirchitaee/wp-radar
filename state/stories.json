@@ -154,22 +154,6 @@
    ]
   },
   {
-   "t": "2026-12-24T07:45:36+00:00",
-   "id": "cf062284dc1bcaba",
-   "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-   "kind": "news",
-   "link": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio",
-   "ents": [
-    "ai",
-    "creative",
-    "google",
-    "lab"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-24T08:46:38+00:00",
    "id": "f579a3efae9ffe34",
    "title": "Coding agents can pause their own work to rewrite the software that runs them",
