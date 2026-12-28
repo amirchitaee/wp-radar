@@ -110,25 +110,6 @@
    "skip_until": "2026-12-28T12:01:09+00:00"
   },
   {
-   "id": "9995e86e0c130efe",
-   "title": "Ploy",
-   "link": "https://saaslandingpage.com/ploy",
-   "site": "",
-   "desc": "Ploy is an AI marketing platform for website growth that combines an AI website builder, SEO landing pages, and an agentic CMS with visitor identification, automated outreach, ad creative, and attribution, with MCP support for Claude and Cursor.",
-   "source": "ساز لندینگ‌پیج",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "showcase",
-   "age_hours": 75.2,
-   "published": "2026-12-21T17:48:33+00:00",
-   "added": "2026-12-24T21:00:56+00:00",
-   "full": "Ploy Ploy is an AI marketing platform for website growth that combines an AI website builder, SEO landing pages, and an agentic CMS with visitor identification, automated outreach, ad creative, and attribution, with MCP support for Claude and Cursor.",
-   "use_link": "",
-   "reject_hits": 1,
-   "held": true
-  },
-  {
    "id": "71aef398ebb3046e",
    "title": "Publishing Git repos with a static site generator",
    "link": "https://simonwillison.net/2026/Dec/27/git-repos-static",
