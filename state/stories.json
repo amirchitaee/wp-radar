@@ -154,21 +154,6 @@
    ]
   },
   {
-   "t": "2026-12-24T11:45:48+00:00",
-   "id": "b16a30d5b28b881b",
-   "title": "How Karin built a playable website in one day with the Elementor MCP",
-   "kind": "news",
-   "link": "https://elementor.com/blog/mcp-showoff-bubble-grrrl",
-   "ents": [
-    "elementor",
-    "karin",
-    "mcp"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-24T13:31:37+00:00",
    "id": "0190741dba4df72a",
    "title": "1st place winner: How Kacey built a VHS video store portfolio with the Elementor MCP",
