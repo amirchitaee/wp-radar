@@ -38,26 +38,6 @@
    "reject_hits": 2
   },
   {
-   "id": "d46ffed9ec3a9f5b",
-   "title": "Website Inspiration: Andika Dwi Saputra",
-   "link": "https://onepagelove.com/andika-dwi-saputra",
-   "site": "https://andikadevs.space",
-   "desc": "Andika Dwi Saputra showcases his portfolio as full-stack developer with a draggable project carousel, an interactive career timeline, and case studies. A cloud-filled blue backdrop sets the scene, while Tejo the mascot and a flying paper plane give the site its playful character. Full Review",
-   "source": "وان‌پیج‌لاو",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "showcase",
-   "age_hours": 9.8,
-   "published": "2026-12-27T11:28:23+00:00",
-   "added": "2026-12-27T21:15:41+00:00",
-   "full": "Andika Dwi Saputra showcases his portfolio as full-stack developer with a draggable project carousel, an interactive career timeline, and case studies. A cloud-filled blue backdrop sets the scene, while Tejo the mascot and a flying paper plane give the site its playful character. Visit Website Built with Figma Tech Next.js Typefaces Bricolage Grotesque , Caveat , JetBrains Mono , Space Grotesk Category Portfolio Style Fun , Illustrative , Scroll Effects Color Blue , White Features Biography Call-To-Action Footer Call-To-Action Hero Eyebrow Text Footer Portfolio Timeline Animations Clouds Curriculum Vitae (CV) Dark Mode Draggable Long Scrolling Mascot Character Multi Language Sound Effects (SFX) Published 27 Dec 2026 Report an issue Sections on this page Eyebrow Text Call-To-Action Hero Biography Portfolio Timeline Call-To-Action Footer Footer Similar websites Don Landing Page Portfolio Ryodgie Barnatia Portfolio Startup Lio Studio Landing Page Portfolio Ahmet Bugra Avcilar Portfolio Kyrylo Orlov Case Study Personal Portfolio Gaspard Courrier Personal Portfolio View all websites → Website categories Portfolio Landing Page Digital Product Launching Soon App Service Our favorite websites, every two weeks Join thousands of designers reading the Love Letter. Unsubscribe anytime",
-   "use_link": "",
-   "reject_hits": 1,
-   "posted": true,
-   "msg_id": 385
-  },
-  {
    "id": "9684d110fffe212e",
    "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
    "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem",
@@ -338,7 +318,8 @@
    "added": "2026-12-28T01:46:45+00:00",
    "full": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography Anthony Ha 11:32 AM PST · December 27, 2026 Google said it’s taking steps to prevent its latest Gemini AI models from being used to “break widely used cryptographic schemes.” The company’s announcement seems to be the latest response to ongoing concern about potential threats to online encryption and cryptography. Earlier this month, the National Security Agency and other government organizations released a vaguely-worded statement suggesting that evolving threats require tech companies to work with the government to “expeditiously upgrade our digital infrastructure and cybersecurity capabilities.” Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle then issued a joint statement of their own, saying that they’re working to “accelerate the transition” to post-quantum cryptography. Confusion and speculation about the seriousness of the threat led to a major selloff of bitcoin and other cryptocurrencies. The source of these concerns appeared to be research by Anthropic and OpenAI, which said they’d discovered “weaknesses in some of the cryptography that protects the internet.”However, they also claimed those weaknesses “aren’t an immediate threat to the public.” Today, Google said it’s adding new guardrails as a result of “extensive discussions with defenders and engagement with the U.S. government.” That includes updating the company’s generative AI policy to “make it even more explicit that using our models to reduce the security of widely used cryptography is prohibited.” But the company isn’t just changing its policies. Google also said it’s updating its latest Gemini models, starting with Carbon and Neon, to prevent them from being used to “break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography.” It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety. Anthropic was widely criticized after announcing new restrictions on how Claude can be used for AI research , and already, social media commenters have suggested that Google is following a similar path. For its part, Google said its new restrictions should only “affect a limited number of very specific requests.” For example, Gemini users should still be able “to port their code to post-quantum cryptography and to secure their software with cryptographic libraries.” “We know how important it is for developers and researchers to have uninterrupted access to Gemini,” the company said. “That’s why we’ve taken great care to minimize the impact of our new safeguards on defensive security, education, and other parts of science.” Google acknowledged that Gemini may offer some “unnecessary refusals,” but it said it will be “continuously refining our safeguards to reduce false positives.” When you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence. Anthony Ha Anthony Ha is TechCrunch’s weekend editor. Previously, he worked as a tech reporter at Adwe",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 1,
+   "held": true
   },
   {
    "id": "1048b4170192570a",
