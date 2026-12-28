@@ -110,24 +110,6 @@
    "reject_hits": 1
   },
   {
-   "id": "1857bbc8e2069b27",
-   "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
-   "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half",
-   "site": "",
-   "desc": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller research teams. The article AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.7,
-   "published": "2026-12-26T11:32:50+00:00",
-   "added": "2026-12-26T12:15:47+00:00",
-   "full": "Easy Perspectives Terms Own question Generative AI is flooding the scientific literature with fabricated references. A study published in Nature estimates that more than 100,000 appeared in 2025 alone, and peer review is failing to catch many of them. Researchers at Cornell, UCLA, and UC Berkeley analyzed 5.5 million papers from arXiv, bioRxiv, SSRN, and PubMed Central for \"hallucinated\" citations, plausible-sounding references that language models invent. What sets the Nature study apart is its scale. Earlier investigations focused on individual AI conferences , uncovering more than 100 fake references at NeurIPS alone. Fabricated citations were especially common in fields closely tied to AI, in papers that showed telltale signs of AI-assisted writing, and in work by smaller, less established teams. Peer review misses nearly half of these errors, according to UC Berkeley . In a sample of papers posted to bioRxiv, about 46 percent of fabricated references made it into the published journal articles. Language models can piece together paper titles, author names, and conference names to create remarkably convincing citations. Growing reference lists and a flood of AI-generated submissions make it harder to check them by hand. When the researchers could trace names in fabricated references to real scientists, those scientists were disproportionately likely to be well established, highly cited, and male. That widens existing gaps in visibility and prestige and undermines the credibility of scientific research. Longtime readers may remember when Meta pulled the demo of Galactica after a wave of criticism from scientists in November 2022. Researchers had warned that the language model, trained on scientific data, produced plausible-sounding falsehoods and cited papers that didn't exist. Since then, fabricated references have turned up in papers accepted at leading AI conferences like NeurIPS and ACL . Even commercial language models struggle to spot them under real-world conditions. The problem extends well beyond AI research. A review of 2.47 million biomedical papers found that the rate of fabricated references has risen more than twelvefold since 2023 . Fake references were especially common in review articles, which often form the basis for clinical guidelines. But there's a flip side. People don't need AI to fabricate experimental data, and AI can help uncover it. The startup Blacklight Science used AI to flag 500 research papers in which authors presented randomly generated numbers as actual measurements. Among them was a Nature study by Nobel Prize-winning chemist David Baker. Blacklight cautions that its analysis can't distinguish between deliberate fabrication and an honest mistake. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
-   "use_link": "",
-   "reject_hits": 2
-  },
-  {
    "id": "59d5a3eff443e747",
    "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
    "link": "https://simonwillison.net/2026/Dec/24/dbshare-town",
