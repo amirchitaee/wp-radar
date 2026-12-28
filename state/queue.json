@@ -247,7 +247,7 @@
    "added": "2026-12-28T00:01:08+00:00",
    "full": "27th December 2026 - Link Blog Publishing Git repos with a static site generator ( via ) Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. This is a link post by Simon Willison, posted on 27th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "ed83923066fc78e7",
