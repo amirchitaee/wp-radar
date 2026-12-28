@@ -56,24 +56,6 @@
    "reject_hits": 2
   },
   {
-   "id": "59d5a3eff443e747",
-   "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-   "link": "https://simonwillison.net/2026/Dec/24/dbshare-town",
-   "site": "",
-   "desc": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service. Tags: sqlite , youtube , datasette , datasette-lite , alex-garcia , bluesky",
-   "source": "سایمون ویلیسون",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "tools",
-   "age_hours": 25.5,
-   "published": "2026-12-24T22:58:15+00:00",
-   "added": "2026-12-26T00:30:45+00:00",
-   "channel_skip": true,
-   "skip_why": "بی‌ربط به ابزار سایت",
-   "skip_until": "2026-12-28T12:01:09+00:00"
-  },
-  {
    "id": "71aef398ebb3046e",
    "title": "Publishing Git repos with a static site generator",
    "link": "https://simonwillison.net/2026/Dec/27/git-repos-static",
