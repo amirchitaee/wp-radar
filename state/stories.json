@@ -361,6 +361,22 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-28T15:02:42+00:00",
+   "id": "7e9a574d1a60aebc",
+   "title": "LiteSpeed Cache 7.9.6",
+   "kind": "news",
+   "link": "https://wordpress.org/plugins/litespeed-cache/",
+   "ents": [
+    "cache",
+    "litespeed"
+   ],
+   "vers": [
+    "7.9.6"
+   ],
+   "cves": [],
+   "types": []
   }
  ]
 }
