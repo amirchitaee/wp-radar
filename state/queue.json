@@ -161,21 +161,6 @@
    "added": "2026-12-26T09:45:48+00:00"
   },
   {
-   "id": "7223e14357750164",
-   "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
-   "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact",
-   "site": "",
-   "desc": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge. The developers hope to bring powerful AI models to laptops and smartphones that can run them locally. The article Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.5,
-   "published": "2026-12-26T08:00:06+00:00",
-   "added": "2026-12-26T08:31:12+00:00"
-  },
-  {
    "id": "59d5a3eff443e747",
    "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
    "link": "https://simonwillison.net/2026/Dec/24/dbshare-town",
