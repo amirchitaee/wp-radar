@@ -392,6 +392,20 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-29T21:01:13+00:00",
+   "id": "4c2bf6d81e16ba60",
+   "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+   "kind": "news",
+   "link": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps",
+   "ents": [
+    "anthropic",
+    "claude"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
