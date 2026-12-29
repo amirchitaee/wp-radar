@@ -377,6 +377,20 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-29T00:01:20+00:00",
+   "id": "dd0a9142e86924f9",
+   "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+   "kind": "news",
+   "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
+   "ents": [
+    "ai",
+    "vague"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
