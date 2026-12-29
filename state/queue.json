@@ -315,6 +315,22 @@
    "full": "Researchers at Rein Security say they used simple English prompts to convince Amazon's Health AI that it had operator-level permissions. The assistant then described its code and pointed to a flaw that it said could have exposed patient data, including identification numbers, according to the Financial Times . Amazon offers Health AI through One Medical and Amazon Pharmacy to help users with their medical records, prescriptions, and health questions. Even after updates to Health AI, researchers at the Tel Aviv-based cybersecurity startup say they could get similar responses just by rewording their prompts. Rather than exploit the flaws, Rein reported them to Amazon, which fixed them and paid a small bounty. Amazon told the Financial Times that Rein's claims \"meaningfully misrepresent and overstate\" its findings. The company said Health AI had merely outlined possible scenarios and that safeguards would have prevented any patient data from leaking. Amazon acknowledged, though, that the assistant shouldn't have shared that information. Ad Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "c3121311bd95f532",
+   "title": "NVIDIA Open Computer Agent (NOCA)",
+   "link": "https://www.producthunt.com/products/nvidia",
+   "site": "",
+   "desc": "Open-source AI agent for secure computer automation Discussion | Link",
+   "source": "پروداکت هانت",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 7.5,
+   "published": "2026-12-28T20:33:00-08:00",
+   "added": "2026-12-29T12:00:56+00:00",
+   "reject_hits": 1
   }
  ]
 }
