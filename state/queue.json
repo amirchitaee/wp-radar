@@ -230,24 +230,6 @@
    "reject_hits": 2
   },
   {
-   "id": "ed83923066fc78e7",
-   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-   "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
-   "site": "",
-   "desc": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
-   "source": "سایمون ویلیسون",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "tools",
-   "age_hours": 85.0,
-   "published": "2026-12-25T11:31:54+00:00",
-   "added": "2026-12-29T00:30:53+00:00",
-   "full": "25th December 2026 - Link Blog How I build and release Datasette plugins (Datasette Advent Day 25) . My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . This is a link post by Simon Willison, posted on 25th December 2026 . Part of series Datasette Advent 2026 Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
-   "use_link": "https://github.com/simonw/datasette-plugin",
-   "reject_hits": 2
-  },
-  {
    "id": "c9f18b4d6afcc0f7",
    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
@@ -278,7 +260,10 @@
    "kind": "news",
    "age_hours": 4.8,
    "published": "2026-12-28T21:27:00+00:00",
-   "added": "2026-12-29T02:16:46+00:00"
+   "added": "2026-12-29T02:16:46+00:00",
+   "full": "Can a word-guessing game keep AI under control? Aditya Mehta 1:27 PM PST · December 28, 2026 When OpenAI released o1 in 2024, the model was noticeably better than GPT-4o at working through complex math and coding problems. Yet the two models looked identical by one measure OpenAI now wants to use to pace AI development. That measure, known as perplexity, tracks how well an AI model predicts what comes next in a passage of text. According to a preliminary analysis by the AI evaluation group METR, the base models behind GPT-4o and o1 finished their first stage of training with the exact same perplexity score, despite their marked difference in reasoning capabilities. It’s a baffling result, and just one of the odd blind spots that has emerged as researchers start to take the concept seriously as an AI safety tool. Since OpenAI chief scientist Jakub Pachocki proposed using it to pace AI development in November, perplexity has already become one of the most exciting and misunderstood ideas in AI safety. At its best, perplexity offers a way to accurately measure the capabilities of frontier AI models — and maybe limit them enough to keep humans in control. But as researchers explore how that might work in practice, they’re grappling with serious weaknesses in the measure itself. Under Pachocki’s proposal, AI companies could agree on shared limits based on perplexity, effectively binding them to a collective limit on the pace of research. It’s the kind of thing both OpenAI and Anthropic have been hoping for, as the companies look for a way to pace the frontier without giving up their own position at the cutting edge. Alongside the proposal, OpenAI released years of internal measurements. CEO Sam Altman called Pachocki’s post “the most important thing OpenAI has published in a while.” Less than two weeks later, Anthropic published its own figures . Taken together, the disclosures offer one of the most detailed looks yet at how quickly AI is advancing inside two of the world’s leading labs. But they also illustrate just how difficult it would be to get both companies to agree on where to draw the line. Say you’re reading a sentence that starts with “Jane wants an.” You probably wouldn’t bat an eye if the next word was “apple” or “iPhone.” You might be a little more perplexed by “astrolabe.” AI models run a similar calculation, assigning probabilities to whatever might come next. Perplexity measures how surprised a model is, on average, by what actually follows across a large body of text. The less surprised it is, the lower the score. That guessing game is how today’s large language models get their start in a process called pretraining. OpenAI tracks how well they do using a logarithmic version of perplexity, also known as pretraining loss. Over the years, as those scores have fallen, OpenAI’s models have gotten better at everything from writing code to solving math problems. Pachocki acknowledged that releasing those internal scores “gives competitors a clearer picture of where we stand.” Still, he wrote that the risk was “outweighed by the urgency of establishing shared safety measures across the industry.” AI models quickly outgrow many of the te",
+   "use_link": "",
+   "reject_hits": 1
   },
   {
    "id": "85c63f7564c7efc9",
