@@ -297,6 +297,51 @@
    "age_hours": 87.6,
    "published": "2026-12-25T08:57:27+00:00",
    "added": "2026-12-29T00:30:53+00:00"
+  },
+  {
+   "id": "c9f18b4d6afcc0f7",
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+   "site": "",
+   "desc": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "source": "تک‌کرانچ",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 3.8,
+   "published": "2026-12-28T22:30:28+00:00",
+   "added": "2026-12-29T02:16:46+00:00"
+  },
+  {
+   "id": "0b23b08d87a7efd1",
+   "title": "Can a word-guessing game keep AI under control?",
+   "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+   "site": "",
+   "desc": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "source": "تک‌کرانچ",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 4.8,
+   "published": "2026-12-28T21:27:00+00:00",
+   "added": "2026-12-29T02:16:46+00:00"
+  },
+  {
+   "id": "85c63f7564c7efc9",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+   "site": "",
+   "desc": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "source": "تک‌کرانچ",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 5.7,
+   "published": "2026-12-28T20:33:01+00:00",
+   "added": "2026-12-29T02:16:46+00:00"
   }
  ]
 }
