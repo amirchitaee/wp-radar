@@ -361,6 +361,22 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-29T18:45:49+00:00",
+   "id": "40574b7a7879d3d9",
+   "title": "WP Statistics 14.17.4",
+   "kind": "news",
+   "link": "https://wordpress.org/plugins/wp-statistics/",
+   "ents": [
+    "statistics",
+    "wp"
+   ],
+   "vers": [
+    "14.17.4"
+   ],
+   "cves": [],
+   "types": []
   }
  ]
 }
