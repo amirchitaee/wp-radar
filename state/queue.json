@@ -164,24 +164,6 @@
    "reject_hits": 2
   },
   {
-   "id": "04d20d947ae98a0f",
-   "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
-   "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts",
-   "site": "",
-   "desc": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filters missed the manipulation, and even advanced AI models reviewing the data failed to catch it. The article \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.7,
-   "published": "2026-12-27T14:19:17+00:00",
-   "added": "2026-12-27T15:00:59+00:00",
-   "full": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts Gemini Nano Banana 3 prompted by THE DECODER Even harmless training data from trusted sources can be used to deliberately manipulate language models. A new study shows that tiny changes to selected user questions may be enough. AI researchers have found a way to train a language model to give risky advice or act deceptively without adding any harmful content to its training data. In an attack they call \"Poisonless Poisoning,\" the researchers planted a backdoor during fine-tuning simply by adding a word as innocuous as \"hey\" to the beginning of selected user questions. They didn't change a single answer. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
-   "use_link": "",
-   "reject_hits": 2
-  },
-  {
    "id": "4c2bf6d81e16ba60",
    "title": "Anthropic faces criticism over hidden data collection in Claude apps",
    "link": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps",
@@ -278,7 +260,10 @@
    "kind": "news",
    "age_hours": 5.7,
    "published": "2026-12-28T20:33:01+00:00",
-   "added": "2026-12-29T02:16:46+00:00"
+   "added": "2026-12-29T02:16:46+00:00",
+   "full": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 Rebecca Bellan 12:33 PM PST · December 28, 2026 As AI giants move beyond their core businesses and increasingly “up the stack” into the apps and services built on top of their technology, many AI startup founders are building products they’re at least a little worried OpenAI or Anthropic could wipe out tomorrow. Those fears are valid, yet some of 2026’s most successful AI startups operated squarely in territory claimed by the companies building the most advanced AI models. As we head into 2027, the question for founders is less about how to stay out of the labs’ way and more about how to build a business that can thrive even if Anthropic jumps into their market. At TechCrunch Disrupt in October, Rob Toews, a partner at the venture capital firm Radical Ventures; Linda Tong, CEO of the website platform Webflow; and Michel Tricot, CEO and co-founder of the data company Airbyte, shared their perspectives on what makes an AI startup defensible, when to compete with the labs or partner with them, and why founders should continually disrupt their own businesses. Here are five lessons from that conversation. Competing with a big AI lab doesn’t have to be fatal for a startup. Toews admitted onstage that he passed on several investment opportunities because he overestimated the threat from OpenAI and has since seen startups take on the big labs and win. He pointed to coding companies such as Cursor (which SpaceX officially acquired in August), Cognition, and Factory. Coding is one of OpenAI’s and Anthropic’s biggest commercial priorities, yet these startups have succeeded. He also pointed to AI startup ElevenLabs, which Toews said “arguably has no right to be so successful” because it started building generative voice models at the same time as OpenAI. “But ElevenLabs just executed really well,” Toews said. “They recruited a top-tier team. They’re amazing at go-to-market, and now they’re a $20 billion juggernaut that’s the go-to for voice.” “I think if you have the right team and the right strategy, it’s absolutely possible to build successful startups in any category, even if the labs are also doing it,” Toews said. “Very few categories are actually winner-take-all, and so many of these markets are growing so quickly that labs can be successful, and you can also.” Startups can always benefit from having a singular focus as labs spread themselves thin across numerous industries or products. “It has never been the case that a big incumbent trying to do a million different things is better positioned than a startup that is super focused on one thing,” Toews said. Tricot agreed, adding that OpenAI and Anthropic will almost always build something for the “most common denominator,” a product that “can talk to as many people as possible.” Startups can win when they think about how they can address a niche set of users that can really thrive with their differentiated product. But that means that startup founders need to assess whether they have a genuine competitive advantage before going head-to-head with a lab, according to Tong, whether that’s talent, domain expertise, or something unique ab",
+   "use_link": "",
+   "reject_hits": 1
   },
   {
    "id": "85492f320bb37095",
