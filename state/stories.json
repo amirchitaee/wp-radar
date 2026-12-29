@@ -346,6 +346,21 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-29T16:01:32+00:00",
+   "id": "dc064717b96d96b3",
+   "title": "Elementor 4.4.5",
+   "kind": "news",
+   "link": "https://wordpress.org/plugins/elementor/",
+   "ents": [
+    "elementor"
+   ],
+   "vers": [
+    "4.4.5"
+   ],
+   "cves": [],
+   "types": []
   }
  ]
 }
