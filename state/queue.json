@@ -266,24 +266,6 @@
    "reject_hits": 2
   },
   {
-   "id": "e1d75e375dd75427",
-   "title": "datasette-sparklines 0.1",
-   "link": "https://simonwillison.net/2026/Dec/25/datasette-sparklines",
-   "site": "",
-   "desc": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
-   "source": "سایمون ویلیسون",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "tools",
-   "age_hours": 87.6,
-   "published": "2026-12-25T08:57:27+00:00",
-   "added": "2026-12-29T00:30:53+00:00",
-   "full": "The plugin I built while recording this video . This is a beat by Simon Willison, posted on 25th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
-   "use_link": "https://github.com/datasette/datasette-sparklines/releases/tag/0.1",
-   "reject_hits": 2
-  },
-  {
    "id": "c9f18b4d6afcc0f7",
    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
