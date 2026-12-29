@@ -377,6 +377,21 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-29T20:01:11+00:00",
+   "id": "86e104bf4b4d4abe",
+   "title": "WooCommerce 11.4.2",
+   "kind": "news",
+   "link": "https://wordpress.org/plugins/woocommerce/",
+   "ents": [
+    "woocommerce"
+   ],
+   "vers": [
+    "11.4.2"
+   ],
+   "cves": [],
+   "types": []
   }
  ]
 }
