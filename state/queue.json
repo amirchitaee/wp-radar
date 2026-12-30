@@ -195,27 +195,6 @@
    "reject_hits": 2
   },
   {
-   "id": "a2afe7469b2a67b6",
-   "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
-   "link": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say",
-   "site": "",
-   "desc": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosaic intelligence.\" But once AI gets good enough at coordinating, company size, employment, and wages could all change abruptly. The article Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 3.8,
-   "published": "2026-12-28T11:11:06+00:00",
-   "added": "2026-12-28T15:01:03+00:00",
-   "full": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say AI models can match or outperform humans on a growing number of individual tasks. So why hasn' t AI upended the economy? A theoretical model from Google Deepmind researchers points to a skill AI still struggles with: coordination. The researchers define intelligence as the ability to achieve goals. The trouble is that most AI tests measure how well a single system does that in isolation. In the economy, an entire company has to compete in a market shaped by supply and demand. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "6dcb883e8d2b7d81",
    "title": "Datasette video advent calendar retrospective",
    "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
@@ -300,7 +279,10 @@
    "kind": "news",
    "age_hours": 1.1,
    "published": "2026-12-29T23:23:56+00:00",
-   "added": "2026-12-30T00:31:57+00:00"
+   "added": "2026-12-30T00:31:57+00:00",
+   "full": "We dug, we pestered, we published: our favorite scoops of 2026 Kirsten Korosec Zack Whittaker 3:23 PM PST · December 29, 2026 Here at TechCrunch, we’re obsessed with the business of tech and with finding the original and interesting stories that give readers insight into this world. That means writing about founders and startups, as well as former upstarts that have turned into giants (ahem, Meta). Original reporting takes all kinds of forms —narrative features, stories that reveal an emerging trend, or articles that introduce readers to unknown or even secretive business leaders. And then there are scoops and investigations, the kind of reporting that involves a bit more digging into documents, filing public records requests, and verifying information from sources who are fearful of sharing their names publicly. Below is a list of some of our favorites, spanning cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech. Yes, we’re good at sniffing out venture deals, but that’s hardly all we do. Consider this an amuse-bouche. Our reporters and editors broke plenty of other scoops this year, big and small, and we can’t wait to do it again in 2027. See you next year! Incredible reporting from security reporter Lorenzo Franceschi-Bicchierai about how the boss of a U.S. maker of phone and computer hacking tools called Trenchant was caught selling the company’s prized exploits to a Russian broker in exchange for crypto and luxury goods. Franceschi-Bicchierai followed the story from the beginning and broke much of it through sourcing within the secretive world of exploit development — including how the boss, Peter Williams, allegedly tried to pin the blame on a colleague, who later got an alert from Apple saying his phone had been hacked. Williams was sentenced to more than seven years in prison for the theft of the company’s trade secrets. TechCrunch reporter Rebecca Bellan spoke to numerous sources for this deal scoop about semiconductor startup Positron. After verifying information from sources, TechCrunch reported that the startup had secured $230 million in a Series B funding round that pushed its valuation to $1 billion. The round was co-led by Arena Private Wealth, Jump Trading, and Unless, with strategic investment from Qatar Investment Authority (QIA), Qatar’s sovereign wealth fund, which has been increasingly focused on building out AI infrastructure. In a sign of the AI boom times, the startup would end up raising another $875 million about six months later at a $5 billion post-money valuation. Hundreds of documents reviewed by TechCrunch revealed yet another of the many connections convicted sex offender Jeffrey Epstein had to Silicon Valley startups, power brokers, and high-profile people. One of those people was David Stern, a mysterious businessman and close advisor to former Prince Andrew. Reporting from Sean O’Kane showed how Stern often pitched Epstein on investing in EV startups like Faraday Future and Lucid, according to emails released as part of the Department of Justice’s latest disclosure of three million documents related to Epstein. TechCrunch reporter Rebecca Bellan learned about an imp",
+   "use_link": "",
+   "reject_hits": 1
   },
   {
    "id": "3893ff1c073a9fc8",

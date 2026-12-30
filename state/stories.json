@@ -167,23 +167,6 @@
    "types": []
   },
   {
-   "t": "2026-12-26T11:00:57+00:00",
-   "id": "a841a80c1c0ccd9d",
-   "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
-   "kind": "news",
-   "link": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all",
-   "ents": [
-    "ai",
-    "alibaba",
-    "happyshrimp"
-   ],
-   "vers": [
-    "2.0"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-27T02:15:56+00:00",
    "id": "62186e649009e25d",
    "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
