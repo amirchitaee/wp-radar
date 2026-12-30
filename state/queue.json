@@ -80,27 +80,6 @@
    "skip_permanent": true
   },
   {
-   "id": "c9f18b4d6afcc0f7",
-   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-   "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
-   "site": "",
-   "desc": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-   "source": "تک‌کرانچ",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 3.8,
-   "published": "2026-12-28T22:30:28+00:00",
-   "added": "2026-12-29T02:16:46+00:00",
-   "full": "AI’s gift to workers in 2027 could be more security holes to patch Connie Loizos 2:30 PM PST · December 28, 2026 The year started off awash in tech layoffs, including Amazon’s January announcement that it would cut about 16,000 corporate jobs . But looking back, the picture doesn’t scream job apocalypse, at least not yet. It’s true that plenty of jobs were cut. U.S. tech employers announced 178,450 job cuts through November, up 16%, according to Challenger, Gray & Christmas. But not all were pinned on AI. (At least, some companies appeared to grow savvier about not blaming it as anger over AI layoffs ballooned .) The clearest squeeze is on new programmers, The Wall Street Journal reports in a look back at 2026. Research from MIT and Microsoft found that tech companies using AI tools hired far fewer junior programmers. Senior hiring held up, though, particularly for people with more experience and education. Not every entry-level tech job suffered, either, per the same research, which found that hiring was unaffected in less coding-heavy roles like maintaining the servers and networks that keep websites running. Someone has to battle the bots, right? As for 2027, it could bring more opportunities in cybersecurity. As the Journal notes, nearly 19,000 security flaws have been identified so far this month alone, up from about 5,400 a year earlier, according to Epoch AI, a nonprofit research group that tracks AI trends. The surge isn’t just a December thing. The federal government’s National Vulnerability Database published records of more than 107,000 software flaws from January through November, more than double its total for all of 2025, and finding them is only the start, of course. Security teams still have to decide which ones are urgent and fix them, while attackers use AI to move quickly, too. The result is so-called panic patching . While it’s depressing for the rest of us, who are right now nervous about everything from our online privacy to our bank accounts, the longer-range outlook for cybersecurity jobs is bright. In projections released in August, the Bureau of Labor Statistics forecast that employment of information security analysts will grow 21% over the next decade, compared with 3% for all occupations. When you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence. Connie Loizos Editor in Chief & General Manager 2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist Elizabeth Holmes has a new legal team Anthony Ha It’s a tough time for influencers Anthony Ha 2026 was the year AI pace-quitting became a thing Rebecca Bellan Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’ Amanda Silberling Tesla delivers its first Cybercab to a private customer Aisha Malik Inside Anthropic, AI agents run the show and humans try to catch up Tim Fernholz Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off Sarah Perez",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "c3121311bd95f532",
    "title": "NVIDIA Open Computer Agent (NOCA)",
    "link": "https://www.producthunt.com/products/nvidia",
