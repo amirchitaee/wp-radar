@@ -162,24 +162,6 @@
    "skip_permanent": true
   },
   {
-   "id": "4c2bf6d81e16ba60",
-   "title": "Anthropic faces criticism over hidden data collection in Claude apps",
-   "link": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps",
-   "site": "",
-   "desc": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic's Addy Osmani said the module was designed to detect account farms without reading users' chats. The article Anthropic faces criticism over hidden data collection in Claude apps appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 8.4,
-   "published": "2026-12-28T15:38:17+00:00",
-   "added": "2026-12-29T00:01:08+00:00",
-   "full": "Anthropic has disabled a device verification feature built into Claude Desktop called \"Umber Finch.\" X user WildVariable01 detailed how the module worked after testing the Windows version of the app offline. According to WildVariable01, \"Umber Finch\" ran 153 system queries and generated a report with 136 fields. The tests indicated that the module collected device identifiers, hardware and network data, and information about keyboard and mouse activity, among other things. WildVariable01's report also noted that Claude Code, the command-line version of Claude, collects data separately, including Git data. Ad Responding to the criticism, Anthropic's Addy Osmani said the company had enabled the feature on select accounts to detect account farms and unauthorized resales of access to Claude. The feature didn't read users' chats, he said. If Anthropic takes the same approach to preventing abuse in the future, the company will explain how it works in more detail, according to Osmani. Ad In a follow-up post on X , Osmani stressed that he hadn't been involved in the changes. Once the feature came to light, he said, he pushed to shut it down and called for higher standards going forward. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
-   "use_link": "",
-   "held": true
-  },
-  {
    "id": "0a087c8211520a01",
    "title": "Users could be liable for what AI agents do, even when they have little control over them",
    "link": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them",
