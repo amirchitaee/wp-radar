@@ -122,27 +122,6 @@
    "skip_permanent": true
   },
   {
-   "id": "85c63f7564c7efc9",
-   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-   "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
-   "site": "",
-   "desc": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-   "source": "تک‌کرانچ",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 5.7,
-   "published": "2026-12-28T20:33:01+00:00",
-   "added": "2026-12-29T02:16:46+00:00",
-   "full": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 Rebecca Bellan 12:33 PM PST · December 28, 2026 As AI giants move beyond their core businesses and increasingly “up the stack” into the apps and services built on top of their technology, many AI startup founders are building products they’re at least a little worried OpenAI or Anthropic could wipe out tomorrow. Those fears are valid, yet some of 2026’s most successful AI startups operated squarely in territory claimed by the companies building the most advanced AI models. As we head into 2027, the question for founders is less about how to stay out of the labs’ way and more about how to build a business that can thrive even if Anthropic jumps into their market. At TechCrunch Disrupt in October, Rob Toews, a partner at the venture capital firm Radical Ventures; Linda Tong, CEO of the website platform Webflow; and Michel Tricot, CEO and co-founder of the data company Airbyte, shared their perspectives on what makes an AI startup defensible, when to compete with the labs or partner with them, and why founders should continually disrupt their own businesses. Here are five lessons from that conversation. Competing with a big AI lab doesn’t have to be fatal for a startup. Toews admitted onstage that he passed on several investment opportunities because he overestimated the threat from OpenAI and has since seen startups take on the big labs and win. He pointed to coding companies such as Cursor (which SpaceX officially acquired in August), Cognition, and Factory. Coding is one of OpenAI’s and Anthropic’s biggest commercial priorities, yet these startups have succeeded. He also pointed to AI startup ElevenLabs, which Toews said “arguably has no right to be so successful” because it started building generative voice models at the same time as OpenAI. “But ElevenLabs just executed really well,” Toews said. “They recruited a top-tier team. They’re amazing at go-to-market, and now they’re a $20 billion juggernaut that’s the go-to for voice.” “I think if you have the right team and the right strategy, it’s absolutely possible to build successful startups in any category, even if the labs are also doing it,” Toews said. “Very few categories are actually winner-take-all, and so many of these markets are growing so quickly that labs can be successful, and you can also.” Startups can always benefit from having a singular focus as labs spread themselves thin across numerous industries or products. “It has never been the case that a big incumbent trying to do a million different things is better positioned than a startup that is super focused on one thing,” Toews said. Tricot agreed, adding that OpenAI and Anthropic will almost always build something for the “most common denominator,” a product that “can talk to as many people as possible.” Startups can win when they think about how they can address a niche set of users that can really thrive with their differentiated product. But that means that startup founders need to assess whether they have a genuine competitive advantage before going head-to-head with a lab, according to Tong, whether that’s talent, domain expertise, or something unique ab",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "c3121311bd95f532",
    "title": "NVIDIA Open Computer Agent (NOCA)",
    "link": "https://www.producthunt.com/products/nvidia",
@@ -319,7 +298,7 @@
    "added": "2026-12-30T08:01:02+00:00",
    "full": "Easy Perspectives Terms Own question Update, December 30, 2026: The FBI is investigating the breach, according to the Financial Times . Alphabet also described the incident as \"material\" in a filing with the US Securities and Exchange Commission. A person familiar with the matter told the paper it would be difficult to recreate either model from the stolen code alone. It's still unclear whether the attackers also stole the model weights. If they did and can recreate the models, they could gain access to frontier AI without Google's safeguards. With a model like that, they could likely launch even more powerful cyberattacks than they could with today's widely used open-weight models. Ad Original article, December 29, 2026: Ad An attacker broke into one of Google's cloud testing environments and stole code for two of its Gemini AI models. According to Google , the attacker exploited a vulnerability involving an employee's credentials to gain access to a standalone testing environment on December 24 and 25, 2026. Before Google's security teams cut off access, the attacker copied code from versions of two widely available models, Gemini 4 Hydrogen and Gemini 4 Carbon . Google mentions only code and doesn't say whether model weights were taken. The company says it found no signs of model tampering or insider involvement. It also found no indication that the attacker accessed customer, user, or training data or any of Google's other models, including those it hasn't released yet. Google's products and operations are running normally, the company says, and it's working with law enforcement to investigate the breach. Ad Google has seen multiple attempts to access or distill AI models or steal their code, both internally and at other AI companies, it says. It argues that the industry needs to mount a collective defense against these attacks. The breach is particularly troubling in light of the debate over superintelligent AI, much of which centers on the risk that such a system could spread unchecked. That prospect would be a lot more likely if someone could simply steal a hypothetical superintelligence right out from under an AI lab's nose. Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 1
+   "reject_hits": 2
   },
   {
    "id": "4ac39f63b94edebd",
