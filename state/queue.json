@@ -424,6 +424,51 @@
    "full": "Laurent Del Rey shares his personal journey through writing and creative projects as a rotating 3D collage. Screenshots overlap in a sphere against a pale gray backdrop, with understated controls for changing the shape or filtering the collection by apps and images. Visit Website Tech Next.js , Tailwind CSS , Three.js Typefaces Neue Haas Grotesk Category Personal , Portfolio Style 3D , Fun , Scroll Effects Color Grey Features Biography Portfolio Animations Collage Interactive Overlapping Content Portfolio Filter Product Designer Showcase Published 29 Dec 2026 Report an issue Sections on this page Portfolio Biography Similar websites Kyrylo Orlov Case Study Personal Portfolio Afterglow Experimental Personal Photography Gaspard Courrier Personal Portfolio Damián Panes Personal Portfolio Justin Schüler Personal Portfolio La Coignardière Music Related Personal View all websites → Website categories Portfolio Landing Page Digital Product Launching Soon App Service Our favorite websites, every two weeks Join thousands of designers reading the Love Letter. Unsubscribe anytime",
    "use_link": "",
    "held": true
+  },
+  {
+   "id": "ca6b9ce61c72d8dd",
+   "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+   "link": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai",
+   "site": "",
+   "desc": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of the \"grand unified theory of mathematics\" with AI appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 12.9,
+   "published": "2026-12-29T19:06:07+00:00",
+   "added": "2026-12-30T08:01:02+00:00"
+  },
+  {
+   "id": "bba5642fa7a893bc",
+   "title": "Hacker steals code from two of Google's Gemini AI models",
+   "link": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models",
+   "site": "",
+   "desc": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks. The article Hacker steals code from two of Google's Gemini AI models appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 14.4,
+   "published": "2026-12-29T17:35:23+00:00",
+   "added": "2026-12-30T08:01:02+00:00"
+  },
+  {
+   "id": "4ac39f63b94edebd",
+   "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+   "link": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it",
+   "site": "",
+   "desc": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter internal reviews as it tries to win back users' trust. The article Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 18.0,
+   "published": "2026-12-29T14:02:07+00:00",
+   "added": "2026-12-30T08:01:02+00:00"
   }
  ]
 }
