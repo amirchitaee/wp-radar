@@ -167,20 +167,6 @@
    "types": []
   },
   {
-   "t": "2026-12-26T08:45:35+00:00",
-   "id": "4f31a417f18d9144",
-   "title": "Researchers test AI agents on cloning popular open-source software without source code",
-   "kind": "news",
-   "link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code",
-   "ents": [
-    "ai",
-    "researchers"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-26T10:45:54+00:00",
    "id": "a841a80c1c0ccd9d",
    "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
