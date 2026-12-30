@@ -429,6 +429,20 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-30T06:01:20+00:00",
+   "id": "da8257c51a39a11d",
+   "title": "Website Inspiration: laurent del rey",
+   "kind": "showcase",
+   "link": "https://onepagelove.com/laurent-del-rey",
+   "ents": [
+    "inspiration",
+    "website"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
