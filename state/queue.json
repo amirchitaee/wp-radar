@@ -2,24 +2,6 @@
  "v": 1,
  "items": [
   {
-   "id": "853f049c0bf0117c",
-   "title": "WPBeginner Spotlight 30: WPVibe Passes 150,000 Users, WordPress 7.2 Arrives, and Drip Joins the Family",
-   "link": "https://www.wpbeginner.com/news/wpbeginner-spotlight-30-wpvibe-passes-150000-users-wordpress-7-2-arrives-and-drip-joins-the-family",
-   "site": "",
-   "desc": "We skipped the November issue, and this one covers two busy months. We opened the new WPBeginner Community, WordPress 7.2 arrived, two email marketing brands joined our family, and WPVibe passed another big milestone. A lot of the news points the same way. More of…",
-   "source": "دبلیوپی بگینر",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 0.1,
-   "published": "2026-12-29T21:40:29+00:00",
-   "added": "2026-12-29T21:45:49+00:00",
-   "full": "We skipped the November issue, and this one covers two busy months. We opened the new WPBeginner Community, WordPress 7.2 arrived, two email marketing brands joined our family, and WPVibe passed another big milestone. A lot of the news points the same way. More of your plugins now take instructions from the AI assistant you already use, and they do more of the routine work for you. As always, we’ll walk you through what happened, why it matters, and how you can use it on your own site. WPBeginner Spotlight brings you a monthly roundup of the most important WordPress news, updates, and community happenings. Got something to share? Whether it’s a new product launch, a significant update, or an exciting event, reach out to us through our contact form , and your news could be featured in the next edition! Running a website is easier when you have the right people to ask. That’s why we opened the WPBeginner Community , a free, private space for anyone who is starting or growing a website with WordPress. You can ask questions, learn from WordPress experts on the WPBeginner team, and meet other site owners who are working on the same things as you. You’ll find these things inside: Joining takes about a minute, and only members can see what people share inside. Join the WPBeginner Community for free , then say hello in the Start Here forum and tell us what you’re working on. WPVibe is a free plugin that connects your WordPress site to AI assistants like ChatGPT, Claude, Gemini, and Cursor. You describe what you want in plain language, and the AI does the work on your site. WPVibe adds its own custom tools on top of what WordPress and your plugins offer. That makes it work like a skilled AI WordPress expert at your side. On December 22, Syed Balkhi shared the WPVibe recap for the year . The plugin launched nine months ago, and more than 150,000 users now build and manage their sites with it. Those users make over 5 million tool calls per day, and the plugin holds a 4.95 out of 5 star rating. At the end of October, the number was 100,000 users. The team kept shipping through both months, and these are the changes you’ll notice: WPVibe has a free plan with a daily allowance, and paid plans start at $99 per year. Related: See our guide on how to manage your WordPress website with ChatGPT or Claude . We believe the growth says something about how people now work. Chatting with an AI is becoming a normal way for regular site owners to run their websites. The core team released WordPress 7.2 “Vince” on December 8, 2026, during a live YouTube stream. It’s the last major release of the year, and we covered it in detail in What’s New in WordPress 7.2 . The biggest visible change is a new default theme called Ipsum. It’s a minimal block theme for bloggers, with 8 color variations and 6 typography sets. Ipsum also ends a 16-year tradition, because WordPress named every default theme after its year since Twenty Ten. Future default themes will have their own names. WordPress 7.2 also brings these changes: If you haven’t updated yet, please take a full backup first and then update from Dashboard » Updates . You can read the full release notes in the official WordPr",
-   "use_link": "",
-   "held": true
-  },
-  {
    "id": "2f8030901c11f24d",
    "title": "Your Website Doesn’t Need a Redesign. It Needs More Leads.",
    "link": "https://thewpminute.com/your-website-doesnt-need-a-redesign-it-needs-more-leads",
