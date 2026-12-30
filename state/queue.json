@@ -80,24 +80,6 @@
    "skip_permanent": true
   },
   {
-   "id": "916e868080a703b5",
-   "title": "Your WordPress content is ready for AI. Is your data architecture?",
-   "link": "https://kinsta.com/blog/semantic-search",
-   "site": "",
-   "desc": "A user types “Motor keeps stopping” in your client’s site search. They have many equipment manuals in WordPress, including one on thermal overload protection. Someone with ...",
-   "source": "کینستا",
-   "lang": "en",
-   "tier": 2,
-   "group": "",
-   "kind": "news",
-   "age_hours": 20.8,
-   "published": "2026-12-29T01:00:16+00:00",
-   "added": "2026-12-29T21:45:44+00:00",
-   "full": "A user types “Motor keeps stopping” in your client’s site search. They have many equipment manuals in WordPress, including one on thermal overload protection. Someone with the right terminology would be able to locate this manual. This user is shown a list of unrelated articles and has to email support for help. Using semantic search may allow users to describe their problem in their own words and have relevant information from one of the manuals returned to them. Before your company implements semantic search, some prep work needs to be done. For example, the correct version of each manual has to be made available to the search system. Changes made to a manual by an editor also have to be incorporated. And service bulletins intended for authorized personnel must stay out of unauthorized users’ search results. From a search and retrieval standpoint, it would be best to keep the manuals in WordPress. Here are some other considerations your team should think about when implementing this type of search. One type of search a user may do is enter a model number to find documents related to that model. With the appropriate fields in the documents indexed, a keyword search would suffice to locate the documents. The publisher may also need to create a list of equipment introduced after a certain date. With the appropriate fields in the documents, a query could be constructed to retrieve this information. “Motor keeps cutting out” describes the symptom without using the terminology in the manual. The person using the search can’t express what they’re looking for in technical terms. Using semantic search may allow them to access relevant information they wouldn’t otherwise be able to find. More testing is required. Using similarity to locate passages may identify some that are related to the condition the user is describing, but not the cause. First, you need to determine what is lacking in your client’s search. It’s possible that, with a small collection of documents using relatively consistent terminology, better keyword indexing may be all that’s needed. If users are expressing their problem in various non-technical ways in the search logs, it would be prudent to look into implementing semantic search. You don’t have to generate an answer to be of assistance to the user. You could return to the user a section of the manual, along with a link to the full manual. Incorporating a model to generate an answer would add another step to the process, in which the application would provide the model with the passages retrieved. You shouldn’t use outdated information to respond to a user’s inquiry as to the availability of a part. The application would have to access current inventory to respond to that question. At some point, the publisher may decide it’s of greater value to the reader to locate the relevant document and let the reader access it to find the information they’re looking for. Let’s say manuals are created under the post type “Manuals”, with the equipment model stored in a custom field. A connector gets the manual’s content to prepare for indexing. If the manual is a PDF, the connector has to extract the text. Some PDFs may need to be OCRed fir",
-   "use_link": "",
-   "held": true
-  },
-  {
    "id": "c9f18b4d6afcc0f7",
    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
