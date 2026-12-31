@@ -242,6 +242,24 @@
    "digest_sent": true,
    "channel_skip": true,
    "skip_permanent": true
+  },
+  {
+   "id": "e4de510a11f1506a",
+   "title": "Why AI-powered WordPress search needs human discernment, not just better algorithms",
+   "link": "https://kinsta.com/blog/wordpress-ai-search-human-judgment",
+   "site": "",
+   "desc": "Someone looks up their camera on your site to find a battery. One result has a description saying it would be good to have extra power ...",
+   "source": "کینستا",
+   "lang": "en",
+   "tier": 2,
+   "group": "",
+   "kind": "news",
+   "age_hours": 20.8,
+   "published": "2026-12-31T01:30:27+00:00",
+   "added": "2026-12-31T22:15:31+00:00",
+   "full": "Someone looks up their camera on your site to find a battery. One result has a description saying it would be good to have extra power on long shooting days. The price is ok too. Clicking on the “compatible cameras” link shows this battery won’t work with their camera. Semantic search can connect the shopper’s wording with a product description. Knowing which results deserve to appear takes more than a close match, though. Someone at the store has to verify which cameras each battery supports. On a publisher’s site, an editor needs to distinguish current subscription terms from an archived pricing announcement. Better algorithms alone don’t settle those questions. Your team’s judgment becomes part of the search through the data it supplies and the rules it defines. Those rules can run automatically, without anyone reviewing every query. This article explains how to build that judgment into AI-powered WordPress search. We cover where filters belong and how to test whether results actually help visitors find something they can use. Someone looking for a spare battery may not have the battery’s part number. Without a way to adjust the search terms, a search for “spare battery for the weekend” may not return any relevant items. One option is to use an embedding model to create vector representations of the user’s query and the product text in your catalog. Searching in this vector space would allow products with descriptions containing information the user is interested in to be retrieved. Some of the results returned may be for other makes of camera. From the descriptions, it may be difficult to tell the difference. Just because a product has a high similarity score to your search terms doesn’t mean it’s the right product for you. From the shopper’s standpoint, the mismatch wastes time. They may compare various batteries for some time before realizing they’ve chosen the wrong one. Similarly, someone may find an old page on a site that answers the question, “How much is a year’s subscription?” That page may rank well in the search results and give the person outdated pricing information. In some cases, it may be appropriate for a site to keep such an announcement in its archive. If so, it should be clearly dated. The site owner then has to determine what action to take regarding that page when someone searches for the current subscription price. Ultimately, it’s up to site owners to decide what information their users need and to provide it to the search system. In the examples provided, the merchant would know what batteries are compatible with each camera, and the publisher would know when a price offer was no longer valid. When a shopper specifies a camera, the store should present only verified compatible items as matches. The system integration must enforce that restriction regardless of another battery’s similarity score. Your developer will need some way to access this compatibility information. The merchant may provide lists of cameras each battery is compatible with. More general statements like “for use with mirrorless cameras” aren’t sufficient. Additional product attributes can be added to products in WooCommerce to store this informa",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
