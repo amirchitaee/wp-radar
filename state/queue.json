@@ -252,24 +252,6 @@
    "reject_hits": 2
   },
   {
-   "id": "fb83fdaf1b309466",
-   "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
-   "link": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits",
-   "site": "",
-   "desc": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with transparent backgrounds right out of the box. The article Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 11.1,
-   "published": "2026-12-30T13:26:54+00:00",
-   "added": "2026-12-31T00:31:17+00:00",
-   "full": "Easy Perspectives Terms Own question Alibaba ATH has unveiled Qwen-Image-3.5, a new AI model for generating and editing images. Alibaba says the model generates images faster than its predecessor, follows instructions more closely, and does a better job of leaving specified parts of an image untouched. It can generate images from text or other images and handle long sequences of edits, one prompt at a time. The biggest improvement, according to the Qwen team , is how well the model preserves earlier edits as users make new ones. Qwen-Image-3.5 can reportedly maintain pixel-level precision across more than 100 successive edits. In one of Alibaba's demos, the Mona Lisa tries on 500 different outfits without losing her smile or moving her folded hands. In another, a handwritten letter grows one character at a time over 158 steps, with the opening lines unchanged throughout. A 42-step demo of the box-pushing puzzle game Sokoban shows why that consistency matters. Each prompt consists of a single arrow key, and the model has to keep track of each box's position from one image to the next to determine whether the next move is possible. Qwen-Image-3.5 also accepts up to 10 reference images per request, letting users mix and match people, clothing, accessories, props, and settings. A fashion model could wear a red coat from one photo and sunglasses from another while posing in front of a staircase from a third, for example. The Qwen team says the model preserves each subject's distinctive features while keeping scale, perspective, and lighting consistent across the scene. Traditional background removal tools can struggle with fine details and partial transparency. The Qwen team cites examples like light passing through a glass teapot, the fine hairs on a cat's ears, and glow effects in video games. Qwen-Image-3.5 skips the background removal step altogether by generating RGBA images directly, with an alpha channel that specifies how transparent each pixel is. According to the team, users can drop the resulting PNG files straight into posters, presentations, websites, or game engines. Users can generate individual graphics on transparent backgrounds from text prompts or edit existing ones, changing the color of an icon, for instance, without losing the transparency. The model can also combine materials from several reference images against a transparent background. The Qwen team says the model can render text directly in images in dozens of languages, including Chinese, English, Japanese, Korean, Spanish, Portuguese, German, French, Arabic, and Hindi. In the demos, several writing systems appear side by side on directional signs in an international exhibition hall and on a poster with greetings in 10 languages. Beyond accounting for differences in letter shapes, spacing, and reading direction, the model also adapts the lettering to the materials and lighting in the scene, as the team demonstrates with a café menu written in chalk. The model is also getting better at keeping related information together in a design, the team says, whether it's pairing a coffee's origin with its tasting notes, matching drinks to their prices on a menu board, laying out ",
-   "use_link": "",
-   "held": true
-  },
-  {
    "id": "124e8a9ddc1dcc52",
    "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
    "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6",
