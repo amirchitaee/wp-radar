@@ -108,24 +108,6 @@
    "reject_hits": 2
   },
   {
-   "id": "4ac39f63b94edebd",
-   "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
-   "link": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it",
-   "site": "",
-   "desc": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter internal reviews as it tries to win back users' trust. The article Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 18.0,
-   "published": "2026-12-29T14:02:07+00:00",
-   "added": "2026-12-30T08:01:02+00:00",
-   "full": "Easy Perspectives Terms Own question Key Points After a backlash over the hidden \"Umber Finch\" testing module, Anthropic has apologized for failing to tell users enough about how its Claude apps identify devices. The company says a sharp rise in account abuse prompted the test. Anthropic has shut down the test and is deleting the data it collected, except in limited cases where the law requires it to keep the data. A software update will remove the inactive code. Anthropic says the fraud prevention test ran in Claude Desktop from December 15 to 27, 2026, and affected fewer than 10 percent of Free, Pro, Max, and Ultra accounts. The test excluded Team, Enterprise, and API accounts. Anthropic is backing down after criticism of its hidden \"Umber Finch\" testing module. The company acknowledges that the code went too far and says it's deleting the data it collected. It also confirmed that Claude's mobile apps ran similar checks. Anthropic has publicly apologized for secretly collecting data in its Claude apps . In a post on X, Addy Osmani, who works on Claude Code at Anthropic , said the company should have been far more open about its use of system fingerprinting, a technique that identifies a device by its technical characteristics. He also acknowledged that the code did more than it needed to. \"That wasn't okay at all, whatever our reasons were,\" Osmani wrote. Users had every right to be upset about both the code they found and how little Anthropic had told them about it, he said. They shouldn't have to rely on extra tools or scripts to understand how Claude uses their data. The feature should never have shipped in that form, Osmani said. Anthropic is tightening its internal review process for software updates. The company still needs to test ways to prevent fraud but plans to be more open about those tests in the future. It was X user WildVariable01 , not Anthropic, who brought the testing module to light . Osmani acknowledged that an apology alone wouldn't be enough. \"We'll work really hard to earn that back and it's going to be my top priority going into the new year,\" he writes. In an accompanying support article , Anthropic confirmed that it has disabled \"Umber Finch\" for everyone and is deleting the data it collected. The company is rolling out an update to remove the inactive code from Claude Desktop. Anthropic also disclosed for the first time that its iOS and Android apps contained code for a similar test. The company says it has disabled those checks as well and is deleting the data they collected. Upcoming updates on the App Store and Google Play will remove the code from both apps. Finding an \"Umber Finch\" file on your computer doesn't necessarily mean Claude collected any data, Anthropic says. Claude Desktop created the file when it asked Anthropic's servers for permission to run the check, before any data collection could begin. Anthropic says it developed \"Umber Finch\" in response to a sharp rise in account abuse. The company had spotted coordinated efforts to create fake accounts in bulk and resell them to banned users or people in regions where Claude isn't available. The check ran in Claude Desktop from December 15 to 27, 2026,",
-   "use_link": "https://claude.ai/download",
-   "reject_hits": 2
-  },
-  {
    "id": "edee93f30c089247",
    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
    "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
