@@ -62,27 +62,6 @@
    "skip_permanent": true
   },
   {
-   "id": "3893ff1c073a9fc8",
-   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-   "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
-   "site": "",
-   "desc": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-   "source": "تک‌کرانچ",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 4.3,
-   "published": "2026-12-29T20:15:00+00:00",
-   "added": "2026-12-30T00:31:57+00:00",
-   "full": "XPeng CEO says humanoid robots could become more profitable than its cars Kate Park 12:15 PM PST · December 29, 2026 Chinese electric vehicle maker XPeng is betting that humanoid robots will be bigger than its car business — and sooner than some might expect. XPeng founder and CEO He Xiaopeng told TechCrunch in an exclusive interview that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years. It’s an ambitious aim for the automaker as it enters the humanoid robotics market, a nascent industry that has become increasingly crowded with startups and larger companies, including Chinese rivals, that are already producing robots. XPeng plans to begin mass production of its IRON humanoid robot in January 2027. XPeng’s push into robotics isn’t a recent pivot. The company began investing in the field in 2018 and has developed several generations of robots, including quadruped and bipedal machines, He said. Over the past three to four years, XPeng has developed its autonomous driving technology alongside its physical AI architecture, which is shared by its vehicles and humanoid robots, the CEO told TechCrunch. While its experience in autonomous driving will give it an edge in humanoid robotics, the founder expects that relationship to reverse in the next few years as humanoid robotics advances. The two share underlying technologies, including vision-language-action (VLA) systems and computing infrastructure, although the data needed to train them differs, according to He. “Actually, 75% of the auto technologies can be used in humanoid robots,” including capabilities in navigation, obstacle avoidance, and AI computing, He told TechCrunch. Humanoid robots require a broader range of capabilities than cars, from walking and handling objects to interacting with people. Advances in robotics could eventually find their way back into XPeng’s vehicles, He added. When asked about XPeng’s in-house AI chips , He said the company develops chips tailored to the computing needs of vehicles and humanoid robots, an approach intended to speed up development and improve performance. XPeng aims to begin mass production of IRON in January. Nearly two years ago, the CEO identified 2027 as a realistic production target because he expected the motion control systems and software of the company’s humanoid robots to be sufficiently safe and reliable by then. “[Humanoid robots] will be our third growth driver,” He told TechCrunch, adding that cars remain the company’s core business, followed by international expansion. The CEO said XPeng’s approach differs from that of peers such as Unitree, AgiBot, and Tesla because the company develops AI, data systems, hardware, and software together. XPeng is also designing IRON to perform everyday tasks without remote control or preprogrammed instructions, with a softer, more humanlike body intended for interactions with people in commercial settings. But achieving that level of autonomy remains challenging. He said the company will need to keep improving the robot’s software, motion control, and training data even after manufacturing begins. “A lot of people, whe",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "edee93f30c089247",
    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
    "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
