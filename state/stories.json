@@ -167,22 +167,6 @@
    "types": []
   },
   {
-   "t": "2026-12-27T08:00:53+00:00",
-   "id": "7ef9d0b66b7e62c6",
-   "title": "Contact Form 7 6.2.7",
-   "kind": "news",
-   "link": "https://wordpress.org/plugins/contact-form-7/",
-   "ents": [
-    "contact",
-    "form"
-   ],
-   "vers": [
-    "6.2.7"
-   ],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-27T10:01:38+00:00",
    "id": "862af923d3d75083",
    "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
