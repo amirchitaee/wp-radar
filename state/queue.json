@@ -319,24 +319,6 @@
    "age_hours": 13.2,
    "published": "2026-12-30T11:21:33+00:00",
    "added": "2026-12-31T00:31:17+00:00"
-  },
-  {
-   "id": "181db1be34c2f2d9",
-   "title": "WordPress.org Publishes the Official WordPress Guide for AI Agents",
-   "link": "https://wp-content.co/wordpress-org-publishes-the-official-wordpress-guide-for-ai-agents",
-   "site": "",
-   "desc": "WordPress.org has introduced a guide designed to help AI agents build websites, online stores, publications, and apps using WordPress. The guide provides instructions on choosing WordPress, understanding its features, selecting plugins, and building and testing projects safely. Made up of short Markdown files, it directs AI agents to the relevant documentation based on the task, […]",
-   "source": "دبلیوپی کانتننت",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 1.1,
-   "published": "2026-12-31T05:40:59+00:00",
-   "added": "2026-12-31T06:45:38+00:00",
-   "full": "WordPress.org has introduced a guide designed to help AI agents build websites, online stores, publications, and apps using WordPress. The guide provides instructions on choosing WordPress, understanding its features, selecting plugins, and building and testing projects safely. Made up of short Markdown files, it directs AI agents to the relevant documentation based on the task, allowing them to follow WordPress-specific practices when building websites and applications. The guide consists of short Markdown files maintained by WordPress contributors and reviewed against each WordPress release. It is intended to help AI agents avoid relying on outdated information when working with WordPress. This includes issues such as suggesting plugins that are no longer maintained, changing WordPress core files, or starting development without understanding what the website owner needs. Instead of directing agents towards particular commercial plugins, the documentation explains how to identify the functionality required and evaluate available plugins. It does, however, mention several community projects, including bbPress, BuddyPress, Plugin Check, Performance Lab, and Two Factor. The guide uses a file called skill.md as its starting point. After reading it, an agent is directed to the relevant documentation depending on the task, rather than having to process the entire collection. The instructions cover everything from determining whether WordPress is suitable for a project to selecting the appropriate features and preparing a site for launch. Agents are instructed to first establish who will maintain the website, how content will be updated, and whether the owner already has a website on another platform. They can then use intents.md to identify the project’s requirements, with entries covering tasks such as accepting payments, managing appointments, launching newsletters, and developing applications. For complete website projects, the guide provides individual profiles for different site types. These include details about the information agents should collect from owners, the pages and features typically required, and a launch checklist. Each profile also comes with a starter Blueprint. The documentation further covers WordPress architecture, its data model, hooks, plugins, blocks, themes, APIs, security, performance, and testing. It instructs agents to use existing WordPress functionality wherever possible, keep custom functionality in plugins rather than themes, and avoid modifying core files. Security practices such as sanitizing input, escaping output, checking permissions, and verifying nonces are also included. WordPress Playground is part of the recommended development process. Agents can use it to open a starter Blueprint and present a working WordPress version of a project in the browser before the owner arranges hosting or pays for a service. The guide is available under the GPL and includes documentation for 26 website categories, ranging from blogs, online stores, and news publications to restaurants, schools, membership communities, and professional services. It also covers applications built with WordPress as the backend, including thos",
-   "use_link": "https://github.com/WordPress/agent-guide",
-   "held": true
   }
  ]
 }
