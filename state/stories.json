@@ -427,6 +427,22 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-31T02:03:11+00:00",
+   "id": "c501b08400ec970d",
+   "title": "How to Edit Your WordPress.com Site With AI and SSH",
+   "kind": "news",
+   "link": "https://wordpress.com/blog/2026/12/30/ai-agent-ssh-access",
+   "ents": [
+    "ai",
+    "edit",
+    "ssh",
+    "wordpress.com"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
