@@ -249,7 +249,9 @@
    "kind": "tools",
    "age_hours": 22.5,
    "published": "2026-12-30T01:28:11+00:00",
-   "added": "2026-12-31T00:00:59+00:00"
+   "added": "2026-12-31T00:00:59+00:00",
+   "full": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. This is a note by Simon Willison, posted on 30th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+   "use_link": ""
   },
   {
    "id": "71aef398ebb3046e",
