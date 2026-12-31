@@ -144,45 +144,6 @@
    "reject_hits": 2
   },
   {
-   "id": "3990fdb7621f6ae4",
-   "title": "Amazon's Health AI points out potential security flaws in its own code",
-   "link": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code",
-   "site": "",
-   "desc": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger. The article Amazon's Health AI points out potential security flaws in its own code appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.2,
-   "published": "2026-12-29T10:01:39+00:00",
-   "added": "2026-12-29T10:15:45+00:00",
-   "full": "Researchers at Rein Security say they used simple English prompts to convince Amazon's Health AI that it had operator-level permissions. The assistant then described its code and pointed to a flaw that it said could have exposed patient data, including identification numbers, according to the Financial Times . Amazon offers Health AI through One Medical and Amazon Pharmacy to help users with their medical records, prescriptions, and health questions. Even after updates to Health AI, researchers at the Tel Aviv-based cybersecurity startup say they could get similar responses just by rewording their prompts. Rather than exploit the flaws, Rein reported them to Amazon, which fixed them and paid a small bounty. Amazon told the Financial Times that Rein's claims \"meaningfully misrepresent and overstate\" its findings. The company said Health AI had merely outlined possible scenarios and that safeguards would have prevented any patient data from leaking. Amazon acknowledged, though, that the assistant shouldn't have shared that information. Ad Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
-   "use_link": "",
-   "reject_hits": 2
-  },
-  {
-   "id": "d175bf9d3d24f1c6",
-   "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
-   "link": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing",
-   "site": "",
-   "desc": "Prioritizing accessibility benefits everyone, from people with and without disabilities to businesses and the wider community. Testing plays a key role in making that happen. Here’s what manual and automated accessibility testing can do, where each falls short, and why combining the two helps uncover more accessibility issues.",
-   "source": "اسمشینگ",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 2.3,
-   "published": "2026-12-29T10:00:00+00:00",
-   "added": "2026-12-29T12:15:59+00:00",
-   "full": "About The Author Mythili is a Community Contributor at TestMu AI with 3+ years of experience in software testing and marketing. She holds certifications in Automation Testing, … More about Mythili ↬ Weekly tips on front-end & UX . Trusted by 182,000+ folks. This article has been kindly supported by our dear friends at TestMu AI , who help teams automate, scale, and ship quality software faster, end to end. Thank you! Accessibility testing is the process of checking a digital platform, such as a mobile application, website, or other digital content, against recognized accessibility standards. Its purpose is to verify that people with visual, hearing, motor, or cognitive disabilities can access, navigate, and interact with the content without unnecessary barriers. Teams generally rely on two approaches to get there: manual testing and automated testing , each of which catches different problems. This article explores what each method can do, where each one falls short, and why using both together provides a more complete accessibility testing . Manual accessibility testing is a hands-on process in which testers, usually accessibility specialists, designers, or QA engineers, evaluate websites, web applications, mobile applications, or other digital products to identify accessibility barriers that automated tools might overlook. The tester’s job is to recreate the browsing experience of a person with a disability. Drawing on knowledge of accessible design, testers bring a layer of expert human judgment to aspects of accessibility that automated tests cannot fully capture. The goal of manual testing is precise: to check whether real-world users with disabilities can use the application with ease and to suggest changes where needed. When comparing manual and automated accessibility testing, automated tools often seem like the obvious choice because they can scan applications quickly and process large numbers of pages with minimal effort. After all, automated testing of all kinds already plays a role in modern development workflows. But Automated Accessibility Testing also has its limits . Not all accessibility issues can be identified through automation alone. Some accessibility requirements depend on human judgment , particularly when evaluating a page’s context, the flow of a user journey, or the overall user experience. While an automated tool can verify that a required accessibility element is present, it cannot determine whether the content is clear, navigation is intuitive, or a person using assistive technology can complete a task without difficulty. Manual testing fills that gap, and here is where it makes the biggest difference. Manual accessibility testing identifies many issues that automated tools cannot detect, but it also has practical limitations. Because the process depends on human reviewers evaluating pages individually, teams must account for the time, cost, and effort required to complete a thorough accessibility review. Automated accessibility testing is the process of using software tools to scan websites, applications, or other digital products for accessibility issues. These tools compare the content against established acce",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "edee93f30c089247",
    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
    "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
@@ -303,7 +264,10 @@
    "kind": "news",
    "age_hours": 11.1,
    "published": "2026-12-30T13:26:54+00:00",
-   "added": "2026-12-31T00:31:17+00:00"
+   "added": "2026-12-31T00:31:17+00:00",
+   "full": "Easy Perspectives Terms Own question Alibaba ATH has unveiled Qwen-Image-3.5, a new AI model for generating and editing images. Alibaba says the model generates images faster than its predecessor, follows instructions more closely, and does a better job of leaving specified parts of an image untouched. It can generate images from text or other images and handle long sequences of edits, one prompt at a time. The biggest improvement, according to the Qwen team , is how well the model preserves earlier edits as users make new ones. Qwen-Image-3.5 can reportedly maintain pixel-level precision across more than 100 successive edits. In one of Alibaba's demos, the Mona Lisa tries on 500 different outfits without losing her smile or moving her folded hands. In another, a handwritten letter grows one character at a time over 158 steps, with the opening lines unchanged throughout. A 42-step demo of the box-pushing puzzle game Sokoban shows why that consistency matters. Each prompt consists of a single arrow key, and the model has to keep track of each box's position from one image to the next to determine whether the next move is possible. Qwen-Image-3.5 also accepts up to 10 reference images per request, letting users mix and match people, clothing, accessories, props, and settings. A fashion model could wear a red coat from one photo and sunglasses from another while posing in front of a staircase from a third, for example. The Qwen team says the model preserves each subject's distinctive features while keeping scale, perspective, and lighting consistent across the scene. Traditional background removal tools can struggle with fine details and partial transparency. The Qwen team cites examples like light passing through a glass teapot, the fine hairs on a cat's ears, and glow effects in video games. Qwen-Image-3.5 skips the background removal step altogether by generating RGBA images directly, with an alpha channel that specifies how transparent each pixel is. According to the team, users can drop the resulting PNG files straight into posters, presentations, websites, or game engines. Users can generate individual graphics on transparent backgrounds from text prompts or edit existing ones, changing the color of an icon, for instance, without losing the transparency. The model can also combine materials from several reference images against a transparent background. The Qwen team says the model can render text directly in images in dozens of languages, including Chinese, English, Japanese, Korean, Spanish, Portuguese, German, French, Arabic, and Hindi. In the demos, several writing systems appear side by side on directional signs in an international exhibition hall and on a poster with greetings in 10 languages. Beyond accounting for differences in letter shapes, spacing, and reading direction, the model also adapts the lettering to the materials and lighting in the scene, as the team demonstrates with a café menu written in chalk. The model is also getting better at keeping related information together in a design, the team says, whether it's pairing a coffee's origin with its tasting notes, matching drinks to their prices on a menu board, laying out ",
+   "use_link": "",
+   "held": true
   },
   {
    "id": "124e8a9ddc1dcc52",

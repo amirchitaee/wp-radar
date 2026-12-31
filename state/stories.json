@@ -167,20 +167,6 @@
    "types": []
   },
   {
-   "t": "2026-12-27T10:15:37+00:00",
-   "id": "862af923d3d75083",
-   "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
-   "kind": "news",
-   "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows",
-   "ents": [
-    "ai",
-    "pangram"
-   ],
-   "vers": [],
-   "cves": [],
-   "types": []
-  },
-  {
    "t": "2026-12-27T13:01:25+00:00",
    "id": "c0bd46eda748c488",
    "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
@@ -443,6 +429,22 @@
     "wordpress.org"
    ],
    "vers": [],
+   "cves": [],
+   "types": []
+  },
+  {
+   "t": "2026-12-31T10:15:57+00:00",
+   "id": "fb83fdaf1b309466",
+   "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+   "kind": "news",
+   "link": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits",
+   "ents": [
+    "alibaba",
+    "qwen-image-3.5"
+   ],
+   "vers": [
+    "3.5"
+   ],
    "cves": [],
    "types": []
   }
