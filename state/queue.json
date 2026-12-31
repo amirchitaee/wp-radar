@@ -17,7 +17,10 @@
    "added": "2026-12-30T04:45:40+00:00",
    "full": "Viewport: 1440x800 DPR: 1.33 Harry Bissett 11 months ago Office of Otto 6 days ago Gleb Kuznetsov 1 month ago Jin Su Park 10 months ago Websites Websites Templates Tools Architecture & interior design 124",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "674dbfc108e9557e",
@@ -53,7 +56,10 @@
    "added": "2026-12-30T00:31:57+00:00",
    "full": "We dug, we pestered, we published: our favorite scoops of 2026 Kirsten Korosec Zack Whittaker 3:23 PM PST · December 29, 2026 Here at TechCrunch, we’re obsessed with the business of tech and with finding the original and interesting stories that give readers insight into this world. That means writing about founders and startups, as well as former upstarts that have turned into giants (ahem, Meta). Original reporting takes all kinds of forms —narrative features, stories that reveal an emerging trend, or articles that introduce readers to unknown or even secretive business leaders. And then there are scoops and investigations, the kind of reporting that involves a bit more digging into documents, filing public records requests, and verifying information from sources who are fearful of sharing their names publicly. Below is a list of some of our favorites, spanning cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech. Yes, we’re good at sniffing out venture deals, but that’s hardly all we do. Consider this an amuse-bouche. Our reporters and editors broke plenty of other scoops this year, big and small, and we can’t wait to do it again in 2027. See you next year! Incredible reporting from security reporter Lorenzo Franceschi-Bicchierai about how the boss of a U.S. maker of phone and computer hacking tools called Trenchant was caught selling the company’s prized exploits to a Russian broker in exchange for crypto and luxury goods. Franceschi-Bicchierai followed the story from the beginning and broke much of it through sourcing within the secretive world of exploit development — including how the boss, Peter Williams, allegedly tried to pin the blame on a colleague, who later got an alert from Apple saying his phone had been hacked. Williams was sentenced to more than seven years in prison for the theft of the company’s trade secrets. TechCrunch reporter Rebecca Bellan spoke to numerous sources for this deal scoop about semiconductor startup Positron. After verifying information from sources, TechCrunch reported that the startup had secured $230 million in a Series B funding round that pushed its valuation to $1 billion. The round was co-led by Arena Private Wealth, Jump Trading, and Unless, with strategic investment from Qatar Investment Authority (QIA), Qatar’s sovereign wealth fund, which has been increasingly focused on building out AI infrastructure. In a sign of the AI boom times, the startup would end up raising another $875 million about six months later at a $5 billion post-money valuation. Hundreds of documents reviewed by TechCrunch revealed yet another of the many connections convicted sex offender Jeffrey Epstein had to Silicon Valley startups, power brokers, and high-profile people. One of those people was David Stern, a mysterious businessman and close advisor to former Prince Andrew. Reporting from Sean O’Kane showed how Stern often pitched Epstein on investing in EV startups like Faraday Future and Lucid, according to emails released as part of the Department of Justice’s latest disclosure of three million documents related to Epstein. TechCrunch reporter Rebecca Bellan learned about an imp",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "3893ff1c073a9fc8",
@@ -71,23 +77,10 @@
    "added": "2026-12-30T00:31:57+00:00",
    "full": "XPeng CEO says humanoid robots could become more profitable than its cars Kate Park 12:15 PM PST · December 29, 2026 Chinese electric vehicle maker XPeng is betting that humanoid robots will be bigger than its car business — and sooner than some might expect. XPeng founder and CEO He Xiaopeng told TechCrunch in an exclusive interview that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years. It’s an ambitious aim for the automaker as it enters the humanoid robotics market, a nascent industry that has become increasingly crowded with startups and larger companies, including Chinese rivals, that are already producing robots. XPeng plans to begin mass production of its IRON humanoid robot in January 2027. XPeng’s push into robotics isn’t a recent pivot. The company began investing in the field in 2018 and has developed several generations of robots, including quadruped and bipedal machines, He said. Over the past three to four years, XPeng has developed its autonomous driving technology alongside its physical AI architecture, which is shared by its vehicles and humanoid robots, the CEO told TechCrunch. While its experience in autonomous driving will give it an edge in humanoid robotics, the founder expects that relationship to reverse in the next few years as humanoid robotics advances. The two share underlying technologies, including vision-language-action (VLA) systems and computing infrastructure, although the data needed to train them differs, according to He. “Actually, 75% of the auto technologies can be used in humanoid robots,” including capabilities in navigation, obstacle avoidance, and AI computing, He told TechCrunch. Humanoid robots require a broader range of capabilities than cars, from walking and handling objects to interacting with people. Advances in robotics could eventually find their way back into XPeng’s vehicles, He added. When asked about XPeng’s in-house AI chips , He said the company develops chips tailored to the computing needs of vehicles and humanoid robots, an approach intended to speed up development and improve performance. XPeng aims to begin mass production of IRON in January. Nearly two years ago, the CEO identified 2027 as a realistic production target because he expected the motion control systems and software of the company’s humanoid robots to be sufficiently safe and reliable by then. “[Humanoid robots] will be our third growth driver,” He told TechCrunch, adding that cars remain the company’s core business, followed by international expansion. The CEO said XPeng’s approach differs from that of peers such as Unitree, AgiBot, and Tesla because the company develops AI, data systems, hardware, and software together. XPeng is also designing IRON to perform everyday tasks without remote control or preprogrammed instructions, with a softer, more humanlike body intended for interactions with people in commercial settings. But achieving that level of autonomy remains challenging. He said the company will need to keep improving the robot’s software, motion control, and training data even after manufacturing begins. “A lot of people, whe",
    "use_link": "",
-   "reject_hits": 2
-  },
-  {
-   "id": "ca6b9ce61c72d8dd",
-   "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
-   "link": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai",
-   "site": "",
-   "desc": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of the \"grand unified theory of mathematics\" with AI appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 12.9,
-   "published": "2026-12-29T19:06:07+00:00",
-   "added": "2026-12-30T08:01:02+00:00",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "edee93f30c089247",
@@ -105,7 +98,10 @@
    "added": "2026-12-31T00:01:00+00:00",
    "full": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. When you give several coding agents work in the same repository, you may hear yourself ask some familiar questions: How do I keep changes separate? Who checks the work? And what happens when everyone tries to push at once? As the content manager of the GitHub Blog, I have a front-row seat to what's happening at GitHub and what you all are most interested in exploring. I saw these questions run through some of our most-read stories of 2026. You read about how agents remember what they learn and when it helps to get a second opinion. You also explored Git and Git architecture. Lots of readers returned to the basics. Grab a hot beverage and a warm blanket, then let's dig into the stories that stood out this year. If you're building a tool of your own, the GitHub Copilot SDK lets you give it an agent that can plan a task, call tools, and edit files. If the work already happens in a GitHub repository, GitHub Agentic Workflows takes a different approach: run a coding agent in GitHub Actions to help with recurring jobs like sorting incoming issues or keeping documentation up to date. What can an agent learn from one task that will help it on the next? In Building an agentic memory system for GitHub Copilot , check out how coding agent, CLI, and code review can share what they learn. Then, explore what happens when models work together. Project HydraFusion tested how to split coding work across models. Copilot Fusion grew out of Project HydraFusion. It takes the model-selection question a step further by choosing the model, workflow, and reasoning effort as a coding task unfolds. This post explains how the team built it and how it placed first on the Artificial Analysis Coding Agent Index. Another example of models working together comes in with Rubber Duck in GitHub Copilot CLI . This post demonstrates how a model from a different family can review the first one's work. Then there was a project that put Copilot to work on Copilot itself. Our Copilot runtime migration write-up tells the story of porting the agent runtime to Rust with help from the tool the team was rebuilding. What does it take for thousands of agents to push to the same repository? In Inside GitHub's new Git storage architecture , take a closer look at the architecture behind the scale. Storing immutable Git objects doesn't require writers to coordinate, but updating a branch or tag does. For the bigger picture of how developers built this year, the 2026 Octoverse report follows the record-setting momentum: 17.9 billion pushes and 34.3 billion commits in the 12 months ending September 30, alongside a sharp rise in agent-led work. Software development is at its best when building together. Thanks for reading, trying things out, and sharing what worked. We'll be back next year with more practical guides and stories about how the tools you use every day are built. Stay connected in the New Year! Check out the GitHub Podcast for insights, stories, and updates from the world of open source. Explore more from GitHub Docs Everything you need to master GitHub, all in one place. GitHub Bui",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "fc18f52bc97fb6ff",
@@ -123,7 +119,10 @@
    "added": "2026-12-31T00:00:59+00:00",
    "full": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. This is a note by Simon Willison, posted on 30th December 2026 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "635143997a646ddf",
@@ -141,7 +140,10 @@
    "added": "2026-12-31T00:31:17+00:00",
    "full": "Starting in 2027, the medical journal NEJM AI will cut the minimum number of outside reviews from two to one and routinely use AI to check manuscripts as part of peer review. The three-year-old journal focuses on clinical AI and belongs to the same publishing group as the New England Journal of Medicine. In a post outlining the changes , Isaac S. Kohane writes that the journal can't find enough experts to keep up with a surge in submissions . The new policy follows earlier trials and applies only to NEJM AI. Each manuscript sent out for peer review will go to at least one outside expert and, in some cases, a statistical reviewer. The editor handling the manuscript will also use AI to look for statistical errors, overlooked confounding factors, and other potential problems. Ad To protect authors' privacy, editors may use only licensed enterprise AI tools whose providers are contractually barred from storing unpublished manuscripts or using them to train their models. Ad NEJM AI pushes back on the idea that it's automating expert judgment. To guard against unreliable reviews and biases in individual language models , editors must assess each manuscript themselves before turning to AI and consult more than one AI system. The journal acknowledges that AI can make mistakes and prohibits it from making recommendations. Human editors decide whether to reject a paper or request revisions, and the editor-in-chief must sign off on every paper the journal accepts. The goal is to speed up peer review without imposing fixed deadlines. Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "bd41625e2d355494",
@@ -159,7 +161,10 @@
    "added": "2026-12-31T00:31:17+00:00",
    "full": "Easy Perspectives Terms Own question SpaceX secretly used Anthropic's AI models to train its own chatbot, Grok. That's according to The New York Times, which spoke with more than a dozen current and former SpaceX employees and reviewed internal memos. The legal battle between OpenAI and SpaceX had already revealed that Musk's AI company has a penchant for distillation , the practice of training AI models on responses from other companies' systems. Western companies routinely accuse Chinese labs of doing just that and call it data theft . The link to Anthropic first came to light over the summer . The Times now reports that SpaceX teams spent more than a year comparing Grok's answers with those from Anthropic's models. Sometimes they went further, using Claude's responses as training data for Grok. Anthropic's terms of service prohibit that kind of training. When Anthropic blocked access, SpaceX engineers turned to personal accounts and third-party providers. Ad After Anthropic executives complained, SpaceX cut off access to Anthropic's models and shut down the training projects, which involved hundreds of people. Tesla employees and some SpaceX engineers regained access a few days later, but the team training Grok was locked out for good. Anthropic can now audit how SpaceX uses its models, too. Ad One likely reason the dispute never turned into a public feud: Anthropic expects to pay SpaceX $3 billion a month for computing power from Musk's data centers. Musk's AI company would probably rather use that spare capacity itself, but it lacks both the expertise and the customers to do so. Anthropic recently said its safeguards had cut the extraction of Claude's internal reasoning steps by 90 to 99 percent . The company limits access to that reasoning in the first place, then uses a system of classifiers to detect extraction attempts. It automatically suspends accounts and has already banned tens of thousands of them. Ad OpenAI followed suit. In internal tests, attempts to extract protected reasoning from earlier queries succeeded 54.0 percent of the time on GPT-6 Astra, compared with just 0.2 percent on GPT-6.2 Astra . For queries still in progress, the success rate fell from 22.9 percent to 0.9 percent. But those safeguards haven't stopped distillation attempts: With Claude and GPT-6 Astra now better protected, Chinese AI developers are increasingly turning to Google's Gemini 4 Carbon and Gemini 4 Neon models . Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "fc07d4e4118807a6",
@@ -177,7 +182,10 @@
    "added": "2026-12-31T00:31:17+00:00",
    "full": "Easy Perspectives Terms Own question South Korea is cracking down on spam calls from AI agents. With more people turning to personal AI assistants to make calls for them, government helplines are struggling to keep up. The government has issued emergency guidelines to help public agencies cope. By early December, the AI agent app Pickle alone had about 1.17 million weekly users, 50 times as many as in late October. Government employees can now decide for themselves when to hang up on an AI agent, whether it's calling repeatedly, tying up the line for too long, hurling insults, or failing to identify itself as AI. Doing so should no longer affect their performance ratings or caller satisfaction scores. Ad Citizens should make the call themselves if their request requires identity verification. But if someone's life or physical safety is at risk, staff will take the call and route it immediately without verifying the caller's identity first. Ad While the government doesn't want to ban AI calls outright, it's urging providers to make clear when an AI agent is on the line and use filters to prevent abuse. A broader set of measures planned for next year will also address the legal status of AI agents and clarify who's liable for their actions. South Korea may offer a preview of a problem that's only going to get worse. AI agents can fire off emails , make phone calls , cancel subscriptions , book appointments , sort out legal questions , and much more , all at breakneck speed. In doing so, they're overwhelming the systems people and public institutions rely on to coordinate their work. We're already seeing where that could lead. Requests from AI agents are being dismissed out of hand , ignored , or blocked altogether . Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "124e8a9ddc1dcc52",
@@ -210,7 +218,10 @@
    "added": "2026-12-31T08:46:36+00:00",
    "full": "How to get the AI pop-ups in your Google Docs to go away Amanda Silberling 7:27 AM PST · December 30, 2026 It happened to me: I opened a Google Doc to write an article, and I was immediately confronted with a text box inviting me to “write with Gemini.” I looked for some button to swipe away the garish AI display, but I could not find it. It made me mad. Now, instead of writing the article I’m supposed to be working on, I am writing about how to get the AI pop-ups off your Google Docs screen. You’re welcome. The first fix is pretty straightforward: That’s one annoying AI pop-up out of your way, but while you’re at it, why not turn off some other potentially bothersome AI features that are embedded across the Google ecosystem? As Benjamin Franklin once said , “An ounce of prevention is worth a pound of cure.” He was talking about fire safety. I am talking about product design. Instead of turning off each individual AI feature like a game of Whac-A-Mole, we can disable “smart features” across our Google workspace via Gmail. Yes, for some reason this menu — which applies to other apps across the platform — exists specifically within the Gmail app. Google is always testing new features, so before the next time we update this article, you might encounter some other pesky AI features that you don’t need. If you want to get proactive about keeping your Google products (sort of) AI-free, or if the above fixes aren’t cutting it, you might want to try a browser extension. In the Google Chrome web browser, you can download an extension called Bye Bye Gemini , which uses CSS to hide AI elements in products like Google Search, Gmail, YouTube, Drive, Docs, Sheets, Meet, Maps, and more. The app is free, but you can upgrade to the pro version to toggle specific features within these apps on and off. When you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence. Amanda Silberling Senior Writer Amanda Silberling is a senior writer at TechCrunch covering the intersection of technology and culture. She has also written for publications like Polygon, MTV, the Kenyon Review, NPR, and Business Insider. She is the co-host of Wow If True, a podcast about internet culture, with science fiction author Isabel J. Kim. Prior to joining TechCrunch, she worked as a grassroots organizer, museum educator, and film festival coordinator. She holds a B.A. in English from the University of Pennsylvania and served as a Princeton in Asia Fellow in Laos. You can contact or verify outreach from Amanda by emailing [email protected] or via encrypted message at @amanda.100 on Signal. 2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture Connie Loizos Why nuclear startups are supersizing their small modular reactors Tim De Chant Elizabeth Holmes has a new legal team Anthony Ha Google says it’s adding guardrails to prevent Gemini from weakening cryptography Anthony Ha It’s a",
    "use_link": "",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   },
   {
    "id": "3c8f64f39899ec39",
@@ -244,7 +255,10 @@
    "age_hours": 9.2,
    "published": "2026-12-30T20:02:02-08:00",
    "added": "2026-12-31T13:15:36+00:00",
-   "reject_hits": 2
+   "reject_hits": 2,
+   "digest_sent": true,
+   "channel_skip": true,
+   "skip_permanent": true
   }
  ]
 }
