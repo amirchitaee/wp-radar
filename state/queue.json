@@ -265,6 +265,22 @@
    "full": "Anthropic may have gotten lucky this week, CEO Dario Amodei says. Amodei confirmed on X that attackers failed to break into Anthropic, unlike at Google . But as he put it, \"who resists an attack and who falls prey to one can involve a lot of luck.\" Anthropic needs much stronger security, he said. The company has spent the past few months moving some of its best developers into security roles. Amodei said Anthropic will step up those efforts in January, making security its \"top priority\" for the new year. Amodei was responding to critics who question the geopolitical advantage of building more powerful AI models if security at AI companies is too weak to stop rivals from stealing and replicating those frontier models. Ad Amodei agreed that a lead over autocracies is worthless to democracies if rivals can simply steal their models and intellectual property. He urged the entire industry to invest far more in security, even if it slows down model development. Ad It's still unclear whether the attacker who breached Google stole enough to replicate its AI models. Google says the attacker took code for Gemini 4 Hydrogen and Carbon but hasn't officially said whether they also got the model weights. However, Google's silence might be telling. If the company could rule out the theft of the model weights, it would likely have said so by now. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "436d90ca89519477",
+   "title": "Unsloth Creative Studio",
+   "link": "https://www.producthunt.com/products/unsloth",
+   "site": "",
+   "desc": "Create images, video and audio with local AI Discussion | Link",
+   "source": "پروداکت هانت",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 9.2,
+   "published": "2026-12-30T20:02:02-08:00",
+   "added": "2026-12-31T13:15:36+00:00",
+   "reject_hits": 1
   }
  ]
 }
