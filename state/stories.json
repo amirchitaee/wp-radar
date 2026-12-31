@@ -432,6 +432,26 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-31T21:32:09+00:00",
+   "id": "124e8a9ddc1dcc52",
+   "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+   "kind": "news",
+   "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6",
+   "ents": [
+    "anthropic",
+    "claude",
+    "data",
+    "opus",
+    "retention",
+    "zero"
+   ],
+   "vers": [
+    "5.6"
+   ],
+   "cves": [],
+   "types": []
   }
  ]
 }
