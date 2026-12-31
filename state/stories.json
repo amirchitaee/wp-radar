@@ -443,6 +443,24 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2026-12-31T06:45:52+00:00",
+   "id": "181db1be34c2f2d9",
+   "title": "WordPress.org Publishes the Official WordPress Guide for AI Agents",
+   "kind": "news",
+   "link": "https://wp-content.co/wordpress-org-publishes-the-official-wordpress-guide-for-ai-agents",
+   "ents": [
+    "agents",
+    "ai",
+    "official",
+    "publishes",
+    "wordpress",
+    "wordpress.org"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
