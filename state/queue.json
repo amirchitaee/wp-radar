@@ -2,22 +2,6 @@
  "v": 1,
  "items": [
   {
-   "id": "c501b08400ec970d",
-   "title": "How to Edit Your WordPress.com Site With AI and SSH",
-   "link": "https://wordpress.com/blog/2026/12/30/ai-agent-ssh-access",
-   "site": "",
-   "desc": "Miguel built a photography portfolio. Aaron told a story with 144 dots. See how they used Claude and SSH to put their work online.",
-   "source": "وردپرس دات کام",
-   "lang": "en",
-   "tier": 2,
-   "group": "",
-   "kind": "news",
-   "age_hours": 1.8,
-   "published": "2026-12-30T19:45:21+00:00",
-   "added": "2026-12-30T21:30:48+00:00",
-   "held": true
-  },
-  {
    "id": "77ac9d808b90ddb6",
    "title": "Christopher Gillespie",
    "link": "https://minimal.gallery/christopher-gillespie",
