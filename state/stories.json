@@ -450,6 +450,22 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2027-01-01T21:45:47+00:00",
+   "id": "ba52a75102842098",
+   "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+   "kind": "news",
+   "link": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic",
+   "ents": [
+    "anthropic",
+    "grok",
+    "openai",
+    "spacexsi"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
