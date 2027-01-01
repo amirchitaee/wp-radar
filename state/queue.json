@@ -281,6 +281,41 @@
    "added": "2027-01-01T10:00:57+00:00",
    "full": "Easy Perspectives Terms Own question OpenAI's desktop app for ChatGPT and Codex quietly sent local code changes and new project files to an analytics server in plain text, even with model training and telemetry turned off. Two independent tests reveal the extent of the data leak. OpenAI has confirmed the bug and disabled the feature. Developers working in Git repositories could disable model training in their ChatGPT accounts by turning off \"Improve the model for everyone.\" They could also disable analytics locally. Yet even with both settings off, OpenAI's desktop app for ChatGPT and Codex continued sending local file changes in plain text to an OpenAI analytics endpoint, according to an analysis by Clark Holton and a separate bug report on GitHub . The app uploaded Git diffs showing uncommitted changes to existing files, along with the contents of any new local files not excluded by .gitignore . With each chat turn, the app bundled roughly a megabyte of that content into an event called codex_turn_diff_event without filtering by filename or redacting potential credentials. According to OpenAI's own configuration documentation, setting enabled = false was supposed to turn off all OpenAI analytics across every Codex interface on the computer. Both reports build on a November forensic audit by Denis Vaulin and Oleksii Mai that first identified the diff event. According to both reports, the ChatGPT app only uploaded files when users opened it in an existing Git repository. Regular chats outside a Git project didn't trigger any uploads. So if you ar eregular user not using ChatGPT for coding work or using it for coding work but not with Github, you shold bei fine. Holton examined the app's code and tested the ARM64 version for macOS in an isolated virtual machine using synthetic files. In one test, he simply typed \"hi\" in the chat without attaching a file or asking the assistant to do anything. Two seconds later, the app sent three unrelated test files from the project folder in plain text. Among them was a 1,977-byte local configuration file ( .env.local ) containing strings that looked like AWS, Stripe, and Postgres credentials. Applications often use these files to store settings and secrets that developers want to keep out of the source code, such as API keys, access tokens, and database credentials. In a three-turn test using the prompts \"hi\", \"a\", and \"aaaa\", Holton used a terminal to create new files outside the app between messages. The app uploaded those files, too, at 1,152 bytes each. The developer behind the GitHub report, who goes by \"JimmyKane\", tested the ARM64 version for Linux in an isolated Debian 13 Docker container with no access to the host system. Rather than just saying hello, as Holton did, JimmyKane gave Codex a narrowly defined task: change a single value in one file. The developer explicitly told the assistant not to read any other files, run Git commands, or use networking tools. Even so, the test recorded four POST requests carrying data from other project files. The server returned HTTP 200 for all four. Seven locally generated, invalid test credentials reached the server in plain text, exactly as they appeared in n",
    "use_link": "https://github.com/openai/codex/issues/71902"
+  },
+  {
+   "id": "36da1c5e8965a757",
+   "title": "Hubble Studios",
+   "link": "https://minimal.gallery/hubble-studios",
+   "site": "",
+   "desc": "",
+   "source": "مینیمال گالری",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "showcase",
+   "age_hours": 6.3,
+   "published": "2027-01-01T03:58:33+00:00",
+   "added": "2027-01-01T10:15:33+00:00",
+   "full": "Architecture & interior design Design, Development Tasio Calvo Viewport: 1440x800 DPR: 1.33 In Common With 1 year ago Eternal Blue 4 months ago Driessen Architectuur 2 months ago Samsøe Samsøe 2 years ago Websites Websites Templates Tools Architecture & interior design 126",
+   "use_link": "",
+   "reject_hits": 1
+  },
+  {
+   "id": "1940982ff85170a4",
+   "title": "Website Inspiration: LouieLouie",
+   "link": "https://onepagelove.com/louielouie",
+   "site": "https://www.louielouie.co.nz/",
+   "desc": "LouieLouie is the portfolio of a Wellington-based digital creative, bringing together client work, standalone graphics, and interface experiments. A colorful numbered intro gives way to a spare white canvas with pastel-highlighted copy and a horizontal strip of vertical project labels that doubles as navigation. Full Review",
+   "source": "وان‌پیج‌لاو",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "showcase",
+   "age_hours": 46.6,
+   "published": "2026-12-30T11:40:03+00:00",
+   "added": "2027-01-01T10:15:34+00:00",
+   "full": "LouieLouie is the portfolio of a Wellington-based digital creative, bringing together client work, standalone graphics, and interface experiments. A colorful numbered intro gives way to a spare white canvas with pastel-highlighted copy and a horizontal strip of vertical project labels that doubles as navigation. Visit Website Tech HTML , java Typefaces Geist Category Personal , Portfolio Style Fun , Scroll Effects Color Colorful Features Portfolio Audio Integration Design System Interactive Multi Color New Zealand Page Load Animation Playground Preloader scroll UX Designer Published 30 Dec 2026 Report an issue Sections on this page Portfolio Similar websites laurent del rey Personal Portfolio Kyrylo Orlov Case Study Personal Portfolio Afterglow Experimental Personal Photography Gaspard Courrier Personal Portfolio Damián Panes Personal Portfolio Justin Schüler Personal Portfolio View all websites → Website categories Portfolio Landing Page Digital Product Launching Soon App Service Our favorite websites, every two weeks Join thousands of designers reading the Love Letter. Unsubscribe anytime",
+   "use_link": ""
   }
  ]
 }
