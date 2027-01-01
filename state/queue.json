@@ -57,27 +57,6 @@
    "skip_permanent": true
   },
   {
-   "id": "635143997a646ddf",
-   "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
-   "link": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review",
-   "site": "",
-   "desc": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with a surge in submissions. Under the new policy, AI tools may flag errors but not make recommendations. Human editors will still make every decision. The article Medical journal NEJM AI makes AI checks a standard part of peer review appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 6.2,
-   "published": "2026-12-30T18:17:47+00:00",
-   "added": "2026-12-31T00:31:17+00:00",
-   "full": "Starting in 2027, the medical journal NEJM AI will cut the minimum number of outside reviews from two to one and routinely use AI to check manuscripts as part of peer review. The three-year-old journal focuses on clinical AI and belongs to the same publishing group as the New England Journal of Medicine. In a post outlining the changes , Isaac S. Kohane writes that the journal can't find enough experts to keep up with a surge in submissions . The new policy follows earlier trials and applies only to NEJM AI. Each manuscript sent out for peer review will go to at least one outside expert and, in some cases, a statistical reviewer. The editor handling the manuscript will also use AI to look for statistical errors, overlooked confounding factors, and other potential problems. Ad To protect authors' privacy, editors may use only licensed enterprise AI tools whose providers are contractually barred from storing unpublished manuscripts or using them to train their models. Ad NEJM AI pushes back on the idea that it's automating expert judgment. To guard against unreliable reviews and biases in individual language models , editors must assess each manuscript themselves before turning to AI and consult more than one AI system. The journal acknowledges that AI can make mistakes and prohibits it from making recommendations. Human editors decide whether to reject a paper or request revisions, and the editor-in-chief must sign off on every paper the journal accepts. The goal is to speed up peer review without imposing fixed deadlines. Ad Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "edee93f30c089247",
    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
    "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
