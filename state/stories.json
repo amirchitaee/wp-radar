@@ -438,6 +438,21 @@
    ],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2027-01-01T08:46:28+00:00",
+   "id": "48810b28faad22a3",
+   "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+   "kind": "news",
+   "link": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift",
+   "ents": [
+    "anthropic",
+    "claude",
+    "sift"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
