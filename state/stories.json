@@ -453,6 +453,19 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2027-01-01T10:46:13+00:00",
+   "id": "ff673f04982c9b91",
+   "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+   "kind": "news",
+   "link": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs",
+   "ents": [
+    "openai"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
