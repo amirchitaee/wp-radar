@@ -232,6 +232,37 @@
    "age_hours": 12.7,
    "published": "2026-12-31T12:33:29+00:00",
    "added": "2027-01-01T01:15:37+00:00"
+  },
+  {
+   "id": "7529b82f127f5a15",
+   "title": "ZipTwig",
+   "link": "https://www.producthunt.com/products/ziptwig",
+   "site": "",
+   "desc": "Self-hosted short links on your own domain Discussion | Link",
+   "source": "پروداکت هانت",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 8.7,
+   "published": "2026-12-31T15:31:28-08:00",
+   "added": "2027-01-01T08:15:32+00:00",
+   "reject_hits": 1
+  },
+  {
+   "id": "fbf6ca7b3b8a84ae",
+   "title": "Hum",
+   "link": "https://www.producthunt.com/products/hum-9",
+   "site": "",
+   "desc": "Let your agents talk to each other Discussion | Link",
+   "source": "پروداکت هانت",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 9.5,
+   "published": "2026-12-31T14:43:33-08:00",
+   "added": "2027-01-01T08:15:32+00:00"
   }
  ]
 }
