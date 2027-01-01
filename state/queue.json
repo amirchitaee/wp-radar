@@ -160,24 +160,6 @@
    "held": true
   },
   {
-   "id": "674dbfc108e9557e",
-   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-   "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
-   "site": "",
-   "desc": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-   "source": "تک‌کرانچ",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.5,
-   "published": "2026-12-30T00:02:26+00:00",
-   "added": "2026-12-30T00:31:57+00:00",
-   "full": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture Connie Loizos 4:02 PM PST · December 29, 2026 The New York Times reported Tuesday on private remarks that Alexandr Wang, Meta’s 29-year-old chief AI officer, made to startup founders this past summer at an event hosted by the investment firm Greenoaks, and they differ pretty dramatically from what his employer has been saying. While Mark Zuckerberg has publicly argued that AI should empower workers rather than replace them, Wang told his audience that AI will be better than people at building businesses, and that tech giants like Meta could hollow out the economy. In a prediction that may be even harder for Americans to believe, given how rarely Washington agrees on anything, he said governments would redistribute the enormous wealth AI creates. “Maybe the world just looks like Norway or something,” he said, according to a recording the Times obtained. The discussion ran about 45 minutes and during it, Wang explained that he had joined Meta partly out of a fear that a few AI giants would drain the rest of the economy, and that he preferred being part of that shift to being left behind by it. Wang later apologized on X for his language, which included referring to humans as “stupid” and “retards.” Wrote Wang, “It was totally dumb and wrong and that’s on me.” But he said the Times used excerpts that were “clearly taken out of context,” and that while he takes AI’s risks seriously, he firmly believes they can be mitigated. He has backup from his interviewer, Greenoaks founder Neil Mehta. “I deliberately challenged him to be provocative and explore uncomfortable scenarios about the future of AI,” Mehta said through the X account of his communications team, adding that the goal of the talk with Wang was to get founders thinking critically about AI’s implications for work and society. As for whether Wang is really a humanist or a misanthrope, that maybe depends on whether you believe he was playing provocateur. Either way, some of these ideas aren’t new. People in the effective altruism movement, which got its name in 2011 and which Wang praised during the conversation, have been wrestling with how AI could upend humanity’s future for more than a decade. Others in Silicon Valley saw some of this coming, too. All the way back in 2015, Steve Jurvetson, a venture capitalist who has long run in the same circles as Elon Musk and some of the smartest people in AI, told TechCrunch that automation would widen the gap between rich and poor faster than people imagined, with a few winner-take-all companies dominating. “I think entrepreneurship will feel like winning the lottery,” he said at the time. As for people who neither start companies nor write code, he wondered what would be left for them to do. When you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence. Connie Loizos Editor in Chief & General Manager 2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign",
-   "use_link": "",
-   "reject_hits": 2
-  },
-  {
    "id": "edee93f30c089247",
    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
    "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
@@ -194,6 +176,36 @@
    "full": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. When you give several coding agents work in the same repository, you may hear yourself ask some familiar questions: How do I keep changes separate? Who checks the work? And what happens when everyone tries to push at once? As the content manager of the GitHub Blog, I have a front-row seat to what's happening at GitHub and what you all are most interested in exploring. I saw these questions run through some of our most-read stories of 2026. You read about how agents remember what they learn and when it helps to get a second opinion. You also explored Git and Git architecture. Lots of readers returned to the basics. Grab a hot beverage and a warm blanket, then let's dig into the stories that stood out this year. If you're building a tool of your own, the GitHub Copilot SDK lets you give it an agent that can plan a task, call tools, and edit files. If the work already happens in a GitHub repository, GitHub Agentic Workflows takes a different approach: run a coding agent in GitHub Actions to help with recurring jobs like sorting incoming issues or keeping documentation up to date. What can an agent learn from one task that will help it on the next? In Building an agentic memory system for GitHub Copilot , check out how coding agent, CLI, and code review can share what they learn. Then, explore what happens when models work together. Project HydraFusion tested how to split coding work across models. Copilot Fusion grew out of Project HydraFusion. It takes the model-selection question a step further by choosing the model, workflow, and reasoning effort as a coding task unfolds. This post explains how the team built it and how it placed first on the Artificial Analysis Coding Agent Index. Another example of models working together comes in with Rubber Duck in GitHub Copilot CLI . This post demonstrates how a model from a different family can review the first one's work. Then there was a project that put Copilot to work on Copilot itself. Our Copilot runtime migration write-up tells the story of porting the agent runtime to Rust with help from the tool the team was rebuilding. What does it take for thousands of agents to push to the same repository? In Inside GitHub's new Git storage architecture , take a closer look at the architecture behind the scale. Storing immutable Git objects doesn't require writers to coordinate, but updating a branch or tag does. For the bigger picture of how developers built this year, the 2026 Octoverse report follows the record-setting momentum: 17.9 billion pushes and 34.3 billion commits in the 12 months ending September 30, alongside a sharp rise in agent-led work. Software development is at its best when building together. Thanks for reading, trying things out, and sharing what worked. We'll be back next year with more practical guides and stories about how the tools you use every day are built. Stay connected in the New Year! Check out the GitHub Podcast for insights, stories, and updates from the world of open source. Explore more from GitHub Docs Everything you need to master GitHub, all in one place. GitHub Bui",
    "use_link": "",
    "reject_hits": 1
+  },
+  {
+   "id": "c0d9030908fd4312",
+   "title": "AI is coming up with math that even experts find strange",
+   "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+   "site": "",
+   "desc": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "source": "تک‌کرانچ",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 5.1,
+   "published": "2026-12-31T19:27:58+00:00",
+   "added": "2027-01-01T00:32:00+00:00"
+  },
+  {
+   "id": "41d836294ae92fbc",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+   "site": "",
+   "desc": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "source": "تک‌کرانچ",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 6.0,
+   "published": "2026-12-31T18:30:00+00:00",
+   "added": "2027-01-01T00:32:00+00:00"
   }
  ]
 }
