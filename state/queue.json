@@ -141,25 +141,6 @@
    "skip_permanent": true
   },
   {
-   "id": "124e8a9ddc1dcc52",
-   "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
-   "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6",
-   "site": "",
-   "desc": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion. The article Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6 appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 13.2,
-   "published": "2026-12-30T11:21:33+00:00",
-   "added": "2026-12-31T00:31:17+00:00",
-   "full": "Easy Perspectives Terms Own question Anthropic has extended its default 30-day data retention policy to Claude Opus 5.6. Until now, the policy applied only to Fable and Mythos, Anthropic's most powerful frontier models. Opus 5.5 remains exempt. For companies with Zero Data Retention (ZDR) agreements, the new rule applies whether they use Claude through the API, Claude Code, AWS Bedrock, Google Cloud, or Microsoft Foundry, according to Anthropic . It doesn't affect consumers who use the Claude apps. Anthropic cites security concerns as the reason for the change: Ad Some attacks only become visible across multiple requests. Best-of-N jailbreaking, for example, sends hundreds of slight variations of a prompt in the hope that one will work. Larger patterns of misuse, such as state-sponsored espionage or data extortion campaigns, only surface when our safeguards classifiers can zoom out across many requests. Detecting these threats requires temporarily retaining prompts and outputs so they can be analyzed together, rather than one at a time. Ad When Anthropic's automated systems flag a potential security threat, a small group of authorized employees reviews the logs. Anthropic automatically deletes the data after 30 days unless a security alert or a legal obligation requires the company to keep it longer. The company says it doesn't use the stored data to train its models. Eligible companies can still qualify for an exception to the retention requirement if they use Opus 5.6 internally or in applications that don't accept input directly from users. They can also switch to Opus 5.5 or try the beta version of Enterprise Frontier Safeguards , which combines automated security checks with ZDR. Ad Business customers have recently criticized Anthropic on several fronts. The company restricted how paying customers can use Opus 5.6 to train AI models and conduct related machine learning research . It imposed no such limits on its own work. Anthropic also installed a form of spyware on some customers' computers , again citing the need to prevent misuse. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in",
-   "use_link": "",
-   "reject_hits": 1,
-   "held": true
-  },
-  {
    "id": "edee93f30c089247",
    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
    "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
