@@ -120,27 +120,6 @@
    "skip_permanent": true
   },
   {
-   "id": "d415fc49f8085a17",
-   "title": "How to get the AI pop-ups in your Google Docs to go away",
-   "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
-   "site": "",
-   "desc": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-   "source": "تک‌کرانچ",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 17.3,
-   "published": "2026-12-30T15:27:00+00:00",
-   "added": "2026-12-31T08:46:36+00:00",
-   "full": "How to get the AI pop-ups in your Google Docs to go away Amanda Silberling 7:27 AM PST · December 30, 2026 It happened to me: I opened a Google Doc to write an article, and I was immediately confronted with a text box inviting me to “write with Gemini.” I looked for some button to swipe away the garish AI display, but I could not find it. It made me mad. Now, instead of writing the article I’m supposed to be working on, I am writing about how to get the AI pop-ups off your Google Docs screen. You’re welcome. The first fix is pretty straightforward: That’s one annoying AI pop-up out of your way, but while you’re at it, why not turn off some other potentially bothersome AI features that are embedded across the Google ecosystem? As Benjamin Franklin once said , “An ounce of prevention is worth a pound of cure.” He was talking about fire safety. I am talking about product design. Instead of turning off each individual AI feature like a game of Whac-A-Mole, we can disable “smart features” across our Google workspace via Gmail. Yes, for some reason this menu — which applies to other apps across the platform — exists specifically within the Gmail app. Google is always testing new features, so before the next time we update this article, you might encounter some other pesky AI features that you don’t need. If you want to get proactive about keeping your Google products (sort of) AI-free, or if the above fixes aren’t cutting it, you might want to try a browser extension. In the Google Chrome web browser, you can download an extension called Bye Bye Gemini , which uses CSS to hide AI elements in products like Google Search, Gmail, YouTube, Drive, Docs, Sheets, Meet, Maps, and more. The app is free, but you can upgrade to the pro version to toggle specific features within these apps on and off. When you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence. Amanda Silberling Senior Writer Amanda Silberling is a senior writer at TechCrunch covering the intersection of technology and culture. She has also written for publications like Polygon, MTV, the Kenyon Review, NPR, and Business Insider. She is the co-host of Wow If True, a podcast about internet culture, with science fiction author Isabel J. Kim. Prior to joining TechCrunch, she worked as a grassroots organizer, museum educator, and film festival coordinator. She holds a B.A. in English from the University of Pennsylvania and served as a Princeton in Asia Fellow in Laos. You can contact or verify outreach from Amanda by emailing [email protected] or via encrypted message at @amanda.100 on Signal. 2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture Connie Loizos Why nuclear startups are supersizing their small modular reactors Tim De Chant Elizabeth Holmes has a new legal team Anthony Ha Google says it’s adding guardrails to prevent Gemini from weakening cryptography Anthony Ha It’s a",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "edee93f30c089247",
    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
    "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
