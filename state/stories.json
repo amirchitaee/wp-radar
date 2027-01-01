@@ -466,6 +466,21 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2027-01-01T13:31:12+00:00",
+   "id": "f087313a83d888fe",
+   "title": "Redirection 5.11.0",
+   "kind": "news",
+   "link": "https://wordpress.org/plugins/redirection/",
+   "ents": [
+    "redirection"
+   ],
+   "vers": [
+    "5.11.0"
+   ],
+   "cves": [],
+   "types": []
   }
  ]
 }
