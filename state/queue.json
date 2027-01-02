@@ -68,21 +68,6 @@
    "added": "2027-01-01T01:15:37+00:00"
   },
   {
-   "id": "a30f5604b063bb96",
-   "title": "Claude made a biology problem more complicated than it needed to be, critics say",
-   "link": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say",
-   "site": "",
-   "desc": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case. The criticism raises broader questions about the use of generative AI in science. The article Claude made a biology problem more complicated than it needed to be, critics say appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 11.7,
-   "published": "2026-12-31T13:31:12+00:00",
-   "added": "2027-01-01T01:15:37+00:00"
-  },
-  {
    "id": "fbf6ca7b3b8a84ae",
    "title": "Hum",
    "link": "https://www.producthunt.com/products/hum-9",
@@ -218,24 +203,6 @@
    "full": "Easy Perspectives Terms Own question Key Points China's legislature has released a draft national AI law that encourages the development of open AI models and would largely shield open-source developers from liability for harm others cause with their models. The bill would also require AI providers and developers to put strict safeguards in place against extreme risks, including highly autonomous cyberattacks. China could respond to discriminatory bans or restrictions imposed by other countries on AI by blocking those measures, imposing restrictions of its own, or taking other countermeasures. Open-source developers in China could be exempt from paying damages when others misuse their AI models. The country's proposed AI law would also give authorities new ways to push back against foreign restrictions on AI. One question the bill leaves unanswered is when developers can train models on copyrighted works without permission. China's legislature published the draft on December 31, 2026, and is accepting public comments through January 29, 2027. China's State Council says the initiative grew out of repeated directives from General Secretary Xi Jinping and decisions by the party leadership and the government. The original Chinese text is available as a PDF and in HTML on Wikisource . China Fact Check has published an AI-assisted English translation of all 81 articles, while NPC Observer used AI to translate the accompanying explanation of the bill. For Western readers, one of the most interesting aspects of China's push for open AI may be how far the government is willing to go to protect developers from liability. Alongside a provision explicitly encouraging the combined use of open-source and proprietary AI technologies (Article 18), the bill offers developers a potential exemption from paying damages for harm others cause with their models or components (Article 74). To qualify, developers would have to make their models or components freely available to the public under a license and publicly explain what they do and what safety risks they pose. The exemption wouldn't cover intentional misconduct or gross negligence on the developers' part. As written, the exemption could apply even if someone misuses an open AI model to automate cyberattacks. A recent Microsoft investigation showed just how real that risk is. Over five days, attackers used two Deepseek models to target financial institutions around the world, spending an estimated $30 on AI. Open models from China are likely also helping fuel the global wave of cyberattacks . It's unclear whether those protections would extend to claims for damages brought by foreign companies or government agencies, and if so, to what extent. An exemption from paying damages wouldn't relieve developers of their safety obligations, however. Article 52 explicitly lists the use of AI to carry out or assist in highly autonomous cyberattacks among the extreme risks that developers and providers must guard against. Under Article 75, particularly serious violations could carry fines of up to 10 million yuan, regardless of any claims for damages. The bill doesn't spell out what precautions open-source developers wo",
    "use_link": "",
    "reject_hits": 2
-  },
-  {
-   "id": "c7b8e86afa6cfe34",
-   "title": "Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks",
-   "link": "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks",
-   "site": "",
-   "desc": "Google Deepmind's new Security Oversight Agent combines fixed rules with a language model to review potentially risky actions before AI agents take them. In one week at Google, it reviewed more than 30 million actions. Rules alone handled about two-thirds of them. The article Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.3,
-   "published": "2027-01-02T13:14:11+00:00",
-   "added": "2027-01-02T13:30:49+00:00",
-   "full": "Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks In Deepmind's tests, attackers got past Google's new safeguards about a quarter as often as they did when a language model alone was in charge. But the system still struggles to stop attacks that span multiple sessions. In one case, an AI agent at Google tried to delete a developer's programming tools. In another, an agent tried to ship a software update without permission during a release freeze. Google Deepmind's newly unveiled Security Oversight Agent stopped both attempts. It reviews potentially risky actions before an agent takes them, then lets the agent proceed, blocks the action, or asks a human for approval. Prices are in USD before tax. You may be charged in your local currency. Already a subscriber? Sign in Back to the homepage",
-   "use_link": "",
-   "held": true
   }
  ]
 }
