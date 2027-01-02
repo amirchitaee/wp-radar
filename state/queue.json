@@ -2,26 +2,6 @@
  "v": 1,
  "items": [
   {
-   "id": "ba52a75102842098",
-   "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
-   "link": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic",
-   "site": "",
-   "desc": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic appeared first on The Decoder .",
-   "source": "دیکودر",
-   "lang": "en",
-   "tier": 2,
-   "group": "ai",
-   "kind": "news",
-   "age_hours": 0.1,
-   "published": "2027-01-01T13:23:51+00:00",
-   "added": "2027-01-01T13:30:48+00:00",
-   "full": "Easy Perspectives Terms Own question Key Points Grok 5, SpaceXSI's new frontier AI model for coding, engineering, and knowledge work, is launching in beta on the SpaceXSI platform. Grok 5 scored 60 on the Intelligence Index from independent benchmarking firm Artificial Analysis, a 25-point improvement over Grok 4.7. That puts it roughly on par with Gemini 4 Neon (59), behind Anthropic's Claude Opus 5.6 (65) and OpenAI's GPT-6.3 Astra (61). The biggest gains came in coding, where Grok 5's score on a key benchmark jumped from 25 to 68 percent. Artificial Analysis also found that Grok 5 costs 52 to 89 percent less per task than its predecessor, depending on the compute setting. Standard API rates are $2 per million input tokens and $6 per million output tokens. SpaceXSI is rolling out Grok 5, its new flagship AI model for coding, engineering, and knowledge work. Independent tests show substantial gains over Grok 4.7, though Grok 5 still trails the leading models from OpenAI and Anthropic overall. Anyone willing to provide feedback can now apply for beta access to Grok 5, the new flagship AI model on SpaceXSI's platform. Enterprise customers should contact their account team directly. With a 25-point jump over Grok 4.7, Grok 5 scored 60 on the Intelligence Index compiled by independent benchmarking firm Artificial Analysis . That's one point ahead of Gemini 4 Neon and one behind OpenAI's GPT-6.3 Astra. Anthropic's Claude Opus 5.6 leads the field with 65 points. Grok 5 came out on top in autonomous knowledge work, narrowly edging out Claude Sonnet 5.5 with an Elo rating of 1,822 on AA-Briefcase, according to Artificial Analysis. The benchmark asks AI agents to complete realistic, multistep office assignments such as preparing spreadsheets, presentations, and analyses. The biggest improvement over Grok 4.7 came in coding. Grok 5 solved 68 percent of the tasks on Terminal-Bench 4.1, up from just 25 percent for its predecessor. The benchmark tests how well AI agents handle practical tasks from the command line, awarding credit only if an agent passes every test associated with a given task. Grok 5 still trails Claude Opus 5.6 (73.7 percent) but has pulled ahead of GPT-6.3 Astra (66.2 percent) and Gemini 4 Neon (65.2 percent). The gap with its rivals is widest on HLE-Diamond, which tests advanced academic knowledge and multistep reasoning with 1,000 expert-level questions, some of which include images. Grok 5 scored just 60.2 percent, well behind Claude Opus 5.6 (75.9 percent), GPT-6.3 Astra (73.9 percent), and Gemini 4 Neon (71.3 percent). On a separate measure of reliability, however, Grok 5 ranks among the best. Artificial Analysis recorded a hallucination rate of just 6 percent on AA-Omniscience, one of the lowest in the field. Like recent generations of models from OpenAI and Anthropic, Grok 5 has reportedly made significant progress in 3D. To demonstrate its coding abilities, SpaceXSI points to the browser game \"Grand Detour\" , which Grok 5 refined over 18 rounds. Separate AI agents reviewed the changes, comparing successive versions in blind tests to decide which changes to keep, the company says. Grok 5 uses a looped transformer architecture w",
-   "use_link": "",
-   "reject_hits": 1,
-   "posted": true,
-   "msg_id": 406
-  },
-  {
    "id": "36da1c5e8965a757",
    "title": "Hubble Studios",
    "link": "https://minimal.gallery/hubble-studios",
