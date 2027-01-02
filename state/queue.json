@@ -150,7 +150,8 @@
    "age_hours": 24.5,
    "published": "2026-12-31T15:31:28-08:00",
    "added": "2027-01-02T00:01:13+00:00",
-   "held": true
+   "posted": true,
+   "msg_id": 407
   },
   {
    "id": "fbf6ca7b3b8a84ae",
