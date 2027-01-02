@@ -215,6 +215,24 @@
    "full": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. This is a note by Simon Willison, posted on 2nd January 2027 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "fcb2307fe965595c",
+   "title": "China's proposed AI law would protect open-source developers from liability",
+   "link": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability",
+   "site": "",
+   "desc": "China's sweeping AI bill aims to bolster the country's AI industry, shield open-source developers from some liability, and give authorities the power to shut down AI systems in an emergency. It leaves key questions about copyright and AI training unanswered. The article China's proposed AI law would protect open-source developers from liability appeared first on The Decoder .",
+   "source": "دیکودر",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 0.7,
+   "published": "2027-01-02T11:21:22+00:00",
+   "added": "2027-01-02T12:00:58+00:00",
+   "full": "Easy Perspectives Terms Own question Key Points China's legislature has released a draft national AI law that encourages the development of open AI models and would largely shield open-source developers from liability for harm others cause with their models. The bill would also require AI providers and developers to put strict safeguards in place against extreme risks, including highly autonomous cyberattacks. China could respond to discriminatory bans or restrictions imposed by other countries on AI by blocking those measures, imposing restrictions of its own, or taking other countermeasures. Open-source developers in China could be exempt from paying damages when others misuse their AI models. The country's proposed AI law would also give authorities new ways to push back against foreign restrictions on AI. One question the bill leaves unanswered is when developers can train models on copyrighted works without permission. China's legislature published the draft on December 31, 2026, and is accepting public comments through January 29, 2027. China's State Council says the initiative grew out of repeated directives from General Secretary Xi Jinping and decisions by the party leadership and the government. The original Chinese text is available as a PDF and in HTML on Wikisource . China Fact Check has published an AI-assisted English translation of all 81 articles, while NPC Observer used AI to translate the accompanying explanation of the bill. For Western readers, one of the most interesting aspects of China's push for open AI may be how far the government is willing to go to protect developers from liability. Alongside a provision explicitly encouraging the combined use of open-source and proprietary AI technologies (Article 18), the bill offers developers a potential exemption from paying damages for harm others cause with their models or components (Article 74). To qualify, developers would have to make their models or components freely available to the public under a license and publicly explain what they do and what safety risks they pose. The exemption wouldn't cover intentional misconduct or gross negligence on the developers' part. As written, the exemption could apply even if someone misuses an open AI model to automate cyberattacks. A recent Microsoft investigation showed just how real that risk is. Over five days, attackers used two Deepseek models to target financial institutions around the world, spending an estimated $30 on AI. Open models from China are likely also helping fuel the global wave of cyberattacks . It's unclear whether those protections would extend to claims for damages brought by foreign companies or government agencies, and if so, to what extent. An exemption from paying damages wouldn't relieve developers of their safety obligations, however. Article 52 explicitly lists the use of AI to carry out or assist in highly autonomous cyberattacks among the extreme risks that developers and providers must guard against. Under Article 75, particularly serious violations could carry fines of up to 10 million yuan, regardless of any claims for damages. The bill doesn't spell out what precautions open-source developers wo",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
