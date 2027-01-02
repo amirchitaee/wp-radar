@@ -218,6 +218,24 @@
    "full": "Easy Perspectives Terms Own question Key Points Google Deepmind researcher Sébastien Krier challenges familiar AI doomsday scenarios, arguing that we should think of AI models as a resource we can put to work rather than as alien life forms. AI lacks biological drives like self-preservation, Krier argues. He also expects economic pressures to favor a network of specialized services over a single superintelligence or a global corporate monopoly. Taking a cue from aviation, Krier argues that established engineering practices can help manage AI risks through strict access controls, human oversight, and agents that check one another's work. Are advanced AI systems alien beings destined to seek world domination? A Google Deepmind researcher takes on some familiar doomsday scenarios and makes the case that tried-and-true engineering can keep AI under control. In debates over AI safety, people often describe AI models as \"alien-like minds\" or \"a separate species to co-habit or compete with.\" Then there's the popular \"Shoggoth\" meme , which depicts a language model as a many-eared, tentacled monster from H. P. Lovecraft's horror stories hiding its true, unsettling nature behind a friendly smiley-face mask. Metaphors like these can skew how we assess the threats AI poses, what we expect its economic impact to be, and how we propose to regulate it, Google Deepmind's Sébastien Krier argues in a new position paper. Krier works on strategy and regulation for advanced AI systems at Google Deepmind and previously led regulatory work at the UK's Office for Artificial Intelligence. In his paper, \"Intelligence as a Resource\" , he makes the case for treating AI as a resource we can use rather than a life form in its own right or a precursor to future \"machine gods.\" Drawing on institutional economics and K. Eric Drexler's concept of \"Comprehensive AI Services\" (CAIS), Krier challenges a premise behind many widely circulated doomsday scenarios : that advanced AI will inevitably become a rival power or one we can barely control. In Krier's view, many AI safety researchers make a category error when they attribute biological drives to software. Unlike living things, AI systems have no inherent need to survive or reproduce. That's reason to be skeptical of claims that models harbor lasting, hidden intentions, he argues. Nor does AI development follow the open-ended course of biological evolution. People shape how models are trained and deployed through the objectives they set for training, product requirements, market incentives, and legal liability. If intelligence is a resource rather than a competing species, Krier argues, humans have far more say over how it develops than many fear. Yann LeCun made a similar case in 2023, arguing that humans would remain the dominant species even if superintelligent AI emerged . In LeCun's view, AI lacks the human appetite for power, and we design it so it won't compete with us for the same resources. Neither survival nor reproduction is its overriding goal. The \"singleton\" hypothesis holds that competition in AI will inevitably produce a single, all-powerful superintelligence or a global corporate monopoly. Krier expects somet",
    "use_link": "",
    "reject_hits": 1
+  },
+  {
+   "id": "b7d6206bf57c2dfa",
+   "title": "No more trivial problems",
+   "link": "https://simonwillison.net/2027/Jan/2/trivial",
+   "site": "",
+   "desc": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming , coding-agents",
+   "source": "سایمون ویلیسون",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 2.0,
+   "published": "2027-01-02T09:01:52+00:00",
+   "added": "2027-01-02T11:01:04+00:00",
+   "full": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. This is a note by Simon Willison, posted on 2nd January 2027 . Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments.",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
