@@ -119,24 +119,6 @@
    "skip_permanent": true
   },
   {
-   "id": "4a53856baef203a5",
-   "title": "New Year, New Horizons (January 2027 Wallpapers Edition)",
-   "link": "https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027",
-   "site": "",
-   "desc": "Whether 2027 has already begun as you’re reading this or you’re still waiting for the big countdown to start, how about some new wallpapers to get your desktop ready for the new year? We’ve got you covered.",
-   "source": "اسمشینگ",
-   "lang": "en",
-   "tier": 3,
-   "group": "",
-   "kind": "news",
-   "age_hours": 34.0,
-   "published": "2026-12-31T09:00:00+00:00",
-   "added": "2027-01-01T19:01:06+00:00",
-   "channel_skip": true,
-   "skip_why": "صورت‌جلسه یا گزارش",
-   "skip_until": "2027-01-02T09:00:54+00:00"
-  },
-  {
    "id": "fbf6ca7b3b8a84ae",
    "title": "Hum",
    "link": "https://www.producthunt.com/products/hum-9",
@@ -214,7 +196,10 @@
    "kind": "news",
    "age_hours": 11.5,
    "published": "2027-01-01T18:00:00+00:00",
-   "added": "2027-01-02T05:31:51+00:00"
+   "added": "2027-01-02T05:31:51+00:00",
+   "full": "How to regain control of your feed if you’re sticking with social media Aisha Malik 10:00 AM PST · January 1, 2027 Quitting social media is easier said than done. But, if you’re tired of your feeds and aren’t ready to give up social media altogether, you can take steps to reclaim your feed across your favorite platforms. For years, social media giants controlled what users saw in their feeds. While people could follow accounts, like posts or hide content they didn’t enjoy, recommendation algorithms controlled what was shown to them. Now, social platforms are handing over some of their power by allowing users to personalize their algorithms with the help of AI. Beyond traditional “Not Interested” buttons, apps like Threads, Instagram, Bluesky, and TikTok have introduced tools that let people train their own algorithms and influence what appears in their feeds. The shift reflects an evolution in how recommendation systems work. Social media feeds are moving away from a one-size-fits-all TV channel and toward something more like a streaming service, where users can tune recommendations to their interests and have more control over what they see. For users, customizable algorithms mean feeds that better reflect their interests. For social media companies, they offer another way to boost engagement by showing people more of the content they’re likely to consume. Here’s a look at how social media platforms are giving users more say over their recommendation algorithms and how you can use these tools to reclaim your feed. In June 2026, Threads launched a new “Your Algo” feature that builds on the platform’s “Dear Algo” tool , which debuted in February. The “Dear Algo” tool lets you influence your feed by publishing a public post, such as “Dear Algo, show me more posts about podcasts,” to indicate the types of content you want to see more or less of in your feed. With the new “Your Algo” feature, you can make those preferences privately, without having to post publicly. You can tell Threads you want to see more or less of certain topics and choose how long the request lasts: one, three, or seven days. For instance, you could request more baseball content and fewer stressful news stories. In June 2026, Instagram launched a new tool that lets you see and control your algorithm across your feed. The tool, called “Your Algorithm,” lets you view the topics that shape your recommendations and customize them to better fit your interests. The tool launched for the reels feed in December 2025 , but is now available across the feed, explore, and reels. Once you access the tool in your settings, you see the topics Instagram thinks you care about the most. You can then tell the app what you’re interested in and what you want to see more or less of, and your recommendations will adapt accordingly. TikTok features a “Manage Topics” tool that gives you more control over what you see in your “For You” feed. Launched in 2024, you can access the feature in your settings to customize your preferences for different topics, such as sports, travel, humor, current affairs, dance, and food. You can do so by moving the slider to adjust how much you do or don’t want to see th",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
