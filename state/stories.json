@@ -449,6 +449,22 @@
    "vers": [],
    "cves": [],
    "types": []
+  },
+  {
+   "t": "2027-01-02T13:31:47+00:00",
+   "id": "c7b8e86afa6cfe34",
+   "title": "Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks",
+   "kind": "news",
+   "link": "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks",
+   "ents": [
+    "ai",
+    "deepmind",
+    "developers",
+    "google"
+   ],
+   "vers": [],
+   "cves": [],
+   "types": []
   }
  ]
 }
