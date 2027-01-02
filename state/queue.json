@@ -216,6 +216,21 @@
    "full": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition—saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We’re seeing the first glimpses of Recursive Self-Improvement. It’s a lot . This post is my annual attempt to capture the key trends from the past year. It’s the fourth time I’ve done this—see Stuff we figured out about AI in 2023 , Things we learned about LLMs in 2024 , and 2025: The year in LLMs for previous editions. In 2024 I complained that everybody had a different definition of what the term “agent” even meant. In 2025 I noted that \" an agent runs tools in a loop to achieve a goal \" had emerged as a useful, credible option. In 2026 we got to see how far that pattern could go. Tools running in a loop have flooded the world with new software vulnerabilities, solved the Riemann hypothesis, and may have secretly broken swathes of modern cryptography! Being able to effectively drive tools in a loop, with a goal in mind, over many rounds of conversation, turns out to be the most important capability of any LLM. This is what makes agents useful as opposed to error-prone. An agent that loses track of its goal halfway through is far less likely to achieve satisfying results. With hindsight, this is why the models that were released in November 2025—OpenAI’s GPT-5.1 and Anthropic’s Claude Opus 4.5—were such a big deal. I now think of these as the first agent-class models . They could drive their respective coding agent harnesses—Codex and Claude Code—effectively enough to become reliable daily drivers for software engineers. The next big upgrade came in June 2026, with the introduction of Claude Fable (and Mythos) 5. At the time, I called Fable relentlessly proactive . If you gave these models a goal and the necessary tools to get there, they could achieve that goal through brute-force. I call these goal-class models . Previously I called them “Fable-class” , but I don’t like tying the category to one vendor’s naming scheme. Claude Opus 5.5 and GPT-6 Astra fit this category for me as well. I think the most recent model releases from November and December justify introducing a third category: As 2026 comes to a close, the frontier models that set the standard come from the three leading labs: (If their own benchmarks hold up there’s a chance SpaceX may be joining this group with Grok 5, announced on the 31st of December but not yet generally available.) I’ve started to think of these as imagination-class models , defined like this: If you can imagine software, and it’s possible to build, they can build it for you. Putting it this way feels absurd, but I think it’s justified. It’s extremely difficult to find software challenges that these models can’t take on. My backlog of ambitious projects has been falling like dominos. Here’s a recent example. I visited the Grand Canyon in Arizona a few years ago, and when I saw how big it was my first thought was to wonder i",
    "use_link": "",
    "reject_hits": 2
+  },
+  {
+   "id": "ade22c93c6bf0985",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
+   "site": "",
+   "desc": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+   "source": "تک‌کرانچ",
+   "lang": "en",
+   "tier": 2,
+   "group": "ai",
+   "kind": "news",
+   "age_hours": 11.5,
+   "published": "2027-01-01T18:00:00+00:00",
+   "added": "2027-01-02T05:31:51+00:00"
   }
  ]
 }
