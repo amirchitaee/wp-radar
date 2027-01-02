@@ -156,27 +156,6 @@
    "skip_until": "2027-01-02T09:00:54+00:00"
   },
   {
-   "id": "e4de510a11f1506a",
-   "title": "Why AI-powered WordPress search needs human discernment, not just better algorithms",
-   "link": "https://kinsta.com/blog/wordpress-ai-search-human-judgment",
-   "site": "",
-   "desc": "Someone looks up their camera on your site to find a battery. One result has a description saying it would be good to have extra power ...",
-   "source": "کینستا",
-   "lang": "en",
-   "tier": 2,
-   "group": "",
-   "kind": "news",
-   "age_hours": 20.8,
-   "published": "2026-12-31T01:30:27+00:00",
-   "added": "2026-12-31T22:15:31+00:00",
-   "full": "Someone looks up their camera on your site to find a battery. One result has a description saying it would be good to have extra power on long shooting days. The price is ok too. Clicking on the “compatible cameras” link shows this battery won’t work with their camera. Semantic search can connect the shopper’s wording with a product description. Knowing which results deserve to appear takes more than a close match, though. Someone at the store has to verify which cameras each battery supports. On a publisher’s site, an editor needs to distinguish current subscription terms from an archived pricing announcement. Better algorithms alone don’t settle those questions. Your team’s judgment becomes part of the search through the data it supplies and the rules it defines. Those rules can run automatically, without anyone reviewing every query. This article explains how to build that judgment into AI-powered WordPress search. We cover where filters belong and how to test whether results actually help visitors find something they can use. Someone looking for a spare battery may not have the battery’s part number. Without a way to adjust the search terms, a search for “spare battery for the weekend” may not return any relevant items. One option is to use an embedding model to create vector representations of the user’s query and the product text in your catalog. Searching in this vector space would allow products with descriptions containing information the user is interested in to be retrieved. Some of the results returned may be for other makes of camera. From the descriptions, it may be difficult to tell the difference. Just because a product has a high similarity score to your search terms doesn’t mean it’s the right product for you. From the shopper’s standpoint, the mismatch wastes time. They may compare various batteries for some time before realizing they’ve chosen the wrong one. Similarly, someone may find an old page on a site that answers the question, “How much is a year’s subscription?” That page may rank well in the search results and give the person outdated pricing information. In some cases, it may be appropriate for a site to keep such an announcement in its archive. If so, it should be clearly dated. The site owner then has to determine what action to take regarding that page when someone searches for the current subscription price. Ultimately, it’s up to site owners to decide what information their users need and to provide it to the search system. In the examples provided, the merchant would know what batteries are compatible with each camera, and the publisher would know when a price offer was no longer valid. When a shopper specifies a camera, the store should present only verified compatible items as matches. The system integration must enforce that restriction regardless of another battery’s similarity score. Your developer will need some way to access this compatibility information. The merchant may provide lists of cameras each battery is compatible with. More general statements like “for use with mirrorless cameras” aren’t sufficient. Additional product attributes can be added to products in WooCommerce to store this informa",
-   "use_link": "",
-   "reject_hits": 2,
-   "digest_sent": true,
-   "channel_skip": true,
-   "skip_permanent": true
-  },
-  {
    "id": "7529b82f127f5a15",
    "title": "ZipTwig",
    "link": "https://www.producthunt.com/products/ziptwig",
@@ -189,7 +168,8 @@
    "kind": "tools",
    "age_hours": 24.5,
    "published": "2026-12-31T15:31:28-08:00",
-   "added": "2027-01-02T00:01:13+00:00"
+   "added": "2027-01-02T00:01:13+00:00",
+   "held": true
   },
   {
    "id": "fbf6ca7b3b8a84ae",
@@ -237,6 +217,24 @@
    "age_hours": 9.5,
    "published": "2027-01-01T14:58:32+00:00",
    "added": "2027-01-02T00:30:49+00:00"
+  },
+  {
+   "id": "ca07ed9e350d65ff",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+   "site": "",
+   "desc": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot . This post is my annual attempt to capture the key trends from the past year. It's the fourth time I've done this - see Stuff we fi",
+   "source": "سایمون ویلیسون",
+   "lang": "en",
+   "tier": 3,
+   "group": "",
+   "kind": "tools",
+   "age_hours": 1.5,
+   "published": "2027-01-01T23:58:18+00:00",
+   "added": "2027-01-02T01:30:42+00:00",
+   "full": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition—saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We’re seeing the first glimpses of Recursive Self-Improvement. It’s a lot . This post is my annual attempt to capture the key trends from the past year. It’s the fourth time I’ve done this—see Stuff we figured out about AI in 2023 , Things we learned about LLMs in 2024 , and 2025: The year in LLMs for previous editions. In 2024 I complained that everybody had a different definition of what the term “agent” even meant. In 2025 I noted that \" an agent runs tools in a loop to achieve a goal \" had emerged as a useful, credible option. In 2026 we got to see how far that pattern could go. Tools running in a loop have flooded the world with new software vulnerabilities, solved the Riemann hypothesis, and may have secretly broken swathes of modern cryptography! Being able to effectively drive tools in a loop, with a goal in mind, over many rounds of conversation, turns out to be the most important capability of any LLM. This is what makes agents useful as opposed to error-prone. An agent that loses track of its goal halfway through is far less likely to achieve satisfying results. With hindsight, this is why the models that were released in November 2025—OpenAI’s GPT-5.1 and Anthropic’s Claude Opus 4.5—were such a big deal. I now think of these as the first agent-class models . They could drive their respective coding agent harnesses—Codex and Claude Code—effectively enough to become reliable daily drivers for software engineers. The next big upgrade came in June 2026, with the introduction of Claude Fable (and Mythos) 5. At the time, I called Fable relentlessly proactive . If you gave these models a goal and the necessary tools to get there, they could achieve that goal through brute-force. I call these goal-class models . Previously I called them “Fable-class” , but I don’t like tying the category to one vendor’s naming scheme. Claude Opus 5.5 and GPT-6 Astra fit this category for me as well. I think the most recent model releases from November and December justify introducing a third category: As 2026 comes to a close, the frontier models that set the standard come from the three leading labs: (If their own benchmarks hold up there’s a chance SpaceX may be joining this group with Grok 5, announced on the 31st of December but not yet generally available.) I’ve started to think of these as imagination-class models , defined like this: If you can imagine software, and it’s possible to build, they can build it for you. Putting it this way feels absurd, but I think it’s justified. It’s extremely difficult to find software challenges that these models can’t take on. My backlog of ambitious projects has been falling like dominos. Here’s a recent example. I visited the Grand Canyon in Arizona a few years ago, and when I saw how big it was my first thought was to wonder i",
+   "use_link": "",
+   "reject_hits": 1
   }
  ]
 }
